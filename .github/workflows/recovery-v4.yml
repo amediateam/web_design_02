@@ -73,7 +73,6 @@ jobs:
     env:
       VIEWPORT: ${{ matrix.viewport }}
       THEME: ${{ matrix.theme }}
-      AXE_PATH: ${{ runner.temp }}/audit-tools/node_modules/axe-core/axe.min.js
     steps:
       - uses: actions/checkout@v4
         with:
@@ -93,7 +92,7 @@ jobs:
         run: |
           npm run start -- --hostname 127.0.0.1 > /tmp/winkfold.log 2>&1 &
           for i in $(seq 1 45); do if curl -fsS http://127.0.0.1:3000/ >/dev/null; then break; fi; sleep 1; done
-          python recovery/v4_browser.py
+          AXE_PATH="$RUNNER_TEMP/audit-tools/node_modules/axe-core/axe.min.js" python recovery/v4_browser.py
       - uses: actions/upload-artifact@v4
         if: always()
         with:
