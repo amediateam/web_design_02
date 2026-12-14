@@ -1,0 +1,2708 @@
+{
+  "run_id": 49257402121,
+  "source": "Parsed actual GitHub Actions job logs",
+  "summaries": [
+    {
+      "job": "browser (768x1024, light)",
+      "viewport": [
+        768,
+        1024
+      ],
+      "theme": "light",
+      "pairs": 18,
+      "status_200_pairs": 18,
+      "text_matches": 0,
+      "zero_diff": 0,
+      "diff_le_1pct_gt16": 16,
+      "local_overflow": 0,
+      "production_overflow": 0,
+      "local_page_errors": 0,
+      "production_page_errors": 0,
+      "action_errors": 0,
+      "motion": [
+        {
+          "side": "production",
+          "canvas_present": true,
+          "canvas_changes_over_time": false,
+          "toss_click": true,
+          "canvas_after_toss_changed": false,
+          "active_animations": 6
+        },
+        {
+          "side": "local",
+          "canvas_present": true,
+          "canvas_changes_over_time": false,
+          "toss_click": true,
+          "canvas_after_toss_changed": false,
+          "active_animations": 6
+        }
+      ]
+    },
+    {
+      "job": "browser (768x1024, dark)",
+      "viewport": [
+        768,
+        1024
+      ],
+      "theme": "dark",
+      "pairs": 18,
+      "status_200_pairs": 18,
+      "text_matches": 0,
+      "zero_diff": 0,
+      "diff_le_1pct_gt16": 16,
+      "local_overflow": 0,
+      "production_overflow": 0,
+      "local_page_errors": 0,
+      "production_page_errors": 0,
+      "action_errors": 0,
+      "motion": [
+        {
+          "side": "production",
+          "canvas_present": true,
+          "canvas_changes_over_time": false,
+          "toss_click": true,
+          "canvas_after_toss_changed": false,
+          "active_animations": 6
+        },
+        {
+          "side": "local",
+          "canvas_present": true,
+          "canvas_changes_over_time": false,
+          "toss_click": true,
+          "canvas_after_toss_changed": false,
+          "active_animations": 6
+        }
+      ]
+    },
+    {
+      "job": "browser (1440x900, light)",
+      "viewport": [
+        1440,
+        900
+      ],
+      "theme": "light",
+      "pairs": 18,
+      "status_200_pairs": 18,
+      "text_matches": 0,
+      "zero_diff": 0,
+      "diff_le_1pct_gt16": 16,
+      "local_overflow": 0,
+      "production_overflow": 0,
+      "local_page_errors": 0,
+      "production_page_errors": 0,
+      "action_errors": 0,
+      "motion": [
+        {
+          "side": "production",
+          "canvas_present": true,
+          "canvas_changes_over_time": false,
+          "toss_click": true,
+          "canvas_after_toss_changed": false,
+          "active_animations": 6
+        },
+        {
+          "side": "local",
+          "canvas_present": true,
+          "canvas_changes_over_time": false,
+          "toss_click": true,
+          "canvas_after_toss_changed": false,
+          "active_animations": 6
+        }
+      ]
+    },
+    {
+      "job": "browser (1440x900, dark)",
+      "viewport": [
+        1440,
+        900
+      ],
+      "theme": "dark",
+      "pairs": 18,
+      "status_200_pairs": 18,
+      "text_matches": 0,
+      "zero_diff": 0,
+      "diff_le_1pct_gt16": 16,
+      "local_overflow": 0,
+      "production_overflow": 0,
+      "local_page_errors": 0,
+      "production_page_errors": 0,
+      "action_errors": 0,
+      "motion": [
+        {
+          "side": "production",
+          "canvas_present": true,
+          "canvas_changes_over_time": false,
+          "toss_click": true,
+          "canvas_after_toss_changed": false,
+          "active_animations": 6
+        },
+        {
+          "side": "local",
+          "canvas_present": true,
+          "canvas_changes_over_time": false,
+          "toss_click": true,
+          "canvas_after_toss_changed": false,
+          "active_animations": 6
+        }
+      ]
+    },
+    {
+      "job": "browser (390x844, dark)",
+      "viewport": [
+        390,
+        844
+      ],
+      "theme": "dark",
+      "pairs": 18,
+      "status_200_pairs": 18,
+      "text_matches": 0,
+      "zero_diff": 0,
+      "diff_le_1pct_gt16": 14,
+      "local_overflow": 1,
+      "production_overflow": 1,
+      "local_page_errors": 0,
+      "production_page_errors": 0,
+      "action_errors": 2,
+      "motion": [
+        {
+          "side": "production",
+          "canvas_present": true,
+          "canvas_changes_over_time": false,
+          "toss_click": true,
+          "canvas_after_toss_changed": false,
+          "active_animations": 6
+        },
+        {
+          "side": "local",
+          "canvas_present": true,
+          "canvas_changes_over_time": false,
+          "toss_click": true,
+          "canvas_after_toss_changed": false,
+          "active_animations": 10
+        }
+      ]
+    },
+    {
+      "job": "browser (390x844, light)",
+      "viewport": [
+        390,
+        844
+      ],
+      "theme": "light",
+      "pairs": 18,
+      "status_200_pairs": 18,
+      "text_matches": 0,
+      "zero_diff": 0,
+      "diff_le_1pct_gt16": 14,
+      "local_overflow": 1,
+      "production_overflow": 1,
+      "local_page_errors": 0,
+      "production_page_errors": 0,
+      "action_errors": 2,
+      "motion": [
+        {
+          "side": "production",
+          "canvas_present": true,
+          "canvas_changes_over_time": false,
+          "toss_click": true,
+          "canvas_after_toss_changed": false,
+          "active_animations": 6
+        },
+        {
+          "side": "local",
+          "canvas_present": true,
+          "canvas_changes_over_time": false,
+          "toss_click": true,
+          "canvas_after_toss_changed": false,
+          "active_animations": 11
+        }
+      ]
+    }
+  ],
+  "pages": [
+    {
+      "configuration": "browser (390x844, dark)",
+      "path": "/sponsor/checkout/title",
+      "status": [
+        200,
+        200
+      ],
+      "diff": 24.4018,
+      "diff16": 23.7344,
+      "text": false,
+      "overflow": [
+        0,
+        0
+      ],
+      "errors": [
+        0,
+        0
+      ],
+      "action_errors": [
+        null,
+        null
+      ]
+    },
+    {
+      "configuration": "browser (768x1024, dark)",
+      "path": "/sponsor/checkout/title",
+      "status": [
+        200,
+        200
+      ],
+      "diff": 19.6687,
+      "diff16": 19.176,
+      "text": false,
+      "overflow": [
+        0,
+        0
+      ],
+      "errors": [
+        0,
+        0
+      ],
+      "action_errors": [
+        null,
+        null
+      ]
+    },
+    {
+      "configuration": "browser (1440x900, dark)",
+      "path": "/sponsor/checkout/title",
+      "status": [
+        200,
+        200
+      ],
+      "diff": 10.465,
+      "diff16": 10.2199,
+      "text": false,
+      "overflow": [
+        0,
+        0
+      ],
+      "errors": [
+        0,
+        0
+      ],
+      "action_errors": [
+        null,
+        null
+      ]
+    },
+    {
+      "configuration": "browser (768x1024, dark)",
+      "path": "/sponsor",
+      "status": [
+        200,
+        200
+      ],
+      "diff": 7.893,
+      "diff16": 7.0834,
+      "text": false,
+      "overflow": [
+        0,
+        0
+      ],
+      "errors": [
+        0,
+        0
+      ],
+      "action_errors": [
+        null,
+        null
+      ]
+    },
+    {
+      "configuration": "browser (768x1024, light)",
+      "path": "/sponsor",
+      "status": [
+        200,
+        200
+      ],
+      "diff": 7.7546,
+      "diff16": 6.6158,
+      "text": false,
+      "overflow": [
+        0,
+        0
+      ],
+      "errors": [
+        0,
+        0
+      ],
+      "action_errors": [
+        null,
+        null
+      ]
+    },
+    {
+      "configuration": "browser (390x844, light)",
+      "path": "/sponsor/checkout/title",
+      "status": [
+        200,
+        200
+      ],
+      "diff": 24.3541,
+      "diff16": 6.2031,
+      "text": false,
+      "overflow": [
+        0,
+        0
+      ],
+      "errors": [
+        0,
+        0
+      ],
+      "action_errors": [
+        null,
+        null
+      ]
+    },
+    {
+      "configuration": "browser (390x844, dark)",
+      "path": "/sponsor",
+      "status": [
+        200,
+        200
+      ],
+      "diff": 6.8398,
+      "diff16": 5.9439,
+      "text": false,
+      "overflow": [
+        0,
+        0
+      ],
+      "errors": [
+        0,
+        0
+      ],
+      "action_errors": [
+        null,
+        null
+      ]
+    },
+    {
+      "configuration": "browser (390x844, light)",
+      "path": "/sponsor",
+      "status": [
+        200,
+        200
+      ],
+      "diff": 6.7788,
+      "diff16": 5.8519,
+      "text": false,
+      "overflow": [
+        0,
+        0
+      ],
+      "errors": [
+        0,
+        0
+      ],
+      "action_errors": [
+        null,
+        null
+      ]
+    },
+    {
+      "configuration": "browser (768x1024, light)",
+      "path": "/sponsor/checkout/title",
+      "status": [
+        200,
+        200
+      ],
+      "diff": 19.4763,
+      "diff16": 4.4575,
+      "text": false,
+      "overflow": [
+        0,
+        0
+      ],
+      "errors": [
+        0,
+        0
+      ],
+      "action_errors": [
+        null,
+        null
+      ]
+    },
+    {
+      "configuration": "browser (1440x900, dark)",
+      "path": "/sponsor",
+      "status": [
+        200,
+        200
+      ],
+      "diff": 4.3083,
+      "diff16": 3.891,
+      "text": false,
+      "overflow": [
+        0,
+        0
+      ],
+      "errors": [
+        0,
+        0
+      ],
+      "action_errors": [
+        null,
+        null
+      ]
+    },
+    {
+      "configuration": "browser (1440x900, light)",
+      "path": "/sponsor",
+      "status": [
+        200,
+        200
+      ],
+      "diff": 4.2948,
+      "diff16": 3.659,
+      "text": false,
+      "overflow": [
+        0,
+        0
+      ],
+      "errors": [
+        0,
+        0
+      ],
+      "action_errors": [
+        null,
+        null
+      ]
+    },
+    {
+      "configuration": "browser (1440x900, light)",
+      "path": "/sponsor/checkout/title",
+      "status": [
+        200,
+        200
+      ],
+      "diff": 10.3957,
+      "diff16": 2.1749,
+      "text": false,
+      "overflow": [
+        0,
+        0
+      ],
+      "errors": [
+        0,
+        0
+      ],
+      "action_errors": [
+        null,
+        null
+      ]
+    },
+    {
+      "configuration": "browser (390x844, light)",
+      "path": "/docs",
+      "status": [
+        200,
+        200
+      ],
+      "diff": 1.3623,
+      "diff16": 1.2258,
+      "text": false,
+      "overflow": [
+        0,
+        0
+      ],
+      "errors": [
+        0,
+        0
+      ],
+      "action_errors": [
+        null,
+        null
+      ]
+    },
+    {
+      "configuration": "browser (390x844, light)",
+      "path": "/library",
+      "status": [
+        200,
+        200
+      ],
+      "diff": 1.3623,
+      "diff16": 1.2258,
+      "text": false,
+      "overflow": [
+        0,
+        0
+      ],
+      "errors": [
+        0,
+        0
+      ],
+      "action_errors": [
+        "Locator.click: Timeout 5000ms exceeded.\nCall log:\n  - waiting for get_by_role(\"dialog\").first.get_by_role(\"button\", name=\"Close dialog\")\n",
+        "Locator.click: Timeout 5000ms exceeded.\nCall log:\n  - waiting for get_by_role(\"dialog\").first.get_by_role(\"button\", name=\"Close dialog\")\n"
+      ]
+    },
+    {
+      "configuration": "browser (390x844, dark)",
+      "path": "/docs",
+      "status": [
+        200,
+        200
+      ],
+      "diff": 1.3632,
+      "diff16": 1.2237,
+      "text": false,
+      "overflow": [
+        0,
+        0
+      ],
+      "errors": [
+        0,
+        0
+      ],
+      "action_errors": [
+        null,
+        null
+      ]
+    },
+    {
+      "configuration": "browser (390x844, dark)",
+      "path": "/library",
+      "status": [
+        200,
+        200
+      ],
+      "diff": 1.3632,
+      "diff16": 1.2237,
+      "text": false,
+      "overflow": [
+        0,
+        0
+      ],
+      "errors": [
+        0,
+        0
+      ],
+      "action_errors": [
+        "Locator.click: Timeout 5000ms exceeded.\nCall log:\n  - waiting for get_by_role(\"dialog\").first.get_by_role(\"button\", name=\"Close dialog\")\n",
+        "Locator.click: Timeout 5000ms exceeded.\nCall log:\n  - waiting for get_by_role(\"dialog\").first.get_by_role(\"button\", name=\"Close dialog\")\n"
+      ]
+    },
+    {
+      "configuration": "browser (390x844, dark)",
+      "path": "/",
+      "status": [
+        200,
+        200
+      ],
+      "diff": 0.9576,
+      "diff16": 0.7583,
+      "text": false,
+      "overflow": [
+        0,
+        0
+      ],
+      "errors": [
+        0,
+        0
+      ],
+      "action_errors": [
+        null,
+        null
+      ]
+    },
+    {
+      "configuration": "browser (390x844, light)",
+      "path": "/",
+      "status": [
+        200,
+        200
+      ],
+      "diff": 0.9457,
+      "diff16": 0.7443,
+      "text": false,
+      "overflow": [
+        0,
+        0
+      ],
+      "errors": [
+        0,
+        0
+      ],
+      "action_errors": [
+        null,
+        null
+      ]
+    },
+    {
+      "configuration": "browser (768x1024, dark)",
+      "path": "/library",
+      "status": [
+        200,
+        200
+      ],
+      "diff": 0.6822,
+      "diff16": 0.5848,
+      "text": false,
+      "overflow": [
+        0,
+        0
+      ],
+      "errors": [
+        0,
+        0
+      ],
+      "action_errors": [
+        null,
+        null
+      ]
+    },
+    {
+      "configuration": "browser (768x1024, dark)",
+      "path": "/docs",
+      "status": [
+        200,
+        200
+      ],
+      "diff": 0.6816,
+      "diff16": 0.5842,
+      "text": false,
+      "overflow": [
+        0,
+        0
+      ],
+      "errors": [
+        0,
+        0
+      ],
+      "action_errors": [
+        null,
+        null
+      ]
+    },
+    {
+      "configuration": "browser (768x1024, light)",
+      "path": "/library",
+      "status": [
+        200,
+        200
+      ],
+      "diff": 0.5727,
+      "diff16": 0.5189,
+      "text": false,
+      "overflow": [
+        0,
+        0
+      ],
+      "errors": [
+        0,
+        0
+      ],
+      "action_errors": [
+        null,
+        null
+      ]
+    },
+    {
+      "configuration": "browser (768x1024, light)",
+      "path": "/docs",
+      "status": [
+        200,
+        200
+      ],
+      "diff": 0.5721,
+      "diff16": 0.5184,
+      "text": false,
+      "overflow": [
+        0,
+        0
+      ],
+      "errors": [
+        0,
+        0
+      ],
+      "action_errors": [
+        null,
+        null
+      ]
+    },
+    {
+      "configuration": "browser (1440x900, dark)",
+      "path": "/",
+      "status": [
+        200,
+        200
+      ],
+      "diff": 1.0187,
+      "diff16": 0.384,
+      "text": false,
+      "overflow": [
+        0,
+        0
+      ],
+      "errors": [
+        0,
+        0
+      ],
+      "action_errors": [
+        null,
+        null
+      ]
+    },
+    {
+      "configuration": "browser (1440x900, light)",
+      "path": "/",
+      "status": [
+        200,
+        200
+      ],
+      "diff": 1.6738,
+      "diff16": 0.341,
+      "text": false,
+      "overflow": [
+        0,
+        0
+      ],
+      "errors": [
+        0,
+        0
+      ],
+      "action_errors": [
+        null,
+        null
+      ]
+    },
+    {
+      "configuration": "browser (1440x900, light)",
+      "path": "/library",
+      "status": [
+        200,
+        200
+      ],
+      "diff": 0.3478,
+      "diff16": 0.3152,
+      "text": false,
+      "overflow": [
+        0,
+        0
+      ],
+      "errors": [
+        0,
+        0
+      ],
+      "action_errors": [
+        null,
+        null
+      ]
+    },
+    {
+      "configuration": "browser (1440x900, light)",
+      "path": "/docs",
+      "status": [
+        200,
+        200
+      ],
+      "diff": 0.3475,
+      "diff16": 0.3149,
+      "text": false,
+      "overflow": [
+        0,
+        0
+      ],
+      "errors": [
+        0,
+        0
+      ],
+      "action_errors": [
+        null,
+        null
+      ]
+    },
+    {
+      "configuration": "browser (1440x900, dark)",
+      "path": "/library",
+      "status": [
+        200,
+        200
+      ],
+      "diff": 0.3468,
+      "diff16": 0.3132,
+      "text": false,
+      "overflow": [
+        0,
+        0
+      ],
+      "errors": [
+        0,
+        0
+      ],
+      "action_errors": [
+        null,
+        null
+      ]
+    },
+    {
+      "configuration": "browser (1440x900, dark)",
+      "path": "/docs",
+      "status": [
+        200,
+        200
+      ],
+      "diff": 0.3464,
+      "diff16": 0.3128,
+      "text": false,
+      "overflow": [
+        0,
+        0
+      ],
+      "errors": [
+        0,
+        0
+      ],
+      "action_errors": [
+        null,
+        null
+      ]
+    },
+    {
+      "configuration": "browser (768x1024, dark)",
+      "path": "/",
+      "status": [
+        200,
+        200
+      ],
+      "diff": 0.2889,
+      "diff16": 0.211,
+      "text": false,
+      "overflow": [
+        0,
+        0
+      ],
+      "errors": [
+        0,
+        0
+      ],
+      "action_errors": [
+        null,
+        null
+      ]
+    },
+    {
+      "configuration": "browser (768x1024, light)",
+      "path": "/",
+      "status": [
+        200,
+        200
+      ],
+      "diff": 0.1775,
+      "diff16": 0.1447,
+      "text": false,
+      "overflow": [
+        0,
+        0
+      ],
+      "errors": [
+        0,
+        0
+      ],
+      "action_errors": [
+        null,
+        null
+      ]
+    },
+    {
+      "configuration": "browser (768x1024, dark)",
+      "path": "/docs/boring-avatars-alternative",
+      "status": [
+        200,
+        200
+      ],
+      "diff": 0.1174,
+      "diff16": 0.0738,
+      "text": false,
+      "overflow": [
+        0,
+        0
+      ],
+      "errors": [
+        0,
+        0
+      ],
+      "action_errors": [
+        null,
+        null
+      ]
+    },
+    {
+      "configuration": "browser (768x1024, dark)",
+      "path": "/library/doodles",
+      "status": [
+        200,
+        200
+      ],
+      "diff": 0.1174,
+      "diff16": 0.0738,
+      "text": false,
+      "overflow": [
+        0,
+        0
+      ],
+      "errors": [
+        0,
+        0
+      ],
+      "action_errors": [
+        null,
+        null
+      ]
+    },
+    {
+      "configuration": "browser (768x1024, dark)",
+      "path": "/library/blocks",
+      "status": [
+        200,
+        200
+      ],
+      "diff": 0.1174,
+      "diff16": 0.0738,
+      "text": false,
+      "overflow": [
+        0,
+        0
+      ],
+      "errors": [
+        0,
+        0
+      ],
+      "action_errors": [
+        null,
+        null
+      ]
+    },
+    {
+      "configuration": "browser (768x1024, dark)",
+      "path": "/library/profiles",
+      "status": [
+        200,
+        200
+      ],
+      "diff": 0.1174,
+      "diff16": 0.0738,
+      "text": false,
+      "overflow": [
+        0,
+        0
+      ],
+      "errors": [
+        0,
+        0
+      ],
+      "action_errors": [
+        null,
+        null
+      ]
+    },
+    {
+      "configuration": "browser (768x1024, dark)",
+      "path": "/library/bloom",
+      "status": [
+        200,
+        200
+      ],
+      "diff": 0.1174,
+      "diff16": 0.0738,
+      "text": false,
+      "overflow": [
+        0,
+        0
+      ],
+      "errors": [
+        0,
+        0
+      ],
+      "action_errors": [
+        null,
+        null
+      ]
+    },
+    {
+      "configuration": "browser (768x1024, dark)",
+      "path": "/library/stamps",
+      "status": [
+        200,
+        200
+      ],
+      "diff": 0.1174,
+      "diff16": 0.0738,
+      "text": false,
+      "overflow": [
+        0,
+        0
+      ],
+      "errors": [
+        0,
+        0
+      ],
+      "action_errors": [
+        null,
+        null
+      ]
+    },
+    {
+      "configuration": "browser (768x1024, dark)",
+      "path": "/library/pixels",
+      "status": [
+        200,
+        200
+      ],
+      "diff": 0.1174,
+      "diff16": 0.0738,
+      "text": false,
+      "overflow": [
+        0,
+        0
+      ],
+      "errors": [
+        0,
+        0
+      ],
+      "action_errors": [
+        null,
+        null
+      ]
+    },
+    {
+      "configuration": "browser (768x1024, dark)",
+      "path": "/sponsor/checkout/doodles",
+      "status": [
+        200,
+        200
+      ],
+      "diff": 0.1174,
+      "diff16": 0.0738,
+      "text": false,
+      "overflow": [
+        0,
+        0
+      ],
+      "errors": [
+        0,
+        0
+      ],
+      "action_errors": [
+        null,
+        null
+      ]
+    },
+    {
+      "configuration": "browser (768x1024, dark)",
+      "path": "/sponsor/checkout/blocks",
+      "status": [
+        200,
+        200
+      ],
+      "diff": 0.1174,
+      "diff16": 0.0738,
+      "text": false,
+      "overflow": [
+        0,
+        0
+      ],
+      "errors": [
+        0,
+        0
+      ],
+      "action_errors": [
+        null,
+        null
+      ]
+    },
+    {
+      "configuration": "browser (768x1024, dark)",
+      "path": "/sponsor/checkout/profiles",
+      "status": [
+        200,
+        200
+      ],
+      "diff": 0.1174,
+      "diff16": 0.0738,
+      "text": false,
+      "overflow": [
+        0,
+        0
+      ],
+      "errors": [
+        0,
+        0
+      ],
+      "action_errors": [
+        null,
+        null
+      ]
+    },
+    {
+      "configuration": "browser (768x1024, dark)",
+      "path": "/sponsor/checkout/bloom",
+      "status": [
+        200,
+        200
+      ],
+      "diff": 0.1174,
+      "diff16": 0.0738,
+      "text": false,
+      "overflow": [
+        0,
+        0
+      ],
+      "errors": [
+        0,
+        0
+      ],
+      "action_errors": [
+        null,
+        null
+      ]
+    },
+    {
+      "configuration": "browser (768x1024, dark)",
+      "path": "/sponsor/checkout/stamps",
+      "status": [
+        200,
+        200
+      ],
+      "diff": 0.1174,
+      "diff16": 0.0738,
+      "text": false,
+      "overflow": [
+        0,
+        0
+      ],
+      "errors": [
+        0,
+        0
+      ],
+      "action_errors": [
+        null,
+        null
+      ]
+    },
+    {
+      "configuration": "browser (768x1024, dark)",
+      "path": "/sponsor/checkout/pixels",
+      "status": [
+        200,
+        200
+      ],
+      "diff": 0.1174,
+      "diff16": 0.0738,
+      "text": false,
+      "overflow": [
+        0,
+        0
+      ],
+      "errors": [
+        0,
+        0
+      ],
+      "action_errors": [
+        null,
+        null
+      ]
+    },
+    {
+      "configuration": "browser (390x844, dark)",
+      "path": "/docs/boring-avatars-alternative",
+      "status": [
+        200,
+        200
+      ],
+      "diff": 0.0197,
+      "diff16": 0.0173,
+      "text": false,
+      "overflow": [
+        2,
+        2
+      ],
+      "errors": [
+        0,
+        0
+      ],
+      "action_errors": [
+        null,
+        null
+      ]
+    },
+    {
+      "configuration": "browser (390x844, dark)",
+      "path": "/library/doodles",
+      "status": [
+        200,
+        200
+      ],
+      "diff": 0.0197,
+      "diff16": 0.0173,
+      "text": false,
+      "overflow": [
+        0,
+        0
+      ],
+      "errors": [
+        0,
+        0
+      ],
+      "action_errors": [
+        null,
+        null
+      ]
+    },
+    {
+      "configuration": "browser (390x844, dark)",
+      "path": "/library/blocks",
+      "status": [
+        200,
+        200
+      ],
+      "diff": 0.0197,
+      "diff16": 0.0173,
+      "text": false,
+      "overflow": [
+        0,
+        0
+      ],
+      "errors": [
+        0,
+        0
+      ],
+      "action_errors": [
+        null,
+        null
+      ]
+    },
+    {
+      "configuration": "browser (390x844, dark)",
+      "path": "/library/profiles",
+      "status": [
+        200,
+        200
+      ],
+      "diff": 0.0197,
+      "diff16": 0.0173,
+      "text": false,
+      "overflow": [
+        0,
+        0
+      ],
+      "errors": [
+        0,
+        0
+      ],
+      "action_errors": [
+        null,
+        null
+      ]
+    },
+    {
+      "configuration": "browser (390x844, dark)",
+      "path": "/library/bloom",
+      "status": [
+        200,
+        200
+      ],
+      "diff": 0.0197,
+      "diff16": 0.0173,
+      "text": false,
+      "overflow": [
+        0,
+        0
+      ],
+      "errors": [
+        0,
+        0
+      ],
+      "action_errors": [
+        null,
+        null
+      ]
+    },
+    {
+      "configuration": "browser (390x844, dark)",
+      "path": "/library/stamps",
+      "status": [
+        200,
+        200
+      ],
+      "diff": 0.0197,
+      "diff16": 0.0173,
+      "text": false,
+      "overflow": [
+        0,
+        0
+      ],
+      "errors": [
+        0,
+        0
+      ],
+      "action_errors": [
+        null,
+        null
+      ]
+    },
+    {
+      "configuration": "browser (390x844, dark)",
+      "path": "/library/pixels",
+      "status": [
+        200,
+        200
+      ],
+      "diff": 0.0197,
+      "diff16": 0.0173,
+      "text": false,
+      "overflow": [
+        0,
+        0
+      ],
+      "errors": [
+        0,
+        0
+      ],
+      "action_errors": [
+        null,
+        null
+      ]
+    },
+    {
+      "configuration": "browser (390x844, dark)",
+      "path": "/sponsor/checkout/doodles",
+      "status": [
+        200,
+        200
+      ],
+      "diff": 0.027,
+      "diff16": 0.0173,
+      "text": false,
+      "overflow": [
+        0,
+        0
+      ],
+      "errors": [
+        0,
+        0
+      ],
+      "action_errors": [
+        null,
+        null
+      ]
+    },
+    {
+      "configuration": "browser (390x844, dark)",
+      "path": "/sponsor/checkout/blocks",
+      "status": [
+        200,
+        200
+      ],
+      "diff": 0.0197,
+      "diff16": 0.0173,
+      "text": false,
+      "overflow": [
+        0,
+        0
+      ],
+      "errors": [
+        0,
+        0
+      ],
+      "action_errors": [
+        null,
+        null
+      ]
+    },
+    {
+      "configuration": "browser (390x844, dark)",
+      "path": "/sponsor/checkout/profiles",
+      "status": [
+        200,
+        200
+      ],
+      "diff": 0.027,
+      "diff16": 0.0173,
+      "text": false,
+      "overflow": [
+        0,
+        0
+      ],
+      "errors": [
+        0,
+        0
+      ],
+      "action_errors": [
+        null,
+        null
+      ]
+    },
+    {
+      "configuration": "browser (390x844, dark)",
+      "path": "/sponsor/checkout/bloom",
+      "status": [
+        200,
+        200
+      ],
+      "diff": 0.0197,
+      "diff16": 0.0173,
+      "text": false,
+      "overflow": [
+        0,
+        0
+      ],
+      "errors": [
+        0,
+        0
+      ],
+      "action_errors": [
+        null,
+        null
+      ]
+    },
+    {
+      "configuration": "browser (390x844, dark)",
+      "path": "/sponsor/checkout/stamps",
+      "status": [
+        200,
+        200
+      ],
+      "diff": 0.0197,
+      "diff16": 0.0173,
+      "text": false,
+      "overflow": [
+        0,
+        0
+      ],
+      "errors": [
+        0,
+        0
+      ],
+      "action_errors": [
+        null,
+        null
+      ]
+    },
+    {
+      "configuration": "browser (390x844, dark)",
+      "path": "/sponsor/checkout/pixels",
+      "status": [
+        200,
+        200
+      ],
+      "diff": 0.027,
+      "diff16": 0.0173,
+      "text": false,
+      "overflow": [
+        0,
+        0
+      ],
+      "errors": [
+        0,
+        0
+      ],
+      "action_errors": [
+        null,
+        null
+      ]
+    },
+    {
+      "configuration": "browser (390x844, light)",
+      "path": "/docs/boring-avatars-alternative",
+      "status": [
+        200,
+        200
+      ],
+      "diff": 0.0194,
+      "diff16": 0.0164,
+      "text": false,
+      "overflow": [
+        2,
+        2
+      ],
+      "errors": [
+        0,
+        0
+      ],
+      "action_errors": [
+        null,
+        null
+      ]
+    },
+    {
+      "configuration": "browser (390x844, light)",
+      "path": "/library/doodles",
+      "status": [
+        200,
+        200
+      ],
+      "diff": 0.0194,
+      "diff16": 0.0164,
+      "text": false,
+      "overflow": [
+        0,
+        0
+      ],
+      "errors": [
+        0,
+        0
+      ],
+      "action_errors": [
+        null,
+        null
+      ]
+    },
+    {
+      "configuration": "browser (390x844, light)",
+      "path": "/library/blocks",
+      "status": [
+        200,
+        200
+      ],
+      "diff": 0.0194,
+      "diff16": 0.0164,
+      "text": false,
+      "overflow": [
+        0,
+        0
+      ],
+      "errors": [
+        0,
+        0
+      ],
+      "action_errors": [
+        null,
+        null
+      ]
+    },
+    {
+      "configuration": "browser (390x844, light)",
+      "path": "/library/profiles",
+      "status": [
+        200,
+        200
+      ],
+      "diff": 0.0194,
+      "diff16": 0.0164,
+      "text": false,
+      "overflow": [
+        0,
+        0
+      ],
+      "errors": [
+        0,
+        0
+      ],
+      "action_errors": [
+        null,
+        null
+      ]
+    },
+    {
+      "configuration": "browser (390x844, light)",
+      "path": "/library/bloom",
+      "status": [
+        200,
+        200
+      ],
+      "diff": 0.0194,
+      "diff16": 0.0164,
+      "text": false,
+      "overflow": [
+        0,
+        0
+      ],
+      "errors": [
+        0,
+        0
+      ],
+      "action_errors": [
+        null,
+        null
+      ]
+    },
+    {
+      "configuration": "browser (390x844, light)",
+      "path": "/library/stamps",
+      "status": [
+        200,
+        200
+      ],
+      "diff": 0.0194,
+      "diff16": 0.0164,
+      "text": false,
+      "overflow": [
+        0,
+        0
+      ],
+      "errors": [
+        0,
+        0
+      ],
+      "action_errors": [
+        null,
+        null
+      ]
+    },
+    {
+      "configuration": "browser (390x844, light)",
+      "path": "/library/pixels",
+      "status": [
+        200,
+        200
+      ],
+      "diff": 0.0194,
+      "diff16": 0.0164,
+      "text": false,
+      "overflow": [
+        0,
+        0
+      ],
+      "errors": [
+        0,
+        0
+      ],
+      "action_errors": [
+        null,
+        null
+      ]
+    },
+    {
+      "configuration": "browser (390x844, light)",
+      "path": "/sponsor/checkout/doodles",
+      "status": [
+        200,
+        200
+      ],
+      "diff": 0.0194,
+      "diff16": 0.0164,
+      "text": false,
+      "overflow": [
+        0,
+        0
+      ],
+      "errors": [
+        0,
+        0
+      ],
+      "action_errors": [
+        null,
+        null
+      ]
+    },
+    {
+      "configuration": "browser (390x844, light)",
+      "path": "/sponsor/checkout/blocks",
+      "status": [
+        200,
+        200
+      ],
+      "diff": 0.0194,
+      "diff16": 0.0164,
+      "text": false,
+      "overflow": [
+        0,
+        0
+      ],
+      "errors": [
+        0,
+        0
+      ],
+      "action_errors": [
+        null,
+        null
+      ]
+    },
+    {
+      "configuration": "browser (390x844, light)",
+      "path": "/sponsor/checkout/profiles",
+      "status": [
+        200,
+        200
+      ],
+      "diff": 0.0194,
+      "diff16": 0.0164,
+      "text": false,
+      "overflow": [
+        0,
+        0
+      ],
+      "errors": [
+        0,
+        0
+      ],
+      "action_errors": [
+        null,
+        null
+      ]
+    },
+    {
+      "configuration": "browser (390x844, light)",
+      "path": "/sponsor/checkout/bloom",
+      "status": [
+        200,
+        200
+      ],
+      "diff": 0.0249,
+      "diff16": 0.0164,
+      "text": false,
+      "overflow": [
+        0,
+        0
+      ],
+      "errors": [
+        0,
+        0
+      ],
+      "action_errors": [
+        null,
+        null
+      ]
+    },
+    {
+      "configuration": "browser (390x844, light)",
+      "path": "/sponsor/checkout/stamps",
+      "status": [
+        200,
+        200
+      ],
+      "diff": 0.0194,
+      "diff16": 0.0164,
+      "text": false,
+      "overflow": [
+        0,
+        0
+      ],
+      "errors": [
+        0,
+        0
+      ],
+      "action_errors": [
+        null,
+        null
+      ]
+    },
+    {
+      "configuration": "browser (390x844, light)",
+      "path": "/sponsor/checkout/pixels",
+      "status": [
+        200,
+        200
+      ],
+      "diff": 0.0194,
+      "diff16": 0.0164,
+      "text": false,
+      "overflow": [
+        0,
+        0
+      ],
+      "errors": [
+        0,
+        0
+      ],
+      "action_errors": [
+        null,
+        null
+      ]
+    },
+    {
+      "configuration": "browser (768x1024, light)",
+      "path": "/docs/boring-avatars-alternative",
+      "status": [
+        200,
+        200
+      ],
+      "diff": 0.008,
+      "diff16": 0.0067,
+      "text": false,
+      "overflow": [
+        0,
+        0
+      ],
+      "errors": [
+        0,
+        0
+      ],
+      "action_errors": [
+        null,
+        null
+      ]
+    },
+    {
+      "configuration": "browser (768x1024, light)",
+      "path": "/library/doodles",
+      "status": [
+        200,
+        200
+      ],
+      "diff": 0.008,
+      "diff16": 0.0067,
+      "text": false,
+      "overflow": [
+        0,
+        0
+      ],
+      "errors": [
+        0,
+        0
+      ],
+      "action_errors": [
+        null,
+        null
+      ]
+    },
+    {
+      "configuration": "browser (768x1024, light)",
+      "path": "/library/blocks",
+      "status": [
+        200,
+        200
+      ],
+      "diff": 0.008,
+      "diff16": 0.0067,
+      "text": false,
+      "overflow": [
+        0,
+        0
+      ],
+      "errors": [
+        0,
+        0
+      ],
+      "action_errors": [
+        null,
+        null
+      ]
+    },
+    {
+      "configuration": "browser (768x1024, light)",
+      "path": "/library/profiles",
+      "status": [
+        200,
+        200
+      ],
+      "diff": 0.008,
+      "diff16": 0.0067,
+      "text": false,
+      "overflow": [
+        0,
+        0
+      ],
+      "errors": [
+        0,
+        0
+      ],
+      "action_errors": [
+        null,
+        null
+      ]
+    },
+    {
+      "configuration": "browser (768x1024, light)",
+      "path": "/library/bloom",
+      "status": [
+        200,
+        200
+      ],
+      "diff": 0.008,
+      "diff16": 0.0067,
+      "text": false,
+      "overflow": [
+        0,
+        0
+      ],
+      "errors": [
+        0,
+        0
+      ],
+      "action_errors": [
+        null,
+        null
+      ]
+    },
+    {
+      "configuration": "browser (768x1024, light)",
+      "path": "/library/stamps",
+      "status": [
+        200,
+        200
+      ],
+      "diff": 0.008,
+      "diff16": 0.0067,
+      "text": false,
+      "overflow": [
+        0,
+        0
+      ],
+      "errors": [
+        0,
+        0
+      ],
+      "action_errors": [
+        null,
+        null
+      ]
+    },
+    {
+      "configuration": "browser (768x1024, light)",
+      "path": "/library/pixels",
+      "status": [
+        200,
+        200
+      ],
+      "diff": 0.008,
+      "diff16": 0.0067,
+      "text": false,
+      "overflow": [
+        0,
+        0
+      ],
+      "errors": [
+        0,
+        0
+      ],
+      "action_errors": [
+        null,
+        null
+      ]
+    },
+    {
+      "configuration": "browser (768x1024, light)",
+      "path": "/sponsor/checkout/doodles",
+      "status": [
+        200,
+        200
+      ],
+      "diff": 0.008,
+      "diff16": 0.0067,
+      "text": false,
+      "overflow": [
+        0,
+        0
+      ],
+      "errors": [
+        0,
+        0
+      ],
+      "action_errors": [
+        null,
+        null
+      ]
+    },
+    {
+      "configuration": "browser (768x1024, light)",
+      "path": "/sponsor/checkout/blocks",
+      "status": [
+        200,
+        200
+      ],
+      "diff": 0.008,
+      "diff16": 0.0067,
+      "text": false,
+      "overflow": [
+        0,
+        0
+      ],
+      "errors": [
+        0,
+        0
+      ],
+      "action_errors": [
+        null,
+        null
+      ]
+    },
+    {
+      "configuration": "browser (768x1024, light)",
+      "path": "/sponsor/checkout/profiles",
+      "status": [
+        200,
+        200
+      ],
+      "diff": 0.008,
+      "diff16": 0.0067,
+      "text": false,
+      "overflow": [
+        0,
+        0
+      ],
+      "errors": [
+        0,
+        0
+      ],
+      "action_errors": [
+        null,
+        null
+      ]
+    },
+    {
+      "configuration": "browser (768x1024, light)",
+      "path": "/sponsor/checkout/bloom",
+      "status": [
+        200,
+        200
+      ],
+      "diff": 0.008,
+      "diff16": 0.0067,
+      "text": false,
+      "overflow": [
+        0,
+        0
+      ],
+      "errors": [
+        0,
+        0
+      ],
+      "action_errors": [
+        null,
+        null
+      ]
+    },
+    {
+      "configuration": "browser (768x1024, light)",
+      "path": "/sponsor/checkout/stamps",
+      "status": [
+        200,
+        200
+      ],
+      "diff": 0.008,
+      "diff16": 0.0067,
+      "text": false,
+      "overflow": [
+        0,
+        0
+      ],
+      "errors": [
+        0,
+        0
+      ],
+      "action_errors": [
+        null,
+        null
+      ]
+    },
+    {
+      "configuration": "browser (768x1024, light)",
+      "path": "/sponsor/checkout/pixels",
+      "status": [
+        200,
+        200
+      ],
+      "diff": 0.008,
+      "diff16": 0.0067,
+      "text": false,
+      "overflow": [
+        0,
+        0
+      ],
+      "errors": [
+        0,
+        0
+      ],
+      "action_errors": [
+        null,
+        null
+      ]
+    },
+    {
+      "configuration": "browser (1440x900, light)",
+      "path": "/docs/boring-avatars-alternative",
+      "status": [
+        200,
+        200
+      ],
+      "diff": 0.0052,
+      "diff16": 0.0044,
+      "text": false,
+      "overflow": [
+        0,
+        0
+      ],
+      "errors": [
+        0,
+        0
+      ],
+      "action_errors": [
+        null,
+        null
+      ]
+    },
+    {
+      "configuration": "browser (1440x900, light)",
+      "path": "/library/doodles",
+      "status": [
+        200,
+        200
+      ],
+      "diff": 0.0052,
+      "diff16": 0.0044,
+      "text": false,
+      "overflow": [
+        0,
+        0
+      ],
+      "errors": [
+        0,
+        0
+      ],
+      "action_errors": [
+        null,
+        null
+      ]
+    },
+    {
+      "configuration": "browser (1440x900, light)",
+      "path": "/library/blocks",
+      "status": [
+        200,
+        200
+      ],
+      "diff": 0.0052,
+      "diff16": 0.0044,
+      "text": false,
+      "overflow": [
+        0,
+        0
+      ],
+      "errors": [
+        0,
+        0
+      ],
+      "action_errors": [
+        null,
+        null
+      ]
+    },
+    {
+      "configuration": "browser (1440x900, light)",
+      "path": "/library/profiles",
+      "status": [
+        200,
+        200
+      ],
+      "diff": 0.0052,
+      "diff16": 0.0044,
+      "text": false,
+      "overflow": [
+        0,
+        0
+      ],
+      "errors": [
+        0,
+        0
+      ],
+      "action_errors": [
+        null,
+        null
+      ]
+    },
+    {
+      "configuration": "browser (1440x900, light)",
+      "path": "/library/bloom",
+      "status": [
+        200,
+        200
+      ],
+      "diff": 0.0052,
+      "diff16": 0.0044,
+      "text": false,
+      "overflow": [
+        0,
+        0
+      ],
+      "errors": [
+        0,
+        0
+      ],
+      "action_errors": [
+        null,
+        null
+      ]
+    },
+    {
+      "configuration": "browser (1440x900, light)",
+      "path": "/library/stamps",
+      "status": [
+        200,
+        200
+      ],
+      "diff": 0.0052,
+      "diff16": 0.0044,
+      "text": false,
+      "overflow": [
+        0,
+        0
+      ],
+      "errors": [
+        0,
+        0
+      ],
+      "action_errors": [
+        null,
+        null
+      ]
+    },
+    {
+      "configuration": "browser (1440x900, light)",
+      "path": "/library/pixels",
+      "status": [
+        200,
+        200
+      ],
+      "diff": 0.0052,
+      "diff16": 0.0044,
+      "text": false,
+      "overflow": [
+        0,
+        0
+      ],
+      "errors": [
+        0,
+        0
+      ],
+      "action_errors": [
+        null,
+        null
+      ]
+    },
+    {
+      "configuration": "browser (1440x900, light)",
+      "path": "/sponsor/checkout/doodles",
+      "status": [
+        200,
+        200
+      ],
+      "diff": 0.0052,
+      "diff16": 0.0044,
+      "text": false,
+      "overflow": [
+        0,
+        0
+      ],
+      "errors": [
+        0,
+        0
+      ],
+      "action_errors": [
+        null,
+        null
+      ]
+    },
+    {
+      "configuration": "browser (1440x900, light)",
+      "path": "/sponsor/checkout/blocks",
+      "status": [
+        200,
+        200
+      ],
+      "diff": 0.0052,
+      "diff16": 0.0044,
+      "text": false,
+      "overflow": [
+        0,
+        0
+      ],
+      "errors": [
+        0,
+        0
+      ],
+      "action_errors": [
+        null,
+        null
+      ]
+    },
+    {
+      "configuration": "browser (1440x900, light)",
+      "path": "/sponsor/checkout/profiles",
+      "status": [
+        200,
+        200
+      ],
+      "diff": 0.0052,
+      "diff16": 0.0044,
+      "text": false,
+      "overflow": [
+        0,
+        0
+      ],
+      "errors": [
+        0,
+        0
+      ],
+      "action_errors": [
+        null,
+        null
+      ]
+    },
+    {
+      "configuration": "browser (1440x900, light)",
+      "path": "/sponsor/checkout/bloom",
+      "status": [
+        200,
+        200
+      ],
+      "diff": 0.0052,
+      "diff16": 0.0044,
+      "text": false,
+      "overflow": [
+        0,
+        0
+      ],
+      "errors": [
+        0,
+        0
+      ],
+      "action_errors": [
+        null,
+        null
+      ]
+    },
+    {
+      "configuration": "browser (1440x900, light)",
+      "path": "/sponsor/checkout/stamps",
+      "status": [
+        200,
+        200
+      ],
+      "diff": 0.0052,
+      "diff16": 0.0044,
+      "text": false,
+      "overflow": [
+        0,
+        0
+      ],
+      "errors": [
+        0,
+        0
+      ],
+      "action_errors": [
+        null,
+        null
+      ]
+    },
+    {
+      "configuration": "browser (1440x900, light)",
+      "path": "/sponsor/checkout/pixels",
+      "status": [
+        200,
+        200
+      ],
+      "diff": 0.0052,
+      "diff16": 0.0044,
+      "text": false,
+      "overflow": [
+        0,
+        0
+      ],
+      "errors": [
+        0,
+        0
+      ],
+      "action_errors": [
+        null,
+        null
+      ]
+    },
+    {
+      "configuration": "browser (1440x900, dark)",
+      "path": "/docs/boring-avatars-alternative",
+      "status": [
+        200,
+        200
+      ],
+      "diff": 0.004,
+      "diff16": 0.0031,
+      "text": false,
+      "overflow": [
+        0,
+        0
+      ],
+      "errors": [
+        0,
+        0
+      ],
+      "action_errors": [
+        null,
+        null
+      ]
+    },
+    {
+      "configuration": "browser (1440x900, dark)",
+      "path": "/library/doodles",
+      "status": [
+        200,
+        200
+      ],
+      "diff": 0.004,
+      "diff16": 0.0031,
+      "text": false,
+      "overflow": [
+        0,
+        0
+      ],
+      "errors": [
+        0,
+        0
+      ],
+      "action_errors": [
+        null,
+        null
+      ]
+    },
+    {
+      "configuration": "browser (1440x900, dark)",
+      "path": "/library/blocks",
+      "status": [
+        200,
+        200
+      ],
+      "diff": 0.004,
+      "diff16": 0.0031,
+      "text": false,
+      "overflow": [
+        0,
+        0
+      ],
+      "errors": [
+        0,
+        0
+      ],
+      "action_errors": [
+        null,
+        null
+      ]
+    },
+    {
+      "configuration": "browser (1440x900, dark)",
+      "path": "/library/profiles",
+      "status": [
+        200,
+        200
+      ],
+      "diff": 0.004,
+      "diff16": 0.0031,
+      "text": false,
+      "overflow": [
+        0,
+        0
+      ],
+      "errors": [
+        0,
+        0
+      ],
+      "action_errors": [
+        null,
+        null
+      ]
+    },
+    {
+      "configuration": "browser (1440x900, dark)",
+      "path": "/library/bloom",
+      "status": [
+        200,
+        200
+      ],
+      "diff": 0.004,
+      "diff16": 0.0031,
+      "text": false,
+      "overflow": [
+        0,
+        0
+      ],
+      "errors": [
+        0,
+        0
+      ],
+      "action_errors": [
+        null,
+        null
+      ]
+    },
+    {
+      "configuration": "browser (1440x900, dark)",
+      "path": "/library/stamps",
+      "status": [
+        200,
+        200
+      ],
+      "diff": 0.004,
+      "diff16": 0.0031,
+      "text": false,
+      "overflow": [
+        0,
+        0
+      ],
+      "errors": [
+        0,
+        0
+      ],
+      "action_errors": [
+        null,
+        null
+      ]
+    },
+    {
+      "configuration": "browser (1440x900, dark)",
+      "path": "/library/pixels",
+      "status": [
+        200,
+        200
+      ],
+      "diff": 0.004,
+      "diff16": 0.0031,
+      "text": false,
+      "overflow": [
+        0,
+        0
+      ],
+      "errors": [
+        0,
+        0
+      ],
+      "action_errors": [
+        null,
+        null
+      ]
+    },
+    {
+      "configuration": "browser (1440x900, dark)",
+      "path": "/sponsor/checkout/doodles",
+      "status": [
+        200,
+        200
+      ],
+      "diff": 0.004,
+      "diff16": 0.0031,
+      "text": false,
+      "overflow": [
+        0,
+        0
+      ],
+      "errors": [
+        0,
+        0
+      ],
+      "action_errors": [
+        null,
+        null
+      ]
+    },
+    {
+      "configuration": "browser (1440x900, dark)",
+      "path": "/sponsor/checkout/blocks",
+      "status": [
+        200,
+        200
+      ],
+      "diff": 0.004,
+      "diff16": 0.0031,
+      "text": false,
+      "overflow": [
+        0,
+        0
+      ],
+      "errors": [
+        0,
+        0
+      ],
+      "action_errors": [
+        null,
+        null
+      ]
+    },
+    {
+      "configuration": "browser (1440x900, dark)",
+      "path": "/sponsor/checkout/profiles",
+      "status": [
+        200,
+        200
+      ],
+      "diff": 0.004,
+      "diff16": 0.0031,
+      "text": false,
+      "overflow": [
+        0,
+        0
+      ],
+      "errors": [
+        0,
+        0
+      ],
+      "action_errors": [
+        null,
+        null
+      ]
+    },
+    {
+      "configuration": "browser (1440x900, dark)",
+      "path": "/sponsor/checkout/bloom",
+      "status": [
+        200,
+        200
+      ],
+      "diff": 0.004,
+      "diff16": 0.0031,
+      "text": false,
+      "overflow": [
+        0,
+        0
+      ],
+      "errors": [
+        0,
+        0
+      ],
+      "action_errors": [
+        null,
+        null
+      ]
+    },
+    {
+      "configuration": "browser (1440x900, dark)",
+      "path": "/sponsor/checkout/stamps",
+      "status": [
+        200,
+        200
+      ],
+      "diff": 0.004,
+      "diff16": 0.0031,
+      "text": false,
+      "overflow": [
+        0,
+        0
+      ],
+      "errors": [
+        0,
+        0
+      ],
+      "action_errors": [
+        null,
+        null
+      ]
+    },
+    {
+      "configuration": "browser (1440x900, dark)",
+      "path": "/sponsor/checkout/pixels",
+      "status": [
+        200,
+        200
+      ],
+      "diff": 0.004,
+      "diff16": 0.0031,
+      "text": false,
+      "overflow": [
+        0,
+        0
+      ],
+      "errors": [
+        0,
+        0
+      ],
+      "action_errors": [
+        null,
+        null
+      ]
+    }
+  ]
+}
