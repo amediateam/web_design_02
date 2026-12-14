@@ -1,0 +1,69 @@
+name: Winkfold V3 security and Lighthouse
+on:
+  push:
+    branches: [recovery/final-acceptance-v3]
+    paths: ['.github/workflows/recovery-v3-quality.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+env:
+  NEXT_TELEMETRY_DISABLED: '1'
+  DODO_PAYMENTS_MODE: test
+jobs:
+  security:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm ci
+      - run: npm run build
+      - name: Dependency audit
+        run: |
+          mkdir -p audit-output
+          npm audit --json > audit-output/npm-audit.json || true
+          node -e "const x=require('./audit-output/npm-audit.json'); console.log('NPM_AUDIT',JSON.stringify(x.metadata||x.error)); if(!x.metadata)process.exit(1); if(x.metadata.vulnerabilities.high||x.metadata.vulnerabilities.critical)process.exit(1)"
+      - name: Fail-closed local security tests
+        if: always()
+        run: |
+          npm run start -- --hostname 127.0.0.1 > /tmp/winkfold.log 2>&1 &
+          for i in $(seq 1 45); do if curl -fsS http://127.0.0.1:3000/ >/dev/null; then break; fi; sleep 1; done
+          python recovery/v3_security.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: v3-security
+          path: audit-output/
+  lighthouse:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm ci
+      - run: npm run build
+      - run: npm install --prefix "$RUNNER_TEMP/audit-tools" --no-audit --no-fund lighthouse@12.8.2
+      - name: Local Lighthouse lab measurements
+        run: |
+          mkdir -p audit-output
+          npm run start -- --hostname 127.0.0.1 > /tmp/winkfold.log 2>&1 &
+          for i in $(seq 1 45); do if curl -fsS http://127.0.0.1:3000/ >/dev/null; then break; fi; sleep 1; done
+          export CHROME_PATH=$(command -v google-chrome || command -v google-chrome-stable || command -v chromium)
+          for route in home docs library sponsor; do
+            p="/$route"; if [ "$route" = home ]; then p=/; fi
+            "$RUNNER_TEMP/audit-tools/node_modules/.bin/lighthouse" "http://127.0.0.1:3000$p" --chrome-flags="--headless --no-sandbox --disable-dev-shm-usage" --only-categories=performance,accessibility,best-practices,seo --output=json --output-path="audit-output/$route.json" --quiet
+          done
+          node -e "for(const p of ['home','docs','library','sponsor']){const x=require('./audit-output/'+p+'.json'); console.log('LIGHTHOUSE',JSON.stringify({route:p,scores:Object.fromEntries(Object.entries(x.categories).map(([k,v])=>[k,v.score])),metrics:Object.fromEntries(['first-contentful-paint','largest-contentful-paint','total-blocking-time','cumulative-layout-shift'].map(k=>[k,x.audits[k]?.numericValue])),runtimeError:x.runtimeError||null}));if(x.runtimeError)process.exitCode=1}"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: v3-lighthouse
+          path: audit-output/

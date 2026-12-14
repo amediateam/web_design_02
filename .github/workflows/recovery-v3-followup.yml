@@ -1,0 +1,89 @@
+name: Winkfold V3 targeted acceptance followup
+on:
+  push:
+    branches: [recovery/final-acceptance-v3]
+    paths: ['.github/workflows/recovery-v3-followup.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+env:
+  NEXT_TELEMETRY_DISABLED: '1'
+  DODO_PAYMENTS_MODE: test
+jobs:
+  semantics-integrity:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Verify tracked source before build
+        run: |
+          python - <<'PY'
+          import subprocess,json
+          from pathlib import Path
+          rows=Path('recovery/upstream-tree.txt').read_text().splitlines()
+          bad=[]
+          for row in rows:
+              meta,p=row.split('\t',1);dest='recovery/upstream-github/'+p[8:] if p.startswith('.github/') else p
+              actual=subprocess.check_output(['git','rev-parse','HEAD:'+dest],text=True).strip()
+              if actual!=meta.split()[2]:bad.append(p)
+          print('TRACKED_INTEGRITY',json.dumps({'count':len(rows),'matches':len(rows)-len(bad),'mismatches':bad}))
+          assert not bad
+          PY
+      - run: npm ci
+      - run: npm run build
+      - name: Record build-generated tracked changes
+        run: |
+          git status --short
+          git diff --stat
+          git diff --name-only
+      - run: npm install --prefix "$RUNNER_TEMP/audit-tools" --no-audit --no-fund acorn@8.15.0
+      - run: AUDIT_TOOLS="$RUNNER_TEMP/audit-tools" node recovery/v3_semantic_followup.mjs
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: semantic-followup
+          path: audit-output/
+  fixtures:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    strategy:
+      fail-fast: false
+      matrix:
+        mode: [open, booked]
+    env:
+      FIXTURE_MODE: ${{ matrix.mode }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Synthetic manual sponsor override in disposable CI workspace only
+        run: |
+          if [ "$FIXTURE_MODE" = booked ]; then
+            python - <<'PY'
+          from pathlib import Path
+          p=Path('lib/title-sponsor.ts');s=p.read_text()
+          old='export const titleSponsor: TitleSponsor | null = null;'
+          assert old in s
+          p.write_text(s.replace(old,'export const titleSponsor: TitleSponsor | null = { name: "Recovery QA Synthetic Sponsor", href: "https://example.invalid", tagline: "Synthetic QA state only" };'))
+          PY
+          fi
+      - run: npm ci
+      - run: npm run build
+      - name: Test states without payment or booking writes
+        run: |
+          npm run start -- --hostname 127.0.0.1 > /tmp/winkfold.log 2>&1 &
+          for i in $(seq 1 45); do if curl -fsS http://127.0.0.1:3000/ >/dev/null; then break; fi; sleep 1; done
+          python recovery/v3_fixture.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: fixture-${{ matrix.mode }}
+          path: audit-output/

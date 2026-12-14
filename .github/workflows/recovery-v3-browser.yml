@@ -1,0 +1,68 @@
+name: Winkfold V3 full page and browser acceptance
+on:
+  push:
+    branches: [recovery/final-acceptance-v3]
+    paths: ['.github/workflows/recovery-v3-browser.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+env:
+  NEXT_TELEMETRY_DISABLED: '1'
+  DODO_PAYMENTS_MODE: test
+jobs:
+  browser:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    strategy:
+      fail-fast: false
+      max-parallel: 5
+      matrix:
+        include:
+          - engine: chromium
+            viewport: 1440x900
+            theme: light
+          - engine: chromium
+            viewport: 1440x900
+            theme: dark
+          - engine: chromium
+            viewport: 390x844
+            theme: light
+          - engine: firefox
+            viewport: 1440x900
+            theme: light
+          - engine: webkit
+            viewport: 1440x900
+            theme: light
+    env:
+      ENGINE: ${{ matrix.engine }}
+      VIEWPORT: ${{ matrix.viewport }}
+      THEME: ${{ matrix.theme }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: npm ci
+      - run: npm run build
+      - run: |
+          python -m pip install --only-binary=:all: playwright==1.51.0 pillow==11.1.0
+          python -m playwright install --with-deps "$ENGINE"
+          npm install --prefix "$RUNNER_TEMP/audit-tools" --no-audit --no-fund axe-core@4.10.3
+      - name: Full height browser comparisons
+        env:
+          AXE_PATH: ${{ runner.temp }}/audit-tools/node_modules/axe-core/axe.min.js
+        run: |
+          npm run start -- --hostname 127.0.0.1 > /tmp/winkfold.log 2>&1 &
+          for i in $(seq 1 45); do if curl -fsS http://127.0.0.1:3000/ >/dev/null; then break; fi; sleep 1; done
+          python recovery/v3_full_page.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: full-page-${{ matrix.engine }}-${{ matrix.viewport }}-${{ matrix.theme }}
+          path: audit-output/
+          retention-days: 30
