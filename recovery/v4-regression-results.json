@@ -1,0 +1,1313 @@
+{
+  "run": 49262525767,
+  "tested_commit": "85d31f9c6692c74deda941f5e6090f31edeadc48",
+  "cases": [
+    {
+      "job": "core",
+      "kind": "V4_CHECK",
+      "data": {
+        "name": "headers /",
+        "passed": true,
+        "detail": null
+      }
+    },
+    {
+      "job": "core",
+      "kind": "V4_CHECK",
+      "data": {
+        "name": "upstream analytics absent /",
+        "passed": true,
+        "detail": null
+      }
+    },
+    {
+      "job": "core",
+      "kind": "V4_CHECK",
+      "data": {
+        "name": "canonical independent /",
+        "passed": true,
+        "detail": null
+      }
+    },
+    {
+      "job": "core",
+      "kind": "V4_CHECK",
+      "data": {
+        "name": "headers /docs",
+        "passed": true,
+        "detail": null
+      }
+    },
+    {
+      "job": "core",
+      "kind": "V4_CHECK",
+      "data": {
+        "name": "upstream analytics absent /docs",
+        "passed": true,
+        "detail": null
+      }
+    },
+    {
+      "job": "core",
+      "kind": "V4_CHECK",
+      "data": {
+        "name": "canonical independent /docs",
+        "passed": true,
+        "detail": null
+      }
+    },
+    {
+      "job": "core",
+      "kind": "V4_CHECK",
+      "data": {
+        "name": "headers /library",
+        "passed": true,
+        "detail": null
+      }
+    },
+    {
+      "job": "core",
+      "kind": "V4_CHECK",
+      "data": {
+        "name": "upstream analytics absent /library",
+        "passed": true,
+        "detail": null
+      }
+    },
+    {
+      "job": "core",
+      "kind": "V4_CHECK",
+      "data": {
+        "name": "canonical independent /library",
+        "passed": true,
+        "detail": null
+      }
+    },
+    {
+      "job": "core",
+      "kind": "V4_CHECK",
+      "data": {
+        "name": "headers /sponsor",
+        "passed": true,
+        "detail": null
+      }
+    },
+    {
+      "job": "core",
+      "kind": "V4_CHECK",
+      "data": {
+        "name": "upstream analytics absent /sponsor",
+        "passed": true,
+        "detail": null
+      }
+    },
+    {
+      "job": "core",
+      "kind": "V4_CHECK",
+      "data": {
+        "name": "canonical independent /sponsor",
+        "passed": true,
+        "detail": null
+      }
+    },
+    {
+      "job": "core",
+      "kind": "V4_CHECK",
+      "data": {
+        "name": "no credential /api/sponsor-checkout",
+        "passed": true,
+        "detail": 503
+      }
+    },
+    {
+      "job": "core",
+      "kind": "V4_CHECK",
+      "data": {
+        "name": "no credential /api/dodo-webhook",
+        "passed": true,
+        "detail": 503
+      }
+    },
+    {
+      "job": "core",
+      "kind": "V4_CHECK",
+      "data": {
+        "name": "SVG CSP",
+        "passed": true,
+        "detail": null
+      }
+    },
+    {
+      "job": "core",
+      "kind": "V4_CHECK",
+      "data": {
+        "name": "SVG escape",
+        "passed": true,
+        "detail": null
+      }
+    },
+    {
+      "job": "core",
+      "kind": "V4_CHECK",
+      "data": {
+        "name": "invalid route /library/not-a-pack",
+        "passed": true,
+        "detail": 404
+      }
+    },
+    {
+      "job": "core",
+      "kind": "V4_CHECK",
+      "data": {
+        "name": "invalid route /sponsor/checkout/not-a-placement",
+        "passed": true,
+        "detail": 404
+      }
+    },
+    {
+      "job": "core",
+      "kind": "V4_CHECK",
+      "data": {
+        "name": "invalid route /api/sponsor-logo/invalid.svg",
+        "passed": true,
+        "detail": 404
+      }
+    },
+    {
+      "job": "core",
+      "kind": "V4_CHECK",
+      "data": {
+        "name": "independent noindex /robots.txt",
+        "passed": true,
+        "detail": null
+      }
+    },
+    {
+      "job": "core",
+      "kind": "V4_CHECK",
+      "data": {
+        "name": "independent noindex /sitemap.xml",
+        "passed": true,
+        "detail": null
+      }
+    },
+    {
+      "job": "core",
+      "kind": "V4_CHECK",
+      "data": {
+        "name": "all local art exact",
+        "passed": true,
+        "detail": 236
+      }
+    },
+    {
+      "job": "core",
+      "kind": "V4_CHECK",
+      "data": {
+        "name": "baseline 400 blobs",
+        "passed": true,
+        "detail": []
+      }
+    },
+    {
+      "job": "core",
+      "kind": "V4_SECURITY_SUMMARY",
+      "data": {
+        "cases": 23,
+        "pass": 23
+      }
+    },
+    {
+      "job": "browser (390x844, dark)",
+      "kind": "V4_PAGE",
+      "data": {
+        "path": "/",
+        "status": 200,
+        "overflow": 0,
+        "axe": [],
+        "error": null,
+        "csp_errors": [],
+        "page_errors": [],
+        "failed_http": []
+      }
+    },
+    {
+      "job": "browser (390x844, dark)",
+      "kind": "V4_PAGE",
+      "data": {
+        "path": "/docs",
+        "status": 200,
+        "overflow": 0,
+        "axe": [],
+        "error": null,
+        "csp_errors": [],
+        "page_errors": [],
+        "failed_http": []
+      }
+    },
+    {
+      "job": "browser (390x844, dark)",
+      "kind": "V4_PAGE",
+      "data": {
+        "path": "/docs/boring-avatars-alternative",
+        "status": 200,
+        "overflow": 0,
+        "axe": [],
+        "error": null,
+        "csp_errors": [],
+        "page_errors": [],
+        "failed_http": []
+      }
+    },
+    {
+      "job": "browser (390x844, dark)",
+      "kind": "V4_PAGE",
+      "data": {
+        "path": "/library",
+        "status": 200,
+        "overflow": 0,
+        "axe": [],
+        "error": null,
+        "csp_errors": [],
+        "page_errors": [],
+        "failed_http": []
+      }
+    },
+    {
+      "job": "browser (390x844, dark)",
+      "kind": "V4_PAGE",
+      "data": {
+        "path": "/library/doodles",
+        "status": 200,
+        "overflow": 0,
+        "axe": [],
+        "error": null,
+        "csp_errors": [],
+        "page_errors": [],
+        "failed_http": []
+      }
+    },
+    {
+      "job": "browser (390x844, dark)",
+      "kind": "V4_PAGE",
+      "data": {
+        "path": "/library/blocks",
+        "status": 200,
+        "overflow": 0,
+        "axe": [],
+        "error": null,
+        "csp_errors": [],
+        "page_errors": [],
+        "failed_http": []
+      }
+    },
+    {
+      "job": "browser (390x844, dark)",
+      "kind": "V4_PAGE",
+      "data": {
+        "path": "/library/profiles",
+        "status": 200,
+        "overflow": 0,
+        "axe": [],
+        "error": null,
+        "csp_errors": [],
+        "page_errors": [],
+        "failed_http": []
+      }
+    },
+    {
+      "job": "browser (390x844, dark)",
+      "kind": "V4_PAGE",
+      "data": {
+        "path": "/library/bloom",
+        "status": 200,
+        "overflow": 0,
+        "axe": [],
+        "error": null,
+        "csp_errors": [],
+        "page_errors": [],
+        "failed_http": []
+      }
+    },
+    {
+      "job": "browser (390x844, dark)",
+      "kind": "V4_PAGE",
+      "data": {
+        "path": "/library/stamps",
+        "status": 200,
+        "overflow": 0,
+        "axe": [],
+        "error": null,
+        "csp_errors": [],
+        "page_errors": [],
+        "failed_http": []
+      }
+    },
+    {
+      "job": "browser (390x844, dark)",
+      "kind": "V4_PAGE",
+      "data": {
+        "path": "/library/pixels",
+        "status": 200,
+        "overflow": 0,
+        "axe": [],
+        "error": null,
+        "csp_errors": [],
+        "page_errors": [],
+        "failed_http": []
+      }
+    },
+    {
+      "job": "browser (390x844, dark)",
+      "kind": "V4_PAGE",
+      "data": {
+        "path": "/sponsor",
+        "status": 200,
+        "overflow": 0,
+        "axe": [],
+        "error": null,
+        "csp_errors": [],
+        "page_errors": [],
+        "failed_http": []
+      }
+    },
+    {
+      "job": "browser (390x844, dark)",
+      "kind": "V4_PAGE",
+      "data": {
+        "path": "/sponsor/checkout/title",
+        "status": 200,
+        "overflow": 0,
+        "axe": [],
+        "error": null,
+        "csp_errors": [],
+        "page_errors": [],
+        "failed_http": []
+      }
+    },
+    {
+      "job": "browser (390x844, dark)",
+      "kind": "V4_PAGE",
+      "data": {
+        "path": "/sponsor/checkout/doodles",
+        "status": 200,
+        "overflow": 0,
+        "axe": [],
+        "error": null,
+        "csp_errors": [],
+        "page_errors": [],
+        "failed_http": []
+      }
+    },
+    {
+      "job": "browser (390x844, dark)",
+      "kind": "V4_PAGE",
+      "data": {
+        "path": "/sponsor/checkout/blocks",
+        "status": 200,
+        "overflow": 0,
+        "axe": [],
+        "error": null,
+        "csp_errors": [],
+        "page_errors": [],
+        "failed_http": []
+      }
+    },
+    {
+      "job": "browser (390x844, dark)",
+      "kind": "V4_PAGE",
+      "data": {
+        "path": "/sponsor/checkout/profiles",
+        "status": 200,
+        "overflow": 0,
+        "axe": [],
+        "error": null,
+        "csp_errors": [],
+        "page_errors": [],
+        "failed_http": []
+      }
+    },
+    {
+      "job": "browser (390x844, dark)",
+      "kind": "V4_PAGE",
+      "data": {
+        "path": "/sponsor/checkout/bloom",
+        "status": 200,
+        "overflow": 0,
+        "axe": [],
+        "error": null,
+        "csp_errors": [],
+        "page_errors": [],
+        "failed_http": []
+      }
+    },
+    {
+      "job": "browser (390x844, dark)",
+      "kind": "V4_PAGE",
+      "data": {
+        "path": "/sponsor/checkout/stamps",
+        "status": 200,
+        "overflow": 0,
+        "axe": [],
+        "error": null,
+        "csp_errors": [],
+        "page_errors": [],
+        "failed_http": []
+      }
+    },
+    {
+      "job": "browser (390x844, dark)",
+      "kind": "V4_PAGE",
+      "data": {
+        "path": "/sponsor/checkout/pixels",
+        "status": 200,
+        "overflow": 0,
+        "axe": [],
+        "error": null,
+        "csp_errors": [],
+        "page_errors": [],
+        "failed_http": []
+      }
+    },
+    {
+      "job": "browser (390x844, dark)",
+      "kind": "V4_BROWSER_SUMMARY",
+      "data": {
+        "viewport": [
+          390,
+          844
+        ],
+        "theme": "dark",
+        "pages": 18,
+        "http200": 18,
+        "axe_pages": 18,
+        "axe_instances": 0,
+        "overflow_pages": 0,
+        "page_errors": 0,
+        "csp_errors": 0,
+        "action_errors": 0,
+        "header_pages": 18,
+        "noindex_checkout": 7
+      }
+    },
+    {
+      "job": "browser (1440x900, light)",
+      "kind": "V4_PAGE",
+      "data": {
+        "path": "/",
+        "status": 200,
+        "overflow": 0,
+        "axe": [],
+        "error": null,
+        "csp_errors": [],
+        "page_errors": [],
+        "failed_http": []
+      }
+    },
+    {
+      "job": "browser (1440x900, light)",
+      "kind": "V4_PAGE",
+      "data": {
+        "path": "/docs",
+        "status": 200,
+        "overflow": 0,
+        "axe": [],
+        "error": null,
+        "csp_errors": [],
+        "page_errors": [],
+        "failed_http": []
+      }
+    },
+    {
+      "job": "browser (1440x900, light)",
+      "kind": "V4_PAGE",
+      "data": {
+        "path": "/docs/boring-avatars-alternative",
+        "status": 200,
+        "overflow": 0,
+        "axe": [],
+        "error": null,
+        "csp_errors": [],
+        "page_errors": [],
+        "failed_http": []
+      }
+    },
+    {
+      "job": "browser (1440x900, light)",
+      "kind": "V4_PAGE",
+      "data": {
+        "path": "/library",
+        "status": 200,
+        "overflow": 0,
+        "axe": [],
+        "error": null,
+        "csp_errors": [],
+        "page_errors": [],
+        "failed_http": []
+      }
+    },
+    {
+      "job": "browser (1440x900, light)",
+      "kind": "V4_PAGE",
+      "data": {
+        "path": "/library/doodles",
+        "status": 200,
+        "overflow": 0,
+        "axe": [],
+        "error": null,
+        "csp_errors": [],
+        "page_errors": [],
+        "failed_http": []
+      }
+    },
+    {
+      "job": "browser (1440x900, light)",
+      "kind": "V4_PAGE",
+      "data": {
+        "path": "/library/blocks",
+        "status": 200,
+        "overflow": 0,
+        "axe": [],
+        "error": null,
+        "csp_errors": [],
+        "page_errors": [],
+        "failed_http": []
+      }
+    },
+    {
+      "job": "browser (1440x900, light)",
+      "kind": "V4_PAGE",
+      "data": {
+        "path": "/library/profiles",
+        "status": 200,
+        "overflow": 0,
+        "axe": [],
+        "error": null,
+        "csp_errors": [],
+        "page_errors": [],
+        "failed_http": []
+      }
+    },
+    {
+      "job": "browser (1440x900, light)",
+      "kind": "V4_PAGE",
+      "data": {
+        "path": "/library/bloom",
+        "status": 200,
+        "overflow": 0,
+        "axe": [],
+        "error": null,
+        "csp_errors": [],
+        "page_errors": [],
+        "failed_http": []
+      }
+    },
+    {
+      "job": "browser (1440x900, light)",
+      "kind": "V4_PAGE",
+      "data": {
+        "path": "/library/stamps",
+        "status": 200,
+        "overflow": 0,
+        "axe": [],
+        "error": null,
+        "csp_errors": [],
+        "page_errors": [],
+        "failed_http": []
+      }
+    },
+    {
+      "job": "browser (1440x900, light)",
+      "kind": "V4_PAGE",
+      "data": {
+        "path": "/library/pixels",
+        "status": 200,
+        "overflow": 0,
+        "axe": [],
+        "error": null,
+        "csp_errors": [],
+        "page_errors": [],
+        "failed_http": []
+      }
+    },
+    {
+      "job": "browser (1440x900, light)",
+      "kind": "V4_PAGE",
+      "data": {
+        "path": "/sponsor",
+        "status": 200,
+        "overflow": 0,
+        "axe": [],
+        "error": null,
+        "csp_errors": [],
+        "page_errors": [],
+        "failed_http": []
+      }
+    },
+    {
+      "job": "browser (1440x900, light)",
+      "kind": "V4_PAGE",
+      "data": {
+        "path": "/sponsor/checkout/title",
+        "status": 200,
+        "overflow": 0,
+        "axe": [],
+        "error": null,
+        "csp_errors": [],
+        "page_errors": [],
+        "failed_http": []
+      }
+    },
+    {
+      "job": "browser (1440x900, light)",
+      "kind": "V4_PAGE",
+      "data": {
+        "path": "/sponsor/checkout/doodles",
+        "status": 200,
+        "overflow": 0,
+        "axe": [],
+        "error": null,
+        "csp_errors": [],
+        "page_errors": [],
+        "failed_http": []
+      }
+    },
+    {
+      "job": "browser (1440x900, light)",
+      "kind": "V4_PAGE",
+      "data": {
+        "path": "/sponsor/checkout/blocks",
+        "status": 200,
+        "overflow": 0,
+        "axe": [],
+        "error": null,
+        "csp_errors": [],
+        "page_errors": [],
+        "failed_http": []
+      }
+    },
+    {
+      "job": "browser (1440x900, light)",
+      "kind": "V4_PAGE",
+      "data": {
+        "path": "/sponsor/checkout/profiles",
+        "status": 200,
+        "overflow": 0,
+        "axe": [],
+        "error": null,
+        "csp_errors": [],
+        "page_errors": [],
+        "failed_http": []
+      }
+    },
+    {
+      "job": "browser (1440x900, light)",
+      "kind": "V4_PAGE",
+      "data": {
+        "path": "/sponsor/checkout/bloom",
+        "status": 200,
+        "overflow": 0,
+        "axe": [],
+        "error": null,
+        "csp_errors": [],
+        "page_errors": [],
+        "failed_http": []
+      }
+    },
+    {
+      "job": "browser (1440x900, light)",
+      "kind": "V4_PAGE",
+      "data": {
+        "path": "/sponsor/checkout/stamps",
+        "status": 200,
+        "overflow": 0,
+        "axe": [],
+        "error": null,
+        "csp_errors": [],
+        "page_errors": [],
+        "failed_http": []
+      }
+    },
+    {
+      "job": "browser (1440x900, light)",
+      "kind": "V4_PAGE",
+      "data": {
+        "path": "/sponsor/checkout/pixels",
+        "status": 200,
+        "overflow": 0,
+        "axe": [],
+        "error": null,
+        "csp_errors": [],
+        "page_errors": [],
+        "failed_http": []
+      }
+    },
+    {
+      "job": "browser (1440x900, light)",
+      "kind": "V4_BROWSER_SUMMARY",
+      "data": {
+        "viewport": [
+          1440,
+          900
+        ],
+        "theme": "light",
+        "pages": 18,
+        "http200": 18,
+        "axe_pages": 18,
+        "axe_instances": 0,
+        "overflow_pages": 0,
+        "page_errors": 0,
+        "csp_errors": 0,
+        "action_errors": 0,
+        "header_pages": 18,
+        "noindex_checkout": 7
+      }
+    },
+    {
+      "job": "browser (1440x900, dark)",
+      "kind": "V4_PAGE",
+      "data": {
+        "path": "/",
+        "status": 200,
+        "overflow": 0,
+        "axe": [],
+        "error": null,
+        "csp_errors": [],
+        "page_errors": [],
+        "failed_http": []
+      }
+    },
+    {
+      "job": "browser (1440x900, dark)",
+      "kind": "V4_PAGE",
+      "data": {
+        "path": "/docs",
+        "status": 200,
+        "overflow": 0,
+        "axe": [],
+        "error": null,
+        "csp_errors": [],
+        "page_errors": [],
+        "failed_http": []
+      }
+    },
+    {
+      "job": "browser (1440x900, dark)",
+      "kind": "V4_PAGE",
+      "data": {
+        "path": "/docs/boring-avatars-alternative",
+        "status": 200,
+        "overflow": 0,
+        "axe": [],
+        "error": null,
+        "csp_errors": [],
+        "page_errors": [],
+        "failed_http": []
+      }
+    },
+    {
+      "job": "browser (1440x900, dark)",
+      "kind": "V4_PAGE",
+      "data": {
+        "path": "/library",
+        "status": 200,
+        "overflow": 0,
+        "axe": [],
+        "error": null,
+        "csp_errors": [],
+        "page_errors": [],
+        "failed_http": []
+      }
+    },
+    {
+      "job": "browser (1440x900, dark)",
+      "kind": "V4_PAGE",
+      "data": {
+        "path": "/library/doodles",
+        "status": 200,
+        "overflow": 0,
+        "axe": [],
+        "error": null,
+        "csp_errors": [],
+        "page_errors": [],
+        "failed_http": []
+      }
+    },
+    {
+      "job": "browser (1440x900, dark)",
+      "kind": "V4_PAGE",
+      "data": {
+        "path": "/library/blocks",
+        "status": 200,
+        "overflow": 0,
+        "axe": [],
+        "error": null,
+        "csp_errors": [],
+        "page_errors": [],
+        "failed_http": []
+      }
+    },
+    {
+      "job": "browser (1440x900, dark)",
+      "kind": "V4_PAGE",
+      "data": {
+        "path": "/library/profiles",
+        "status": 200,
+        "overflow": 0,
+        "axe": [],
+        "error": null,
+        "csp_errors": [],
+        "page_errors": [],
+        "failed_http": []
+      }
+    },
+    {
+      "job": "browser (1440x900, dark)",
+      "kind": "V4_PAGE",
+      "data": {
+        "path": "/library/bloom",
+        "status": 200,
+        "overflow": 0,
+        "axe": [],
+        "error": null,
+        "csp_errors": [],
+        "page_errors": [],
+        "failed_http": []
+      }
+    },
+    {
+      "job": "browser (1440x900, dark)",
+      "kind": "V4_PAGE",
+      "data": {
+        "path": "/library/stamps",
+        "status": 200,
+        "overflow": 0,
+        "axe": [],
+        "error": null,
+        "csp_errors": [],
+        "page_errors": [],
+        "failed_http": []
+      }
+    },
+    {
+      "job": "browser (1440x900, dark)",
+      "kind": "V4_PAGE",
+      "data": {
+        "path": "/library/pixels",
+        "status": 200,
+        "overflow": 0,
+        "axe": [],
+        "error": null,
+        "csp_errors": [],
+        "page_errors": [],
+        "failed_http": []
+      }
+    },
+    {
+      "job": "browser (1440x900, dark)",
+      "kind": "V4_PAGE",
+      "data": {
+        "path": "/sponsor",
+        "status": 200,
+        "overflow": 0,
+        "axe": [],
+        "error": null,
+        "csp_errors": [],
+        "page_errors": [],
+        "failed_http": []
+      }
+    },
+    {
+      "job": "browser (1440x900, dark)",
+      "kind": "V4_PAGE",
+      "data": {
+        "path": "/sponsor/checkout/title",
+        "status": 200,
+        "overflow": 0,
+        "axe": [],
+        "error": null,
+        "csp_errors": [],
+        "page_errors": [],
+        "failed_http": []
+      }
+    },
+    {
+      "job": "browser (1440x900, dark)",
+      "kind": "V4_PAGE",
+      "data": {
+        "path": "/sponsor/checkout/doodles",
+        "status": 200,
+        "overflow": 0,
+        "axe": [],
+        "error": null,
+        "csp_errors": [],
+        "page_errors": [],
+        "failed_http": []
+      }
+    },
+    {
+      "job": "browser (1440x900, dark)",
+      "kind": "V4_PAGE",
+      "data": {
+        "path": "/sponsor/checkout/blocks",
+        "status": 200,
+        "overflow": 0,
+        "axe": [],
+        "error": null,
+        "csp_errors": [],
+        "page_errors": [],
+        "failed_http": []
+      }
+    },
+    {
+      "job": "browser (1440x900, dark)",
+      "kind": "V4_PAGE",
+      "data": {
+        "path": "/sponsor/checkout/profiles",
+        "status": 200,
+        "overflow": 0,
+        "axe": [],
+        "error": null,
+        "csp_errors": [],
+        "page_errors": [],
+        "failed_http": []
+      }
+    },
+    {
+      "job": "browser (1440x900, dark)",
+      "kind": "V4_PAGE",
+      "data": {
+        "path": "/sponsor/checkout/bloom",
+        "status": 200,
+        "overflow": 0,
+        "axe": [],
+        "error": null,
+        "csp_errors": [],
+        "page_errors": [],
+        "failed_http": []
+      }
+    },
+    {
+      "job": "browser (1440x900, dark)",
+      "kind": "V4_PAGE",
+      "data": {
+        "path": "/sponsor/checkout/stamps",
+        "status": 200,
+        "overflow": 0,
+        "axe": [],
+        "error": null,
+        "csp_errors": [],
+        "page_errors": [],
+        "failed_http": []
+      }
+    },
+    {
+      "job": "browser (1440x900, dark)",
+      "kind": "V4_PAGE",
+      "data": {
+        "path": "/sponsor/checkout/pixels",
+        "status": 200,
+        "overflow": 0,
+        "axe": [],
+        "error": null,
+        "csp_errors": [],
+        "page_errors": [],
+        "failed_http": []
+      }
+    },
+    {
+      "job": "browser (1440x900, dark)",
+      "kind": "V4_BROWSER_SUMMARY",
+      "data": {
+        "viewport": [
+          1440,
+          900
+        ],
+        "theme": "dark",
+        "pages": 18,
+        "http200": 18,
+        "axe_pages": 18,
+        "axe_instances": 0,
+        "overflow_pages": 0,
+        "page_errors": 0,
+        "csp_errors": 0,
+        "action_errors": 0,
+        "header_pages": 18,
+        "noindex_checkout": 7
+      }
+    },
+    {
+      "job": "browser (390x844, light)",
+      "kind": "V4_PAGE",
+      "data": {
+        "path": "/",
+        "status": 200,
+        "overflow": 0,
+        "axe": [],
+        "error": null,
+        "csp_errors": [],
+        "page_errors": [],
+        "failed_http": []
+      }
+    },
+    {
+      "job": "browser (390x844, light)",
+      "kind": "V4_PAGE",
+      "data": {
+        "path": "/docs",
+        "status": 200,
+        "overflow": 0,
+        "axe": [],
+        "error": null,
+        "csp_errors": [],
+        "page_errors": [],
+        "failed_http": []
+      }
+    },
+    {
+      "job": "browser (390x844, light)",
+      "kind": "V4_PAGE",
+      "data": {
+        "path": "/docs/boring-avatars-alternative",
+        "status": 200,
+        "overflow": 0,
+        "axe": [],
+        "error": null,
+        "csp_errors": [],
+        "page_errors": [],
+        "failed_http": []
+      }
+    },
+    {
+      "job": "browser (390x844, light)",
+      "kind": "V4_PAGE",
+      "data": {
+        "path": "/library",
+        "status": 200,
+        "overflow": 0,
+        "axe": [],
+        "error": null,
+        "csp_errors": [],
+        "page_errors": [],
+        "failed_http": []
+      }
+    },
+    {
+      "job": "browser (390x844, light)",
+      "kind": "V4_PAGE",
+      "data": {
+        "path": "/library/doodles",
+        "status": 200,
+        "overflow": 0,
+        "axe": [],
+        "error": null,
+        "csp_errors": [],
+        "page_errors": [],
+        "failed_http": []
+      }
+    },
+    {
+      "job": "browser (390x844, light)",
+      "kind": "V4_PAGE",
+      "data": {
+        "path": "/library/blocks",
+        "status": 200,
+        "overflow": 0,
+        "axe": [],
+        "error": null,
+        "csp_errors": [],
+        "page_errors": [],
+        "failed_http": []
+      }
+    },
+    {
+      "job": "browser (390x844, light)",
+      "kind": "V4_PAGE",
+      "data": {
+        "path": "/library/profiles",
+        "status": 200,
+        "overflow": 0,
+        "axe": [],
+        "error": null,
+        "csp_errors": [],
+        "page_errors": [],
+        "failed_http": []
+      }
+    },
+    {
+      "job": "browser (390x844, light)",
+      "kind": "V4_PAGE",
+      "data": {
+        "path": "/library/bloom",
+        "status": 200,
+        "overflow": 0,
+        "axe": [],
+        "error": null,
+        "csp_errors": [],
+        "page_errors": [],
+        "failed_http": []
+      }
+    },
+    {
+      "job": "browser (390x844, light)",
+      "kind": "V4_PAGE",
+      "data": {
+        "path": "/library/stamps",
+        "status": 200,
+        "overflow": 0,
+        "axe": [],
+        "error": null,
+        "csp_errors": [],
+        "page_errors": [],
+        "failed_http": []
+      }
+    },
+    {
+      "job": "browser (390x844, light)",
+      "kind": "V4_PAGE",
+      "data": {
+        "path": "/library/pixels",
+        "status": 200,
+        "overflow": 0,
+        "axe": [],
+        "error": null,
+        "csp_errors": [],
+        "page_errors": [],
+        "failed_http": []
+      }
+    },
+    {
+      "job": "browser (390x844, light)",
+      "kind": "V4_PAGE",
+      "data": {
+        "path": "/sponsor",
+        "status": 200,
+        "overflow": 0,
+        "axe": [],
+        "error": null,
+        "csp_errors": [],
+        "page_errors": [],
+        "failed_http": []
+      }
+    },
+    {
+      "job": "browser (390x844, light)",
+      "kind": "V4_PAGE",
+      "data": {
+        "path": "/sponsor/checkout/title",
+        "status": 200,
+        "overflow": 0,
+        "axe": [],
+        "error": null,
+        "csp_errors": [],
+        "page_errors": [],
+        "failed_http": []
+      }
+    },
+    {
+      "job": "browser (390x844, light)",
+      "kind": "V4_PAGE",
+      "data": {
+        "path": "/sponsor/checkout/doodles",
+        "status": 200,
+        "overflow": 0,
+        "axe": [],
+        "error": null,
+        "csp_errors": [],
+        "page_errors": [],
+        "failed_http": []
+      }
+    },
+    {
+      "job": "browser (390x844, light)",
+      "kind": "V4_PAGE",
+      "data": {
+        "path": "/sponsor/checkout/blocks",
+        "status": 200,
+        "overflow": 0,
+        "axe": [],
+        "error": null,
+        "csp_errors": [],
+        "page_errors": [],
+        "failed_http": []
+      }
+    },
+    {
+      "job": "browser (390x844, light)",
+      "kind": "V4_PAGE",
+      "data": {
+        "path": "/sponsor/checkout/profiles",
+        "status": 200,
+        "overflow": 0,
+        "axe": [],
+        "error": null,
+        "csp_errors": [],
+        "page_errors": [],
+        "failed_http": []
+      }
+    },
+    {
+      "job": "browser (390x844, light)",
+      "kind": "V4_PAGE",
+      "data": {
+        "path": "/sponsor/checkout/bloom",
+        "status": 200,
+        "overflow": 0,
+        "axe": [],
+        "error": null,
+        "csp_errors": [],
+        "page_errors": [],
+        "failed_http": []
+      }
+    },
+    {
+      "job": "browser (390x844, light)",
+      "kind": "V4_PAGE",
+      "data": {
+        "path": "/sponsor/checkout/stamps",
+        "status": 200,
+        "overflow": 0,
+        "axe": [],
+        "error": null,
+        "csp_errors": [],
+        "page_errors": [],
+        "failed_http": []
+      }
+    },
+    {
+      "job": "browser (390x844, light)",
+      "kind": "V4_PAGE",
+      "data": {
+        "path": "/sponsor/checkout/pixels",
+        "status": 200,
+        "overflow": 0,
+        "axe": [],
+        "error": null,
+        "csp_errors": [],
+        "page_errors": [],
+        "failed_http": []
+      }
+    },
+    {
+      "job": "browser (390x844, light)",
+      "kind": "V4_BROWSER_SUMMARY",
+      "data": {
+        "viewport": [
+          390,
+          844
+        ],
+        "theme": "light",
+        "pages": 18,
+        "http200": 18,
+        "axe_pages": 18,
+        "axe_instances": 0,
+        "overflow_pages": 0,
+        "page_errors": 0,
+        "csp_errors": 0,
+        "action_errors": 0,
+        "header_pages": 18,
+        "noindex_checkout": 7
+      }
+    }
+  ]
+}
