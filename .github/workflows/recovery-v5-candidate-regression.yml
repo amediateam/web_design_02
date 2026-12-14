@@ -1,4 +1,4 @@
-name: Winkfold V5 candidate visual and functional gates
+name: Winkfold V5 candidate visual and functional gates retry
 on:
   push:
     branches: [recovery/release-candidate-v5]
@@ -13,7 +13,7 @@ env:
   DODO_PAYMENTS_MODE: test
 jobs:
   candidates:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     timeout-minutes: 25
     strategy:
       fail-fast: false
