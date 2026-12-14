@@ -49,7 +49,9 @@ def observe(page,base,path,tag):
                 dialog=page.get_by_role('dialog').first
                 dialog.wait_for(timeout=5000)
                 result['inspector_open']=dialog.is_visible()
-                dialog.get_by_role('button',name='Close dialog').click(timeout=5000)
+                close=dialog.get_by_role('button',name='Close dialog')
+                if close.count() and close.is_visible(): close.click(timeout=5000)
+                else: page.keyboard.press('Escape')
                 result['inspector_closed']=not dialog.is_visible() or dialog.wait_for(state='hidden',timeout=5000) is None
         if path=='/':
             btn=page.locator('.wf-nav-theme')
