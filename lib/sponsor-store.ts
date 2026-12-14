@@ -91,9 +91,12 @@ function bookingToSponsor(booking: unknown): Sponsor | undefined {
 
 async function githubContents(path: string, init?: RequestInit & { revalidateSeconds?: number }) {
   const token = process.env.SPONSOR_GITHUB_TOKEN;
-  if (!token) throw new Error("GitHub sponsor bookings are missing a token");
+  const repository = process.env.SPONSOR_GITHUB_REPOSITORY?.trim();
+  if (!token || !repository || !/^[A-Za-z0-9_.-]+\/[A-Za-z0-9_.-]+$/.test(repository) || repository.toLowerCase() === "adityakodez/winkfold") {
+    throw new Error("An independently controlled sponsor repository and token are required");
+  }
   const { revalidateSeconds, ...fetchInit } = init ?? {};
-  return fetch(`https://api.github.com/repos/AdityaKodez/winkfold/contents/${path}${fetchInit.method === "PUT" ? "" : `?ref=${branch}`}`, {
+  return fetch(`https://api.github.com/repos/${repository}/contents/${path}${fetchInit.method === "PUT" ? "" : `?ref=${branch}`}`, {
     ...fetchInit,
     ...(revalidateSeconds ? { next: { revalidate: revalidateSeconds, tags: [SPONSOR_BOOKINGS_TAG] } } : { cache: "no-store" as const }),
     signal: AbortSignal.timeout(6000),
