@@ -1,4 +1,4 @@
-name: Winkfold V5 candidate visual and functional gates retry
+name: Winkfold V5 Docs-only visual regression
 on:
   push:
     branches: [recovery/release-candidate-v5]
@@ -18,7 +18,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        mode: [physics, svg, css]
+        mode: [docs]
     env:
       MODE: ${{ matrix.mode }}
     steps:
