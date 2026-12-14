@@ -1,0 +1,31 @@
+name: Winkfold V3 runtime module inventory
+on:
+  push:
+    branches: [recovery/final-acceptance-v3]
+    paths: ['.github/workflows/recovery-v3-modules.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+env:
+  NEXT_TELEMETRY_DISABLED: '1'
+  DODO_PAYMENTS_MODE: test
+jobs:
+  modules:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm ci
+      - run: npm run build
+      - run: npm install --prefix "$RUNNER_TEMP/audit-tools" --no-audit --no-fund acorn@8.15.0
+      - run: AUDIT_TOOLS="$RUNNER_TEMP/audit-tools" node recovery/v3_modules.mjs
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: v3-runtime-modules
+          path: audit-output/
