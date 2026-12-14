@@ -1,0 +1,39 @@
+name: Winkfold V2 exact delta analysis
+on:
+  push:
+    branches: [recovery/production-parity-v2]
+    paths: ['.github/workflows/recovery-v2-deltas.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+env:
+  NEXT_TELEMETRY_DISABLED: '1'
+  DODO_PAYMENTS_MODE: test
+jobs:
+  deltas:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Rebuild best candidate and inspect seven deltas
+        run: |
+          set -euo pipefail
+          mkdir -p "$RUNNER_TEMP/candidate"
+          git -C "$RUNNER_TEMP/candidate" init -q
+          git -C "$RUNNER_TEMP/candidate" fetch --depth=1 https://github.com/AdityaKodez/winkfold.git 99b0fa781b42671703266e303c7446ec88d5160b
+          test "$(git -C "$RUNNER_TEMP/candidate" rev-parse FETCH_HEAD)" = 99b0fa781b42671703266e303c7446ec88d5160b
+          git -C "$RUNNER_TEMP/candidate" archive FETCH_HEAD | tar -x -C "$RUNNER_TEMP/candidate"
+          cd "$RUNNER_TEMP/candidate"
+          npm ci
+          npm run build
+          AUDIT_OUT="$GITHUB_WORKSPACE/audit-output" python "$GITHUB_WORKSPACE/recovery/audit_deltas.py"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: seven-chunk-deltas
+          path: audit-output/
