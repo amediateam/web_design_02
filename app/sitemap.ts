@@ -1,8 +1,9 @@
 import type { MetadataRoute } from "next";
 import { PACKS } from "@/lib/avatar-packs";
-import { LAST_CONTENT_UPDATE, SITE_URL } from "@/lib/site";
+import { LAST_CONTENT_UPDATE, SITE_URL, SITE_INDEXABLE } from "@/lib/site";
 
 export default function sitemap(): MetadataRoute.Sitemap {
+  if (!SITE_INDEXABLE) return [];
   return [
     { url: SITE_URL, lastModified: LAST_CONTENT_UPDATE, changeFrequency: "weekly", priority: 1 },
     { url: `${SITE_URL}/library`, lastModified: LAST_CONTENT_UPDATE, changeFrequency: "weekly", priority: 0.9 },
