@@ -1,4 +1,4 @@
-name: Winkfold V2 mobile dismissal
+name: Winkfold V2 mobile dismissal settled
 on:
   push:
     branches: [recovery/production-parity-v2]
