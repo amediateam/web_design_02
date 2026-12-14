@@ -1,4 +1,4 @@
-name: Winkfold V5 CSS benchmark retry
+name: Winkfold V5 Docs-only performance
 on:
   push:
     branches: [recovery/release-candidate-v5]
@@ -18,7 +18,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        mode: [css]
+        mode: [docs]
     env:
       MODE: ${{ matrix.mode }}
     steps:
