@@ -7,7 +7,7 @@ mode=os.environ.get('MODE','final');engine=os.environ.get('ENGINE','all')
 out=Path('audit-output');out.mkdir(exist_ok=True)
 packs=['doodles','blocks','profiles','bloom','stamps','pixels']
 allpaths=['/','/docs','/docs/boring-avatars-alternative','/library',*['/library/'+p for p in packs],'/sponsor',*['/sponsor/checkout/'+p for p in ['title',*packs]]]
-paths={'physics':['/'],'svg':['/docs','/library'],'css':['/library'],'final':allpaths}[mode]
+paths={'physics':['/'],'svg':['/docs','/library'],'docs':['/docs','/library'],'css':['/library'],'final':allpaths}[mode]
 configs=[('chromium',1440,900,'light'),('chromium',390,844,'dark'),('firefox',1440,900,'light'),('webkit',390,844,'light')]
 if mode=='final':configs=[('chromium',1440,900,'light'),('chromium',1440,900,'dark'),('chromium',390,844,'light'),('chromium',390,844,'dark'),('firefox',1440,900,'light'),('webkit',1440,900,'light')]
 if engine!='all':configs=[v for v in configs if v[0]==engine]
