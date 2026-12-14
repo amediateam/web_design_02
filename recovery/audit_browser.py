@@ -1,4 +1,4 @@
-import os,json,hashlib,io,re
+import os,json,hashlib,io,re,shutil
 from pathlib import Path
 from urllib.parse import urlparse
 from PIL import Image,ImageChops
@@ -62,7 +62,7 @@ def observe(page,base,path,tag):
     result.update(page_errors=errors,failed_http=bad,resources=sorted(resources))
     return result
 with sync_playwright() as p:
-    browser=p.chromium.launch(headless=True)
+    browser=p.chromium.launch(headless=True,executable_path=shutil.which('google-chrome') or shutil.which('google-chrome-stable') or shutil.which('chromium'))
     def context(base,reduced='reduce'):
         ctx=browser.new_context(viewport={'width':W,'height':H},device_scale_factor=1,color_scheme=theme,reduced_motion=reduced,locale='en-US',timezone_id='UTC',service_workers='block')
         # Only same-origin GET/HEAD; no checkout submission, analytics or other external writes.
