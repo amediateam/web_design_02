@@ -7570,6 +7570,1187 @@
           }
         }
       ]
+    },
+    {
+      "run": 49294030463,
+      "job": "paired (docs)",
+      "job_id": 151668570589,
+      "conclusion": "success",
+      "records": [
+        {
+          "kind": "V5_E2E",
+          "data": {
+            "mode": "docs",
+            "variant": "baseline",
+            "exit_code": 0
+          }
+        },
+        {
+          "kind": "V5_BUNDLE",
+          "data": {
+            "mode": "docs",
+            "variant": "baseline",
+            "js_count": 24,
+            "js_bytes": 1358885,
+            "css_bytes": 386817,
+            "js_gzip": 386507
+          }
+        },
+        {
+          "kind": "V5_E2E",
+          "data": {
+            "mode": "docs",
+            "variant": "candidate",
+            "exit_code": 0
+          }
+        },
+        {
+          "kind": "V5_BUNDLE",
+          "data": {
+            "mode": "docs",
+            "variant": "candidate",
+            "js_count": 24,
+            "js_bytes": 1362345,
+            "css_bytes": 386817,
+            "js_gzip": 387906
+          }
+        },
+        {
+          "kind": "V5_SAMPLE",
+          "data": {
+            "mode": "docs",
+            "route": "/docs",
+            "variant": "baseline",
+            "sample": 1,
+            "lcp": 3787.1744,
+            "tbt": 59,
+            "cls": 0,
+            "fcp": 1518.5872,
+            "performance": 88,
+            "accessibility": 93
+          }
+        },
+        {
+          "kind": "V5_SAMPLE",
+          "data": {
+            "mode": "docs",
+            "route": "/docs",
+            "variant": "candidate",
+            "sample": 1,
+            "lcp": 3271.285749999999,
+            "tbt": 29,
+            "cls": 0,
+            "fcp": 1518.5142999999998,
+            "performance": 92,
+            "accessibility": 93
+          }
+        },
+        {
+          "kind": "V5_SAMPLE",
+          "data": {
+            "mode": "docs",
+            "route": "/docs",
+            "variant": "candidate",
+            "sample": 2,
+            "lcp": 3781.4816000000005,
+            "tbt": 57,
+            "cls": 0,
+            "fcp": 1515.7408,
+            "performance": 89,
+            "accessibility": 93
+          }
+        },
+        {
+          "kind": "V5_SAMPLE",
+          "data": {
+            "mode": "docs",
+            "route": "/docs",
+            "variant": "baseline",
+            "sample": 2,
+            "lcp": 3780.7576,
+            "tbt": 62,
+            "cls": 0,
+            "fcp": 1515.3788,
+            "performance": 89,
+            "accessibility": 93
+          }
+        },
+        {
+          "kind": "V5_SAMPLE",
+          "data": {
+            "mode": "docs",
+            "route": "/docs",
+            "variant": "baseline",
+            "sample": 3,
+            "lcp": 3768.9791999999998,
+            "tbt": 53,
+            "cls": 0,
+            "fcp": 1509.4896,
+            "performance": 89,
+            "accessibility": 93
+          }
+        },
+        {
+          "kind": "V5_SAMPLE",
+          "data": {
+            "mode": "docs",
+            "route": "/docs",
+            "variant": "candidate",
+            "sample": 3,
+            "lcp": 3776.7666000000004,
+            "tbt": 62,
+            "cls": 0,
+            "fcp": 1513.3833,
+            "performance": 89,
+            "accessibility": 93
+          }
+        },
+        {
+          "kind": "V5_SAMPLE",
+          "data": {
+            "mode": "docs",
+            "route": "/library",
+            "variant": "baseline",
+            "sample": 1,
+            "lcp": 3941.4036,
+            "tbt": 45,
+            "cls": 0,
+            "fcp": 1811.8296,
+            "performance": 87,
+            "accessibility": 93
+          }
+        },
+        {
+          "kind": "V5_SAMPLE",
+          "data": {
+            "mode": "docs",
+            "route": "/library",
+            "variant": "candidate",
+            "sample": 1,
+            "lcp": 3621.6278000000007,
+            "tbt": 57.99999999999977,
+            "cls": 0,
+            "fcp": 1810.8139,
+            "performance": 89,
+            "accessibility": 93
+          }
+        },
+        {
+          "kind": "V5_SAMPLE",
+          "data": {
+            "mode": "docs",
+            "route": "/library",
+            "variant": "candidate",
+            "sample": 2,
+            "lcp": 3943.554,
+            "tbt": 51,
+            "cls": 0,
+            "fcp": 1812.444,
+            "performance": 87,
+            "accessibility": 93
+          }
+        },
+        {
+          "kind": "V5_SAMPLE",
+          "data": {
+            "mode": "docs",
+            "route": "/library",
+            "variant": "baseline",
+            "sample": 2,
+            "lcp": 3628.1404,
+            "tbt": 27.5,
+            "cls": 0,
+            "fcp": 1814.0702,
+            "performance": 89,
+            "accessibility": 93
+          }
+        },
+        {
+          "kind": "V5_SAMPLE",
+          "data": {
+            "mode": "docs",
+            "route": "/library",
+            "variant": "baseline",
+            "sample": 3,
+            "lcp": 3931.7551500000004,
+            "tbt": 50,
+            "cls": 0,
+            "fcp": 1809.0729000000001,
+            "performance": 87,
+            "accessibility": 93
+          }
+        },
+        {
+          "kind": "V5_SAMPLE",
+          "data": {
+            "mode": "docs",
+            "route": "/library",
+            "variant": "candidate",
+            "sample": 3,
+            "lcp": 3933.1096500000003,
+            "tbt": 45,
+            "cls": 0,
+            "fcp": 1809.4598999999998,
+            "performance": 87,
+            "accessibility": 93
+          }
+        },
+        {
+          "kind": "V5_MEDIAN",
+          "data": {
+            "mode": "docs",
+            "route": "/docs",
+            "baseline": {
+              "lcp": 3780.7576,
+              "tbt": 59,
+              "cls": 0,
+              "fcp": 1515.3788,
+              "performance": 89,
+              "accessibility": 93
+            },
+            "candidate": {
+              "lcp": 3776.7666000000004,
+              "tbt": 57,
+              "cls": 0,
+              "fcp": 1515.7408,
+              "performance": 89,
+              "accessibility": 93
+            },
+            "gain": false,
+            "guard": true,
+            "e2e": {
+              "baseline": 0,
+              "candidate": 0
+            },
+            "eligible": false
+          }
+        },
+        {
+          "kind": "V5_MEDIAN",
+          "data": {
+            "mode": "docs",
+            "route": "/library",
+            "baseline": {
+              "lcp": 3931.7551500000004,
+              "tbt": 45,
+              "cls": 0,
+              "fcp": 1811.8296,
+              "performance": 87,
+              "accessibility": 93
+            },
+            "candidate": {
+              "lcp": 3933.1096500000003,
+              "tbt": 51,
+              "cls": 0,
+              "fcp": 1810.8139,
+              "performance": 87,
+              "accessibility": 93
+            },
+            "gain": false,
+            "guard": true,
+            "e2e": {
+              "baseline": 0,
+              "candidate": 0
+            },
+            "eligible": false
+          }
+        }
+      ]
+    },
+    {
+      "run": 49294039257,
+      "job": "candidates (docs)",
+      "job_id": 151668599497,
+      "conclusion": "failure",
+      "records": [
+        {
+          "kind": "V5_VISUAL_CASE",
+          "data": {
+            "engine": "chromium",
+            "viewport": [
+              1440,
+              900
+            ],
+            "theme": "light",
+            "path": "/docs",
+            "pass": true,
+            "visual_pass": true,
+            "diff": {
+              "sizes": [
+                [
+                  1440,
+                  6835
+                ],
+                [
+                  1440,
+                  6835
+                ]
+              ],
+              "exact": false,
+              "gt16_pct": 0.00125
+            },
+            "errors": [
+              null,
+              null
+            ],
+            "page_errors": [
+              [],
+              []
+            ],
+            "csp": [
+              [],
+              []
+            ],
+            "axe": [],
+            "text_equal": true,
+            "bytes": [
+              980356,
+              983816,
+              297330,
+              297330
+            ]
+          }
+        },
+        {
+          "kind": "V5_VISUAL_CASE",
+          "data": {
+            "engine": "chromium",
+            "viewport": [
+              1440,
+              900
+            ],
+            "theme": "light",
+            "path": "/library",
+            "pass": true,
+            "visual_pass": true,
+            "diff": {
+              "sizes": [
+                [
+                  1440,
+                  5691
+                ],
+                [
+                  1440,
+                  5691
+                ]
+              ],
+              "exact": true,
+              "gt16_pct": 0
+            },
+            "errors": [
+              null,
+              null
+            ],
+            "page_errors": [
+              [],
+              []
+            ],
+            "csp": [
+              [],
+              []
+            ],
+            "axe": [],
+            "text_equal": true,
+            "bytes": [
+              1018904,
+              1049115,
+              352804,
+              352804
+            ]
+          }
+        },
+        {
+          "kind": "V5_VISUAL_CASE",
+          "data": {
+            "engine": "chromium",
+            "viewport": [
+              390,
+              844
+            ],
+            "theme": "dark",
+            "path": "/docs",
+            "pass": true,
+            "visual_pass": true,
+            "diff": {
+              "sizes": [
+                [
+                  390,
+                  7827
+                ],
+                [
+                  390,
+                  7827
+                ]
+              ],
+              "exact": false,
+              "gt16_pct": 0.002457
+            },
+            "errors": [
+              null,
+              null
+            ],
+            "page_errors": [
+              [],
+              []
+            ],
+            "csp": [
+              [],
+              []
+            ],
+            "axe": [],
+            "text_equal": true,
+            "bytes": [
+              980356,
+              983816,
+              297330,
+              297330
+            ]
+          }
+        },
+        {
+          "kind": "V5_VISUAL_CASE",
+          "data": {
+            "engine": "chromium",
+            "viewport": [
+              390,
+              844
+            ],
+            "theme": "dark",
+            "path": "/library",
+            "pass": true,
+            "visual_pass": true,
+            "diff": {
+              "sizes": [
+                [
+                  390,
+                  8298
+                ],
+                [
+                  390,
+                  8298
+                ]
+              ],
+              "exact": true,
+              "gt16_pct": 0
+            },
+            "errors": [
+              null,
+              null
+            ],
+            "page_errors": [
+              [],
+              []
+            ],
+            "csp": [
+              [],
+              []
+            ],
+            "axe": [],
+            "text_equal": true,
+            "bytes": [
+              1018904,
+              1049115,
+              352804,
+              352804
+            ]
+          }
+        },
+        {
+          "kind": "V5_VISUAL_CASE",
+          "data": {
+            "engine": "firefox",
+            "viewport": [
+              1440,
+              900
+            ],
+            "theme": "light",
+            "path": "/docs",
+            "pass": true,
+            "visual_pass": false,
+            "diff": {
+              "sizes": [
+                [
+                  1440,
+                  6826
+                ],
+                [
+                  1440,
+                  6829
+                ]
+              ],
+              "exact": false,
+              "gt16_pct": 3.522
+            },
+            "errors": [
+              null,
+              null
+            ],
+            "page_errors": [
+              [],
+              []
+            ],
+            "csp": [
+              [],
+              []
+            ],
+            "axe": [],
+            "text_equal": true,
+            "bytes": [
+              980356,
+              983816,
+              297330,
+              297330
+            ]
+          }
+        },
+        {
+          "kind": "V5_VISUAL_CASE",
+          "data": {
+            "engine": "firefox",
+            "viewport": [
+              1440,
+              900
+            ],
+            "theme": "light",
+            "path": "/library",
+            "pass": true,
+            "visual_pass": true,
+            "diff": {
+              "sizes": [
+                [
+                  1440,
+                  5693
+                ],
+                [
+                  1440,
+                  5693
+                ]
+              ],
+              "exact": true,
+              "gt16_pct": 0
+            },
+            "errors": [
+              null,
+              null
+            ],
+            "page_errors": [
+              [],
+              []
+            ],
+            "csp": [
+              [],
+              []
+            ],
+            "axe": [],
+            "text_equal": true,
+            "bytes": [
+              1018904,
+              1049115,
+              352804,
+              352804
+            ]
+          }
+        },
+        {
+          "kind": "V5_VISUAL_CASE",
+          "data": {
+            "engine": "webkit",
+            "viewport": [
+              390,
+              844
+            ],
+            "theme": "light",
+            "path": "/docs",
+            "pass": true,
+            "visual_pass": true,
+            "diff": {
+              "sizes": [
+                [
+                  390,
+                  7776
+                ],
+                [
+                  390,
+                  7776
+                ]
+              ],
+              "exact": false,
+              "gt16_pct": 0.001682
+            },
+            "errors": [
+              null,
+              null
+            ],
+            "page_errors": [
+              [],
+              []
+            ],
+            "csp": [
+              [],
+              []
+            ],
+            "axe": [],
+            "text_equal": true,
+            "bytes": [
+              980356,
+              983816,
+              297330,
+              297330
+            ]
+          }
+        },
+        {
+          "kind": "V5_VISUAL_CASE",
+          "data": {
+            "engine": "webkit",
+            "viewport": [
+              390,
+              844
+            ],
+            "theme": "light",
+            "path": "/library",
+            "pass": true,
+            "visual_pass": true,
+            "diff": {
+              "sizes": [
+                [
+                  390,
+                  8310
+                ],
+                [
+                  390,
+                  8310
+                ]
+              ],
+              "exact": true,
+              "gt16_pct": 0
+            },
+            "errors": [
+              null,
+              null
+            ],
+            "page_errors": [
+              [],
+              []
+            ],
+            "csp": [
+              [],
+              []
+            ],
+            "axe": [],
+            "text_equal": true,
+            "bytes": [
+              1018904,
+              1049115,
+              352804,
+              352804
+            ]
+          }
+        },
+        {
+          "kind": "V5_VISUAL_SUMMARY",
+          "data": {
+            "mode": "docs",
+            "pairs": 8,
+            "functional_pass": 8,
+            "visual_pass": 7,
+            "exact": 4,
+            "physics_cases": 0,
+            "physics_pass": 0
+          }
+        }
+      ]
+    },
+    {
+      "run": 49294198005,
+      "job": "core",
+      "job_id": 151669147668,
+      "conclusion": "success",
+      "records": [
+        {
+          "kind": "V4_CHECK",
+          "data": {
+            "name": "headers /",
+            "passed": true,
+            "detail": null
+          }
+        },
+        {
+          "kind": "V4_CHECK",
+          "data": {
+            "name": "upstream analytics absent /",
+            "passed": true,
+            "detail": null
+          }
+        },
+        {
+          "kind": "V4_CHECK",
+          "data": {
+            "name": "canonical independent /",
+            "passed": true,
+            "detail": null
+          }
+        },
+        {
+          "kind": "V4_CHECK",
+          "data": {
+            "name": "headers /docs",
+            "passed": true,
+            "detail": null
+          }
+        },
+        {
+          "kind": "V4_CHECK",
+          "data": {
+            "name": "upstream analytics absent /docs",
+            "passed": true,
+            "detail": null
+          }
+        },
+        {
+          "kind": "V4_CHECK",
+          "data": {
+            "name": "canonical independent /docs",
+            "passed": true,
+            "detail": null
+          }
+        },
+        {
+          "kind": "V4_CHECK",
+          "data": {
+            "name": "headers /library",
+            "passed": true,
+            "detail": null
+          }
+        },
+        {
+          "kind": "V4_CHECK",
+          "data": {
+            "name": "upstream analytics absent /library",
+            "passed": true,
+            "detail": null
+          }
+        },
+        {
+          "kind": "V4_CHECK",
+          "data": {
+            "name": "canonical independent /library",
+            "passed": true,
+            "detail": null
+          }
+        },
+        {
+          "kind": "V4_CHECK",
+          "data": {
+            "name": "headers /sponsor",
+            "passed": true,
+            "detail": null
+          }
+        },
+        {
+          "kind": "V4_CHECK",
+          "data": {
+            "name": "upstream analytics absent /sponsor",
+            "passed": true,
+            "detail": null
+          }
+        },
+        {
+          "kind": "V4_CHECK",
+          "data": {
+            "name": "canonical independent /sponsor",
+            "passed": true,
+            "detail": null
+          }
+        },
+        {
+          "kind": "V4_CHECK",
+          "data": {
+            "name": "no credential /api/sponsor-checkout",
+            "passed": true,
+            "detail": 503
+          }
+        },
+        {
+          "kind": "V4_CHECK",
+          "data": {
+            "name": "no credential /api/dodo-webhook",
+            "passed": true,
+            "detail": 503
+          }
+        },
+        {
+          "kind": "V4_CHECK",
+          "data": {
+            "name": "SVG CSP",
+            "passed": true,
+            "detail": null
+          }
+        },
+        {
+          "kind": "V4_CHECK",
+          "data": {
+            "name": "SVG escape",
+            "passed": true,
+            "detail": null
+          }
+        },
+        {
+          "kind": "V4_CHECK",
+          "data": {
+            "name": "invalid route /library/not-a-pack",
+            "passed": true,
+            "detail": 404
+          }
+        },
+        {
+          "kind": "V4_CHECK",
+          "data": {
+            "name": "invalid route /sponsor/checkout/not-a-placement",
+            "passed": true,
+            "detail": 404
+          }
+        },
+        {
+          "kind": "V4_CHECK",
+          "data": {
+            "name": "invalid route /api/sponsor-logo/invalid.svg",
+            "passed": true,
+            "detail": 404
+          }
+        },
+        {
+          "kind": "V4_CHECK",
+          "data": {
+            "name": "independent noindex /robots.txt",
+            "passed": true,
+            "detail": null
+          }
+        },
+        {
+          "kind": "V4_CHECK",
+          "data": {
+            "name": "independent noindex /sitemap.xml",
+            "passed": true,
+            "detail": null
+          }
+        },
+        {
+          "kind": "V4_CHECK",
+          "data": {
+            "name": "all local art exact",
+            "passed": true,
+            "detail": 236
+          }
+        },
+        {
+          "kind": "V4_CHECK",
+          "data": {
+            "name": "baseline 400 blobs",
+            "passed": true,
+            "detail": []
+          }
+        },
+        {
+          "kind": "V4_SECURITY_SUMMARY",
+          "data": {
+            "cases": 23,
+            "pass": 23
+          }
+        }
+      ]
+    },
+    {
+      "run": 49294198005,
+      "job": "browser (firefox)",
+      "job_id": 151669148293,
+      "conclusion": "failure",
+      "records": [
+        {
+          "kind": "V5_VISUAL_CASE",
+          "data": {
+            "engine": "firefox",
+            "viewport": [
+              1440,
+              900
+            ],
+            "theme": "light",
+            "path": "/",
+            "pass": false,
+            "visual_pass": true,
+            "diff": {
+              "sizes": [
+                [
+                  1440,
+                  900
+                ],
+                [
+                  1440,
+                  900
+                ]
+              ],
+              "exact": true,
+              "gt16_pct": 0
+            },
+            "errors": [
+              null,
+              null
+            ],
+            "page_errors": [
+              [],
+              []
+            ],
+            "csp": [
+              [],
+              []
+            ],
+            "axe": [],
+            "text_equal": true,
+            "bytes": [
+              634586,
+              634586,
+              58764,
+              58764
+            ]
+          }
+        },
+        {
+          "kind": "V5_VISUAL_CASE",
+          "data": {
+            "engine": "firefox",
+            "viewport": [
+              1440,
+              900
+            ],
+            "theme": "light",
+            "path": "/docs/boring-avatars-alternative",
+            "pass": true,
+            "visual_pass": true,
+            "diff": {
+              "sizes": [
+                [
+                  1440,
+                  3731
+                ],
+                [
+                  1440,
+                  3731
+                ]
+              ],
+              "exact": true,
+              "gt16_pct": 0
+            },
+            "errors": [
+              null,
+              null
+            ],
+            "page_errors": [
+              [],
+              []
+            ],
+            "csp": [
+              [],
+              []
+            ],
+            "axe": [],
+            "text_equal": true,
+            "bytes": [
+              947249,
+              947249,
+              291203,
+              291203
+            ]
+          }
+        },
+        {
+          "kind": "V5_VISUAL_CASE",
+          "data": {
+            "engine": "firefox",
+            "viewport": [
+              1440,
+              900
+            ],
+            "theme": "light",
+            "path": "/library/blocks",
+            "pass": true,
+            "visual_pass": true,
+            "diff": {
+              "sizes": [
+                [
+                  1440,
+                  2752
+                ],
+                [
+                  1440,
+                  2752
+                ]
+              ],
+              "exact": true,
+              "gt16_pct": 0
+            },
+            "errors": [
+              null,
+              null
+            ],
+            "page_errors": [
+              [],
+              []
+            ],
+            "csp": [
+              [],
+              []
+            ],
+            "axe": [],
+            "text_equal": true,
+            "bytes": [
+              961874,
+              961874,
+              352804,
+              352804
+            ]
+          }
+        },
+        {
+          "kind": "V5_VISUAL_CASE",
+          "data": {
+            "engine": "firefox",
+            "viewport": [
+              1440,
+              900
+            ],
+            "theme": "light",
+            "path": "/library/pixels",
+            "pass": true,
+            "visual_pass": true,
+            "diff": {
+              "sizes": [
+                [
+                  1440,
+                  2518
+                ],
+                [
+                  1440,
+                  2518
+                ]
+              ],
+              "exact": true,
+              "gt16_pct": 0
+            },
+            "errors": [
+              null,
+              null
+            ],
+            "page_errors": [
+              [],
+              []
+            ],
+            "csp": [
+              [],
+              []
+            ],
+            "axe": [],
+            "text_equal": true,
+            "bytes": [
+              961874,
+              961874,
+              352804,
+              352804
+            ]
+          }
+        },
+        {
+          "kind": "V5_VISUAL_CASE",
+          "data": {
+            "engine": "firefox",
+            "viewport": [
+              1440,
+              900
+            ],
+            "theme": "light",
+            "path": "/sponsor",
+            "pass": false,
+            "visual_pass": true,
+            "diff": {
+              "sizes": [
+                [
+                  1440,
+                  2267
+                ],
+                [
+                  1440,
+                  2267
+                ]
+              ],
+              "exact": true,
+              "gt16_pct": 0
+            },
+            "errors": [
+              null,
+              null
+            ],
+            "page_errors": [
+              [],
+              []
+            ],
+            "csp": [
+              [],
+              []
+            ],
+            "axe": [],
+            "text_equal": true,
+            "bytes": [
+              504943,
+              504943,
+              67266,
+              67266
+            ]
+          }
+        },
+        {
+          "kind": "V5_PHYSICS",
+          "data": {
+            "toss": true,
+            "grabbed": true,
+            "pass": true,
+            "page_errors": [],
+            "engine": "firefox",
+            "viewport": [
+              1440,
+              900
+            ],
+            "theme": "light",
+            "side": "baseline"
+          }
+        },
+        {
+          "kind": "V5_PHYSICS",
+          "data": {
+            "toss": true,
+            "grabbed": true,
+            "pass": true,
+            "page_errors": [],
+            "engine": "firefox",
+            "viewport": [
+              1440,
+              900
+            ],
+            "theme": "light",
+            "side": "candidate"
+          }
+        },
+        {
+          "kind": "V5_VISUAL_SUMMARY",
+          "data": {
+            "mode": "final",
+            "pairs": 5,
+            "functional_pass": 3,
+            "visual_pass": 5,
+            "exact": 5,
+            "physics_cases": 2,
+            "physics_pass": 2
+          }
+        }
+      ]
     }
   ]
 }
