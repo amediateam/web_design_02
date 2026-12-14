@@ -4,7 +4,7 @@ Upstream: https://github.com/AdityaKodez/winkfold/commit/99b0fa781b42671703266e3
 
 400 upstream files; tree SHA `e816a5d8fdcab961d5bc5505a5d64734074176e4`. MIT license and NOTICE verified from upstream. Site uses Next.js App Router, React, TypeScript and npm workspaces, not Vite. No React Router migration is justified. Source inventory below is from the original Git tree, not production bundle disassembly.
 
-Production root DNS failed in local environment; web retrieval of root, robots and sitemap also failed. Source maps, lazy chunk graph, deployed commit and production equivalence remain HOLD. No server secrets or live payment operations are in scope. The original example environment contains live product IDs but empty credentials; do not configure live keys in this recovery workspace. Original upstream publish workflows are relocated to inert files by the import workflow. Third-party sponsor branding and portraits are retained as historical source assets; review independent rights before public redeployment.
+Production root DNS failed in local environment; web retrieval also failed. GitHub Actions then retrieved HTML, robots and sitemap with HTTP 200; 10 JS and 4 CSS chunks were HTTP 200; all 14 adjacent map probes returned HTTP 403. No access-control bypass was attempted. Source maps, lazy chunk graph, deployed commit and production equivalence remain HOLD. No server secrets or live payment operations are in scope. The original example environment contains live product IDs but empty credentials; do not configure live keys in this recovery workspace. Original upstream publish workflows are relocated to inert files by the import workflow. Third-party sponsor branding and portraits are retained as historical source assets; review independent rights before public redeployment.
 
 ## Source groups
 
@@ -791,8 +791,14 @@ c8ca61a95328073be3d77d0792eee49bcbbf5fb6 3625 scripts/prepare-art.mjs
 
 ## Verification gates
 
-- Import and blob comparison: pending CI evidence.
-- npm ci, production build, typecheck, lint, package tests, local browser test: pending CI evidence.
-- Production source map probe: pending CI evidence; probe is bounded to initially linked assets and is not a complete lazy-chunk crawl.
+- Import and blob comparison: PASS. Independent Git tree comparison: 400/400 matching original blob SHA, zero mismatches (three upstream .github paths relocated). Baseline commit d9682b8013df6d940f1331424f067d33f25a30b6.
+- npm ci, production build, typecheck, lint, package tests, local browser test: PASS. Build compiled 118 avatars and generated 27/27 static pages; browser test verified session, inspector, PNG and ZIP. npm audit during install reported zero vulnerabilities.
+- Production source map probe: executed; 14 adjacent maps HTTP 403, no maps recovered. Probe is bounded to initially linked assets. Deep parity workflow added for recursive chunk references and local build SHA-256 comparison.
 - Visual and behavioral parity: HOLD.
 - No guessed app modules were created.
+
+## CI evidence
+
+- https://github.com/amediateam/web_design_02/actions/runs/49255369804 — import, initial probe and verification all successful.
+- https://github.com/amediateam/web_design_02/actions/runs/49255369804/artifacts/16735172242 — production probe artifact.
+- Production visual equivalence remains HOLD; do not interpret 400/400 upstream blobs as deployed version parity.
