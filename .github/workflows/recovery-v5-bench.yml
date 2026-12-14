@@ -1,4 +1,4 @@
-name: Winkfold V5 paired performance experiments
+name: Winkfold V5 CSS benchmark retry
 on:
   push:
     branches: [recovery/release-candidate-v5]
@@ -18,7 +18,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        mode: [physics, svg, css]
+        mode: [css]
     env:
       MODE: ${{ matrix.mode }}
     steps:
