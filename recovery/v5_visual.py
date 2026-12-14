@@ -11,6 +11,8 @@ paths={'physics':['/'],'svg':['/docs','/library'],'docs':['/docs','/library'],'c
 configs=[('chromium',1440,900,'light'),('chromium',390,844,'dark'),('firefox',1440,900,'light'),('webkit',390,844,'light')]
 if mode=='final':configs=[('chromium',1440,900,'light'),('chromium',1440,900,'dark'),('chromium',390,844,'light'),('chromium',390,844,'dark'),('firefox',1440,900,'light'),('webkit',1440,900,'light')]
 if engine!='all':configs=[v for v in configs if v[0]==engine]
+if os.environ.get('V5_PATHS'):paths=os.environ['V5_PATHS'].split(',')
+STABILIZE=os.environ.get('V5_STABILIZE')=='1'
 axe=Path(os.environ['AXE_PATH']).read_text();rows=[];actions=[]
 def route_for(base):
     def handle(r):
@@ -20,7 +22,10 @@ def route_for(base):
     return handle
 def new_context(browser,base,w,h,theme,motion='reduce'):
     c=browser.new_context(viewport={'width':w,'height':h},device_scale_factor=1,color_scheme=theme,reduced_motion=motion,locale='en-US',timezone_id='UTC',service_workers='block')
-    c.route('**/*',route_for(base))
+    if STABILIZE:
+        # Keep same-origin HTTP requests on the native browser network stack.
+        c.route('https://**/*',route_for(base))
+    else:c.route('**/*',route_for(base))
     c.add_init_script("let seed=123456789;Math.random=()=>{seed=(Math.imul(1664525,seed)+1013904223)>>>0;return seed/4294967296};try{localStorage.setItem('theme',"+json.dumps(theme)+")}catch(e){}")
     return c
 def observe(browser,base,path,tag,w,h,theme,is_candidate):
@@ -40,6 +45,10 @@ def observe(browser,base,path,tag,w,h,theme,is_candidate):
         if path=='/':page.locator('.physics-field[data-ready]').wait_for(timeout=10000)
         page.evaluate("""async()=>{const h=Math.min(document.documentElement.scrollHeight,40000);for(let y=0;y<h;y+=Math.max(400,innerHeight-50)){scrollTo(0,y);await new Promise(r=>setTimeout(r,15))}scrollTo(0,0)}""")
         page.wait_for_timeout(300)
+        if STABILIZE:
+            page.evaluate("Promise.race([Promise.allSettled([...document.images].filter(i=>i.currentSrc).map(i=>i.decode())),new Promise(r=>setTimeout(r,3000))])")
+            page.evaluate("Promise.race([document.fonts.ready,new Promise(r=>setTimeout(r,2500))])")
+            page.wait_for_timeout(500)
         rec['status']=r.status
         rec.update(page.evaluate("""()=>({width:document.documentElement.scrollWidth,height:document.documentElement.scrollHeight,h1:document.querySelector('h1')?.innerText||'',text:document.querySelector('main')?.innerText.replace(/https?:\\/\\/127\\.0\\.0\\.1:300[01]/g,'http://local.invalid').replace(/\\s+/g,' ').trim()||'',svg:document.querySelectorAll('main svg').length,cards:document.querySelectorAll('[data-avatar-card]').length,broken_images:[...document.images].filter(i=>i.complete&&!i.naturalWidth).map(i=>i.getAttribute('src')),robots:document.querySelector('meta[name=robots]')?.content||'',canonical:document.querySelector('link[rel=canonical]')?.href||''})"""))
         rec['headers']=all(r.headers.get(k) for k in ['content-security-policy','x-frame-options','x-content-type-options','referrer-policy','permissions-policy','strict-transport-security'])
