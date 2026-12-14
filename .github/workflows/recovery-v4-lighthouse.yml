@@ -1,0 +1,49 @@
+name: Winkfold V4 Lighthouse comparison
+on:
+  push:
+    branches: [recovery/production-hardening-v4]
+    paths: ['.github/workflows/recovery-v4-lighthouse.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+env:
+  NEXT_TELEMETRY_DISABLED: '1'
+  DODO_PAYMENTS_MODE: test
+jobs:
+  compare:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    strategy:
+      fail-fast: false
+      matrix:
+        version: [baseline, hardened]
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ matrix.version == 'baseline' && '40411944a80b839880bbbfe71df457ad4571a8a4' || github.sha }}
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm ci
+      - run: npm run build
+        env:
+          NEXT_PUBLIC_SITE_URL: https://recovery.example.invalid
+          NEXT_PUBLIC_SITE_INDEXABLE: 'false'
+      - run: npm install --prefix "$RUNNER_TEMP/audit-tools" --no-audit --no-fund lighthouse@12.8.2
+      - name: Measure mobile Lighthouse profiles
+        run: |
+          mkdir -p audit-output
+          npm run start -- --hostname 127.0.0.1 > /tmp/winkfold.log 2>&1 &
+          for i in $(seq 1 45); do if curl -fsS http://127.0.0.1:3000/ >/dev/null; then break; fi; sleep 1; done
+          export CHROME_PATH=$(command -v google-chrome || command -v google-chrome-stable || command -v chromium)
+          for route in home docs library; do
+            p="/$route"; if [ "$route" = home ]; then p=/; fi
+            "$RUNNER_TEMP/audit-tools/node_modules/.bin/lighthouse" "http://127.0.0.1:3000$p" --chrome-flags="--headless --no-sandbox --disable-dev-shm-usage" --only-categories=performance,accessibility,best-practices,seo --output=json --output-path="audit-output/$route.json" --quiet
+          done
+          node -e "for(const p of ['home','docs','library']){const x=require('./audit-output/'+p+'.json'); console.log('V4_LIGHTHOUSE',JSON.stringify({route:p,scores:Object.fromEntries(Object.entries(x.categories).map(([k,v])=>[k,v.score])),metrics:Object.fromEntries(['first-contentful-paint','largest-contentful-paint','total-blocking-time','cumulative-layout-shift'].map(k=>[k,x.audits[k]?.numericValue])),runtimeError:x.runtimeError||null}));if(x.runtimeError)process.exitCode=1}"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: lighthouse-v4-${{ matrix.version }}
+          path: audit-output/
