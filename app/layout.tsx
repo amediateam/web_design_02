@@ -1,13 +1,11 @@
 import type { Metadata } from "next";
 import { Inter } from "next/font/google";
 import localFont from "next/font/local";
-import { Analytics } from "@vercel/analytics/next";
 import catalog from "@winkfold/avatars/catalog";
 import ThemeProvider from "@/components/theme-provider";
 import SiteNav from "@/components/site-nav";
-import { getGitHubStars } from "@/lib/github";
 import { DEFAULT_OG_IMAGE } from "@/lib/seo";
-import { AUTHOR_NAME, AUTHOR_URL, SITE_NAME, SITE_URL, X_HANDLE } from "@/lib/site";
+import { AUTHOR_NAME, AUTHOR_URL, SITE_NAME, SITE_URL, SITE_INDEXABLE, X_HANDLE } from "@/lib/site";
 import "./globals.css";
 
 const inter = Inter({
@@ -60,11 +58,11 @@ export const metadata: Metadata = {
     "zero dependency avatars",
   ],
   robots: {
-    index: true,
-    follow: true,
+    index: SITE_INDEXABLE,
+    follow: SITE_INDEXABLE,
     googleBot: {
-      index: true,
-      follow: true,
+      index: SITE_INDEXABLE,
+      follow: SITE_INDEXABLE,
       "max-image-preview": "large",
       "max-snippet": -1,
       "max-video-preview": -1,
@@ -90,17 +88,9 @@ export const metadata: Metadata = {
 };
 
 export default async function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
-  const githubStars = await getGitHubStars();
 
   return (
     <html lang="en" className={`${inter.variable} ${quicksand.variable} ${caveat.variable}`} suppressHydrationWarning>
-      <head>
-        <script
-          defer
-          src="https://talvess.app/script.js"
-          data-website-id="258505f0-8128-4b3f-b26c-6bb30aeeace0"
-        />
-      </head>
       <body>
         <ThemeProvider
           attribute="class"
@@ -108,10 +98,9 @@ export default async function RootLayout({ children }: Readonly<{ children: Reac
           enableSystem
           disableTransitionOnChange
         >
-          <SiteNav initialStars={githubStars} />
+          <SiteNav />
           {children}
         </ThemeProvider>
-        <Analytics />
       </body>
     </html>
   );
