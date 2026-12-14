@@ -1,0 +1,151 @@
+{
+  "baseline": "d5ae09a07b78417ff09e25a910067265fc90d0fe",
+  "version": "3.0",
+  "release": "HOLD",
+  "gates": [
+    {
+      "id": "V3-01",
+      "name": "Tracked original source",
+      "state": "PASS",
+      "evidence": "400/400 Git blobs verified before build; run 49260012141"
+    },
+    {
+      "id": "V3-02",
+      "name": "Generated source reproducibility",
+      "state": "OPEN",
+      "evidence": "stamps.ts changed after prepare-art, 399/400 working tree blobs"
+    },
+    {
+      "id": "V3-03",
+      "name": "SVG assets",
+      "state": "PASS",
+      "evidence": "236/236 XML-valid and exact SHA-256; run 49259285493"
+    },
+    {
+      "id": "V3-04",
+      "name": "Avatar PNG fixed winter state",
+      "state": "PASS",
+      "evidence": "118/118 exact SHA-256; run 49259285493"
+    },
+    {
+      "id": "V3-05",
+      "name": "Extended public API sample",
+      "state": "PASS",
+      "evidence": "30/30 exact and contract match; run 49259285493"
+    },
+    {
+      "id": "V3-06",
+      "name": "Targeted JS delta attribution",
+      "state": "PASS_BOUNDED",
+      "evidence": "Next.js deployment-id and Vercel toolbar; run 49260012141"
+    },
+    {
+      "id": "V3-07",
+      "name": "Exact deployed SHA and all chunk bytes",
+      "state": "HOLD",
+      "evidence": "24/31 exact V2 chunks; deployment provenance unavailable"
+    },
+    {
+      "id": "V3-08",
+      "name": "Observed runtime registry",
+      "state": "PASS_BOUNDED",
+      "evidence": "157 extracted production IDs, 151 exact factories; run 49259615833"
+    },
+    {
+      "id": "V3-09",
+      "name": "Exhaustive runtime inventory",
+      "state": "HOLD",
+      "evidence": "Parser and interactions bounded"
+    },
+    {
+      "id": "V3-10",
+      "name": "Synthetic state behavior",
+      "state": "PASS",
+      "evidence": "12/12 local fixtures; run 49260012141"
+    },
+    {
+      "id": "V3-11",
+      "name": "Full-page desktop cross-browser",
+      "state": "PASS_BOUNDED",
+      "evidence": "72/72 paired HTTP 200 and no uncaught errors; run 49259505385"
+    },
+    {
+      "id": "V3-12",
+      "name": "Strict pixel parity",
+      "state": "HOLD",
+      "evidence": "0/72 unnormalized exact; 35/64 normalized exact in four completed configurations"
+    },
+    {
+      "id": "V3-13",
+      "name": "Full-page mobile",
+      "state": "RUNNING_AT_SNAPSHOT",
+      "evidence": "job 151549608875; previous V2 viewport/mobile gesture evidence retained"
+    },
+    {
+      "id": "V3-14",
+      "name": "Lighthouse execution",
+      "state": "PASS",
+      "evidence": "4/4 reports; run 49259730064"
+    },
+    {
+      "id": "V3-15",
+      "name": "LCP improvement",
+      "state": "OPEN",
+      "evidence": "Home 4093ms Docs 3628ms Library 3475ms"
+    },
+    {
+      "id": "V3-16",
+      "name": "Accessibility",
+      "state": "OPEN",
+      "evidence": "19 serious rule/page instances across 18 routes, two axe rule classes"
+    },
+    {
+      "id": "V3-17",
+      "name": "SEO metadata",
+      "state": "PASS_BOUNDED",
+      "evidence": "18 routes metadata, 11 public canonical/JSON-LD; own canonical and runtime robots open"
+    },
+    {
+      "id": "V3-18",
+      "name": "Dependency audit",
+      "state": "PASS_SNAPSHOT",
+      "evidence": "0 vulnerabilities; run 49259730064"
+    },
+    {
+      "id": "V3-19",
+      "name": "Local negative security checks",
+      "state": "PASS_BOUNDED",
+      "evidence": "8/8; run 49259730064"
+    },
+    {
+      "id": "V3-20",
+      "name": "Deployment header security",
+      "state": "OPEN",
+      "evidence": "Missing local HTML protective headers, edge unverified"
+    },
+    {
+      "id": "V3-21",
+      "name": "Source maps",
+      "state": "HOLD",
+      "evidence": "V1 HTTP 403, not bypassed"
+    },
+    {
+      "id": "V3-22",
+      "name": "Live payment and webhook",
+      "state": "NOT_TESTED",
+      "evidence": "No credentials or live writes"
+    },
+    {
+      "id": "V3-23",
+      "name": "Independent publication rights",
+      "state": "HOLD",
+      "evidence": "Third-party asset and domain review required"
+    },
+    {
+      "id": "V3-24",
+      "name": "Merge and public deployment",
+      "state": "NOT_PERFORMED",
+      "evidence": "Audit branch only"
+    }
+  ]
+}
