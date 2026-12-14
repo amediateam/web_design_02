@@ -1,0 +1,104 @@
+name: Deep production parity audit
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/production-parity.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  compare:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: d9682b8013df6d940f1331424f067d33f25a30b6
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm ci
+      - run: npm run build
+      - name: Inventory public pages, recursively linked chunks and exact local byte matches
+        shell: bash
+        run: |
+          python - <<'PY'
+          import hashlib,json,re,urllib.parse,urllib.request,urllib.error,xml.etree.ElementTree as ET
+          from collections import deque
+          from pathlib import Path
+          base='https://winkfold.akoder.xyz/'
+          host=urllib.parse.urlsplit(base).netloc
+          rows={}; edges=[]; limit=220; total=0
+          def normalize(u):
+              p=urllib.parse.urlsplit(urllib.parse.urljoin(base,u))
+              if p.scheme!='https' or p.netloc!=host or p.query: return None
+              return urllib.parse.urlunsplit((p.scheme,p.netloc,p.path,'',''))
+          def get(u):
+              global total
+              if u in rows or len(rows)>=limit or total>40_000_000: return b'',{}
+              rec={'url':u}; rows[u]=rec
+              try:
+                  with urllib.request.urlopen(urllib.request.Request(u,headers={'User-Agent':'Winkfold-recovery-audit/1.0'}),timeout=12) as r:
+                      if urllib.parse.urlsplit(r.geturl()).netloc!=host: raise ValueError('external redirect')
+                      b=r.read(5_000_001)
+                      if len(b)>5_000_000: raise ValueError('response exceeds cap')
+                      total+=len(b)
+                      rec.update(status=r.status,content_type=r.headers.get('Content-Type',''),bytes=len(b),sha256=hashlib.sha256(b).hexdigest())
+                      return b,r.headers
+              except urllib.error.HTTPError as e: rec.update(status=e.code,error=str(e))
+              except Exception as e: rec['error']=str(e)
+              return b'',{}
+          sitemap,_=get(base+'sitemap.xml')
+          pages={base,*(base+p for p in ('docs','docs/boring-avatars-alternative','library','library/doodles','library/blocks','library/profiles','library/bloom','library/stamps','library/pixels','sponsor'))}
+          try:
+              for node in ET.fromstring(sitemap).iter():
+                  if node.tag.split('}')[-1]=='loc' and node.text:
+                      u=normalize(node.text)
+                      if u and not urllib.parse.urlsplit(u).path.startswith('/api/'): pages.add(u)
+          except ET.ParseError: pass
+          queue=deque(sorted(pages)[:40]); queued=set(queue)
+          pattern=re.compile(r'(?:(?:/_next/)?static/(?:immutable/)?chunks/|(?:\./)?chunks/)[A-Za-z0-9_.~/-]+\.(?:js|css)(?![A-Za-z0-9.])')
+          blocked={'08amms5idqzb3.js','0aqzghdjnw_3v.css','0c0hxoamwjsbw.js','11y4q1tl7urwx.js','1q2sde2rvc0la.css','25z0-i_t7_r_h.css','26vkgdozy02_c.js','2cmxolmq9hcw4.js','2qp62hdx_a0rs.js','2z41im90ycgqq.css','2z6n81chw9yez.js','36myozxih_714.js','3p2bg0blx7h5j.js','turbopack-19dr8k-3m82lf.js'}
+          local={}
+          for p in Path('.next/static').rglob('*'):
+              if p.is_file() and p.suffix in ('.js','.css'):
+                  local.setdefault(hashlib.sha256(p.read_bytes()).hexdigest(),[]).append(str(p))
+          while queue and len(rows)<limit and total<=40_000_000:
+              u=queue.popleft(); b,h=get(u)
+              if not b: continue
+              s=b.decode('utf-8','replace').replace('\\/','/')
+              for ref in set(pattern.findall(s)):
+                  if ref.startswith('/_next/'): target=normalize(ref)
+                  elif ref.startswith('static/'): target=normalize('/_next/'+ref)
+                  else: target=normalize('/_next/static/immutable/'+ref.lstrip('./'))
+                  if target:
+                      edges.append([u,target])
+                      if target not in queued: queue.append(target);queued.add(target)
+              if u.endswith(('.js','.css')):
+                  rec=rows[u]; rec['exact_local_matches']=local.get(rec['sha256'],[])
+                  refs=set(re.findall(r'sourceMappingURL=([^\s*]+)',s))
+                  refs.update(h[k] for k in ('SourceMap','X-SourceMap') if h.get(k))
+                  rec['inline_map']=any(x.startswith('data:') for x in refs)
+                  candidates={normalize(urllib.parse.urljoin(u,x)) for x in refs if not x.startswith('data:')}
+                  if u.rsplit('/',1)[-1] not in blocked: candidates.add(u+'.map')
+                  else: rec['adjacent_map_prior_status']=403
+                  for m in sorted(x for x in candidates if x and x.endswith('.map')):
+                      data,_=get(m)
+                      if m not in rows: continue
+                      try:
+                          obj=json.loads(data)
+                          rows[m]['valid_source_map']=isinstance(obj,dict) and obj.get('version')==3 and ('sources' in obj or 'sections' in obj)
+                          if isinstance(obj,dict): rows[m]['source_count']=len(obj.get('sources',[]))
+                      except Exception: rows[m]['valid_source_map']=False
+          assets=[v for u,v in rows.items() if u.endswith(('.js','.css')) and v.get('status')==200]
+          summary={'pages_requested':len(pages),'pages_http_200':sum(rows.get(u,{}).get('status')==200 for u in pages),'js':sum(a['url'].endswith('.js') for a in assets),'css':sum(a['url'].endswith('.css') for a in assets),'exact_local_asset_matches':sum(bool(a.get('exact_local_matches')) for a in assets),'valid_maps':sum(v.get('valid_source_map') is True for v in rows.values()),'inline_map_references':sum(v.get('inline_map') is True for v in rows.values()),'prior_403_maps':sum(v.get('adjacent_map_prior_status')==403 for v in rows.values()),'new_403_maps':sum(u.endswith('.map') and v.get('status')==403 for u,v in rows.items()),'pending_queue':len(queue),'request_limit':limit,'bytes_downloaded':total,'local_assets':sum(len(x) for x in local.values())}
+          Path('production-parity.json').write_text(json.dumps({'summary':summary,'pages':sorted(pages),'records':list(rows.values()),'edges':edges},indent=2))
+          print(json.dumps(summary,indent=2))
+          print('PAGES',json.dumps([(u,rows.get(u,{}).get('status')) for u in sorted(pages)]))
+          print('ASSET MATCHES',json.dumps([(a['url'],a['exact_local_matches']) for a in assets if a.get('exact_local_matches')]))
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: production-parity
+          path: production-parity.json
