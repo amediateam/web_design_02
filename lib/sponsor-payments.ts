@@ -13,6 +13,12 @@ const productEnv = {
 
 export const sponsorSource = "winkfold-sponsor";
 
+export function sponsorRepository(): string | undefined {
+  const repository = process.env.SPONSOR_GITHUB_REPOSITORY?.trim();
+  return repository && /^[A-Za-z0-9_.-]+\/[A-Za-z0-9_.-]+$/.test(repository) &&
+    repository.toLowerCase() !== "adityakodez/winkfold" ? repository : undefined;
+}
+
 export function sponsorPaymentMode() {
   const mode = process.env.DODO_PAYMENTS_MODE;
   return mode === "live" || mode === "test" ? mode : undefined;
