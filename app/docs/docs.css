@@ -385,4 +385,9 @@ html.dark .wf-docs-wildflowers { --flower-stem: #75ae91; --flower-leaf: #4a9a75;
   .wf-docs-migration-page .wf-docs-comparison .wf-docs-prop-default { white-space: normal; overflow-wrap: anywhere; margin-left: 0; }
   .wf-docs-migration-page .wf-docs-migration-packs { grid-template-columns: repeat(3, minmax(0, 1fr)); }
   .wf-docs-migration-page .wf-docs-sections, .wf-docs-migration-page .wf-docs-section { min-width: 0; }
+  .wf-docs-migration-page .wf-docs-feature-table { table-layout: fixed; width: 100%; }
+  .wf-docs-migration-page .wf-docs-feature-table :is(th, td, code) { overflow-wrap: anywhere; white-space: normal; }
+  .wf-docs-migration-page .wf-docs-feature-table thead th:first-child { width: 30%; }
+  .wf-docs-migration-page .wf-docs-feature-table thead th:nth-child(2) { width: 32%; }
+  .wf-docs-migration-page .wf-docs-feature-table tbody th { width: auto; }
 }
