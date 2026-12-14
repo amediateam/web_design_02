@@ -1,0 +1,43 @@
+{
+  "name": "winkfold-studio",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "workspaces": [
+    "packages/*"
+  ],
+  "scripts": {
+    "predev": "node scripts/prepare-art.mjs",
+    "dev": "next dev",
+    "prebuild": "node scripts/prepare-art.mjs",
+    "build": "next build",
+    "start": "next start",
+    "typegen": "next typegen",
+    "typecheck": "tsc --noEmit",
+    "lint": "eslint .",
+    "test:package": "npm --workspace=@winkfold/avatars test",
+    "test:e2e": "node scripts/verify-library-session.mjs",
+    "test": "npm run test:package && npm run test:e2e"
+  },
+  "dependencies": {
+    "@fontsource-variable/quicksand": "5.3.0",
+    "@resvg/resvg-js": "^2.6.2",
+    "@vercel/analytics": "^2.0.1",
+    "@winkfold/avatars": "2.3.0",
+    "matter-js": "0.20.0",
+    "next": "16.5.0",
+    "next-themes": "^0.4.6",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "standardwebhooks": "1.4.2"
+  },
+  "devDependencies": {
+    "@types/matter-js": "0.20.2",
+    "@types/node": "^22.15.0",
+    "@types/react": "19.3.3",
+    "@types/react-dom": "19.3.0",
+    "eslint": "^9.39.0",
+    "eslint-config-next": "16.5.0",
+    "typescript": "~5.9.3"
+  }
+}

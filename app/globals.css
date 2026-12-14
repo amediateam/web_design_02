@@ -1,0 +1,55 @@
+:root {
+  color-scheme: light;
+  --paper: #ffffff;
+  --ink: #252324;
+  --muted-ink: #6b6763;
+  --selection-bg: #fde68a;
+  --selection-fg: #252324;
+  --piece-shadow: drop-shadow(0 3px 2px rgb(48 35 24 / 0.09));
+  --piece-shadow-grabbed: drop-shadow(0 8px 10px rgb(48 35 24 / 0.16));
+  --font-display: var(--font-quicksand), Quicksand, sans-serif;
+  --font-sans: var(--font-ui), -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --ease-out: cubic-bezier(0.23, 1, 0.32, 1);
+  --ease-in-out: cubic-bezier(0.77, 0, 0.175, 1);
+  --ease-drawer: cubic-bezier(0.32, 0.72, 0, 1);
+  --ease-spring-soft: cubic-bezier(0.22, 1.24, 0.36, 1);
+}
+html.dark {
+  color-scheme: dark;
+  --paper: #000000;
+  --ink: #f4f1ea;
+  --muted-ink: #a29c94;
+  --selection-bg: #f2b562;
+  --selection-fg: #181617;
+  --piece-shadow: drop-shadow(0 4px 4px rgb(0 0 0 / 0.38));
+  --piece-shadow-grabbed: drop-shadow(0 10px 14px rgb(0 0 0 / 0.52));
+}
+* { box-sizing: border-box; scrollbar-width: none; }
+::-webkit-scrollbar { display: none; }
+body {
+  margin: 0; background: var(--paper); color: var(--ink); font-family: var(--font-display);
+  -webkit-font-smoothing: antialiased;
+}
+html:has(.wf-hero), body:has(.wf-hero) { height: 100%; overflow: hidden; overscroll-behavior: none; scrollbar-gutter: auto; }
+button { font: inherit; }
+:is(button, a):focus-visible { outline: 2px solid var(--ink); outline-offset: 4px; }
+::selection { background: var(--selection-bg); color: var(--selection-fg); }
+
+/* The check only draws once the clipboard write succeeds. */
+@media (prefers-reduced-motion: no-preference) {
+  :is([data-copied="true"], [data-status="copied"]) svg.wf-sheets {
+    transition-delay: 75ms;
+  }
+  :is([data-copied="true"], [data-status="copied"]) .wf-sheets rect {
+    animation: wf-sheet-front 210ms var(--ease-out) both;
+  }
+  :is([data-copied="true"], [data-status="copied"]) .wf-sheets path {
+    animation: wf-sheet-back 210ms var(--ease-out) both;
+  }
+  :is([data-copied="true"], [data-status="copied"]) .wf-tick path {
+    stroke-dasharray: 1; animation: wf-draw-tick 190ms 115ms var(--ease-out) both;
+  }
+}
+@keyframes wf-sheet-front { to { transform: translate(1.8px, 1.8px); } }
+@keyframes wf-sheet-back { to { transform: translate(-1.5px, -1.5px); } }
+@keyframes wf-draw-tick { from { stroke-dashoffset: 1; } to { stroke-dashoffset: 0; } }

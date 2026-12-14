@@ -1,0 +1,65 @@
+import type { Metadata } from "next";
+import IntentLink from "@/components/intent-link";
+import { notFound } from "next/navigation";
+import LinkArrow from "@/components/link-arrow";
+import SponsorGardenFooter from "@/components/sponsor-garden-footer";
+import { findSponsorPlacement } from "@/lib/sponsor-placements";
+import { getSponsorAvailability } from "@/lib/sponsor-store";
+import SponsorForm from "./sponsor-form";
+import "../../../docs/docs.css";
+import "../../sponsor.css";
+import "./checkout.css";
+
+export const metadata: Metadata = {
+  title: "Sponsor Checkout",
+  description: "Complete your Winkfold Title Sponsor or Avatar Pack sponsorship booking.",
+  robots: { index: false, follow: false },
+};
+
+export default async function SponsorCheckoutPage({
+  params,
+}: PageProps<"/sponsor/checkout/[placement]">) {
+  const { placement: id } = await params;
+  const placement = findSponsorPlacement(id);
+  if (!placement) notFound();
+
+  const availability = await getSponsorAvailability([placement.id], { fresh: true });
+  const state = availability.states[placement.id];
+
+  return (
+    <main className="wf-docs wf-checkout">
+      <IntentLink href="/sponsor" className="wf-checkout-back">
+        <LinkArrow direction="left" /> Sponsor
+      </IntentLink>
+      <header className="wf-checkout-header">
+        <div className="wf-checkout-heading">
+          <h1>
+            {placement.id === "title" ? "Become the Title Sponsor" : `Sponsor ${placement.label}`}
+          </h1>
+          <span className="wf-sponsor-price">
+            <strong>{placement.price}</strong> {placement.term}
+          </span>
+        </div>
+        <p>
+          {placement.id === "title"
+            ? "One-time payment for 3 calendar months (no auto-renew). Your mark and brand name appear in the home hero, with your tagline at the top of /docs and /library and on /sponsor."
+            : `Monthly sponsorship, cancel anytime. Your mark and brand name appear in the pack preview near the top of /library and in /docs, with your tagline on a featured card inside ${placement.label}.`}
+        </p>
+      </header>
+
+      {state.status === "booked" ? (
+        <p role="status" className="wf-checkout-error">
+          This sponsor spot is already booked.
+        </p>
+      ) : state.status === "unknown" ? (
+        <p role="status" className="wf-checkout-error">
+          We couldn’t verify availability for this spot right now. Please refresh in a moment and
+          try again.
+        </p>
+      ) : (
+        <SponsorForm placement={placement.id} />
+      )}
+      <SponsorGardenFooter />
+    </main>
+  );
+}
