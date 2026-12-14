@@ -1,0 +1,87 @@
+name: Winkfold V5 RC1 full regression
+on:
+  push:
+    branches: [recovery/release-candidate-v5]
+    paths: ['.github/workflows/recovery-v5-rc.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+env:
+  NEXT_TELEMETRY_DISABLED: '1'
+  NEXT_PUBLIC_SITE_URL: https://recovery.example.invalid
+  NEXT_PUBLIC_SITE_INDEXABLE: 'false'
+  DODO_PAYMENTS_MODE: test
+jobs:
+  core:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm ci
+      - run: npm run build
+      - run: npm run typecheck
+      - run: npm run lint
+      - run: npm test
+      - run: git diff --exit-code -- packages/avatars/src/generated
+      - name: Repeat 23 security and asset integrity tests
+        if: always()
+        run: |
+          mkdir -p audit-output
+          npm run start -- --hostname 127.0.0.1 >audit-output/server.log 2>&1 &
+          for i in $(seq 1 45); do if curl -fsS http://127.0.0.1:3000/ >/dev/null; then break; fi; sleep 1; done
+          python recovery/v4_security.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: v5-rc-core
+          path: audit-output/
+  browser:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    strategy:
+      fail-fast: false
+      matrix:
+        engine: [chromium, firefox, webkit]
+    env:
+      ENGINE: ${{ matrix.engine }}
+      MODE: final
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Build actual RC and pinned baseline
+        run: |
+          npm ci --no-audit --no-fund
+          npm run build
+          git worktree add --detach "$RUNNER_TEMP/v5baseline" eaa15dce27bc0466bc0be187bc9a7257c679f0a3
+          (cd "$RUNNER_TEMP/v5baseline" && npm ci --no-audit --no-fund && npm run build)
+      - name: Install browser and axe
+        run: |
+          python -m pip install --only-binary=:all: playwright==1.51.0 pillow==11.1.0
+          python -m playwright install --with-deps "$ENGINE"
+          npm install --prefix "$RUNNER_TEMP/audit-tools" --no-audit --no-fund axe-core@4.10.3
+      - name: Compare all 18 routes
+        run: |
+          mkdir -p audit-output
+          (cd "$RUNNER_TEMP/v5baseline" && npm run start -- --hostname 127.0.0.1 --port 3000) >audit-output/baseline-server.log 2>&1 &
+          npm run start -- --hostname 127.0.0.1 --port 3001 >audit-output/rc-server.log 2>&1 &
+          for port in 3000 3001; do for i in $(seq 1 45); do if curl -fsS "http://127.0.0.1:$port/" >/dev/null; then break; fi; sleep 1; done; done
+          AXE_PATH="$RUNNER_TEMP/audit-tools/node_modules/axe-core/axe.min.js" python recovery/v5_visual.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: v5-rc-${{ matrix.engine }}
+          path: audit-output/
