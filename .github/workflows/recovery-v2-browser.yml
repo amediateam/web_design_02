@@ -1,0 +1,50 @@
+name: Winkfold V2 browser retry
+on:
+  push:
+    branches: [recovery/production-parity-v2]
+    paths: ['.github/workflows/recovery-v2-browser.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+env:
+  NEXT_TELEMETRY_DISABLED: '1'
+  DODO_PAYMENTS_MODE: test
+jobs:
+  browser:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    strategy:
+      fail-fast: false
+      max-parallel: 3
+      matrix:
+        viewport: ['1440x900','768x1024','390x844']
+        theme: [light,dark]
+    env:
+      VIEWPORT: ${{ matrix.viewport }}
+      THEME: ${{ matrix.theme }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm ci
+      - run: npm run build
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install --only-binary=:all: playwright==1.51.0 pillow==11.1.0
+      - run: command -v google-chrome || command -v google-chrome-stable || command -v chromium
+      - name: Start local production and compare pages
+        run: |
+          npm run start -- --hostname 127.0.0.1 > /tmp/winkfold.log 2>&1 &
+          for i in $(seq 1 45); do if curl -fsS http://127.0.0.1:3000/ >/dev/null; then break; fi; sleep 1; done
+          python recovery/audit_browser.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: browser-${{ matrix.viewport }}-${{ matrix.theme }}
+          path: |
+            audit-output/
+            /tmp/winkfold.log
