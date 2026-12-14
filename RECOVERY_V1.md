@@ -802,3 +802,42 @@ c8ca61a95328073be3d77d0792eee49bcbbf5fb6 3625 scripts/prepare-art.mjs
 - https://github.com/amediateam/web_design_02/actions/runs/49255369804 — import, initial probe and verification all successful.
 - https://github.com/amediateam/web_design_02/actions/runs/49255369804/artifacts/16735172242 — production probe artifact.
 - Production visual equivalence remains HOLD; do not interpret 400/400 upstream blobs as deployed version parity.
+
+## Deep production parity audit — completed
+
+- Run: https://github.com/amediateam/web_design_02/actions/runs/49255732749
+- Artifact: https://github.com/amediateam/web_design_02/actions/runs/49255732749/artifacts/16734884586
+- 12 URL strings returned HTTP 200, representing 11 distinct paths (root listed with and without slash).
+- 20 JS + 11 CSS unique public chunks recovered by bounded static-reference traversal; queue exhausted. This is not proof of full runtime lazy-chunk coverage.
+- 24/31 chunks match a locally rebuilt asset byte-for-byte (SHA-256); 7 have no exact local match. 36 local JS/CSS assets total. Difference causes are unverified.
+- 31 adjacent source maps returned HTTP 403 across both runs, no valid source maps or inline references found. No access control bypass attempted.
+- Visual parity and exact production deployment revision remain HOLD. Checkout routes and live payments were not tested.
+
+### Exact production chunk to local build matches
+
+| Production file | Local build file |
+|---|---|
+| `3p2bg0blx7h5j.js` | `.next/static/chunks/1oyrxi90x4jw8.js` |
+| `26vkgdozy02_c.js` | `.next/static/chunks/0fradza86icui.js` |
+| `1q2sde2rvc0la.css` | `.next/static/chunks/1m83lge7xp4u6.css` |
+| `turbopack-19dr8k-3m82lf.js` | `.next/static/chunks/turbopack-2lihmh2pdnr2x.js` |
+| `36myozxih_714.js` | `.next/static/chunks/12zzghlqdi8c5.js` |
+| `0aqzghdjnw_3v.css` | `.next/static/chunks/0jbcc6q85ixyw.css` |
+| `2z6n81chw9yez.js` | `.next/static/chunks/2mq-pu4_mzyzw.js` |
+| `0c0hxoamwjsbw.js` | `.next/static/chunks/0cz1d0mv5g_q7.js` |
+| `148w8ed_3yn85.css` | `.next/static/chunks/2mib0c9zkcx2d.css` |
+| `0q8gq7-x7qz6u.js` | `.next/static/chunks/3znbas9haog-x.js` |
+| `3u92gy5ck8eg0.js` | `.next/static/chunks/3mu-3zq9bwfi-.js` |
+| `3qc0hjy2vkxxd.js` | `.next/static/chunks/2x6hy3he2-4nq.js` |
+| `264-smbhlaim0.css` | `.next/static/chunks/44a4mc5pai7vb.css` |
+| `2db8mn5bwrsoj.css` | `.next/static/chunks/0cflo0big_55d.css` |
+| `33w4ooi5dipgr.js` | `.next/static/chunks/37xbc2w_72td8.js` |
+| `31gd1ypngn4g2.js` | `.next/static/chunks/1pz_nkrobr9w3.js` |
+| `16rf4mjerobou.css` | `.next/static/chunks/43pqgmj2huqhv.css` |
+| `0wwj_0--1ypus.css` | `.next/static/chunks/1_-s_wsi8b2yb.css` |
+| `39pbp-nsimtb_.js` | `.next/static/chunks/2e-70u0y7ath3.js` |
+| `3q_kgnaq8n4o3.js` | `.next/static/chunks/0fom8odsqe2g6.js` |
+| `0m6w_kq7f35rs.css` | `.next/static/chunks/2s19defq0tcs5.css` |
+| `3efif-2v4gmb-.css` | `.next/static/chunks/1of3gnsk4w5oe.css` |
+| `2bj6xx01x9yl6.js` | `.next/static/chunks/1x_7407rscsbm.js` |
+| `3wtm4ms0c036w.js` | `.next/static/chunks/1r-g0n03izg6r.js` |
