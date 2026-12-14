@@ -158,7 +158,7 @@ const PAGE_JSON_LD = {
 
 export default function BoringAvatarsAlternativePage() {
   return (
-    <main className="wf-docs">
+    <main className="wf-docs wf-docs-migration-page">
       <JsonLd data={PAGE_JSON_LD} />
 
       <IntentLink href="/docs" className="wf-docs-breadcrumb">
