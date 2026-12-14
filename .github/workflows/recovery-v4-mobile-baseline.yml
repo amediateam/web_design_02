@@ -1,4 +1,4 @@
-name: Winkfold V4 complete V3 mobile parity evidence
+name: Winkfold V4 complete V3 mobile parity evidence retry
 on:
   push:
     branches: [recovery/production-hardening-v4]
