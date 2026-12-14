@@ -14,7 +14,7 @@ with sync_playwright() as p:
         rec={'path':path,'sides':[]}
         for side,base in enumerate(bases):
             c=browser.new_context(viewport={'width':390,'height':844},device_scale_factor=1,color_scheme='light',reduced_motion='reduce',service_workers='block')
-            c.route('**/*',lambda r,b=base:r.continue_() if r.request.method in ('GET','HEAD') and urlparse(r.request.url).netloc==urlparse(b).netloc else r.abort())
+            c.route('**/*',lambda r:r.continue_() if r.request.method in ('GET','HEAD') and urlparse(r.request.url).netloc==urlparse(base).netloc else r.abort())
             page=c.new_page();page.set_default_timeout(10000);errors=[]
             page.on('pageerror',lambda e:errors.append(str(e)))
             item={'side':'production' if side==0 else 'v3'}
