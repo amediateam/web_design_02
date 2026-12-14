@@ -9,7 +9,11 @@ for variant in ['baseline','candidate']:
     run(['npm','ci','--no-audit','--no-fund'],work)
     run(['npm','run','build'],work)
     run(['npm','run','typecheck'],work);run(['npm','run','lint'],work)
-    if variant=='candidate':run(['npm','test'],work)
+    run(['npm','run','test:package'],work)
+    # Separate E2E status from measurement execution; a failure is still a promotion blocker.
+    result=subprocess.run(['npm','run','test:e2e'],cwd=work,env=env)
+    print('V5_E2E',json.dumps({'mode':mode,'variant':variant,'exit_code':result.returncode}),flush=True)
+    (out/(variant+'-e2e.json')).write_text(json.dumps({'exit_code':result.returncode}))
     files=[p for p in (work/'.next/static').rglob('*') if p.is_file() and p.suffix in ['.js','.css']]
     print('V5_BUNDLE',json.dumps({'mode':mode,'variant':variant,'js_count':sum(p.suffix=='.js' for p in files),'js_bytes':sum(p.stat().st_size for p in files if p.suffix=='.js'),'css_bytes':sum(p.stat().st_size for p in files if p.suffix=='.css'),'js_gzip':sum(len(gzip.compress(p.read_bytes(),mtime=0)) for p in files if p.suffix=='.js')}),flush=True)
 servers=[];samples=[]
@@ -44,7 +48,8 @@ try:
         # Predefined acceptance: meaningful improvement in at least one metric with no material regressions.
         gain=(b['lcp']-c['lcp']>=max(100,b['lcp']*.05) or b['tbt']-c['tbt']>=max(30,b['tbt']*.10))
         guard=c['lcp']<=b['lcp']+max(100,b['lcp']*.05) and c['tbt']<=b['tbt']+max(30,b['tbt']*.10) and c['cls']<=max(.1,b['cls']+.02) and c['performance']>=b['performance']-3 and c['accessibility']>=b['accessibility']-1
-        r={'mode':mode,'route':route,'baseline':b,'candidate':c,'gain':gain,'guard':guard,'eligible':gain and guard}
+        e2e={v:json.loads((out/(v+'-e2e.json')).read_text())['exit_code'] for v in ['baseline','candidate']}
+        r={'mode':mode,'route':route,'baseline':b,'candidate':c,'gain':gain,'guard':guard,'e2e':e2e,'eligible':gain and guard and all(x==0 for x in e2e.values())}
         med.append(r);print('V5_MEDIAN',json.dumps(r),flush=True)
     (out/'medians.json').write_text(json.dumps({'samples':samples,'medians':med},indent=2))
 finally:
