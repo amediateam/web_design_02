@@ -1,0 +1,107 @@
+name: Winkfold V2 production parity
+on:
+  push:
+    branches: [recovery/production-parity-v2]
+    paths: ['.github/workflows/recovery-v2.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+env:
+  NEXT_TELEMETRY_DISABLED: '1'
+  DODO_PAYMENTS_MODE: test
+jobs:
+  history:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    strategy:
+      fail-fast: false
+      matrix:
+        commit: [99b0fa781b42671703266e303c7446ec88d5160b, f2b1cf84b1d6a52de8bd37b89d21c0249ec385e7, d60bf720c8e7216c46503f5c0e45047fcd68d252, 17c34e00b3d9baa5859af20bd15b433a97c8437c]
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Build pinned candidate in isolated directory
+        env:
+          CANDIDATE: ${{ matrix.commit }}
+        run: |
+          set -euo pipefail
+          mkdir -p "$RUNNER_TEMP/candidate"
+          git -C "$RUNNER_TEMP/candidate" init -q
+          git -C "$RUNNER_TEMP/candidate" fetch --depth=1 https://github.com/AdityaKodez/winkfold.git "$CANDIDATE"
+          test "$(git -C "$RUNNER_TEMP/candidate" rev-parse FETCH_HEAD)" = "$CANDIDATE"
+          git -C "$RUNNER_TEMP/candidate" archive FETCH_HEAD | tar -x -C "$RUNNER_TEMP/candidate"
+          cd "$RUNNER_TEMP/candidate"
+          npm ci
+          npm run build
+          AUDIT_OUT="$GITHUB_WORKSPACE/audit-output" python "$GITHUB_WORKSPACE/recovery/audit_chunks.py"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: chunks-${{ matrix.commit }}
+          path: audit-output/
+  browser:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    strategy:
+      fail-fast: false
+      max-parallel: 3
+      matrix:
+        viewport: ['1440x900','768x1024','390x844']
+        theme: [light,dark]
+    env:
+      VIEWPORT: ${{ matrix.viewport }}
+      THEME: ${{ matrix.theme }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm ci
+      - run: npm run build
+      - run: pip install playwright==1.51.0 pillow==11.1.0
+      - run: python -m playwright install --with-deps chromium
+      - name: Start local production and compare pages
+        run: |
+          npm run start -- --hostname 127.0.0.1 > /tmp/winkfold.log 2>&1 &
+          for i in $(seq 1 45); do if curl -fsS http://127.0.0.1:3000/ >/dev/null; then break; fi; sleep 1; done
+          python recovery/audit_browser.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: browser-${{ matrix.viewport }}-${{ matrix.theme }}
+          path: |
+            audit-output/
+            /tmp/winkfold.log
+  api:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm ci
+      - run: npm run build
+      - run: npm run typecheck
+      - run: npm run lint
+      - run: npm test
+      - name: Compare read-only APIs and media
+        run: |
+          npm run start -- --hostname 127.0.0.1 > /tmp/winkfold.log 2>&1 &
+          for i in $(seq 1 45); do if curl -fsS http://127.0.0.1:3000/ >/dev/null; then break; fi; sleep 1; done
+          python recovery/audit_api.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: api-media
+          path: |
+            audit-output/
+            /tmp/winkfold.log
