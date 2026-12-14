@@ -1,0 +1,210 @@
+import type { Metadata } from "next";
+import Image from "next/image";
+import IntentLink from "@/components/intent-link";
+import catalog from "@winkfold/avatars/catalog";
+import JsonLd from "@/components/json-ld";
+import LinkArrow from "@/components/link-arrow";
+import SponsorGardenFooter from "@/components/sponsor-garden-footer";
+import SponsorPill from "@/components/sponsor-pill";
+import WallOfFame from "@/components/wall-of-fame";
+import { buildBreadcrumbJsonLd, buildPageMetadata } from "@/lib/seo";
+import { SITE_URL } from "@/lib/site";
+import { findSponsorPlacement, packPlacements, packPrice, titlePlacement, type SponsorPlacement, type SponsorPlacementId } from "@/lib/sponsor-placements";
+import { getSponsorAvailability } from "@/lib/sponsor-store";
+import { isSponsorActive } from "@/lib/title-sponsor";
+import "../docs/docs.css";
+import "./sponsor.css";
+
+const contactEmail = "adityakodez@gmail.com";
+const SPONSOR_DESCRIPTION = `Become Winkfold’s Title Sponsor for ${titlePlacement.price} for 3 months (one-time), sponsor an avatar pack for ${packPrice} per month, or offer Aditya access to your product.`;
+
+const SPONSOR_TITLE = "Sponsor — Reach React & Next.js Builders";
+
+export const metadata: Metadata = buildPageMetadata({
+  title: SPONSOR_TITLE,
+  description: SPONSOR_DESCRIPTION,
+  path: "/sponsor",
+});
+
+const SPONSOR_JSON_LD = {
+  "@context": "https://schema.org",
+  "@graph": [
+    buildBreadcrumbJsonLd([
+      { name: "Home", path: "/" },
+      { name: "Sponsor", path: "/sponsor" },
+    ]),
+    {
+      "@type": "WebPage",
+      "@id": `${SITE_URL}/sponsor#webpage`,
+      url: `${SITE_URL}/sponsor`,
+      name: `${SPONSOR_TITLE} · Winkfold`,
+      description: SPONSOR_DESCRIPTION,
+      isPartOf: { "@id": `${SITE_URL}/#website` },
+    },
+  ],
+};
+
+const ALL_IDS: readonly SponsorPlacementId[] = [titlePlacement.id, ...packPlacements.map((p) => p.id)];
+const PACK_SAMPLES = packPlacements.map((pack) => {
+  const sample = catalog.find((i) => i.id === pack.sampleId);
+  if (!sample) throw new Error(`Missing sponsor pack illustration: ${pack.sampleId}`);
+  return { ...pack, still: sample.still + process.env.WINKFOLD_ART_QUERY };
+});
+
+const productAccessHref = `mailto:${contactEmail}?subject=${encodeURIComponent("Product access for Aditya")}&body=${encodeURIComponent(
+  "Hi Aditya, I'd like to give you access to my product.\r\n\r\nProduct name: \r\nWebsite: \r\nAccess I can offer: \r\nHow to get started: "
+)}`;
+
+const firstParam = (v: string | string[] | undefined) => (typeof v === "string" ? v : Array.isArray(v) ? v[0] ?? "" : "");
+
+function buildCheckoutNotice(checkout: string, status: string, placement: SponsorPlacement | undefined, confirmed: boolean) {
+  const retry = (verb: string) =>
+    placement && !confirmed ? { actionHref: `/sponsor/checkout/${placement.id}`, actionLabel: `${verb} ${placement.label} checkout` } : {};
+  if (checkout === "cancelled" || (checkout === "returned" && status === "cancelled")) {
+    return { message: "Checkout was cancelled before payment completed. You can return to the checkout form anytime while this spot is open.", ...retry("Return to") };
+  }
+  if (checkout !== "returned") return null;
+  if (status === "failed") return { message: "Payment didn’t go through. Return to the checkout form to try again with a different payment method.", ...retry("Retry") };
+  if (confirmed) return { message: "Thanks for sponsoring Winkfold! Your payment is confirmed and your placement is now live." };
+  if (status === "succeeded" || status === "active") return { message: "Payment submitted. We’re waiting for final confirmation from Dodo — your placement will go live automatically once confirmed." };
+  return { message: "Your payment is still pending confirmation. Your placement will go live automatically once Dodo confirms it — if another buyer completed checkout first, your payment will be refunded automatically." };
+}
+
+export default async function SponsorPage({ searchParams }: PageProps<"/sponsor">) {
+  const [params, availability] = await Promise.all([searchParams, getSponsorAvailability(ALL_IDS)]);
+  const { states, liveSponsors } = availability;
+  const activeTitle = isSponsorActive(liveSponsors.titleSponsor) ? liveSponsors.titleSponsor : null;
+  const { packSponsors } = liveSponsors;
+
+  const returnedPlacement = findSponsorPlacement(firstParam(params.placement));
+  const confirmed = Boolean(
+    returnedPlacement && (
+      states[returnedPlacement.id]?.status === "booked" ||
+      (returnedPlacement.id === "title" ? Boolean(activeTitle) : isSponsorActive(packSponsors[returnedPlacement.id]))
+    )
+  );
+  const checkoutNotice = buildCheckoutNotice(firstParam(params.checkout).toLowerCase(), firstParam(params.status).toLowerCase(), returnedPlacement, confirmed);
+  const titleState = states[titlePlacement.id];
+
+  return (
+    <main className="wf-docs wf-sponsor">
+      <JsonLd data={SPONSOR_JSON_LD} />
+      <header className="wf-docs-intro">
+        <h1 className="wf-docs-title">Sponsor Winkfold</h1>
+        <p className="wf-docs-summary">Support Winkfold and get your product in front of people browsing for avatars.</p>
+      </header>
+
+      {checkoutNotice && (
+        <div className="wf-sponsor-notice" role="status">
+          <p>{checkoutNotice.message}</p>
+          {checkoutNotice.actionHref && checkoutNotice.actionLabel && (
+            <IntentLink href={checkoutNotice.actionHref} className="wf-docs-link wf-sponsor-action-label">{checkoutNotice.actionLabel} <LinkArrow direction="right" /></IntentLink>
+          )}
+        </div>
+      )}
+
+      {!availability.ok && (
+        <div className="wf-sponsor-notice" role="status">
+          <p>Spot availability couldn’t be verified right now. Please refresh in a moment to check open placements.</p>
+        </div>
+      )}
+
+      <div className="wf-docs-sections">
+        <section className="wf-docs-section" aria-labelledby="title-sponsor">
+          <div className="wf-sponsor-heading">
+            <h2 id="title-sponsor" className="wf-docs-section-title">Title Sponsor</h2>
+            <span className="wf-sponsor-price"><strong>{titlePlacement.price}</strong> / 3 months</span>
+          </div>
+          <p className="wf-docs-lead">
+            One-time payment for 3 calendar months, no auto-renew. Your mark and brand name are featured as Winkfold’s primary supporter across the site, with your one-line tagline shown in full on /docs, /library, and /sponsor:
+          </p>
+          <ul className="wf-sponsor-perks">
+            <li>Home hero, directly above the headline (mark &amp; brand name)</li>
+            <li>Top of the <IntentLink href="/docs" className="wf-docs-link">docs</IntentLink> and <IntentLink href="/library" className="wf-docs-link">library</IntentLink> pages (mark, brand name, and visible tagline)</li>
+            <li>Featured as the active Title Sponsor on <IntentLink href="/sponsor" className="wf-docs-link">/sponsor</IntentLink></li>
+          </ul>
+          {activeTitle ? (
+            <div className="wf-sponsor-active-title"><SponsorPill sponsor={activeTitle} label="Currently sponsored by" variant="banner" /></div>
+          ) : titleState.status === "booked" ? (
+            <p className="wf-docs-lead">The Title Sponsor spot is currently booked.</p>
+          ) : titleState.status === "unknown" ? (
+            <p className="wf-docs-lead">Title Sponsor availability couldn’t be verified right now. Refresh in a moment to check.</p>
+          ) : (
+            <IntentLink className="wf-sponsor-slot" href="/sponsor/checkout/title"><span className="wf-sponsor-action-label">Become the Title Sponsor <LinkArrow /></span></IntentLink>
+          )}
+        </section>
+
+        <section className="wf-docs-section" aria-labelledby="sponsor-packs">
+          <div className="wf-sponsor-heading">
+            <h2 id="sponsor-packs" className="wf-docs-section-title">Pick a pack</h2>
+            <span className="wf-sponsor-price"><strong>{packPrice}</strong> / month</span>
+          </div>
+          <p className="wf-docs-lead">
+            Adopt one of the six avatar packs. All six packs appear together near the top of <IntentLink href="/library" className="wf-docs-link">/library</IntentLink>, plus inside their own pack section and in <IntentLink href="/docs#subpaths" className="wf-docs-link">/docs</IntentLink>:
+          </p>
+          <ul className="wf-sponsor-perks">
+            <li>In the six-pack preview grid at the top of <IntentLink href="/library" className="wf-docs-link">/library</IntentLink> (mark &amp; brand name)</li>
+            <li>Featured sponsor card with your mark, brand name, and visible tagline inside your pack’s grid on <IntentLink href="/library" className="wf-docs-link">/library</IntentLink>, plus beside its heading and ZIP download</li>
+            <li>Next to your pack in the <IntentLink href="/docs#subpaths" className="wf-docs-link">/docs</IntentLink> subpaths list (mark &amp; brand name)</li>
+          </ul>
+          <ul className="wf-sponsor-slots">
+            {PACK_SAMPLES.map((pack) => {
+              const active = isSponsorActive(packSponsors[pack.id]) ? packSponsors[pack.id] : undefined;
+              const state = states[pack.id];
+              const illustration = <span className="wf-sponsor-pack"><Image src={pack.still} alt="" width={24} height={24} unoptimized />{pack.label}</span>;
+              return (
+                <li key={pack.id}>
+                  {active ? (
+                    <a
+                      href={active.href}
+                      target="_blank"
+                      rel="sponsored noopener noreferrer"
+                      className="wf-sponsor-slot wf-sponsor-slot-active"
+                      title={active.tagline ? `${pack.label} · ${active.name} — ${active.tagline}` : `${pack.label} · Sponsored by ${active.name}`}
+                      aria-label={`${pack.label} pack, sponsored by ${active.name}`}
+                    >
+                      <span className="wf-sponsor-slot-brand">
+                        {active.logo && <Image src={active.logo} alt="" width={22} height={22} unoptimized={active.logo.startsWith("/api/")} className="wf-sponsor-slot-brand-mark" />}
+                        <span>{active.name}</span>
+                        <LinkArrow className="wf-sponsor-slot-arrow" />
+                      </span>
+                    </a>
+                  ) : state.status === "booked" || state.status === "unknown" ? (
+                    <span className="wf-sponsor-slot wf-sponsor-slot-booked">{illustration}<small>{state.status === "booked" ? "Booked" : "Availability unavailable"}</small></span>
+                  ) : (
+                    <IntentLink className="wf-sponsor-slot" href={`/sponsor/checkout/${pack.id}`} aria-label={`Sponsor ${pack.label}`}>
+                      {illustration}<span className="wf-sponsor-slot-placeholder" aria-hidden="true">+ Sponsor {pack.label}</span>
+                    </IntentLink>
+                  )}
+                </li>
+              );
+            })}
+          </ul>
+          <p className="wf-docs-lead">
+            One sponsor per pack, cancel anytime from your Dodo billing link or email <a href={`mailto:${contactEmail}`} className="wf-docs-link">{contactEmail}</a>.
+            For sponsorship questions, you can also reach me on X at <a href="https://x.com/AdiKodez" className="wf-docs-link">@AdiKodez</a>.
+            We display your square mark alongside your brand name so it stays crisp in both light and dark mode.
+          </p>
+        </section>
+
+        <WallOfFame />
+
+        <section className="wf-docs-section" aria-labelledby="product-access">
+          <div className="wf-sponsor-heading"><h2 id="product-access" className="wf-docs-section-title">Give me a product to try</h2><span className="wf-sponsor-price">Free</span></div>
+          <p className="wf-docs-lead">If you’re building something I might use, send me a link and offer a trial, subscription, or license.</p>
+          <ul className="wf-sponsor-slots">
+            <li><a href={productAccessHref} className="wf-sponsor-slot"><span className="wf-sponsor-action-label">Offer product access <LinkArrow /></span></a></li>
+            <li><a href="https://talvess.app" className="wf-sponsor-slot"><span><Image src="/talvess-logo.svg" alt="" width={25} height={20} />Talvess</span></a></li>
+          </ul>
+        </section>
+
+        <section className="wf-docs-section" aria-labelledby="buy-me-a-coffee">
+          <h2 id="buy-me-a-coffee" className="wf-docs-section-title">Buy me a coffee</h2>
+          <p className="wf-docs-lead">If you enjoy using Winkfold, a tip helps me keep making avatars.</p>
+          <a href="https://buymeacoffee.com/adikodez" className="wf-sponsor-slot"><span className="wf-sponsor-action-label">Leave a tip <LinkArrow /></span></a>
+        </section>
+      </div>
+      <SponsorGardenFooter />
+    </main>
+  );
+}

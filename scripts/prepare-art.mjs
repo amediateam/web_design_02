@@ -1,0 +1,96 @@
+import { execFileSync } from "node:child_process";
+import { createHash } from "node:crypto";
+import { cp, mkdir, readFile, writeFile } from "node:fs/promises";
+import path from "node:path";
+import { fileURLToPath } from "node:url";
+
+const rootDirectory = fileURLToPath(new URL("..", import.meta.url));
+const packageDirectory = path.join(rootDirectory, "packages", "avatars");
+const assets = path.join(packageDirectory, "assets");
+const output = path.join(rootDirectory, "public", "art");
+const downloads = path.join(rootDirectory, "public", "downloads");
+
+// 1. Compile source SVGs into compact TypeScript data modules
+execFileSync(
+  process.execPath,
+  [path.join(packageDirectory, "scripts", "compile-art.mjs")],
+  { cwd: packageDirectory, stdio: "inherit" }
+);
+
+// 2. Build ESM + TypeScript declarations into packages/avatars/dist
+const tscEntry = path.join(rootDirectory, "node_modules", "typescript", "bin", "tsc");
+execFileSync(
+  process.execPath,
+  [tscEntry, "-p", path.join(packageDirectory, "tsconfig.json")],
+  { cwd: packageDirectory, stdio: "inherit" }
+);
+
+// 3. Emit static deduplicated CSS stylesheets into packages/avatars/dist
+execFileSync(
+  process.execPath,
+  [path.join(packageDirectory, "scripts", "build-styles.mjs")],
+  { cwd: packageDirectory, stdio: "inherit" }
+);
+
+// 4. Mirror raw assets into public/art for static playground demos
+await mkdir(output, { recursive: true });
+await cp(assets, output, { recursive: true });
+
+// A single content key lets returning visitors reuse both editions of each face.
+const catalog = JSON.parse(await readFile(path.join(packageDirectory, "catalog.json"), "utf8"));
+const artHash = createHash("sha256");
+const filesToHash = catalog.flatMap(({ pack, slug, src, still, id }) => {
+  if (id !== `${pack}/${slug}` || src !== `/art/${pack}/animated/${slug}.svg` || still !== `/art/${pack}/still/${slug}.svg`) {
+    throw new Error(`Unexpected hero asset paths for ${id}`);
+  }
+  return [src, still];
+});
+const contents = await Promise.all(filesToHash.map(file => readFile(path.join(rootDirectory, "public", file))));
+contents.forEach((bytes, i) => artHash.update(filesToHash[i]).update(bytes));
+await writeFile(path.join(output, "version.txt"), artHash.digest("hex").slice(0, 16));
+
+// 5. Pack the full library (dist + types + styles + catalog) into public/downloads
+await mkdir(downloads, { recursive: true });
+const npmExecPath = process.env.npm_execpath;
+const packArgs = ["pack", "--ignore-scripts", "--json", "--pack-destination", downloads];
+const result = npmExecPath
+  ? execFileSync(process.execPath, [npmExecPath, ...packArgs], {
+      cwd: packageDirectory,
+      encoding: "utf8",
+    })
+  : execFileSync(process.platform === "win32" ? "npm.cmd" : "npm", packArgs, {
+      cwd: packageDirectory,
+      encoding: "utf8",
+      shell: process.platform === "win32",
+    });
+
+const packed = JSON.parse(result);
+const { filename, files } = Array.isArray(packed) ? packed[0] : Object.values(packed)[0];
+const requiredPaths = [
+  "dist/index.js",
+  "dist/index.d.ts",
+  "dist/server.js",
+  "dist/server.d.ts",
+  "dist/core.js",
+  "dist/web.js",
+  "dist/web/register.js",
+  "dist/blocks.js",
+  "dist/doodles.js",
+  "dist/profiles.js",
+  "dist/bloom.js",
+  "dist/bloom.d.ts",
+  "dist/stamps.js",
+  "dist/stamps.d.ts",
+  "dist/pixels.js",
+  "dist/pixels.d.ts",
+  "dist/styles.css",
+  "catalog.json",
+  "LICENSE",
+  "NOTICE",
+];
+for (const required of requiredPaths) {
+  if (!files.some((file) => file.path === required)) {
+    throw new Error(`The packed avatar library is missing ${required}.`);
+  }
+}
+console.log(`Prepared ${filename} (${files.length} files)`);
