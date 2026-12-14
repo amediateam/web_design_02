@@ -1,0 +1,135 @@
+name: Winkfold source recovery
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/recovery.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: winkfold-source-recovery
+  cancel-in-progress: false
+jobs:
+  import:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    outputs:
+      commit: ${{ steps.copy.outputs.commit }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Import pinned MIT source without executing it
+        id: copy
+        shell: bash
+        env:
+          UPSTREAM: 99b0fa781b42671703266e303c7446ec88d5160b
+          BRANCH: recovery/upstream-baseline
+        run: |
+          set -euo pipefail
+          source_dir=$(mktemp -d)
+          git -C "$source_dir" init -q
+          git -C "$source_dir" fetch --depth=1 https://github.com/AdityaKodez/winkfold.git "$UPSTREAM"
+          test "$(git -C "$source_dir" rev-parse FETCH_HEAD)" = "$UPSTREAM"
+          git -C "$source_dir" show FETCH_HEAD:LICENSE | grep -q 'MIT License'
+          git -C "$source_dir" show FETCH_HEAD:LICENSE | grep -q 'Copyright (c) 2026 Aditya'
+          git -C "$source_dir" archive FETCH_HEAD | tar -x -C "$source_dir"
+          if git ls-remote --exit-code --heads origin "$BRANCH" >/dev/null 2>&1; then
+            echo "Baseline already exists; refusing to overwrite it."
+            exit 1
+          fi
+          git switch -c "$BRANCH"
+          mkdir -p recovery/upstream-github
+          if test -d "$source_dir/.github"; then
+            cp -a "$source_dir/.github/." recovery/upstream-github/
+          fi
+          rsync -a --exclude='/.git/' --exclude='/.github/' "$source_dir/" ./
+          # Compare the original Git blob IDs with the imported files, including inert workflows.
+          git -C "$source_dir" ls-tree -r FETCH_HEAD > recovery/upstream-tree.txt
+          while IFS=$'\t' read -r meta path; do
+            expected=$(printf '%s' "$meta" | awk '{print $3}')
+            destination="$path"
+            if [[ "$path" == .github/* ]]; then destination="recovery/upstream-github/${path#.github/}"; fi
+            actual=$(git hash-object --no-filters "$destination")
+            test "$actual" = "$expected" || { echo "Blob mismatch: $path"; exit 1; }
+          done < recovery/upstream-tree.txt
+          printf '%s\n' 'Upstream: https://github.com/AdityaKodez/winkfold' "Commit: $UPSTREAM" 'All upstream Git blobs verified during import; original .github files are inert under recovery/upstream-github.' 'Production parity and source maps are not yet verified. No payment or deployment credentials are configured.' > recovery/PROVENANCE.md
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -A
+          git commit -m "Recover pinned MIT Winkfold source and verify original blobs"
+          git push origin "HEAD:refs/heads/$BRANCH"
+          echo "commit=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
+  verify:
+    needs: import
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ needs.import.outputs.commit }}
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm ci
+      - run: npm run build
+      - run: npm run typecheck
+      - run: npm run lint
+      - run: npm test
+  production-probe:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    steps:
+      - name: Probe public HTML, linked chunks and source maps
+        shell: bash
+        run: |
+          python - <<'PY'
+          import json, re, urllib.request, urllib.parse, urllib.error
+          from pathlib import Path
+          base='https://winkfold.akoder.xyz/'
+          result=[]
+          def get(url):
+              try:
+                  with urllib.request.urlopen(urllib.request.Request(url, headers={'User-Agent':'Winkfold-recovery-audit/1.0'}),timeout=15) as r:
+                      body=r.read(10_000_001)
+                      if len(body)>10_000_000: raise ValueError('response exceeds cap')
+                      result.append(dict(url=url,status=r.status,content_type=r.headers.get('Content-Type'),bytes=len(body)))
+                      return body, r.headers
+              except Exception as e:
+                  result.append(dict(url=url,error=str(e)))
+                  return b'', {}
+          def same(url):
+              return urllib.parse.urlparse(url).netloc==urllib.parse.urlparse(base).netloc
+          html,_=get(base)
+          get(base+'robots.txt'); get(base+'sitemap.xml')
+          get(base+'.vite/manifest.json'); get(base+'manifest.json')
+          links=set(urllib.parse.urljoin(base,x) for x in re.findall(r'''(?:src|href)=["']([^"']+\.(?:js|css)(?:\?[^"']*)?)["']''',html.decode('utf-8','replace')))
+          for url in sorted(x for x in links if same(x))[:100]:
+              body,headers=get(url)
+              if not body: continue
+              candidates={url.split('?')[0]+'.map'}
+              for key in ('SourceMap','X-SourceMap'):
+                  if headers.get(key): candidates.add(urllib.parse.urljoin(url,headers[key]))
+              for ref in re.findall(r'sourceMappingURL=([^\s*]+)',body.decode('utf-8','replace')):
+                  if ref.startswith('data:'):
+                      result.append(dict(url=url,inline_map=True))
+                  else: candidates.add(urllib.parse.urljoin(url,ref))
+              for candidate in sorted(candidates):
+                  if not same(candidate): continue
+                  data,_=get(candidate)
+                  try:
+                      m=json.loads(data)
+                      result[-1]['valid_source_map']=isinstance(m,dict) and m.get('version')==3 and ('sources' in m or 'sections' in m)
+                      if isinstance(m,dict): result[-1]['source_count']=len(m.get('sources',[]))
+                  except Exception: result[-1]['valid_source_map']=False
+          Path('production-probe.json').write_text(json.dumps(result,indent=2))
+          print(json.dumps(result,indent=2))
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: production-probe
+          path: production-probe.json
