@@ -1,7 +1,7 @@
 import os,sys,json,statistics,subprocess,pathlib,urllib.request,time,hashlib,gzip
 from pathlib import Path
 mode=sys.argv[1];root=Path(sys.argv[2]).resolve();out=Path(sys.argv[3]).resolve();out.mkdir(parents=True,exist_ok=True)
-routes={'physics':['/'],'svg':['/docs','/library'],'css':['/library']}[mode]
+routes={'physics':['/'],'svg':['/docs','/library'],'docs':['/docs','/library'],'css':['/library']}[mode]
 binary=os.environ['LH_BIN'];env=dict(os.environ);env['NEXT_PUBLIC_SITE_URL']='https://recovery.example.invalid';env['NEXT_PUBLIC_SITE_INDEXABLE']='false'
 def run(cmd,cwd):subprocess.run(cmd,cwd=cwd,env=env,check=True)
 for variant in ['baseline','candidate']:
