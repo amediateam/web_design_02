@@ -68,7 +68,7 @@ Real Chromium, production versus locally built Next.js. 18 concrete routes: /, /
 - Mobile menu opened, client transition to Docs succeeded, theme light->dark changed on both.
 - Public production sponsor state: title slot booked; local no sponsor credentials and placeholder/checkout form. Main text differences observed in home/docs/library/sponsor/title checkout; docs also uses host-specific example URL. Global GitHub star count differed 345 vs 346 at snapshot. Targeted migration article main text equal. Dynamic state explains significant visual differences; no live credential acquisition or reproduction of sponsor booking data.
 - Browser runtime resource hashes stored in each report.json; exhaustive runtime lazy chunk inventory and interaction coverage remain HOLD.
-- Mobile targeted test [run 49258182509](https://github.com/amediateam/web_design_02/actions/runs/49258182509): 8/8 drawer present, 4/4 reduced-motion Escape successful, 0/4 touch drag dismissed; same result both sides. Touch retry with settled entrance and pointer-event diagnostics initiated; no gate closed based on first failure.
+- Mobile targeted test [run 49258182509](https://github.com/amediateam/web_design_02/actions/runs/49258182509): 8/8 drawer present, 4/4 reduced-motion Escape successful, 0/4 touch drag dismissed; same result both sides. Corrected retry [run 49258589598](https://github.com/amediateam/web_design_02/actions/runs/49258589598) waits 800ms for drawer entrance and verifies actual touch target and pointer sequence. SUCCESS: 8/8 dismissals, 4/4 Escape and 4/4 touch drag, no errors, both themes and both sides; actual Chromium CDP touchscreen events. The initial failure was attributable to test timing/targeting, not a demonstrated application defect. No original application changes were necessary. [Evidence artifact](https://github.com/amediateam/web_design_02/actions/runs/49258589598/artifacts/16736312731).
 
 ## API and media
 
@@ -91,6 +91,7 @@ Real Chromium, production versus locally built Next.js. 18 concrete routes: /, /
 | Font bytes / tested typography | PASS |
 | Read-only API/media sample | PASS |
 | Runtime physics and theme/menu samples | PASS |
+| Sampled mobile drawer gesture and Escape | PASS (8/8 corrected retry) |
 | Exhaustive animation/gesture/interaction parity | HOLD |
 | Live checkout/webhook/payment/booking | NOT_TESTED |
 | Third-party sponsor/portrait rights for independent deployment | HOLD |
