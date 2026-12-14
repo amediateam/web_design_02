@@ -1,0 +1,60 @@
+name: Winkfold V5 Docs-only visual regression
+on:
+  push:
+    branches: [recovery/release-candidate-v5]
+    paths: ['.github/workflows/recovery-v5-candidate-regression.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+env:
+  NEXT_TELEMETRY_DISABLED: '1'
+  NEXT_PUBLIC_SITE_URL: https://recovery.example.invalid
+  NEXT_PUBLIC_SITE_INDEXABLE: 'false'
+  DODO_PAYMENTS_MODE: test
+jobs:
+  candidates:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    strategy:
+      fail-fast: false
+      matrix:
+        mode: [docs]
+    env:
+      MODE: ${{ matrix.mode }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Prepare pinned baseline and candidate
+        run: |
+          mkdir -p "$RUNNER_TEMP/v5"
+          git worktree add --detach "$RUNNER_TEMP/v5/baseline" eaa15dce27bc0466bc0be187bc9a7257c679f0a3
+          git worktree add --detach "$RUNNER_TEMP/v5/candidate" eaa15dce27bc0466bc0be187bc9a7257c679f0a3
+          python recovery/v5_apply_candidate.py "$MODE" "$RUNNER_TEMP/v5/candidate"
+          for side in baseline candidate; do
+            (cd "$RUNNER_TEMP/v5/$side" && npm ci --no-audit --no-fund && npm run build)
+          done
+      - name: Install test engines
+        run: |
+          python -m pip install --only-binary=:all: playwright==1.51.0 pillow==11.1.0
+          python -m playwright install --with-deps chromium firefox webkit
+          npm install --prefix "$RUNNER_TEMP/audit-tools" --no-audit --no-fund axe-core@4.10.3
+      - name: Test local baseline and candidate with identical state
+        run: |
+          mkdir -p audit-output
+          (cd "$RUNNER_TEMP/v5/baseline" && npm run start -- --hostname 127.0.0.1 --port 3000) >audit-output/baseline-server.log 2>&1 &
+          (cd "$RUNNER_TEMP/v5/candidate" && npm run start -- --hostname 127.0.0.1 --port 3001) >audit-output/candidate-server.log 2>&1 &
+          for port in 3000 3001; do for i in $(seq 1 45); do if curl -fsS "http://127.0.0.1:$port/" >/dev/null; then break; fi; sleep 1; done; done
+          AXE_PATH="$RUNNER_TEMP/audit-tools/node_modules/axe-core/axe.min.js" python recovery/v5_visual.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: v5-candidate-${{ matrix.mode }}
+          path: audit-output/

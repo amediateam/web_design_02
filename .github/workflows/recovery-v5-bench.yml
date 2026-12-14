@@ -1,0 +1,50 @@
+name: Winkfold V5 Docs-only performance
+on:
+  push:
+    branches: [recovery/release-candidate-v5]
+    paths: ['.github/workflows/recovery-v5-bench.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+env:
+  NEXT_TELEMETRY_DISABLED: '1'
+  NEXT_PUBLIC_SITE_URL: https://recovery.example.invalid
+  NEXT_PUBLIC_SITE_INDEXABLE: 'false'
+  DODO_PAYMENTS_MODE: test
+jobs:
+  paired:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    strategy:
+      fail-fast: false
+      matrix:
+        mode: [docs]
+    env:
+      MODE: ${{ matrix.mode }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Prepare two pinned V4 worktrees
+        run: |
+          mkdir -p "$RUNNER_TEMP/v5"
+          git worktree add --detach "$RUNNER_TEMP/v5/baseline" eaa15dce27bc0466bc0be187bc9a7257c679f0a3
+          git worktree add --detach "$RUNNER_TEMP/v5/candidate" eaa15dce27bc0466bc0be187bc9a7257c679f0a3
+          python recovery/v5_apply_candidate.py "$MODE" "$RUNNER_TEMP/v5/candidate"
+          mkdir -p audit-output
+          git -C "$RUNNER_TEMP/v5/candidate" diff --binary > audit-output/candidate.diff
+      - run: npm install --prefix "$RUNNER_TEMP/audit-tools" --no-audit --no-fund lighthouse@12.8.2
+      - name: Paired three-run measurements
+        run: |
+          export CHROME_PATH=$(command -v google-chrome || command -v google-chrome-stable || command -v chromium)
+          export LH_BIN="$RUNNER_TEMP/audit-tools/node_modules/.bin/lighthouse"
+          python recovery/v5_measure.py "$MODE" "$RUNNER_TEMP/v5" audit-output
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: v5-benchmark-${{ matrix.mode }}
+          path: audit-output/

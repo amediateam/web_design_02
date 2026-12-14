@@ -1,0 +1,142 @@
+{
+  "version": "5.0",
+  "candidate": "RC1 engineering branch; not final release",
+  "baseline": "eaa15dce27bc0466bc0be187bc9a7257c679f0a3",
+  "immutable_baseline": "d9682b8013df6d940f1331424f067d33f25a30b6",
+  "release": "HOLD",
+  "promoted_application_changes": 0,
+  "gates": [
+    {
+      "id": "V5-01",
+      "name": "Original source baseline",
+      "state": "PASS",
+      "evidence": "400 original blobs checked, ref unchanged"
+    },
+    {
+      "id": "V5-02",
+      "name": "All V4 tracked files",
+      "state": "PASS",
+      "evidence": "444/444 exact via Git trees"
+    },
+    {
+      "id": "V5-03",
+      "name": "Paired repeated Lighthouse execution",
+      "state": "PASS",
+      "evidence": "36 completed measurements across 4 candidates and 6 route/candidate pairs"
+    },
+    {
+      "id": "V5-04",
+      "name": "Physics optimization",
+      "state": "REJECTED",
+      "evidence": "Gain below threshold; 3/4 functional, 4/4 visual; 8/8 physics"
+    },
+    {
+      "id": "V5-05",
+      "name": "Combined SVG optimization",
+      "state": "NOT_PROMOTED",
+      "evidence": "Docs benefit, no meaningful Library gain, +30KB observed Library JS; 8/8 functional/visual"
+    },
+    {
+      "id": "V5-06",
+      "name": "CSS containment",
+      "state": "REJECTED",
+      "evidence": "No meaningful gain, Firefox visual gate failed"
+    },
+    {
+      "id": "V5-07",
+      "name": "Docs-only SVG optimization",
+      "state": "REJECTED",
+      "evidence": "No meaningful median gain, 7/8 visual"
+    },
+    {
+      "id": "V5-08",
+      "name": "LCP/TBT stable performance improvement",
+      "state": "OPEN",
+      "evidence": "No candidate met all promotion criteria"
+    },
+    {
+      "id": "V5-09",
+      "name": "Build, typecheck, lint, SDK/E2E",
+      "state": "PASS_BOUNDED",
+      "evidence": "Successful control retry core 49294198005; previous Chrome startup failure retained"
+    },
+    {
+      "id": "V5-10",
+      "name": "Security/config and assets",
+      "state": "PASS_BOUNDED",
+      "evidence": "23/23, 236 SVG local byte matches; core retry"
+    },
+    {
+      "id": "V5-11",
+      "name": "Chromium and WebKit control regressions",
+      "state": "PASS_BOUNDED",
+      "evidence": "90/90 functional and visual pairs"
+    },
+    {
+      "id": "V5-12",
+      "name": "Firefox visual control",
+      "state": "PASS_BOUNDED",
+      "evidence": "5/5 exact targeted retry; initial 15/18 visual"
+    },
+    {
+      "id": "V5-13",
+      "name": "Firefox image rendering",
+      "state": "OPEN",
+      "evidence": "Home and Sponsor broken image observations in both same-source builds, persisted after retry"
+    },
+    {
+      "id": "V5-14",
+      "name": "Physics real pointer behavior",
+      "state": "PASS_BOUNDED",
+      "evidence": "12/12 full control; 2/2 targeted control retry; not physical touch"
+    },
+    {
+      "id": "V5-15",
+      "name": "Complete functional/visual acceptance",
+      "state": "HOLD",
+      "evidence": "Initial 106/108 functional and 105/108 visual; Firefox image unresolved"
+    },
+    {
+      "id": "V5-16",
+      "name": "Field CWV and INP",
+      "state": "NOT_TESTED",
+      "evidence": "Lab metrics only"
+    },
+    {
+      "id": "V5-17",
+      "name": "Manual accessibility and real Safari/iOS",
+      "state": "OPEN",
+      "evidence": "Inherited V4 gates"
+    },
+    {
+      "id": "V5-18",
+      "name": "Actual independent TLS and deployment security",
+      "state": "OPEN",
+      "evidence": "Local synthetic origin checks only"
+    },
+    {
+      "id": "V5-19",
+      "name": "Original exact deployed revision and source maps",
+      "state": "HOLD",
+      "evidence": "Inherited"
+    },
+    {
+      "id": "V5-20",
+      "name": "Rights, own domain, release authorization",
+      "state": "HOLD",
+      "evidence": "Inherited"
+    },
+    {
+      "id": "V5-21",
+      "name": "Payments sandbox/live",
+      "state": "NOT_TESTED",
+      "evidence": "No credentials or transactions"
+    },
+    {
+      "id": "V5-22",
+      "name": "Merge, deploy, publish",
+      "state": "NOT_PERFORMED",
+      "evidence": "No external release"
+    }
+  ]
+}
