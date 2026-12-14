@@ -1,0 +1,44 @@
+name: Winkfold V4 experimental physics performance
+on:
+  push:
+    branches: [recovery/v4-performance-experiment]
+    paths: ['.github/workflows/recovery-v4-performance-experiment.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+env:
+  NEXT_TELEMETRY_DISABLED: '1'
+  NEXT_PUBLIC_SITE_URL: https://recovery.example.invalid
+  NEXT_PUBLIC_SITE_INDEXABLE: 'false'
+  DODO_PAYMENTS_MODE: test
+jobs:
+  measure:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm ci
+      - run: npm run build
+      - run: npm run typecheck
+      - run: npm run lint
+      - run: npm install --prefix "$RUNNER_TEMP/audit-tools" --no-audit --no-fund lighthouse@12.8.2
+      - name: Two home measurements
+        run: |
+          mkdir -p audit-output
+          npm run start -- --hostname 127.0.0.1 > /tmp/winkfold.log 2>&1 &
+          for i in $(seq 1 45); do if curl -fsS http://127.0.0.1:3000/ >/dev/null; then break; fi; sleep 1; done
+          export CHROME_PATH=$(command -v google-chrome || command -v chromium)
+          for i in 1 2; do
+            "$RUNNER_TEMP/audit-tools/node_modules/.bin/lighthouse" "http://127.0.0.1:3000/" --chrome-flags="--headless --no-sandbox --disable-dev-shm-usage" --only-categories=performance,accessibility,best-practices,seo --output=json --output-path="audit-output/home-$i.json" --quiet
+          done
+          node -e "for(const i of [1,2]){const x=require('./audit-output/home-'+i+'.json');console.log('EXPERIMENT_LH',JSON.stringify({i,performance:x.categories.performance.score,lcp:x.audits['largest-contentful-paint'].numericValue,tbt:x.audits['total-blocking-time'].numericValue,cls:x.audits['cumulative-layout-shift'].numericValue,runtimeError:x.runtimeError||null}));if(x.runtimeError)process.exitCode=1}"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: physics-experiment
+          path: audit-output/
