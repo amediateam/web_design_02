@@ -1,0 +1,103 @@
+name: Winkfold V4 hardening regression
+on:
+  push:
+    branches: [recovery/production-hardening-v4]
+    paths: ['.github/workflows/recovery-v4.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+env:
+  NEXT_TELEMETRY_DISABLED: '1'
+  NEXT_PUBLIC_SITE_URL: https://recovery.example.invalid
+  NEXT_PUBLIC_SITE_INDEXABLE: 'false'
+  DODO_PAYMENTS_MODE: test
+jobs:
+  core:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm ci
+      - name: Generate art twice and inspect reproducibility
+        run: |
+          mkdir -p audit-output
+          npm run prebuild
+          git diff --name-only > audit-output/generated-changes.txt
+          python - <<'PY'
+          import json,subprocess,hashlib
+          from pathlib import Path
+          p='packages/avatars/src/generated/stamps.ts'
+          old=subprocess.check_output(['git','show','HEAD:'+p]).decode();new=Path(p).read_text()
+          def parse(s):return json.loads(s.split(' = ',1)[1].strip().removesuffix(';'))
+          a,b=parse(old),parse(new);changes=[]
+          for x,y in zip(a,b):
+              for k in set(x)|set(y):
+                  if x.get(k)!=y.get(k):
+                      changes.append({'id':x['id'],'key':k,'old':str(x.get(k))[:2000],'new':str(y.get(k))[:2000]})
+          print('STAMP_DIFF',json.dumps(changes))
+          Path('audit-output/stamps-diff.json').write_text(json.dumps(changes,indent=2))
+          PY
+          find packages/avatars/src/generated public/art -type f -print0 | sort -z | xargs -0 sha256sum > audit-output/generation-1.sha256
+          npm run prebuild
+          find packages/avatars/src/generated public/art -type f -print0 | sort -z | xargs -0 sha256sum > audit-output/generation-2.sha256
+          cmp audit-output/generation-1.sha256 audit-output/generation-2.sha256
+          echo 'GENERATION_REPEAT PASS'
+          git diff --exit-code -- packages/avatars/src/generated
+          echo 'TRACKED_GENERATION_CLEAN PASS'
+      - run: npm run build
+      - run: npm run typecheck
+      - run: npm run lint
+      - run: npm test
+      - run: git diff --exit-code -- packages/avatars/src/generated
+      - name: Local security checks
+        run: |
+          npm run start -- --hostname 127.0.0.1 > /tmp/winkfold.log 2>&1 &
+          for i in $(seq 1 45); do if curl -fsS http://127.0.0.1:3000/ >/dev/null; then break; fi; sleep 1; done
+          python recovery/v4_security.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: v4-core
+          path: audit-output/
+  browser:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    strategy:
+      fail-fast: false
+      matrix:
+        viewport: ['1440x900','390x844']
+        theme: [light,dark]
+    env:
+      VIEWPORT: ${{ matrix.viewport }}
+      THEME: ${{ matrix.theme }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: npm ci
+      - run: npm run build
+      - run: |
+          python -m pip install --only-binary=:all: playwright==1.51.0
+          npm install --prefix "$RUNNER_TEMP/audit-tools" --no-audit --no-fund axe-core@4.10.3
+      - name: Browser regressions
+        run: |
+          npm run start -- --hostname 127.0.0.1 > /tmp/winkfold.log 2>&1 &
+          for i in $(seq 1 45); do if curl -fsS http://127.0.0.1:3000/ >/dev/null; then break; fi; sleep 1; done
+          AXE_PATH="$RUNNER_TEMP/audit-tools/node_modules/axe-core/axe.min.js" python recovery/v4_browser.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: v4-browser-${{ matrix.viewport }}-${{ matrix.theme }}
+          path: audit-output/

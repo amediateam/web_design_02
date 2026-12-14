@@ -1,0 +1,32 @@
+name: Winkfold V4 performance diagnosis
+on:
+  push:
+    branches: [recovery/production-hardening-v4]
+    paths: ['.github/workflows/recovery-v4-perf-diagnosis.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  diagnose:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 49262224991
+          pattern: lighthouse-v4-*
+          path: reports
+      - run: |
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          for p in Path('reports').rglob('*.json'):
+              d=json.loads(p.read_text());a=d['audits'];x={}
+              for k in ['largest-contentful-paint-element','lcp-breakdown','lcp-discovery-insight','long-tasks','bootup-time','mainthread-work-breakdown','render-blocking-resources','network-requests','unused-javascript','third-party-summary']:
+                  if k in a:
+                      v=a[k];items=v.get('details',{}).get('items',[])
+                      x[k]={'display':v.get('displayValue'),'items':items[:6]}
+              print('PERF_DIAG',str(p),json.dumps(x)[:13000])
+          PY

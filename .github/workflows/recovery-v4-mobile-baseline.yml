@@ -1,0 +1,46 @@
+name: Winkfold V4 complete V3 mobile parity evidence retry
+on:
+  push:
+    branches: [recovery/production-hardening-v4]
+    paths: ['.github/workflows/recovery-v4-mobile-baseline.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+env:
+  NEXT_TELEMETRY_DISABLED: '1'
+  DODO_PAYMENTS_MODE: test
+jobs:
+  mobile-baseline:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/checkout@v4
+        with:
+          ref: 40411944a80b839880bbbfe71df457ad4571a8a4
+          path: v3-baseline
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: |
+          python -m pip install --only-binary=:all: playwright==1.51.0 pillow==11.1.0
+      - run: |
+          cd v3-baseline
+          npm ci
+          npm run build
+      - name: Finish raw mobile full-page parity on original baseline
+        run: |
+          (cd v3-baseline && npm run start -- --hostname 127.0.0.1) >/tmp/winkfold.log 2>&1 &
+          for i in $(seq 1 45); do if curl -fsS http://127.0.0.1:3000/ >/dev/null; then break; fi; sleep 1; done
+          python recovery/v4_complete_v3_mobile.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: v3-mobile-completion
+          path: audit-output/

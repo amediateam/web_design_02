@@ -2,7 +2,7 @@ import { revalidatePath, revalidateTag } from "next/cache";
 import type { AvatarPack } from "@winkfold/avatars/core";
 import { PACKS } from "@/lib/avatar-packs";
 import { LruCache } from "@/lib/lru-cache";
-import { isManuallyBooked, sponsorPaymentMode } from "@/lib/sponsor-payments";
+import { isManuallyBooked, sponsorPaymentMode, sponsorRepository } from "@/lib/sponsor-payments";
 import { normalizeWebsiteUrl, type SponsorPlacementId } from "@/lib/sponsor-placements";
 import { hiddenBookingIds, isSponsorActive, packSponsors as manualPackSponsors, titleSponsor as manualTitleSponsor, type Sponsor, type TitleSponsor } from "@/lib/title-sponsor";
 
@@ -91,9 +91,12 @@ function bookingToSponsor(booking: unknown): Sponsor | undefined {
 
 async function githubContents(path: string, init?: RequestInit & { revalidateSeconds?: number }) {
   const token = process.env.SPONSOR_GITHUB_TOKEN;
-  if (!token) throw new Error("GitHub sponsor bookings are missing a token");
+  const repository = sponsorRepository();
+  if (!token || !repository) {
+    throw new Error("An independently controlled sponsor repository and token are required");
+  }
   const { revalidateSeconds, ...fetchInit } = init ?? {};
-  return fetch(`https://api.github.com/repos/AdityaKodez/winkfold/contents/${path}${fetchInit.method === "PUT" ? "" : `?ref=${branch}`}`, {
+  return fetch(`https://api.github.com/repos/${repository}/contents/${path}${fetchInit.method === "PUT" ? "" : `?ref=${branch}`}`, {
     ...fetchInit,
     ...(revalidateSeconds ? { next: { revalidate: revalidateSeconds, tags: [SPONSOR_BOOKINGS_TAG] } } : { cache: "no-store" as const }),
     signal: AbortSignal.timeout(6000),

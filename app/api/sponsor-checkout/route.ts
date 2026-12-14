@@ -5,6 +5,7 @@ import {
   isCheckoutUrl,
   isManuallyBooked,
   sponsorPaymentMode,
+  sponsorRepository,
   sponsorProductId,
   sponsorSiteOrigin,
   sponsorSource,
@@ -41,7 +42,7 @@ export async function POST(request: Request) {
     !sponsorPaymentMode() ||
     !process.env.DODO_PAYMENTS_API_KEY ||
     !process.env.DODO_PAYMENTS_WEBHOOK_KEY ||
-    !process.env.SPONSOR_GITHUB_TOKEN
+    !process.env.SPONSOR_GITHUB_TOKEN || !sponsorRepository()
   ) {
     return reject("Sponsor checkout is temporarily unavailable.", 503);
   }

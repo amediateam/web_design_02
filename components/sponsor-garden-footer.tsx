@@ -11,7 +11,7 @@ const cottageGardenPlants = [
 
 export default function SponsorGardenFooter() {
   return (
-    <footer aria-label="Cottage garden">
+    <footer aria-hidden="true">
       <GardenIllustration
         source="/sponsor-cottage-garden.svg"
         viewBox="0 0 600 156"

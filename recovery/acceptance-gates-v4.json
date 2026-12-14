@@ -1,0 +1,141 @@
+{
+  "version": "4.0",
+  "parent": "40411944a80b839880bbbfe71df457ad4571a8a4",
+  "immutable_baseline": "d9682b8013df6d940f1331424f067d33f25a30b6",
+  "tested_commit": "85d31f9c6692c74deda941f5e6090f31edeadc48",
+  "release": "HOLD",
+  "gates": [
+    {
+      "id": "V4-01",
+      "name": "Original 400 blobs",
+      "state": "PASS",
+      "evidence": "49262525767"
+    },
+    {
+      "id": "V4-02",
+      "name": "Generated source reproducibility",
+      "state": "PASS",
+      "evidence": "16 whitespace-only changes synchronized; repeat hashes and tracked clean, 49262525767"
+    },
+    {
+      "id": "V4-03",
+      "name": "Build, TS, lint, SDK/E2E",
+      "state": "PASS",
+      "evidence": "49262525767"
+    },
+    {
+      "id": "V4-04",
+      "name": "Axe sampled rules",
+      "state": "PASS_BOUNDED",
+      "evidence": "0/72 pages with findings, 49262525767"
+    },
+    {
+      "id": "V4-05",
+      "name": "Manual accessibility",
+      "state": "OPEN",
+      "evidence": "No manual screen reader certification"
+    },
+    {
+      "id": "V4-06",
+      "name": "Mobile overflow",
+      "state": "PASS_BOUNDED",
+      "evidence": "0/36 mobile page/config cases, 49262525767"
+    },
+    {
+      "id": "V4-07",
+      "name": "Local full-page mobile",
+      "state": "PASS",
+      "evidence": "36 screenshots, 49262525767"
+    },
+    {
+      "id": "V4-08",
+      "name": "V3 raw full-page mobile parity",
+      "state": "PASS_BOUNDED",
+      "evidence": "18/18 pairs, 16/18 exploratory threshold, 6 exact, 49263417451"
+    },
+    {
+      "id": "V4-09",
+      "name": "Strict pixel equivalence",
+      "state": "HOLD",
+      "evidence": "Intentional V4 changes and unverified differences"
+    },
+    {
+      "id": "V4-10",
+      "name": "Security headers and local defensive checks",
+      "state": "PASS_BOUNDED",
+      "evidence": "23/23, 72 HTML pages headers, 49262525767"
+    },
+    {
+      "id": "V4-11",
+      "name": "Edge HTTPS security",
+      "state": "OPEN",
+      "evidence": "HSTS on synthetic HTTPS-origin local HTTP only; inline-compatible CSP"
+    },
+    {
+      "id": "V4-12",
+      "name": "Independent deployment configuration",
+      "state": "PASS_BOUNDED",
+      "evidence": "Canonical, noindex, blank credentials, upstream repository guard, runbook"
+    },
+    {
+      "id": "V4-13",
+      "name": "Own domain and indexing approval",
+      "state": "HOLD",
+      "evidence": "No real domain supplied"
+    },
+    {
+      "id": "V4-14",
+      "name": "LCP/TBT performance",
+      "state": "OPEN",
+      "evidence": "Mixed baseline comparison, 49262224991"
+    },
+    {
+      "id": "V4-15",
+      "name": "Physics optimization experiment",
+      "state": "NOT_PROMOTED",
+      "evidence": "2 lab runs 87/94, LCP 3739/2976 ms, TBT 159/37 ms, 49263336039; no full regression"
+    },
+    {
+      "id": "V4-16",
+      "name": "Real Safari/iOS/physical devices",
+      "state": "OPEN",
+      "evidence": "WebKit V3 not branded Safari"
+    },
+    {
+      "id": "V4-17",
+      "name": "Exact original deployed SHA and maps",
+      "state": "HOLD",
+      "evidence": "V3 provenance unresolved, map probes 403"
+    },
+    {
+      "id": "V4-18",
+      "name": "Exhaustive runtime module coverage",
+      "state": "HOLD",
+      "evidence": "Bounded inventory V3"
+    },
+    {
+      "id": "V4-19",
+      "name": "All 236 SVG preserved",
+      "state": "PASS",
+      "evidence": "49262525767 local art byte checks; V3 production exact retained"
+    },
+    {
+      "id": "V4-20",
+      "name": "Payment sandbox/live",
+      "state": "NOT_TESTED",
+      "evidence": "No credentials or financial operations"
+    },
+    {
+      "id": "V4-21",
+      "name": "Independent rights and release authorization",
+      "state": "HOLD",
+      "evidence": "No external approvals"
+    },
+    {
+      "id": "V4-22",
+      "name": "Merge or deployment",
+      "state": "NOT_PERFORMED",
+      "evidence": "No deployment"
+    }
+  ]
+}

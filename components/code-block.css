@@ -9,7 +9,7 @@
   --syn-plain: #252324;
   --syn-keyword: #9f2d8b;
   --syn-string: #1a7f46;
-  --syn-comment: #8c867e;
+  --syn-comment: #6b655e;
   --syn-number: #0c5db9;
   --syn-tag: #0e7490;
   --syn-component: #0369a1;
@@ -32,7 +32,7 @@ html.dark .wf-code-tray {
   --syn-plain: #e9e6df;
   --syn-keyword: #d8a6ff;
   --syn-string: #7ee787;
-  --syn-comment: #76716a;
+  --syn-comment: #a29c94;
   --syn-number: #79c0ff;
   --syn-tag: #56d4dd;
   --syn-component: #79c0ff;

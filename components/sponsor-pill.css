@@ -66,7 +66,7 @@ html.dark .wf-sponsor-badge {
 .wf-sponsor-badge-bare {
   gap: 5px; padding: 2px 0; font-size: 0.75rem; font-weight: 560; line-height: 1.2; letter-spacing: -0.01em;
 }
-.wf-sponsor-badge-open.wf-sponsor-badge-compact, .wf-sponsor-badge-open.wf-sponsor-badge-bare { opacity: 0.76; }
+.wf-sponsor-badge-open.wf-sponsor-badge-compact, .wf-sponsor-badge-open.wf-sponsor-badge-bare { opacity: 1; }
 @media (hover: hover) and (pointer: fine) {
   .wf-sponsor-badge-compact:hover, .wf-sponsor-badge-bare:hover { color: var(--ink); opacity: 1; }
   .wf-sponsor-badge-compact:hover .wf-sponsor-badge-name, .wf-sponsor-badge-bare:hover .wf-sponsor-badge-name {

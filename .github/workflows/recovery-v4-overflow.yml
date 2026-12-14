@@ -1,0 +1,30 @@
+name: Winkfold V4 mobile overflow diagnosis
+on:
+  push:
+    branches: [recovery/production-hardening-v4]
+    paths: ['.github/workflows/recovery-v4-overflow.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  inspect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 49262005593
+          pattern: v4-browser-390x844-*
+          path: reports
+      - run: |
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          for p in Path('reports').rglob('browser-v4.json'):
+              d=json.loads(p.read_text())
+              for r in d['pages']:
+                  if r.get('width',0)>r.get('viewport',390)+1:
+                      print('OVERFLOW_DIAG',json.dumps({'theme':d['summary']['theme'],'path':r['path'],'width':r['width'],'nodes':r['overflow']}))
+          PY

@@ -320,3 +320,8 @@ html.dark .wf-hero {
   .wf-library-link:active .wf-pill-content, .wf-command:active .wf-pill-content { transform: none; }
   .wf-copy-icon svg, .wf-copy-status { transform: none !important; filter: none !important; transition: opacity 140ms var(--ease-out); }
 }
+
+/* LCP text is visible immediately; retain movement but avoid opacity-gated headline paint. */
+.wf-headline .wf-reveal { animation-name: wf-headline-reveal; animation-delay: 0s !important; }
+@keyframes wf-headline-reveal { from { transform: translateY(3px); } to { transform: translateY(0); } }
+@media (prefers-reduced-motion: reduce) { .wf-headline .wf-reveal { animation: none; } }
