@@ -27,15 +27,21 @@ with sync_playwright() as p:
                         page.keyboard.press('Escape')
                         rec['method']='Escape'
                     else:
+                        page.wait_for_timeout(800)
                         handle=dialog.locator('.wf-inspector-drawer-handle-area')
                         box=handle.bounding_box();x=box['x']+box['width']/2;y=box['y']+box['height']/2
                         # Real Chromium touchscreen input through CDP, not a fabricated DOM event.
+                        rec['handle_box']=box
+                        rec['target']=page.evaluate('([x,y])=>document.elementFromPoint(x,y)?.className',[x,y])
+                        rec['touch_action']=handle.evaluate('(e)=>getComputedStyle(e).touchAction')
+                        page.evaluate("""() => {window.__wfAuditPointer=[]; for(const type of ['pointerdown','pointermove','pointerup','pointercancel']) document.addEventListener(type,e=>{window.__wfAuditPointer.push([type,e.pointerType,e.clientY,e.target?.className?.baseVal||String(e.target?.className||'')])},true)}""")
                         cdp=c.new_cdp_session(page)
-                        cdp.send('Input.dispatchTouchEvent',{'type':'touchStart','touchPoints':[{'x':x,'y':y}]})
+                        cdp.send('Input.dispatchTouchEvent',{'type':'touchStart','touchPoints':[{'x':x,'y':y,'id':1,'force':1}]})
                         for step in range(1,9):
-                            cdp.send('Input.dispatchTouchEvent',{'type':'touchMove','touchPoints':[{'x':x,'y':y+step*24}]});page.wait_for_timeout(25)
+                            cdp.send('Input.dispatchTouchEvent',{'type':'touchMove','touchPoints':[{'x':x,'y':min(830,y+step*24),'id':1,'force':1}]});page.wait_for_timeout(25)
                         cdp.send('Input.dispatchTouchEvent',{'type':'touchEnd','touchPoints':[]})
                         rec['method']='touch drag'
+                        rec['pointer_events']=page.evaluate('window.__wfAuditPointer')
                     dialog.wait_for(state='hidden',timeout=5000);rec['dismissed']=True
                     page.screenshot(path=str(out/(theme+'-'+side+'-'+motion+'.png')))
                 except Exception as e:rec['error']=str(e)[:500]
