@@ -1,0 +1,29 @@
+name: Winkfold V3 evidence aggregation
+on:
+  push:
+    branches: [recovery/final-acceptance-v3]
+    paths: ['.github/workflows/recovery-v3-aggregate.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  aggregate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 49259505385
+          pattern: full-page-*
+          path: browser-artifacts
+      - run: python recovery/v3_aggregate.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: v3-aggregate
+          path: audit-output/
