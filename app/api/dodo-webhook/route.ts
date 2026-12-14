@@ -148,7 +148,7 @@ async function remediateCollidingPayment(input: {
 export async function POST(request: Request) {
   const secret = process.env.DODO_PAYMENTS_WEBHOOK_KEY;
   const mode = sponsorPaymentMode();
-  if (!secret || !mode) return new Response("Webhook unavailable.", { status: 503 });
+  if (!secret || !mode || !process.env.SPONSOR_GITHUB_REPOSITORY || !process.env.SPONSOR_GITHUB_TOKEN) return new Response("Webhook unavailable.", { status: 503 });
 
   const webhookTimestamp = request.headers.get("webhook-timestamp") ?? "";
   let event: DodoEvent;
