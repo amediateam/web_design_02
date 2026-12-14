@@ -1,7 +1,7 @@
 "use client";
 
 import { memo, useEffect, useRef } from "react";
-import { createPhysicsSimulation, type LaunchFace, type PhysicsPiece } from "@/lib/physics-simulation";
+import type { LaunchFace, PhysicsPiece } from "@/lib/physics-simulation";
 import "./physics-field.css";
 
 export type { LaunchFace };
@@ -28,10 +28,16 @@ const PhysicsField = memo(function PhysicsField({
     if (!stage) return;
     let disposed = false;
     let teardown: (() => void) | undefined;
-    const mountTime = performance.now();
-
-    import("matter-js")
-      .then(({ default: Matter }) => {
+    let started = false;
+    let frame = 0;
+    let idle = 0;
+    let timer = 0;
+    const start = () => {
+      if (disposed || started) return;
+      started = true;
+      const mountTime = performance.now();
+      Promise.all([import("matter-js"), import("@/lib/physics-simulation")])
+      .then(([{ default: Matter }, { createPhysicsSimulation }]) => {
         if (disposed) return;
         teardown = createPhysicsSimulation(Matter, {
           stage, pieces, pool, launchRef, colliderRef, onEntranceComplete,
@@ -44,8 +50,22 @@ const PhysicsField = memo(function PhysicsField({
         stage.dataset.ready = "";
         onEntranceComplete();
       });
-
-    return () => { disposed = true; teardown?.(); };
+    };
+    frame = requestAnimationFrame(() => {
+      if (typeof window.requestIdleCallback === "function") idle = window.requestIdleCallback(start, { timeout: 800 });
+      else timer = window.setTimeout(start, 100);
+    });
+    stage.addEventListener("pointerdown", start, { once: true });
+    stage.addEventListener("focusin", start, { once: true });
+    return () => {
+      disposed = true;
+      cancelAnimationFrame(frame);
+      if (idle && typeof window.cancelIdleCallback === "function") window.cancelIdleCallback(idle);
+      clearTimeout(timer);
+      stage.removeEventListener("pointerdown", start);
+      stage.removeEventListener("focusin", start);
+      teardown?.();
+    };
   }, [pieces, pool, launchRef, colliderRef, onEntranceComplete, entranceDelayMs]);
 
   return (
