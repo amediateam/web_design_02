@@ -48,10 +48,13 @@ jobs:
           find packages/avatars/src/generated public/art -type f -print0 | sort -z | xargs -0 sha256sum > audit-output/generation-2.sha256
           cmp audit-output/generation-1.sha256 audit-output/generation-2.sha256
           echo 'GENERATION_REPEAT PASS'
+          git diff --exit-code -- packages/avatars/src/generated
+          echo 'TRACKED_GENERATION_CLEAN PASS'
       - run: npm run build
       - run: npm run typecheck
       - run: npm run lint
       - run: npm test
+      - run: git diff --exit-code -- packages/avatars/src/generated
       - name: Local security checks
         run: |
           npm run start -- --hostname 127.0.0.1 > /tmp/winkfold.log 2>&1 &
