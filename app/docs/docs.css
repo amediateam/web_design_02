@@ -379,3 +379,10 @@ html.dark .wf-docs-wildflowers { --flower-stem: #75ae91; --flower-leaf: #4a9a75;
     transform: none;
   }
 }
+
+/* Keep the migration article within the viewport without clipping focus or code scroll areas. */
+@media (max-width: 590px) {
+  .wf-docs-migration-page .wf-docs-comparison .wf-docs-prop-default { white-space: normal; overflow-wrap: anywhere; margin-left: 0; }
+  .wf-docs-migration-page .wf-docs-migration-packs { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .wf-docs-migration-page .wf-docs-sections, .wf-docs-migration-page .wf-docs-section { min-width: 0; }
+}
