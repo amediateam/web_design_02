@@ -9,11 +9,12 @@ def edit(path,old,new,n=1):
 if mode=='physics':
     p='components/physics-field.tsx'
     (root/p).write_bytes(subprocess.check_output(['git','-C',str(root),'show','1b8700e95435d5064203c0f01656d0d031bea5d3:'+p]))
-elif mode=='svg':
+elif mode in ('svg','docs'):
     # Only non-interactive examples; keep interactive card, reaction and pointer behavior intact.
-    p='components/library-showcase.tsx'
-    edit(p,'import Avatar from "@winkfold/avatars";','import Avatar from "@winkfold/avatars";\nimport StaticAvatar from "@winkfold/avatars/server";')
-    edit(p,'<Avatar\n                          avatar={id}','<StaticAvatar\n                          avatar={id}')
+    if mode=='svg':
+        p='components/library-showcase.tsx'
+        edit(p,'import Avatar from "@winkfold/avatars";','import Avatar from "@winkfold/avatars";\nimport StaticAvatar from "@winkfold/avatars/server";')
+        edit(p,'<Avatar\n                          avatar={id}','<StaticAvatar\n                          avatar={id}')
     p='components/docs-demos.tsx'
     edit(p,'import Avatar, { type ProfileReaction } from "@winkfold/avatars";','import Avatar, { type ProfileReaction } from "@winkfold/avatars";\nimport StaticAvatar from "@winkfold/avatars/server";')
     edit(p,'<Avatar name="Alex" variant={option} size={32} motion="hover" embedStyles={false} role="presentation" />','<StaticAvatar name="Alex" variant={option} size={32} motion="hover" embedStyles={false} role="presentation" />')
