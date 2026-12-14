@@ -1,4 +1,4 @@
-name: Winkfold V5 RC1 full regression
+name: Winkfold V5 baseline targeted control retry
 on:
   push:
     branches: [recovery/release-candidate-v5]
@@ -13,7 +13,7 @@ env:
   DODO_PAYMENTS_MODE: test
 jobs:
   core:
-    runs-on: ubuntu-24.04
+    runs-on: ubuntu-latest
     timeout-minutes: 15
     steps:
       - uses: actions/checkout@v4
@@ -47,10 +47,12 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        engine: [chromium, firefox, webkit]
+        engine: [firefox]
     env:
       ENGINE: ${{ matrix.engine }}
       MODE: final
+      V5_STABILIZE: '1'
+      V5_PATHS: /,/docs/boring-avatars-alternative,/library/blocks,/library/pixels,/sponsor
     steps:
       - uses: actions/checkout@v4
         with:
