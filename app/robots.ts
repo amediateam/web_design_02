@@ -1,9 +1,10 @@
 import type { MetadataRoute } from "next";
-import { SITE_URL } from "@/lib/site";
+import { SITE_URL, SITE_INDEXABLE } from "@/lib/site";
 
 const DISALLOW = ["/api/sponsor-checkout", "/api/dodo-webhook"];
 
 export default function robots(): MetadataRoute.Robots {
+  if (!SITE_INDEXABLE) return { rules: { userAgent: "*", disallow: "/" } };
   return {
     rules: [
       { userAgent: "*", allow: "/", disallow: DISALLOW },
