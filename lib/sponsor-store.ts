@@ -2,7 +2,7 @@ import { revalidatePath, revalidateTag } from "next/cache";
 import type { AvatarPack } from "@winkfold/avatars/core";
 import { PACKS } from "@/lib/avatar-packs";
 import { LruCache } from "@/lib/lru-cache";
-import { isManuallyBooked, sponsorPaymentMode } from "@/lib/sponsor-payments";
+import { isManuallyBooked, sponsorPaymentMode, sponsorRepository } from "@/lib/sponsor-payments";
 import { normalizeWebsiteUrl, type SponsorPlacementId } from "@/lib/sponsor-placements";
 import { hiddenBookingIds, isSponsorActive, packSponsors as manualPackSponsors, titleSponsor as manualTitleSponsor, type Sponsor, type TitleSponsor } from "@/lib/title-sponsor";
 
@@ -91,8 +91,8 @@ function bookingToSponsor(booking: unknown): Sponsor | undefined {
 
 async function githubContents(path: string, init?: RequestInit & { revalidateSeconds?: number }) {
   const token = process.env.SPONSOR_GITHUB_TOKEN;
-  const repository = process.env.SPONSOR_GITHUB_REPOSITORY?.trim();
-  if (!token || !repository || !/^[A-Za-z0-9_.-]+\/[A-Za-z0-9_.-]+$/.test(repository) || repository.toLowerCase() === "adityakodez/winkfold") {
+  const repository = sponsorRepository();
+  if (!token || !repository) {
     throw new Error("An independently controlled sponsor repository and token are required");
   }
   const { revalidateSeconds, ...fetchInit } = init ?? {};
