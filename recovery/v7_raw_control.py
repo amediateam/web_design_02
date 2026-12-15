@@ -35,10 +35,10 @@ with sync_playwright() as p:
         if mode=='hard-navigation':
             page.goto('http://127.0.0.1:3000/docs',wait_until='load')
         else:
-            pos=value("""(()=>{const e=[...document.querySelectorAll('a[href="/docs"]')].find(x=>x.getBoundingClientRect().width>0&&x.getBoundingClientRect().height>0);if(!e)return null;const r=e.getBoundingClientRect();return {x:r.x+r.width/2,y:r.y+r.height/2}})()""")
-            assert pos
-            for t in ['mouseMoved','mousePressed','mouseReleased']:
-                cdp.send('Input.dispatchMouseEvent',{'type':t,'x':pos['x'],'y':pos['y'],'button':'none' if t=='mouseMoved' else 'left','clickCount':0 if t=='mouseMoved' else 1})
+            # Invoke the same Next Link through a by-value evaluation; no remote ElementHandle.
+            # The first run's coordinate click did not reach a visible link at mobile viewport.
+            clicked=value("""(()=>{const e=document.querySelector('a.wf-library-link[href="/docs"]');if(!e)return false;e.click();return true})()""")
+            assert clicked
         wait("location.pathname==='/docs' && !document.querySelector('.physics-field')");time.sleep(2.5);snap(cycle,'docs')
         if cycle<3:
             if mode=='hard-navigation':page.goto('http://127.0.0.1:3000/',wait_until='load')
