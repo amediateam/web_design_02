@@ -1,0 +1,35 @@
+name: Winkfold V7 handle-free heap comparison
+on:
+  push:
+    branches: [recovery/architecture-memory-v7]
+    paths: ['.github/workflows/recovery-v7-raw-dominators.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  analyze:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 49457446854
+          name: v7-raw-control-hard-navigation
+          path: heaps/hard
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 49458277719
+          name: v7-raw-control-raw-spa
+          path: heaps/spa
+      - run: python recovery/v7_raw_dominators.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: v7-raw-dominators
+          path: audit-output/
