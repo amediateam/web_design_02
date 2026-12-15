@@ -1,4 +1,4 @@
-name: Winkfold V6 SVG root cause isolation
+name: Winkfold V6 intrinsic SVG control
 on:
   push:
     branches: [recovery/deep-runtime-v6]
@@ -33,6 +33,7 @@ jobs:
           mkdir -p audit-output
           npm run start -- --hostname 127.0.0.1 >audit-output/server.log 2>&1 &
           for i in $(seq 1 45); do if curl -fsS http://127.0.0.1:3000/ >/dev/null; then break; fi; sleep 1; done
+          python recovery/v6_svg_intrinsic.py
           python recovery/v6_svg_diagnosis.py
       - uses: actions/upload-artifact@v4
         if: always()
