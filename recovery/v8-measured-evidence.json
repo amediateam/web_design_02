@@ -1,0 +1,3577 @@
+{
+  "version": "8.0",
+  "parent": "ceeffda476c4d85b3424f0902007fb139f391f87",
+  "historical_records": 858,
+  "runs": [
+    {
+      "run": 49460257682,
+      "jobs": [
+        {
+          "job": "analyze",
+          "job_id": 152255274463,
+          "conclusion": "success",
+          "records": [
+            {
+              "kind": "V8_LH_CHAIN",
+              "data": {
+                "group": "lh/v7-pack-blocks",
+                "file": "lh/v7-pack-blocks/library-blocks-baseline-1.json",
+                "lcp": 3061.3146,
+                "audits": {
+                  "largest-contentful-paint-element": {
+                    "display": "3,060 ms",
+                    "details": {
+                      "type": "list",
+                      "items": [
+                        {
+                          "type": "table",
+                          "headings": [
+                            {
+                              "key": "node",
+                              "valueType": "node",
+                              "label": "Element"
+                            }
+                          ],
+                          "items": [
+                            {
+                              "node": {
+                                "type": "node",
+                                "lhId": "page-0-P",
+                                "path": "1,HTML,1,BODY,3,MAIN,2,HEADER,1,P",
+                                "selector": "body > main.wf-docs > header.wf-docs-intro > p.wf-docs-summary",
+                                "boundingRect": {
+                                  "top": 243,
+                                  "bottom": 364,
+                                  "left": 21,
+                                  "right": 391,
+                                  "width": 371,
+                                  "height": 121
+                                },
+                                "snippet": "<p class=\"wf-docs-summary\">",
+                                "nodeLabel": "Bold geometric SVG characters built for SaaS workspaces, dashboards, and team s…"
+                              }
+                            }
+                          ]
+                        },
+                        {
+                          "type": "table",
+                          "headings": [
+                            {
+                              "key": "phase",
+                              "valueType": "text",
+                              "label": "Phase"
+                            },
+                            {
+                              "key": "percent",
+                              "valueType": "text",
+                              "label": "% of LCP"
+                            },
+                            {
+                              "key": "timing",
+                              "valueType": "ms",
+                              "label": "Timing"
+                            }
+                          ],
+                          "items": [
+                            {
+                              "phase": "TTFB",
+                              "timing": 460.2191,
+                              "percent": "15%"
+                            },
+                            {
+                              "phase": "Load Delay",
+                              "timing": 0,
+                              "percent": "0%"
+                            },
+                            {
+                              "phase": "Load Time",
+                              "timing": 0,
+                              "percent": "0%"
+                            },
+                            {
+                              "phase": "Render Delay",
+                              "timing": 2601.0955000000004,
+                              "percent": "85%"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  },
+                  "lcp-discovery-insight": {
+                    "display": null,
+                    "details": {}
+                  },
+                  "network-dependency-tree-insight": {
+                    "display": null,
+                    "details": {
+                      "type": "list",
+                      "items": [
+                        {
+                          "type": "list-section",
+                          "value": {
+                            "type": "network-tree",
+                            "chains": {
+                              "E2923C8D81CBE905F48F4BE6DE621EE7": {
+                                "url": "http://127.0.0.1:3000/library/blocks",
+                                "navStartToEndTime": 64,
+                                "transferSize": 25070,
+                                "isLongest": true,
+                                "children": {
+                                  "4411.41": {
+                                    "url": "http://127.0.0.1:3000/manifest.webmanifest",
+                                    "navStartToEndTime": 195,
+                                    "transferSize": 1167,
+                                    "isLongest": true,
+                                    "children": {}
+                                  },
+                                  "4411.11": {
+                                    "url": "http://127.0.0.1:3000/_next/static/chunks/43pqgmj2huqhv.css",
+                                    "navStartToEndTime": 116,
+                                    "transferSize": 10228,
+                                    "children": {}
+                                  },
+                                  "4411.10": {
+                                    "url": "http://127.0.0.1:3000/_next/static/chunks/1f6122uxbhat6.css",
+                                    "navStartToEndTime": 108,
+                                    "transferSize": 4912,
+                                    "children": {}
+                                  },
+                                  "4411.6": {
+                                    "url": "http://127.0.0.1:3000/_next/static/chunks/0cflo0big_55d.css",
+                                    "navStartToEndTime": 108,
+                                    "transferSize": 23334,
+                                    "children": {}
+                                  },
+                                  "4411.9": {
+                                    "url": "http://127.0.0.1:3000/_next/static/chunks/3uw2dqzjm7dmv.css",
+                                    "navStartToEndTime": 94,
+                                    "transferSize": 2191,
+                                    "children": {}
+                                  },
+                                  "4411.8": {
+                                    "url": "http://127.0.0.1:3000/_next/static/chunks/1_-s_wsi8b2yb.css",
+                                    "navStartToEndTime": 93,
+                                    "transferSize": 2390,
+                                    "children": {}
+                                  },
+                                  "4411.7": {
+                                    "url": "http://127.0.0.1:3000/_next/static/chunks/1bnhgmt9qz6n8.css",
+                                    "navStartToEndTime": 91,
+                                    "transferSize": 2454,
+                                    "children": {}
+                                  },
+                                  "4411.5": {
+                                    "url": "http://127.0.0.1:3000/_next/static/chunks/02g3f0b_6ylpp.css",
+                                    "navStartToEndTime": 91,
+                                    "transferSize": 7188,
+                                    "children": {}
+                                  }
+                                }
+                              }
+                            },
+                            "longestChain": {
+                              "duration": 195
+                            }
+                          }
+                        },
+                        {
+                          "type": "list-section",
+                          "title": "Preconnected origins",
+                          "description": "[preconnect](https://developer.chrome.com/docs/lighthouse/performance/uses-rel-preconnect/) hints help the browser establish a connection earlier in the page load, saving time when the first request for that origin is made. The following are the origins that the page preconnected to.",
+                          "value": {
+                            "type": "text",
+                            "value": "no origins were preconnected"
+                          }
+                        },
+                        {
+                          "type": "list-section",
+                          "title": "Preconnect candidates",
+                          "description": "Add [preconnect](https://developer.chrome.com/docs/lighthouse/performance/uses-rel-preconnect/) hints to your most important origins, but try to use no more than 4.",
+                          "value": {
+                            "type": "text",
+                            "value": "No additional origins are good candidates for preconnecting"
+                          }
+                        }
+                      ]
+                    }
+                  },
+                  "critical-request-chains": {
+                    "display": "8 chains found",
+                    "details": {
+                      "type": "criticalrequestchain",
+                      "chains": {
+                        "E2923C8D81CBE905F48F4BE6DE621EE7": {
+                          "request": {
+                            "url": "http://127.0.0.1:3000/library/blocks",
+                            "startTime": 572.991149,
+                            "endTime": 573.009695,
+                            "responseReceivedTime": 573.0085339999999,
+                            "transferSize": 25070
+                          },
+                          "children": {
+                            "4411.5": {
+                              "request": {
+                                "url": "http://127.0.0.1:3000/_next/static/chunks/02g3f0b_6ylpp.css",
+                                "startTime": 573.058758,
+                                "endTime": 573.078225,
+                                "responseReceivedTime": 573.07573,
+                                "transferSize": 7188
+                              }
+                            },
+                            "4411.6": {
+                              "request": {
+                                "url": "http://127.0.0.1:3000/_next/static/chunks/0cflo0big_55d.css",
+                                "startTime": 573.059315,
+                                "endTime": 573.086126,
+                                "responseReceivedTime": 573.0767279999999,
+                                "transferSize": 23334
+                              }
+                            },
+                            "4411.7": {
+                              "request": {
+                                "url": "http://127.0.0.1:3000/_next/static/chunks/1bnhgmt9qz6n8.css",
+                                "startTime": 573.059824,
+                                "endTime": 573.079112,
+                                "responseReceivedTime": 573.07645,
+                                "transferSize": 2454
+                              }
+                            },
+                            "4411.8": {
+                              "request": {
+                                "url": "http://127.0.0.1:3000/_next/static/chunks/1_-s_wsi8b2yb.css",
+                                "startTime": 573.060183,
+                                "endTime": 573.082291,
+                                "responseReceivedTime": 573.0793260000002,
+                                "transferSize": 2390
+                              }
+                            },
+                            "4411.9": {
+                              "request": {
+                                "url": "http://127.0.0.1:3000/_next/static/chunks/3uw2dqzjm7dmv.css",
+                                "startTime": 573.060433,
+                                "endTime": 573.082492,
+                                "responseReceivedTime": 573.0784610000001,
+                                "transferSize": 2191
+                              }
+                            },
+                            "4411.10": {
+                              "request": {
+                                "url": "http://127.0.0.1:3000/_next/static/chunks/1f6122uxbhat6.css",
+                                "startTime": 573.060644,
+                                "endTime": 573.086862,
+                                "responseReceivedTime": 573.080979,
+                                "transferSize": 4912
+                              }
+                            },
+                            "4411.11": {
+                              "request": {
+                                "url": "http://127.0.0.1:3000/_next/static/chunks/43pqgmj2huqhv.css",
+                                "startTime": 573.063815,
+                                "endTime": 573.105116,
+                                "responseReceivedTime": 573.089556,
+                                "transferSize": 10228
+                              }
+                            },
+                            "4411.41": {
+                              "request": {
+                                "url": "http://127.0.0.1:3000/manifest.webmanifest",
+                                "startTime": 573.082665,
+                                "endTime": 573.146261,
+                                "responseReceivedTime": 573.1440850000001,
+                                "transferSize": 1167
+                              }
+                            }
+                          }
+                        }
+                      },
+                      "longestChain": {
+                        "duration": 155.1119999999646,
+                        "length": 2,
+                        "transferSize": 1167
+                      }
+                    }
+                  },
+                  "render-blocking-resources": {
+                    "display": "Est savings of 610 ms",
+                    "details": {
+                      "type": "opportunity",
+                      "headings": [
+                        {
+                          "key": "url",
+                          "valueType": "url",
+                          "label": "URL"
+                        },
+                        {
+                          "key": "totalBytes",
+                          "valueType": "bytes",
+                          "label": "Transfer Size"
+                        },
+                        {
+                          "key": "wastedMs",
+                          "valueType": "timespanMs",
+                          "label": "Duration"
+                        }
+                      ],
+                      "items": [
+                        {
+                          "url": "http://127.0.0.1:3000/_next/static/chunks/43pqgmj2huqhv.css",
+                          "totalBytes": 10228,
+                          "wastedMs": 310
+                        },
+                        {
+                          "url": "http://127.0.0.1:3000/_next/static/chunks/1f6122uxbhat6.css",
+                          "totalBytes": 4912,
+                          "wastedMs": 460
+                        },
+                        {
+                          "url": "http://127.0.0.1:3000/_next/static/chunks/0cflo0big_55d.css",
+                          "totalBytes": 23334,
+                          "wastedMs": 760
+                        },
+                        {
+                          "url": "http://127.0.0.1:3000/_next/static/chunks/3uw2dqzjm7dmv.css",
+                          "totalBytes": 2191,
+                          "wastedMs": 310
+                        },
+                        {
+                          "url": "http://127.0.0.1:3000/_next/static/chunks/1_-s_wsi8b2yb.css",
+                          "totalBytes": 2390,
+                          "wastedMs": 310
+                        },
+                        {
+                          "url": "http://127.0.0.1:3000/_next/static/chunks/1bnhgmt9qz6n8.css",
+                          "totalBytes": 2454,
+                          "wastedMs": 310
+                        },
+                        {
+                          "url": "http://127.0.0.1:3000/_next/static/chunks/02g3f0b_6ylpp.css",
+                          "totalBytes": 7188,
+                          "wastedMs": 310
+                        }
+                      ],
+                      "overallSavingsMs": 611
+                    }
+                  },
+                  "render-blocking-insight": {
+                    "display": "Est savings of 660 ms",
+                    "details": {
+                      "type": "table",
+                      "headings": [
+                        {
+                          "key": "url",
+                          "valueType": "url",
+                          "label": "URL"
+                        },
+                        {
+                          "key": "totalBytes",
+                          "valueType": "bytes",
+                          "label": "Transfer Size"
+                        },
+                        {
+                          "key": "wastedMs",
+                          "valueType": "timespanMs",
+                          "label": "Duration"
+                        }
+                      ],
+                      "items": [
+                        {
+                          "url": "http://127.0.0.1:3000/_next/static/chunks/43pqgmj2huqhv.css",
+                          "totalBytes": 10228,
+                          "wastedMs": 310
+                        },
+                        {
+                          "url": "http://127.0.0.1:3000/_next/static/chunks/1f6122uxbhat6.css",
+                          "totalBytes": 4912,
+                          "wastedMs": 460
+                        },
+                        {
+                          "url": "http://127.0.0.1:3000/_next/static/chunks/0cflo0big_55d.css",
+                          "totalBytes": 23334,
+                          "wastedMs": 760
+                        },
+                        {
+                          "url": "http://127.0.0.1:3000/_next/static/chunks/3uw2dqzjm7dmv.css",
+                          "totalBytes": 2191,
+                          "wastedMs": 310
+                        },
+                        {
+                          "url": "http://127.0.0.1:3000/_next/static/chunks/1_-s_wsi8b2yb.css",
+                          "totalBytes": 2390,
+                          "wastedMs": 310
+                        },
+                        {
+                          "url": "http://127.0.0.1:3000/_next/static/chunks/1bnhgmt9qz6n8.css",
+                          "totalBytes": 2454,
+                          "wastedMs": 310
+                        },
+                        {
+                          "url": "http://127.0.0.1:3000/_next/static/chunks/02g3f0b_6ylpp.css",
+                          "totalBytes": 7188,
+                          "wastedMs": 310
+                        }
+                      ]
+                    }
+                  }
+                }
+              }
+            },
+            {
+              "kind": "V8_LH_CHAIN",
+              "data": {
+                "group": "lh/v7-pack-bloom",
+                "file": "lh/v7-pack-bloom/library-bloom-baseline-2.json",
+                "lcp": 3619.0592,
+                "audits": {
+                  "largest-contentful-paint-element": {
+                    "display": "3,620 ms",
+                    "details": {
+                      "type": "list",
+                      "items": [
+                        {
+                          "type": "table",
+                          "headings": [
+                            {
+                              "key": "node",
+                              "valueType": "node",
+                              "label": "Element"
+                            }
+                          ],
+                          "items": [
+                            {
+                              "node": {
+                                "type": "node",
+                                "lhId": "page-0-P",
+                                "path": "1,HTML,1,BODY,3,MAIN,2,HEADER,1,P",
+                                "selector": "body > main.wf-docs > header.wf-docs-intro > p.wf-docs-summary",
+                                "boundingRect": {
+                                  "top": 243,
+                                  "bottom": 340,
+                                  "left": 21,
+                                  "right": 391,
+                                  "width": 371,
+                                  "height": 97
+                                },
+                                "snippet": "<p class=\"wf-docs-summary\">",
+                                "nodeLabel": "Soft hand-painted SVG gradient characters that recolor cleanly from any custom …"
+                              }
+                            }
+                          ]
+                        },
+                        {
+                          "type": "table",
+                          "headings": [
+                            {
+                              "key": "phase",
+                              "valueType": "text",
+                              "label": "Phase"
+                            },
+                            {
+                              "key": "percent",
+                              "valueType": "text",
+                              "label": "% of LCP"
+                            },
+                            {
+                              "key": "timing",
+                              "valueType": "ms",
+                              "label": "Timing"
+                            }
+                          ],
+                          "items": [
+                            {
+                              "phase": "TTFB",
+                              "timing": 454.7648,
+                              "percent": "13%"
+                            },
+                            {
+                              "phase": "Load Delay",
+                              "timing": 0,
+                              "percent": "0%"
+                            },
+                            {
+                              "phase": "Load Time",
+                              "timing": 0,
+                              "percent": "0%"
+                            },
+                            {
+                              "phase": "Render Delay",
+                              "timing": 3164.2944,
+                              "percent": "87%"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  },
+                  "lcp-discovery-insight": {
+                    "display": null,
+                    "details": {}
+                  },
+                  "network-dependency-tree-insight": {
+                    "display": null,
+                    "details": {
+                      "type": "list",
+                      "items": [
+                        {
+                          "type": "list-section",
+                          "value": {
+                            "type": "network-tree",
+                            "chains": {
+                              "84079AECB22A868454EA7C05EAD0AC94": {
+                                "url": "http://127.0.0.1:3000/library/bloom",
+                                "navStartToEndTime": 64,
+                                "transferSize": 21934,
+                                "isLongest": true,
+                                "children": {
+                                  "4627.41": {
+                                    "url": "http://127.0.0.1:3000/manifest.webmanifest",
+                                    "navStartToEndTime": 94,
+                                    "transferSize": 1167,
+                                    "isLongest": true,
+                                    "children": {}
+                                  },
+                                  "4627.11": {
+                                    "url": "http://127.0.0.1:3000/_next/static/chunks/43pqgmj2huqhv.css",
+                                    "navStartToEndTime": 94,
+                                    "transferSize": 10228,
+                                    "children": {}
+                                  },
+                                  "4627.10": {
+                                    "url": "http://127.0.0.1:3000/_next/static/chunks/1f6122uxbhat6.css",
+                                    "navStartToEndTime": 93,
+                                    "transferSize": 4912,
+                                    "children": {}
+                                  },
+                                  "4627.6": {
+                                    "url": "http://127.0.0.1:3000/_next/static/chunks/0cflo0big_55d.css",
+                                    "navStartToEndTime": 93,
+                                    "transferSize": 23334,
+                                    "children": {}
+                                  },
+                                  "4627.9": {
+                                    "url": "http://127.0.0.1:3000/_next/static/chunks/3uw2dqzjm7dmv.css",
+                                    "navStartToEndTime": 82,
+                                    "transferSize": 2191,
+                                    "children": {}
+                                  },
+                                  "4627.7": {
+                                    "url": "http://127.0.0.1:3000/_next/static/chunks/1bnhgmt9qz6n8.css",
+                                    "navStartToEndTime": 80,
+                                    "transferSize": 2454,
+                                    "children": {}
+                                  },
+                                  "4627.5": {
+                                    "url": "http://127.0.0.1:3000/_next/static/chunks/017htcpr2ktik.css",
+                                    "navStartToEndTime": 80,
+                                    "transferSize": 7181,
+                                    "children": {}
+                                  },
+                                  "4627.8": {
+                                    "url": "http://127.0.0.1:3000/_next/static/chunks/1_-s_wsi8b2yb.css",
+                                    "navStartToEndTime": 79,
+                                    "transferSize": 2390,
+                                    "children": {}
+                                  }
+                                }
+                              }
+                            },
+                            "longestChain": {
+                              "duration": 94
+                            }
+                          }
+                        },
+                        {
+                          "type": "list-section",
+                          "title": "Preconnected origins",
+                          "description": "[preconnect](https://developer.chrome.com/docs/lighthouse/performance/uses-rel-preconnect/) hints help the browser establish a connection earlier in the page load, saving time when the first request for that origin is made. The following are the origins that the page preconnected to.",
+                          "value": {
+                            "type": "text",
+                            "value": "no origins were preconnected"
+                          }
+                        },
+                        {
+                          "type": "list-section",
+                          "title": "Preconnect candidates",
+                          "description": "Add [preconnect](https://developer.chrome.com/docs/lighthouse/performance/uses-rel-preconnect/) hints to your most important origins, but try to use no more than 4.",
+                          "value": {
+                            "type": "text",
+                            "value": "No additional origins are good candidates for preconnecting"
+                          }
+                        }
+                      ]
+                    }
+                  },
+                  "critical-request-chains": {
+                    "display": "8 chains found",
+                    "details": {
+                      "type": "criticalrequestchain",
+                      "chains": {
+                        "84079AECB22A868454EA7C05EAD0AC94": {
+                          "request": {
+                            "url": "http://127.0.0.1:3000/library/bloom",
+                            "startTime": 139.754943,
+                            "endTime": 139.762861,
+                            "responseReceivedTime": 139.761921,
+                            "transferSize": 21934
+                          },
+                          "children": {
+                            "4627.5": {
+                              "request": {
+                                "url": "http://127.0.0.1:3000/_next/static/chunks/017htcpr2ktik.css",
+                                "startTime": 139.819269,
+                                "endTime": 139.831997,
+                                "responseReceivedTime": 139.828495,
+                                "transferSize": 7181
+                              }
+                            },
+                            "4627.6": {
+                              "request": {
+                                "url": "http://127.0.0.1:3000/_next/static/chunks/0cflo0big_55d.css",
+                                "startTime": 139.81997,
+                                "endTime": 139.841536,
+                                "responseReceivedTime": 139.829159,
+                                "transferSize": 23334
+                              }
+                            },
+                            "4627.7": {
+                              "request": {
+                                "url": "http://127.0.0.1:3000/_next/static/chunks/1bnhgmt9qz6n8.css",
+                                "startTime": 139.820329,
+                                "endTime": 139.832205,
+                                "responseReceivedTime": 139.8289,
+                                "transferSize": 2454
+                              }
+                            },
+                            "4627.8": {
+                              "request": {
+                                "url": "http://127.0.0.1:3000/_next/static/chunks/1_-s_wsi8b2yb.css",
+                                "startTime": 139.820687,
+                                "endTime": 139.832544,
+                                "responseReceivedTime": 139.83162900000002,
+                                "transferSize": 2390
+                              }
+                            },
+                            "4627.9": {
+                              "request": {
+                                "url": "http://127.0.0.1:3000/_next/static/chunks/3uw2dqzjm7dmv.css",
+                                "startTime": 139.821116,
+                                "endTime": 139.835422,
+                                "responseReceivedTime": 139.83235899999997,
+                                "transferSize": 2191
+                              }
+                            },
+                            "4627.10": {
+                              "request": {
+                                "url": "http://127.0.0.1:3000/_next/static/chunks/1f6122uxbhat6.css",
+                                "startTime": 139.821348,
+                                "endTime": 139.842332,
+                                "responseReceivedTime": 139.83850700000002,
+                                "transferSize": 4912
+                              }
+                            },
+                            "4627.11": {
+                              "request": {
+                                "url": "http://127.0.0.1:3000/_next/static/chunks/43pqgmj2huqhv.css",
+                                "startTime": 139.821883,
+                                "endTime": 139.843632,
+                                "responseReceivedTime": 139.840795,
+                                "transferSize": 10228
+                              }
+                            },
+                            "4627.41": {
+                              "request": {
+                                "url": "http://127.0.0.1:3000/manifest.webmanifest",
+                                "startTime": 139.83279,
+                                "endTime": 139.844357,
+                                "responseReceivedTime": 139.83796099999998,
+                                "transferSize": 1167
+                              }
+                            }
+                          }
+                        }
+                      },
+                      "longestChain": {
+                        "duration": 89.41399999998976,
+                        "length": 2,
+                        "transferSize": 1167
+                      }
+                    }
+                  },
+                  "render-blocking-resources": {
+                    "display": "Est savings of 750 ms",
+                    "details": {
+                      "type": "opportunity",
+                      "headings": [
+                        {
+                          "key": "url",
+                          "valueType": "url",
+                          "label": "URL"
+                        },
+                        {
+                          "key": "totalBytes",
+                          "valueType": "bytes",
+                          "label": "Transfer Size"
+                        },
+                        {
+                          "key": "wastedMs",
+                          "valueType": "timespanMs",
+                          "label": "Duration"
+                        }
+                      ],
+                      "items": [
+                        {
+                          "url": "http://127.0.0.1:3000/_next/static/chunks/43pqgmj2huqhv.css",
+                          "totalBytes": 10228,
+                          "wastedMs": 305
+                        },
+                        {
+                          "url": "http://127.0.0.1:3000/_next/static/chunks/1f6122uxbhat6.css",
+                          "totalBytes": 4912,
+                          "wastedMs": 455
+                        },
+                        {
+                          "url": "http://127.0.0.1:3000/_next/static/chunks/0cflo0big_55d.css",
+                          "totalBytes": 23334,
+                          "wastedMs": 755
+                        },
+                        {
+                          "url": "http://127.0.0.1:3000/_next/static/chunks/3uw2dqzjm7dmv.css",
+                          "totalBytes": 2191,
+                          "wastedMs": 305
+                        },
+                        {
+                          "url": "http://127.0.0.1:3000/_next/static/chunks/1bnhgmt9qz6n8.css",
+                          "totalBytes": 2454,
+                          "wastedMs": 305
+                        },
+                        {
+                          "url": "http://127.0.0.1:3000/_next/static/chunks/017htcpr2ktik.css",
+                          "totalBytes": 7181,
+                          "wastedMs": 305
+                        },
+                        {
+                          "url": "http://127.0.0.1:3000/_next/static/chunks/1_-s_wsi8b2yb.css",
+                          "totalBytes": 2390,
+                          "wastedMs": 305
+                        }
+                      ],
+                      "overallSavingsMs": 753
+                    }
+                  },
+                  "render-blocking-insight": {
+                    "display": "Est savings of 750 ms",
+                    "details": {
+                      "type": "table",
+                      "headings": [
+                        {
+                          "key": "url",
+                          "valueType": "url",
+                          "label": "URL"
+                        },
+                        {
+                          "key": "totalBytes",
+                          "valueType": "bytes",
+                          "label": "Transfer Size"
+                        },
+                        {
+                          "key": "wastedMs",
+                          "valueType": "timespanMs",
+                          "label": "Duration"
+                        }
+                      ],
+                      "items": [
+                        {
+                          "url": "http://127.0.0.1:3000/_next/static/chunks/43pqgmj2huqhv.css",
+                          "totalBytes": 10228,
+                          "wastedMs": 305
+                        },
+                        {
+                          "url": "http://127.0.0.1:3000/_next/static/chunks/1f6122uxbhat6.css",
+                          "totalBytes": 4912,
+                          "wastedMs": 455
+                        },
+                        {
+                          "url": "http://127.0.0.1:3000/_next/static/chunks/0cflo0big_55d.css",
+                          "totalBytes": 23334,
+                          "wastedMs": 755
+                        },
+                        {
+                          "url": "http://127.0.0.1:3000/_next/static/chunks/3uw2dqzjm7dmv.css",
+                          "totalBytes": 2191,
+                          "wastedMs": 305
+                        },
+                        {
+                          "url": "http://127.0.0.1:3000/_next/static/chunks/1bnhgmt9qz6n8.css",
+                          "totalBytes": 2454,
+                          "wastedMs": 305
+                        },
+                        {
+                          "url": "http://127.0.0.1:3000/_next/static/chunks/017htcpr2ktik.css",
+                          "totalBytes": 7181,
+                          "wastedMs": 305
+                        },
+                        {
+                          "url": "http://127.0.0.1:3000/_next/static/chunks/1_-s_wsi8b2yb.css",
+                          "totalBytes": 2390,
+                          "wastedMs": 305
+                        }
+                      ]
+                    }
+                  }
+                }
+              }
+            },
+            {
+              "kind": "V8_LH_CHAIN",
+              "data": {
+                "group": "lh/v7-pack-doodles",
+                "file": "lh/v7-pack-doodles/library-doodles-baseline-5.json",
+                "lcp": 3620.6076,
+                "audits": {
+                  "largest-contentful-paint-element": {
+                    "display": "3,620 ms",
+                    "details": {
+                      "type": "list",
+                      "items": [
+                        {
+                          "type": "table",
+                          "headings": [
+                            {
+                              "key": "node",
+                              "valueType": "node",
+                              "label": "Element"
+                            }
+                          ],
+                          "items": [
+                            {
+                              "node": {
+                                "type": "node",
+                                "lhId": "page-0-P",
+                                "path": "1,HTML,1,BODY,3,MAIN,2,HEADER,1,P",
+                                "selector": "body > main.wf-docs > header.wf-docs-intro > p.wf-docs-summary",
+                                "boundingRect": {
+                                  "top": 243,
+                                  "bottom": 340,
+                                  "left": 21,
+                                  "right": 391,
+                                  "width": 371,
+                                  "height": 97
+                                },
+                                "snippet": "<p class=\"wf-docs-summary\">",
+                                "nodeLabel": "Hand-drawn expressive SVG faces with organic ink lines, subtle idle motion, cur…"
+                              }
+                            }
+                          ]
+                        },
+                        {
+                          "type": "table",
+                          "headings": [
+                            {
+                              "key": "phase",
+                              "valueType": "text",
+                              "label": "Phase"
+                            },
+                            {
+                              "key": "percent",
+                              "valueType": "text",
+                              "label": "% of LCP"
+                            },
+                            {
+                              "key": "timing",
+                              "valueType": "ms",
+                              "label": "Timing"
+                            }
+                          ],
+                          "items": [
+                            {
+                              "phase": "TTFB",
+                              "timing": 455.1519,
+                              "percent": "13%"
+                            },
+                            {
+                              "phase": "Load Delay",
+                              "timing": 0,
+                              "percent": "0%"
+                            },
+                            {
+                              "phase": "Load Time",
+                              "timing": 0,
+                              "percent": "0%"
+                            },
+                            {
+                              "phase": "Render Delay",
+                              "timing": 3165.4557,
+                              "percent": "87%"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  },
+                  "lcp-discovery-insight": {
+                    "display": null,
+                    "details": {}
+                  },
+                  "network-dependency-tree-insight": {
+                    "display": null,
+                    "details": {
+                      "type": "list",
+                      "items": [
+                        {
+                          "type": "list-section",
+                          "value": {
+                            "type": "network-tree",
+                            "chains": {
+                              "EA23A09EACFBD54941BC1264E0970C43": {
+                                "url": "http://127.0.0.1:3000/library/doodles",
+                                "navStartToEndTime": 54,
+                                "transferSize": 41017,
+                                "isLongest": true,
+                                "children": {
+                                  "5769.41": {
+                                    "url": "http://127.0.0.1:3000/manifest.webmanifest",
+                                    "navStartToEndTime": 98,
+                                    "transferSize": 1167,
+                                    "isLongest": true,
+                                    "children": {}
+                                  },
+                                  "5769.11": {
+                                    "url": "http://127.0.0.1:3000/_next/static/chunks/43pqgmj2huqhv.css",
+                                    "navStartToEndTime": 97,
+                                    "transferSize": 10228,
+                                    "children": {}
+                                  },
+                                  "5769.6": {
+                                    "url": "http://127.0.0.1:3000/_next/static/chunks/0cflo0big_55d.css",
+                                    "navStartToEndTime": 96,
+                                    "transferSize": 23334,
+                                    "children": {}
+                                  },
+                                  "5769.9": {
+                                    "url": "http://127.0.0.1:3000/_next/static/chunks/3uw2dqzjm7dmv.css",
+                                    "navStartToEndTime": 77,
+                                    "transferSize": 2191,
+                                    "children": {}
+                                  },
+                                  "5769.10": {
+                                    "url": "http://127.0.0.1:3000/_next/static/chunks/1f6122uxbhat6.css",
+                                    "navStartToEndTime": 77,
+                                    "transferSize": 4912,
+                                    "children": {}
+                                  },
+                                  "5769.8": {
+                                    "url": "http://127.0.0.1:3000/_next/static/chunks/1_-s_wsi8b2yb.css",
+                                    "navStartToEndTime": 76,
+                                    "transferSize": 2390,
+                                    "children": {}
+                                  },
+                                  "5769.7": {
+                                    "url": "http://127.0.0.1:3000/_next/static/chunks/1bnhgmt9qz6n8.css",
+                                    "navStartToEndTime": 76,
+                                    "transferSize": 2454,
+                                    "children": {}
+                                  },
+                                  "5769.5": {
+                                    "url": "http://127.0.0.1:3000/_next/static/chunks/017htcpr2ktik.css",
+                                    "navStartToEndTime": 75,
+                                    "transferSize": 7181,
+                                    "children": {}
+                                  }
+                                }
+                              }
+                            },
+                            "longestChain": {
+                              "duration": 98
+                            }
+                          }
+                        },
+                        {
+                          "type": "list-section",
+                          "title": "Preconnected origins",
+                          "description": "[preconnect](https://developer.chrome.com/docs/lighthouse/performance/uses-rel-preconnect/) hints help the browser establish a connection earlier in the page load, saving time when the first request for that origin is made. The following are the origins that the page preconnected to.",
+                          "value": {
+                            "type": "text",
+                            "value": "no origins were preconnected"
+                          }
+                        },
+                        {
+                          "type": "list-section",
+                          "title": "Preconnect candidates",
+                          "description": "Add [preconnect](https://developer.chrome.com/docs/lighthouse/performance/uses-rel-preconnect/) hints to your most important origins, but try to use no more than 4.",
+                          "value": {
+                            "type": "text",
+                            "value": "No additional origins are good candidates for preconnecting"
+                          }
+                        }
+                      ]
+                    }
+                  },
+                  "critical-request-chains": {
+                    "display": "8 chains found",
+                    "details": {
+                      "type": "criticalrequestchain",
+                      "chains": {
+                        "EA23A09EACFBD54941BC1264E0970C43": {
+                          "request": {
+                            "url": "http://127.0.0.1:3000/library/doodles",
+                            "startTime": 232.519517,
+                            "endTime": 232.528455,
+                            "responseReceivedTime": 232.52557000000004,
+                            "transferSize": 41017
+                          },
+                          "children": {
+                            "5769.5": {
+                              "request": {
+                                "url": "http://127.0.0.1:3000/_next/static/chunks/017htcpr2ktik.css",
+                                "startTime": 232.57546,
+                                "endTime": 232.588936,
+                                "responseReceivedTime": 232.58509399999997,
+                                "transferSize": 7181
+                              }
+                            },
+                            "5769.6": {
+                              "request": {
+                                "url": "http://127.0.0.1:3000/_next/static/chunks/0cflo0big_55d.css",
+                                "startTime": 232.575858,
+                                "endTime": 232.597254,
+                                "responseReceivedTime": 232.58779700000002,
+                                "transferSize": 23334
+                              }
+                            },
+                            "5769.7": {
+                              "request": {
+                                "url": "http://127.0.0.1:3000/_next/static/chunks/1bnhgmt9qz6n8.css",
+                                "startTime": 232.576393,
+                                "endTime": 232.588062,
+                                "responseReceivedTime": 232.587199,
+                                "transferSize": 2454
+                              }
+                            },
+                            "5769.8": {
+                              "request": {
+                                "url": "http://127.0.0.1:3000/_next/static/chunks/1_-s_wsi8b2yb.css",
+                                "startTime": 232.576701,
+                                "endTime": 232.58843599999997,
+                                "responseReceivedTime": 232.587505,
+                                "transferSize": 2390
+                              }
+                            },
+                            "5769.9": {
+                              "request": {
+                                "url": "http://127.0.0.1:3000/_next/static/chunks/3uw2dqzjm7dmv.css",
+                                "startTime": 232.576898,
+                                "endTime": 232.590677,
+                                "responseReceivedTime": 232.588227,
+                                "transferSize": 2191
+                              }
+                            },
+                            "5769.10": {
+                              "request": {
+                                "url": "http://127.0.0.1:3000/_next/static/chunks/1f6122uxbhat6.css",
+                                "startTime": 232.577176,
+                                "endTime": 232.591148,
+                                "responseReceivedTime": 232.590053,
+                                "transferSize": 4912
+                              }
+                            },
+                            "5769.11": {
+                              "request": {
+                                "url": "http://127.0.0.1:3000/_next/static/chunks/43pqgmj2huqhv.css",
+                                "startTime": 232.577445,
+                                "endTime": 232.601966,
+                                "responseReceivedTime": 232.596021,
+                                "transferSize": 10228
+                              }
+                            },
+                            "5769.41": {
+                              "request": {
+                                "url": "http://127.0.0.1:3000/manifest.webmanifest",
+                                "startTime": 232.590329,
+                                "endTime": 232.602697,
+                                "responseReceivedTime": 232.59545799999998,
+                                "transferSize": 1167
+                              }
+                            }
+                          }
+                        }
+                      },
+                      "longestChain": {
+                        "duration": 83.17999999999302,
+                        "length": 2,
+                        "transferSize": 1167
+                      }
+                    }
+                  },
+                  "render-blocking-resources": {
+                    "display": "Est savings of 530 ms",
+                    "details": {
+                      "type": "opportunity",
+                      "headings": [
+                        {
+                          "key": "url",
+                          "valueType": "url",
+                          "label": "URL"
+                        },
+                        {
+                          "key": "totalBytes",
+                          "valueType": "bytes",
+                          "label": "Transfer Size"
+                        },
+                        {
+                          "key": "wastedMs",
+                          "valueType": "timespanMs",
+                          "label": "Duration"
+                        }
+                      ],
+                      "items": [
+                        {
+                          "url": "http://127.0.0.1:3000/_next/static/chunks/43pqgmj2huqhv.css",
+                          "totalBytes": 10228,
+                          "wastedMs": 305
+                        },
+                        {
+                          "url": "http://127.0.0.1:3000/_next/static/chunks/0cflo0big_55d.css",
+                          "totalBytes": 23334,
+                          "wastedMs": 755
+                        },
+                        {
+                          "url": "http://127.0.0.1:3000/_next/static/chunks/3uw2dqzjm7dmv.css",
+                          "totalBytes": 2191,
+                          "wastedMs": 305
+                        },
+                        {
+                          "url": "http://127.0.0.1:3000/_next/static/chunks/1f6122uxbhat6.css",
+                          "totalBytes": 4912,
+                          "wastedMs": 455
+                        },
+                        {
+                          "url": "http://127.0.0.1:3000/_next/static/chunks/1_-s_wsi8b2yb.css",
+                          "totalBytes": 2390,
+                          "wastedMs": 305
+                        },
+                        {
+                          "url": "http://127.0.0.1:3000/_next/static/chunks/1bnhgmt9qz6n8.css",
+                          "totalBytes": 2454,
+                          "wastedMs": 305
+                        },
+                        {
+                          "url": "http://127.0.0.1:3000/_next/static/chunks/017htcpr2ktik.css",
+                          "totalBytes": 7181,
+                          "wastedMs": 305
+                        }
+                      ],
+                      "overallSavingsMs": 534
+                    }
+                  },
+                  "render-blocking-insight": {
+                    "display": "Est savings of 680 ms",
+                    "details": {
+                      "type": "table",
+                      "headings": [
+                        {
+                          "key": "url",
+                          "valueType": "url",
+                          "label": "URL"
+                        },
+                        {
+                          "key": "totalBytes",
+                          "valueType": "bytes",
+                          "label": "Transfer Size"
+                        },
+                        {
+                          "key": "wastedMs",
+                          "valueType": "timespanMs",
+                          "label": "Duration"
+                        }
+                      ],
+                      "items": [
+                        {
+                          "url": "http://127.0.0.1:3000/_next/static/chunks/43pqgmj2huqhv.css",
+                          "totalBytes": 10228,
+                          "wastedMs": 305
+                        },
+                        {
+                          "url": "http://127.0.0.1:3000/_next/static/chunks/0cflo0big_55d.css",
+                          "totalBytes": 23334,
+                          "wastedMs": 755
+                        },
+                        {
+                          "url": "http://127.0.0.1:3000/_next/static/chunks/3uw2dqzjm7dmv.css",
+                          "totalBytes": 2191,
+                          "wastedMs": 305
+                        },
+                        {
+                          "url": "http://127.0.0.1:3000/_next/static/chunks/1f6122uxbhat6.css",
+                          "totalBytes": 4912,
+                          "wastedMs": 455
+                        },
+                        {
+                          "url": "http://127.0.0.1:3000/_next/static/chunks/1_-s_wsi8b2yb.css",
+                          "totalBytes": 2390,
+                          "wastedMs": 305
+                        },
+                        {
+                          "url": "http://127.0.0.1:3000/_next/static/chunks/1bnhgmt9qz6n8.css",
+                          "totalBytes": 2454,
+                          "wastedMs": 305
+                        },
+                        {
+                          "url": "http://127.0.0.1:3000/_next/static/chunks/017htcpr2ktik.css",
+                          "totalBytes": 7181,
+                          "wastedMs": 305
+                        }
+                      ]
+                    }
+                  }
+                }
+              }
+            },
+            {
+              "kind": "V8_LH_CHAIN",
+              "data": {
+                "group": "lh/v7-pack-pixels",
+                "file": "lh/v7-pack-pixels/library-pixels-baseline-5.json",
+                "lcp": 3619.5156,
+                "audits": {
+                  "largest-contentful-paint-element": {
+                    "display": "3,620 ms",
+                    "details": {
+                      "type": "list",
+                      "items": [
+                        {
+                          "type": "table",
+                          "headings": [
+                            {
+                              "key": "node",
+                              "valueType": "node",
+                              "label": "Element"
+                            }
+                          ],
+                          "items": [
+                            {
+                              "node": {
+                                "type": "node",
+                                "lhId": "page-0-P",
+                                "path": "1,HTML,1,BODY,3,MAIN,2,HEADER,1,P",
+                                "selector": "body > main.wf-docs > header.wf-docs-intro > p.wf-docs-summary",
+                                "boundingRect": {
+                                  "top": 243,
+                                  "bottom": 340,
+                                  "left": 21,
+                                  "right": 391,
+                                  "width": 371,
+                                  "height": 97
+                                },
+                                "snippet": "<p class=\"wf-docs-summary\">",
+                                "nodeLabel": "Handcrafted 8-bit pixel art SVG sprites with hats, headphones, crowns, and cat …"
+                              }
+                            }
+                          ]
+                        },
+                        {
+                          "type": "table",
+                          "headings": [
+                            {
+                              "key": "phase",
+                              "valueType": "text",
+                              "label": "Phase"
+                            },
+                            {
+                              "key": "percent",
+                              "valueType": "text",
+                              "label": "% of LCP"
+                            },
+                            {
+                              "key": "timing",
+                              "valueType": "ms",
+                              "label": "Timing"
+                            }
+                          ],
+                          "items": [
+                            {
+                              "phase": "TTFB",
+                              "timing": 454.8789,
+                              "percent": "13%"
+                            },
+                            {
+                              "phase": "Load Delay",
+                              "timing": 0,
+                              "percent": "0%"
+                            },
+                            {
+                              "phase": "Load Time",
+                              "timing": 0,
+                              "percent": "0%"
+                            },
+                            {
+                              "phase": "Render Delay",
+                              "timing": 3164.6367,
+                              "percent": "87%"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  },
+                  "lcp-discovery-insight": {
+                    "display": null,
+                    "details": {}
+                  },
+                  "network-dependency-tree-insight": {
+                    "display": null,
+                    "details": {
+                      "type": "list",
+                      "items": [
+                        {
+                          "type": "list-section",
+                          "value": {
+                            "type": "network-tree",
+                            "chains": {
+                              "B55FFFC1A56FA9224149D4332F210F30": {
+                                "url": "http://127.0.0.1:3000/library/pixels",
+                                "navStartToEndTime": 35,
+                                "transferSize": 24274,
+                                "isLongest": true,
+                                "children": {
+                                  "5567.41": {
+                                    "url": "http://127.0.0.1:3000/manifest.webmanifest",
+                                    "navStartToEndTime": 68,
+                                    "transferSize": 1167,
+                                    "isLongest": true,
+                                    "children": {}
+                                  },
+                                  "5567.11": {
+                                    "url": "http://127.0.0.1:3000/_next/static/chunks/43pqgmj2huqhv.css",
+                                    "navStartToEndTime": 63,
+                                    "transferSize": 10228,
+                                    "children": {}
+                                  },
+                                  "5567.10": {
+                                    "url": "http://127.0.0.1:3000/_next/static/chunks/1f6122uxbhat6.css",
+                                    "navStartToEndTime": 62,
+                                    "transferSize": 4912,
+                                    "children": {}
+                                  },
+                                  "5567.7": {
+                                    "url": "http://127.0.0.1:3000/_next/static/chunks/1bnhgmt9qz6n8.css",
+                                    "navStartToEndTime": 62,
+                                    "transferSize": 2454,
+                                    "children": {}
+                                  },
+                                  "5567.6": {
+                                    "url": "http://127.0.0.1:3000/_next/static/chunks/0cflo0big_55d.css",
+                                    "navStartToEndTime": 60,
+                                    "transferSize": 23334,
+                                    "children": {}
+                                  },
+                                  "5567.5": {
+                                    "url": "http://127.0.0.1:3000/_next/static/chunks/017htcpr2ktik.css",
+                                    "navStartToEndTime": 55,
+                                    "transferSize": 7181,
+                                    "children": {}
+                                  },
+                                  "5567.9": {
+                                    "url": "http://127.0.0.1:3000/_next/static/chunks/3uw2dqzjm7dmv.css",
+                                    "navStartToEndTime": 51,
+                                    "transferSize": 2191,
+                                    "children": {}
+                                  },
+                                  "5567.8": {
+                                    "url": "http://127.0.0.1:3000/_next/static/chunks/1_-s_wsi8b2yb.css",
+                                    "navStartToEndTime": 50,
+                                    "transferSize": 2390,
+                                    "children": {}
+                                  }
+                                }
+                              }
+                            },
+                            "longestChain": {
+                              "duration": 68
+                            }
+                          }
+                        },
+                        {
+                          "type": "list-section",
+                          "title": "Preconnected origins",
+                          "description": "[preconnect](https://developer.chrome.com/docs/lighthouse/performance/uses-rel-preconnect/) hints help the browser establish a connection earlier in the page load, saving time when the first request for that origin is made. The following are the origins that the page preconnected to.",
+                          "value": {
+                            "type": "text",
+                            "value": "no origins were preconnected"
+                          }
+                        },
+                        {
+                          "type": "list-section",
+                          "title": "Preconnect candidates",
+                          "description": "Add [preconnect](https://developer.chrome.com/docs/lighthouse/performance/uses-rel-preconnect/) hints to your most important origins, but try to use no more than 4.",
+                          "value": {
+                            "type": "text",
+                            "value": "No additional origins are good candidates for preconnecting"
+                          }
+                        }
+                      ]
+                    }
+                  },
+                  "critical-request-chains": {
+                    "display": "8 chains found",
+                    "details": {
+                      "type": "criticalrequestchain",
+                      "chains": {
+                        "B55FFFC1A56FA9224149D4332F210F30": {
+                          "request": {
+                            "url": "http://127.0.0.1:3000/library/pixels",
+                            "startTime": 213.0717,
+                            "endTime": 213.07816,
+                            "responseReceivedTime": 213.07724399999998,
+                            "transferSize": 24274
+                          },
+                          "children": {
+                            "5567.5": {
+                              "request": {
+                                "url": "http://127.0.0.1:3000/_next/static/chunks/017htcpr2ktik.css",
+                                "startTime": 213.106829,
+                                "endTime": 213.120798,
+                                "responseReceivedTime": 213.11772200000001,
+                                "transferSize": 7181
+                              }
+                            },
+                            "5567.6": {
+                              "request": {
+                                "url": "http://127.0.0.1:3000/_next/static/chunks/0cflo0big_55d.css",
+                                "startTime": 213.107427,
+                                "endTime": 213.121802,
+                                "responseReceivedTime": 213.118025,
+                                "transferSize": 23334
+                              }
+                            },
+                            "5567.7": {
+                              "request": {
+                                "url": "http://127.0.0.1:3000/_next/static/chunks/1bnhgmt9qz6n8.css",
+                                "startTime": 213.107747,
+                                "endTime": 213.122059,
+                                "responseReceivedTime": 213.115961,
+                                "transferSize": 2454
+                              }
+                            },
+                            "5567.8": {
+                              "request": {
+                                "url": "http://127.0.0.1:3000/_next/static/chunks/1_-s_wsi8b2yb.css",
+                                "startTime": 213.108016,
+                                "endTime": 213.118228,
+                                "responseReceivedTime": 213.11695699999999,
+                                "transferSize": 2390
+                              }
+                            },
+                            "5567.9": {
+                              "request": {
+                                "url": "http://127.0.0.1:3000/_next/static/chunks/3uw2dqzjm7dmv.css",
+                                "startTime": 213.110737,
+                                "endTime": 213.120146,
+                                "responseReceivedTime": 213.11944699999998,
+                                "transferSize": 2191
+                              }
+                            },
+                            "5567.10": {
+                              "request": {
+                                "url": "http://127.0.0.1:3000/_next/static/chunks/1f6122uxbhat6.css",
+                                "startTime": 213.110967,
+                                "endTime": 213.12293500000004,
+                                "responseReceivedTime": 213.11976899999996,
+                                "transferSize": 4912
+                              }
+                            },
+                            "5567.11": {
+                              "request": {
+                                "url": "http://127.0.0.1:3000/_next/static/chunks/43pqgmj2huqhv.css",
+                                "startTime": 213.111441,
+                                "endTime": 213.124301,
+                                "responseReceivedTime": 213.12331700000001,
+                                "transferSize": 10228
+                              }
+                            },
+                            "5567.41": {
+                              "request": {
+                                "url": "http://127.0.0.1:3000/manifest.webmanifest",
+                                "startTime": 213.122303,
+                                "endTime": 213.130401,
+                                "responseReceivedTime": 213.127773,
+                                "transferSize": 1167
+                              }
+                            }
+                          }
+                        }
+                      },
+                      "longestChain": {
+                        "duration": 58.701000000030035,
+                        "length": 2,
+                        "transferSize": 1167
+                      }
+                    }
+                  },
+                  "render-blocking-resources": {
+                    "display": "Est savings of 660 ms",
+                    "details": {
+                      "type": "opportunity",
+                      "headings": [
+                        {
+                          "key": "url",
+                          "valueType": "url",
+                          "label": "URL"
+                        },
+                        {
+                          "key": "totalBytes",
+                          "valueType": "bytes",
+                          "label": "Transfer Size"
+                        },
+                        {
+                          "key": "wastedMs",
+                          "valueType": "timespanMs",
+                          "label": "Duration"
+                        }
+                      ],
+                      "items": [
+                        {
+                          "url": "http://127.0.0.1:3000/_next/static/chunks/43pqgmj2huqhv.css",
+                          "totalBytes": 10228,
+                          "wastedMs": 305
+                        },
+                        {
+                          "url": "http://127.0.0.1:3000/_next/static/chunks/1f6122uxbhat6.css",
+                          "totalBytes": 4912,
+                          "wastedMs": 455
+                        },
+                        {
+                          "url": "http://127.0.0.1:3000/_next/static/chunks/1bnhgmt9qz6n8.css",
+                          "totalBytes": 2454,
+                          "wastedMs": 305
+                        },
+                        {
+                          "url": "http://127.0.0.1:3000/_next/static/chunks/0cflo0big_55d.css",
+                          "totalBytes": 23334,
+                          "wastedMs": 755
+                        },
+                        {
+                          "url": "http://127.0.0.1:3000/_next/static/chunks/017htcpr2ktik.css",
+                          "totalBytes": 7181,
+                          "wastedMs": 305
+                        },
+                        {
+                          "url": "http://127.0.0.1:3000/_next/static/chunks/3uw2dqzjm7dmv.css",
+                          "totalBytes": 2191,
+                          "wastedMs": 305
+                        },
+                        {
+                          "url": "http://127.0.0.1:3000/_next/static/chunks/1_-s_wsi8b2yb.css",
+                          "totalBytes": 2390,
+                          "wastedMs": 305
+                        }
+                      ],
+                      "overallSavingsMs": 655
+                    }
+                  },
+                  "render-blocking-insight": {
+                    "display": "Est savings of 690 ms",
+                    "details": {
+                      "type": "table",
+                      "headings": [
+                        {
+                          "key": "url",
+                          "valueType": "url",
+                          "label": "URL"
+                        },
+                        {
+                          "key": "totalBytes",
+                          "valueType": "bytes",
+                          "label": "Transfer Size"
+                        },
+                        {
+                          "key": "wastedMs",
+                          "valueType": "timespanMs",
+                          "label": "Duration"
+                        }
+                      ],
+                      "items": [
+                        {
+                          "url": "http://127.0.0.1:3000/_next/static/chunks/43pqgmj2huqhv.css",
+                          "totalBytes": 10228,
+                          "wastedMs": 305
+                        },
+                        {
+                          "url": "http://127.0.0.1:3000/_next/static/chunks/1f6122uxbhat6.css",
+                          "totalBytes": 4912,
+                          "wastedMs": 455
+                        },
+                        {
+                          "url": "http://127.0.0.1:3000/_next/static/chunks/1bnhgmt9qz6n8.css",
+                          "totalBytes": 2454,
+                          "wastedMs": 305
+                        },
+                        {
+                          "url": "http://127.0.0.1:3000/_next/static/chunks/0cflo0big_55d.css",
+                          "totalBytes": 23334,
+                          "wastedMs": 755
+                        },
+                        {
+                          "url": "http://127.0.0.1:3000/_next/static/chunks/017htcpr2ktik.css",
+                          "totalBytes": 7181,
+                          "wastedMs": 305
+                        },
+                        {
+                          "url": "http://127.0.0.1:3000/_next/static/chunks/3uw2dqzjm7dmv.css",
+                          "totalBytes": 2191,
+                          "wastedMs": 305
+                        },
+                        {
+                          "url": "http://127.0.0.1:3000/_next/static/chunks/1_-s_wsi8b2yb.css",
+                          "totalBytes": 2390,
+                          "wastedMs": 305
+                        }
+                      ]
+                    }
+                  }
+                }
+              }
+            },
+            {
+              "kind": "V8_LH_CHAIN",
+              "data": {
+                "group": "lh/v7-pack-profiles",
+                "file": "lh/v7-pack-profiles/library-profiles-baseline-2.json",
+                "lcp": 3625.1718,
+                "audits": {
+                  "largest-contentful-paint-element": {
+                    "display": "3,630 ms",
+                    "details": {
+                      "type": "list",
+                      "items": [
+                        {
+                          "type": "table",
+                          "headings": [
+                            {
+                              "key": "node",
+                              "valueType": "node",
+                              "label": "Element"
+                            }
+                          ],
+                          "items": [
+                            {
+                              "node": {
+                                "type": "node",
+                                "lhId": "page-0-P",
+                                "path": "1,HTML,1,BODY,3,MAIN,2,HEADER,1,P",
+                                "selector": "body > main.wf-docs > header.wf-docs-intro > p.wf-docs-summary",
+                                "boundingRect": {
+                                  "top": 243,
+                                  "bottom": 364,
+                                  "left": 21,
+                                  "right": 391,
+                                  "width": 371,
+                                  "height": 121
+                                },
+                                "snippet": "<p class=\"wf-docs-summary\">",
+                                "nodeLabel": "Illustrated human and pet portrait SVG avatars with distinctive hairstyles, hea…"
+                              }
+                            }
+                          ]
+                        },
+                        {
+                          "type": "table",
+                          "headings": [
+                            {
+                              "key": "phase",
+                              "valueType": "text",
+                              "label": "Phase"
+                            },
+                            {
+                              "key": "percent",
+                              "valueType": "text",
+                              "label": "% of LCP"
+                            },
+                            {
+                              "key": "timing",
+                              "valueType": "ms",
+                              "label": "Timing"
+                            }
+                          ],
+                          "items": [
+                            {
+                              "phase": "TTFB",
+                              "timing": 456.29295,
+                              "percent": "13%"
+                            },
+                            {
+                              "phase": "Load Delay",
+                              "timing": 0,
+                              "percent": "0%"
+                            },
+                            {
+                              "phase": "Load Time",
+                              "timing": 0,
+                              "percent": "0%"
+                            },
+                            {
+                              "phase": "Render Delay",
+                              "timing": 3168.87885,
+                              "percent": "87%"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  },
+                  "lcp-discovery-insight": {
+                    "display": null,
+                    "details": {}
+                  },
+                  "network-dependency-tree-insight": {
+                    "display": null,
+                    "details": {
+                      "type": "list",
+                      "items": [
+                        {
+                          "type": "list-section",
+                          "value": {
+                            "type": "network-tree",
+                            "chains": {
+                              "C69D2C4D18A45BA797D9B93BF8A58323": {
+                                "url": "http://127.0.0.1:3000/library/profiles",
+                                "navStartToEndTime": 38,
+                                "transferSize": 36768,
+                                "isLongest": true,
+                                "children": {
+                                  "4612.41": {
+                                    "url": "http://127.0.0.1:3000/manifest.webmanifest",
+                                    "navStartToEndTime": 75,
+                                    "transferSize": 1167,
+                                    "isLongest": true,
+                                    "children": {}
+                                  },
+                                  "4612.11": {
+                                    "url": "http://127.0.0.1:3000/_next/static/chunks/43pqgmj2huqhv.css",
+                                    "navStartToEndTime": 62,
+                                    "transferSize": 10228,
+                                    "children": {}
+                                  },
+                                  "4612.10": {
+                                    "url": "http://127.0.0.1:3000/_next/static/chunks/1f6122uxbhat6.css",
+                                    "navStartToEndTime": 62,
+                                    "transferSize": 4912,
+                                    "children": {}
+                                  },
+                                  "4612.8": {
+                                    "url": "http://127.0.0.1:3000/_next/static/chunks/1_-s_wsi8b2yb.css",
+                                    "navStartToEndTime": 61,
+                                    "transferSize": 2390,
+                                    "children": {}
+                                  },
+                                  "4612.7": {
+                                    "url": "http://127.0.0.1:3000/_next/static/chunks/1bnhgmt9qz6n8.css",
+                                    "navStartToEndTime": 61,
+                                    "transferSize": 2454,
+                                    "children": {}
+                                  },
+                                  "4612.6": {
+                                    "url": "http://127.0.0.1:3000/_next/static/chunks/0cflo0big_55d.css",
+                                    "navStartToEndTime": 61,
+                                    "transferSize": 23334,
+                                    "children": {}
+                                  },
+                                  "4612.9": {
+                                    "url": "http://127.0.0.1:3000/_next/static/chunks/3uw2dqzjm7dmv.css",
+                                    "navStartToEndTime": 56,
+                                    "transferSize": 2191,
+                                    "children": {}
+                                  },
+                                  "4612.5": {
+                                    "url": "http://127.0.0.1:3000/_next/static/chunks/017htcpr2ktik.css",
+                                    "navStartToEndTime": 56,
+                                    "transferSize": 7181,
+                                    "children": {}
+                                  }
+                                }
+                              }
+                            },
+                            "longestChain": {
+                              "duration": 75
+                            }
+                          }
+                        },
+                        {
+                          "type": "list-section",
+                          "title": "Preconnected origins",
+                          "description": "[preconnect](https://developer.chrome.com/docs/lighthouse/performance/uses-rel-preconnect/) hints help the browser establish a connection earlier in the page load, saving time when the first request for that origin is made. The following are the origins that the page preconnected to.",
+                          "value": {
+                            "type": "text",
+                            "value": "no origins were preconnected"
+                          }
+                        },
+                        {
+                          "type": "list-section",
+                          "title": "Preconnect candidates",
+                          "description": "Add [preconnect](https://developer.chrome.com/docs/lighthouse/performance/uses-rel-preconnect/) hints to your most important origins, but try to use no more than 4.",
+                          "value": {
+                            "type": "text",
+                            "value": "No additional origins are good candidates for preconnecting"
+                          }
+                        }
+                      ]
+                    }
+                  },
+                  "critical-request-chains": {
+                    "display": "8 chains found",
+                    "details": {
+                      "type": "criticalrequestchain",
+                      "chains": {
+                        "C69D2C4D18A45BA797D9B93BF8A58323": {
+                          "request": {
+                            "url": "http://127.0.0.1:3000/library/profiles",
+                            "startTime": 151.589054,
+                            "endTime": 151.599358,
+                            "responseReceivedTime": 151.59785399999998,
+                            "transferSize": 36768
+                          },
+                          "children": {
+                            "4612.5": {
+                              "request": {
+                                "url": "http://127.0.0.1:3000/_next/static/chunks/017htcpr2ktik.css",
+                                "startTime": 151.629925,
+                                "endTime": 151.640672,
+                                "responseReceivedTime": 151.63755799999998,
+                                "transferSize": 7181
+                              }
+                            },
+                            "4612.6": {
+                              "request": {
+                                "url": "http://127.0.0.1:3000/_next/static/chunks/0cflo0big_55d.css",
+                                "startTime": 151.630224,
+                                "endTime": 151.641894,
+                                "responseReceivedTime": 151.639541,
+                                "transferSize": 23334
+                              }
+                            },
+                            "4612.7": {
+                              "request": {
+                                "url": "http://127.0.0.1:3000/_next/static/chunks/1bnhgmt9qz6n8.css",
+                                "startTime": 151.630574,
+                                "endTime": 151.643177,
+                                "responseReceivedTime": 151.63781,
+                                "transferSize": 2454
+                              }
+                            },
+                            "4612.8": {
+                              "request": {
+                                "url": "http://127.0.0.1:3000/_next/static/chunks/1_-s_wsi8b2yb.css",
+                                "startTime": 151.630925,
+                                "endTime": 151.643538,
+                                "responseReceivedTime": 151.638986,
+                                "transferSize": 2390
+                              }
+                            },
+                            "4612.9": {
+                              "request": {
+                                "url": "http://127.0.0.1:3000/_next/static/chunks/3uw2dqzjm7dmv.css",
+                                "startTime": 151.631151,
+                                "endTime": 151.641304,
+                                "responseReceivedTime": 151.64084699999998,
+                                "transferSize": 2191
+                              }
+                            },
+                            "4612.10": {
+                              "request": {
+                                "url": "http://127.0.0.1:3000/_next/static/chunks/1f6122uxbhat6.css",
+                                "startTime": 151.631298,
+                                "endTime": 151.644149,
+                                "responseReceivedTime": 151.64106999999998,
+                                "transferSize": 4912
+                              }
+                            },
+                            "4612.11": {
+                              "request": {
+                                "url": "http://127.0.0.1:3000/_next/static/chunks/43pqgmj2huqhv.css",
+                                "startTime": 151.631533,
+                                "endTime": 151.647647,
+                                "responseReceivedTime": 151.647095,
+                                "transferSize": 10228
+                              }
+                            },
+                            "4612.41": {
+                              "request": {
+                                "url": "http://127.0.0.1:3000/manifest.webmanifest",
+                                "startTime": 151.643744,
+                                "endTime": 151.655035,
+                                "responseReceivedTime": 151.65004700000003,
+                                "transferSize": 1167
+                              }
+                            }
+                          }
+                        }
+                      },
+                      "longestChain": {
+                        "duration": 65.98099999999977,
+                        "length": 2,
+                        "transferSize": 1167
+                      }
+                    }
+                  },
+                  "render-blocking-resources": {
+                    "display": "Est savings of 560 ms",
+                    "details": {
+                      "type": "opportunity",
+                      "headings": [
+                        {
+                          "key": "url",
+                          "valueType": "url",
+                          "label": "URL"
+                        },
+                        {
+                          "key": "totalBytes",
+                          "valueType": "bytes",
+                          "label": "Transfer Size"
+                        },
+                        {
+                          "key": "wastedMs",
+                          "valueType": "timespanMs",
+                          "label": "Duration"
+                        }
+                      ],
+                      "items": [
+                        {
+                          "url": "http://127.0.0.1:3000/_next/static/chunks/43pqgmj2huqhv.css",
+                          "totalBytes": 10228,
+                          "wastedMs": 306
+                        },
+                        {
+                          "url": "http://127.0.0.1:3000/_next/static/chunks/1f6122uxbhat6.css",
+                          "totalBytes": 4912,
+                          "wastedMs": 456
+                        },
+                        {
+                          "url": "http://127.0.0.1:3000/_next/static/chunks/1_-s_wsi8b2yb.css",
+                          "totalBytes": 2390,
+                          "wastedMs": 306
+                        },
+                        {
+                          "url": "http://127.0.0.1:3000/_next/static/chunks/1bnhgmt9qz6n8.css",
+                          "totalBytes": 2454,
+                          "wastedMs": 306
+                        },
+                        {
+                          "url": "http://127.0.0.1:3000/_next/static/chunks/0cflo0big_55d.css",
+                          "totalBytes": 23334,
+                          "wastedMs": 756
+                        },
+                        {
+                          "url": "http://127.0.0.1:3000/_next/static/chunks/3uw2dqzjm7dmv.css",
+                          "totalBytes": 2191,
+                          "wastedMs": 306
+                        },
+                        {
+                          "url": "http://127.0.0.1:3000/_next/static/chunks/017htcpr2ktik.css",
+                          "totalBytes": 7181,
+                          "wastedMs": 306
+                        }
+                      ],
+                      "overallSavingsMs": 564
+                    }
+                  },
+                  "render-blocking-insight": {
+                    "display": "Est savings of 750 ms",
+                    "details": {
+                      "type": "table",
+                      "headings": [
+                        {
+                          "key": "url",
+                          "valueType": "url",
+                          "label": "URL"
+                        },
+                        {
+                          "key": "totalBytes",
+                          "valueType": "bytes",
+                          "label": "Transfer Size"
+                        },
+                        {
+                          "key": "wastedMs",
+                          "valueType": "timespanMs",
+                          "label": "Duration"
+                        }
+                      ],
+                      "items": [
+                        {
+                          "url": "http://127.0.0.1:3000/_next/static/chunks/43pqgmj2huqhv.css",
+                          "totalBytes": 10228,
+                          "wastedMs": 306
+                        },
+                        {
+                          "url": "http://127.0.0.1:3000/_next/static/chunks/1f6122uxbhat6.css",
+                          "totalBytes": 4912,
+                          "wastedMs": 456
+                        },
+                        {
+                          "url": "http://127.0.0.1:3000/_next/static/chunks/1_-s_wsi8b2yb.css",
+                          "totalBytes": 2390,
+                          "wastedMs": 306
+                        },
+                        {
+                          "url": "http://127.0.0.1:3000/_next/static/chunks/1bnhgmt9qz6n8.css",
+                          "totalBytes": 2454,
+                          "wastedMs": 306
+                        },
+                        {
+                          "url": "http://127.0.0.1:3000/_next/static/chunks/0cflo0big_55d.css",
+                          "totalBytes": 23334,
+                          "wastedMs": 756
+                        },
+                        {
+                          "url": "http://127.0.0.1:3000/_next/static/chunks/3uw2dqzjm7dmv.css",
+                          "totalBytes": 2191,
+                          "wastedMs": 306
+                        },
+                        {
+                          "url": "http://127.0.0.1:3000/_next/static/chunks/017htcpr2ktik.css",
+                          "totalBytes": 7181,
+                          "wastedMs": 306
+                        }
+                      ]
+                    }
+                  }
+                }
+              }
+            },
+            {
+              "kind": "V8_LH_CHAIN",
+              "data": {
+                "group": "lh/v7-pack-stamps",
+                "file": "lh/v7-pack-stamps/library-stamps-baseline-4.json",
+                "lcp": 3033.1854,
+                "audits": {
+                  "largest-contentful-paint-element": {
+                    "display": "3,030 ms",
+                    "details": {
+                      "type": "list",
+                      "items": [
+                        {
+                          "type": "table",
+                          "headings": [
+                            {
+                              "key": "node",
+                              "valueType": "node",
+                              "label": "Element"
+                            }
+                          ],
+                          "items": [
+                            {
+                              "node": {
+                                "type": "node",
+                                "lhId": "page-0-P",
+                                "path": "1,HTML,1,BODY,3,MAIN,2,HEADER,1,P",
+                                "selector": "body > main.wf-docs > header.wf-docs-intro > p.wf-docs-summary",
+                                "boundingRect": {
+                                  "top": 243,
+                                  "bottom": 340,
+                                  "left": 21,
+                                  "right": 391,
+                                  "width": 371,
+                                  "height": 97
+                                },
+                                "snippet": "<p class=\"wf-docs-summary\">",
+                                "nodeLabel": "Perforated postage-stamp SVG avatars at roughly 3 KB gzipped for the entire pac…"
+                              }
+                            }
+                          ]
+                        },
+                        {
+                          "type": "table",
+                          "headings": [
+                            {
+                              "key": "phase",
+                              "valueType": "text",
+                              "label": "Phase"
+                            },
+                            {
+                              "key": "percent",
+                              "valueType": "text",
+                              "label": "% of LCP"
+                            },
+                            {
+                              "key": "timing",
+                              "valueType": "ms",
+                              "label": "Timing"
+                            }
+                          ],
+                          "items": [
+                            {
+                              "phase": "TTFB",
+                              "timing": 455.5309,
+                              "percent": "15%"
+                            },
+                            {
+                              "phase": "Load Delay",
+                              "timing": 0,
+                              "percent": "0%"
+                            },
+                            {
+                              "phase": "Load Time",
+                              "timing": 0,
+                              "percent": "0%"
+                            },
+                            {
+                              "phase": "Render Delay",
+                              "timing": 2577.6544999999996,
+                              "percent": "85%"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  },
+                  "lcp-discovery-insight": {
+                    "display": null,
+                    "details": {}
+                  },
+                  "network-dependency-tree-insight": {
+                    "display": null,
+                    "details": {
+                      "type": "list",
+                      "items": [
+                        {
+                          "type": "list-section",
+                          "value": {
+                            "type": "network-tree",
+                            "chains": {
+                              "1C50D354923751EA5EE980EB4153BDEF": {
+                                "url": "http://127.0.0.1:3000/library/stamps",
+                                "navStartToEndTime": 21,
+                                "transferSize": 22167,
+                                "isLongest": true,
+                                "children": {
+                                  "5520.41": {
+                                    "url": "http://127.0.0.1:3000/manifest.webmanifest",
+                                    "navStartToEndTime": 54,
+                                    "transferSize": 1167,
+                                    "isLongest": true,
+                                    "children": {}
+                                  },
+                                  "5520.11": {
+                                    "url": "http://127.0.0.1:3000/_next/static/chunks/43pqgmj2huqhv.css",
+                                    "navStartToEndTime": 53,
+                                    "transferSize": 10228,
+                                    "children": {}
+                                  },
+                                  "5520.6": {
+                                    "url": "http://127.0.0.1:3000/_next/static/chunks/0cflo0big_55d.css",
+                                    "navStartToEndTime": 50,
+                                    "transferSize": 23334,
+                                    "children": {}
+                                  },
+                                  "5520.10": {
+                                    "url": "http://127.0.0.1:3000/_next/static/chunks/1f6122uxbhat6.css",
+                                    "navStartToEndTime": 41,
+                                    "transferSize": 4912,
+                                    "children": {}
+                                  },
+                                  "5520.9": {
+                                    "url": "http://127.0.0.1:3000/_next/static/chunks/3uw2dqzjm7dmv.css",
+                                    "navStartToEndTime": 36,
+                                    "transferSize": 2191,
+                                    "children": {}
+                                  },
+                                  "5520.8": {
+                                    "url": "http://127.0.0.1:3000/_next/static/chunks/1_-s_wsi8b2yb.css",
+                                    "navStartToEndTime": 36,
+                                    "transferSize": 2390,
+                                    "children": {}
+                                  },
+                                  "5520.7": {
+                                    "url": "http://127.0.0.1:3000/_next/static/chunks/1bnhgmt9qz6n8.css",
+                                    "navStartToEndTime": 35,
+                                    "transferSize": 2454,
+                                    "children": {}
+                                  },
+                                  "5520.5": {
+                                    "url": "http://127.0.0.1:3000/_next/static/chunks/017htcpr2ktik.css",
+                                    "navStartToEndTime": 35,
+                                    "transferSize": 7181,
+                                    "children": {}
+                                  }
+                                }
+                              }
+                            },
+                            "longestChain": {
+                              "duration": 54
+                            }
+                          }
+                        },
+                        {
+                          "type": "list-section",
+                          "title": "Preconnected origins",
+                          "description": "[preconnect](https://developer.chrome.com/docs/lighthouse/performance/uses-rel-preconnect/) hints help the browser establish a connection earlier in the page load, saving time when the first request for that origin is made. The following are the origins that the page preconnected to.",
+                          "value": {
+                            "type": "text",
+                            "value": "no origins were preconnected"
+                          }
+                        },
+                        {
+                          "type": "list-section",
+                          "title": "Preconnect candidates",
+                          "description": "Add [preconnect](https://developer.chrome.com/docs/lighthouse/performance/uses-rel-preconnect/) hints to your most important origins, but try to use no more than 4.",
+                          "value": {
+                            "type": "text",
+                            "value": "No additional origins are good candidates for preconnecting"
+                          }
+                        }
+                      ]
+                    }
+                  },
+                  "critical-request-chains": {
+                    "display": "8 chains found",
+                    "details": {
+                      "type": "criticalrequestchain",
+                      "chains": {
+                        "1C50D354923751EA5EE980EB4153BDEF": {
+                          "request": {
+                            "url": "http://127.0.0.1:3000/library/stamps",
+                            "startTime": 219.337396,
+                            "endTime": 219.342306,
+                            "responseReceivedTime": 219.341584,
+                            "transferSize": 22167
+                          },
+                          "children": {
+                            "5520.5": {
+                              "request": {
+                                "url": "http://127.0.0.1:3000/_next/static/chunks/017htcpr2ktik.css",
+                                "startTime": 219.359405,
+                                "endTime": 219.369125,
+                                "responseReceivedTime": 219.367092,
+                                "transferSize": 7181
+                              }
+                            },
+                            "5520.6": {
+                              "request": {
+                                "url": "http://127.0.0.1:3000/_next/static/chunks/0cflo0big_55d.css",
+                                "startTime": 219.359733,
+                                "endTime": 219.371317,
+                                "responseReceivedTime": 219.36753600000003,
+                                "transferSize": 23334
+                              }
+                            },
+                            "5520.7": {
+                              "request": {
+                                "url": "http://127.0.0.1:3000/_next/static/chunks/1bnhgmt9qz6n8.css",
+                                "startTime": 219.359867,
+                                "endTime": 219.368287,
+                                "responseReceivedTime": 219.367349,
+                                "transferSize": 2454
+                              }
+                            },
+                            "5520.8": {
+                              "request": {
+                                "url": "http://127.0.0.1:3000/_next/static/chunks/1_-s_wsi8b2yb.css",
+                                "startTime": 219.360025,
+                                "endTime": 219.368704,
+                                "responseReceivedTime": 219.36768700000002,
+                                "transferSize": 2390
+                              }
+                            },
+                            "5520.9": {
+                              "request": {
+                                "url": "http://127.0.0.1:3000/_next/static/chunks/3uw2dqzjm7dmv.css",
+                                "startTime": 219.360157,
+                                "endTime": 219.36964299999997,
+                                "responseReceivedTime": 219.36788499999997,
+                                "transferSize": 2191
+                              }
+                            },
+                            "5520.10": {
+                              "request": {
+                                "url": "http://127.0.0.1:3000/_next/static/chunks/1f6122uxbhat6.css",
+                                "startTime": 219.360279,
+                                "endTime": 219.369837,
+                                "responseReceivedTime": 219.368496,
+                                "transferSize": 4912
+                              }
+                            },
+                            "5520.11": {
+                              "request": {
+                                "url": "http://127.0.0.1:3000/_next/static/chunks/43pqgmj2huqhv.css",
+                                "startTime": 219.360371,
+                                "endTime": 219.381171,
+                                "responseReceivedTime": 219.37647799999996,
+                                "transferSize": 10228
+                              }
+                            },
+                            "5520.41": {
+                              "request": {
+                                "url": "http://127.0.0.1:3000/manifest.webmanifest",
+                                "startTime": 219.369413,
+                                "endTime": 219.377095,
+                                "responseReceivedTime": 219.373804,
+                                "transferSize": 1167
+                              }
+                            }
+                          }
+                        }
+                      },
+                      "longestChain": {
+                        "duration": 43.77499999999418,
+                        "length": 2,
+                        "transferSize": 10228
+                      }
+                    }
+                  },
+                  "render-blocking-resources": {
+                    "display": "Est savings of 700 ms",
+                    "details": {
+                      "type": "opportunity",
+                      "headings": [
+                        {
+                          "key": "url",
+                          "valueType": "url",
+                          "label": "URL"
+                        },
+                        {
+                          "key": "totalBytes",
+                          "valueType": "bytes",
+                          "label": "Transfer Size"
+                        },
+                        {
+                          "key": "wastedMs",
+                          "valueType": "timespanMs",
+                          "label": "Duration"
+                        }
+                      ],
+                      "items": [
+                        {
+                          "url": "http://127.0.0.1:3000/_next/static/chunks/43pqgmj2huqhv.css",
+                          "totalBytes": 10228,
+                          "wastedMs": 306
+                        },
+                        {
+                          "url": "http://127.0.0.1:3000/_next/static/chunks/0cflo0big_55d.css",
+                          "totalBytes": 23334,
+                          "wastedMs": 756
+                        },
+                        {
+                          "url": "http://127.0.0.1:3000/_next/static/chunks/1f6122uxbhat6.css",
+                          "totalBytes": 4912,
+                          "wastedMs": 456
+                        },
+                        {
+                          "url": "http://127.0.0.1:3000/_next/static/chunks/3uw2dqzjm7dmv.css",
+                          "totalBytes": 2191,
+                          "wastedMs": 306
+                        },
+                        {
+                          "url": "http://127.0.0.1:3000/_next/static/chunks/1_-s_wsi8b2yb.css",
+                          "totalBytes": 2390,
+                          "wastedMs": 306
+                        },
+                        {
+                          "url": "http://127.0.0.1:3000/_next/static/chunks/1bnhgmt9qz6n8.css",
+                          "totalBytes": 2454,
+                          "wastedMs": 306
+                        },
+                        {
+                          "url": "http://127.0.0.1:3000/_next/static/chunks/017htcpr2ktik.css",
+                          "totalBytes": 7181,
+                          "wastedMs": 306
+                        }
+                      ],
+                      "overallSavingsMs": 698
+                    }
+                  },
+                  "render-blocking-insight": {
+                    "display": "Est savings of 700 ms",
+                    "details": {
+                      "type": "table",
+                      "headings": [
+                        {
+                          "key": "url",
+                          "valueType": "url",
+                          "label": "URL"
+                        },
+                        {
+                          "key": "totalBytes",
+                          "valueType": "bytes",
+                          "label": "Transfer Size"
+                        },
+                        {
+                          "key": "wastedMs",
+                          "valueType": "timespanMs",
+                          "label": "Duration"
+                        }
+                      ],
+                      "items": [
+                        {
+                          "url": "http://127.0.0.1:3000/_next/static/chunks/43pqgmj2huqhv.css",
+                          "totalBytes": 10228,
+                          "wastedMs": 306
+                        },
+                        {
+                          "url": "http://127.0.0.1:3000/_next/static/chunks/0cflo0big_55d.css",
+                          "totalBytes": 23334,
+                          "wastedMs": 756
+                        },
+                        {
+                          "url": "http://127.0.0.1:3000/_next/static/chunks/1f6122uxbhat6.css",
+                          "totalBytes": 4912,
+                          "wastedMs": 456
+                        },
+                        {
+                          "url": "http://127.0.0.1:3000/_next/static/chunks/3uw2dqzjm7dmv.css",
+                          "totalBytes": 2191,
+                          "wastedMs": 306
+                        },
+                        {
+                          "url": "http://127.0.0.1:3000/_next/static/chunks/1_-s_wsi8b2yb.css",
+                          "totalBytes": 2390,
+                          "wastedMs": 306
+                        },
+                        {
+                          "url": "http://127.0.0.1:3000/_next/static/chunks/1bnhgmt9qz6n8.css",
+                          "totalBytes": 2454,
+                          "wastedMs": 306
+                        },
+                        {
+                          "url": "http://127.0.0.1:3000/_next/static/chunks/017htcpr2ktik.css",
+                          "totalBytes": 7181,
+                          "wastedMs": 306
+                        }
+                      ]
+                    }
+                  }
+                }
+              }
+            },
+            {
+              "kind": "V8_LH_COUNT",
+              "data": {
+                "reports": 60,
+                "groups": 6
+              }
+            }
+          ],
+          "errors": []
+        }
+      ]
+    },
+    {
+      "run": 49460295078,
+      "jobs": [
+        {
+          "job": "trace",
+          "job_id": 152255396624,
+          "conclusion": "success",
+          "records": [
+            {
+              "kind": "V8_NETWORK",
+              "data": {
+                "route": "/",
+                "lcp": [
+                  {
+                    "start": 200,
+                    "render": 200,
+                    "load": 0,
+                    "size": 6519,
+                    "element": "<span class=\"wf-headline-line\"><span><span><span class=\"wf-reveal wf-reveal-inline\" style=\"animation-delay:0.1s\">A</span> </span><span><span class=\"wf-reveal wf-reveal-inline\" style=\"animation-delay:0.14500000000000002s\">little</span> </span><span><span class=\"wf-reveal wf-reveal-inline\" style=\"animation-delay:0.19s\">more</span> </span><span><span class=\"wf-reveal wf-reveal-inline\" style=\"animatio",
+                    "url": ""
+                  }
+                ],
+                "dom": 468,
+                "svgNodes": 62,
+                "fonts": [
+                  "Inter",
+                  "Inter",
+                  "quicksand"
+                ],
+                "requests": 74,
+                "css": [
+                  {
+                    "url": "http://127.0.0.1:3000/_next/static/chunks/017htcpr2ktik.css",
+                    "priority": "VeryHigh",
+                    "wire": 7181,
+                    "start": 64.769441,
+                    "end": 64.805947
+                  },
+                  {
+                    "url": "http://127.0.0.1:3000/_next/static/chunks/1m83lge7xp4u6.css",
+                    "priority": "VeryHigh",
+                    "wire": 2407,
+                    "start": 64.76982,
+                    "end": 64.806236
+                  },
+                  {
+                    "url": "http://127.0.0.1:3000/_next/static/chunks/3uw2dqzjm7dmv.css",
+                    "priority": "VeryHigh",
+                    "wire": 2191,
+                    "start": 64.769979,
+                    "end": 64.806362
+                  },
+                  {
+                    "url": "http://127.0.0.1:3000/_next/static/chunks/226cdvmehjt1y.css",
+                    "priority": "VeryHigh",
+                    "wire": 4859,
+                    "start": 64.770192,
+                    "end": 64.81229
+                  }
+                ],
+                "js_count": 10,
+                "js_wire": 208197
+              }
+            },
+            {
+              "kind": "V8_NETWORK",
+              "data": {
+                "route": "/docs",
+                "lcp": [
+                  {
+                    "start": 168,
+                    "render": 168,
+                    "load": 0,
+                    "size": 30456,
+                    "element": "<p class=\"wf-docs-summary\">Animated inline SVG avatars for React with deterministic palettes, cursor eye-tracking, and SSR support. Install from<!-- --> <a href=\"https://www.npmjs.com/package/@winkfold/avatars\" target=\"_blank\" rel=\"noreferrer\" class=\"wf-docs-link\">npm</a>, download the<!-- --> <a href=\"https://registry.npmjs.org/@winkfold/avatars/-/avatars-2.3.0.tgz\" class=\"wf-docs-link\">tarball</",
+                    "url": ""
+                  }
+                ],
+                "dom": 2630,
+                "svgNodes": 1212,
+                "fonts": [
+                  "Inter",
+                  "Inter",
+                  "Inter",
+                  "quicksand"
+                ],
+                "requests": 22,
+                "css": [
+                  {
+                    "url": "http://127.0.0.1:3000/_next/static/chunks/017htcpr2ktik.css",
+                    "priority": "VeryHigh",
+                    "wire": 7181,
+                    "start": 67.068119,
+                    "end": 67.080537
+                  },
+                  {
+                    "url": "http://127.0.0.1:3000/_next/static/chunks/0cflo0big_55d.css",
+                    "priority": "VeryHigh",
+                    "wire": 23334,
+                    "start": 67.06819,
+                    "end": 67.113804
+                  },
+                  {
+                    "url": "http://127.0.0.1:3000/_next/static/chunks/1bnhgmt9qz6n8.css",
+                    "priority": "VeryHigh",
+                    "wire": 2454,
+                    "start": 67.068379,
+                    "end": 67.084713
+                  },
+                  {
+                    "url": "http://127.0.0.1:3000/_next/static/chunks/3uw2dqzjm7dmv.css",
+                    "priority": "VeryHigh",
+                    "wire": 2191,
+                    "start": 67.068528,
+                    "end": 67.087259
+                  },
+                  {
+                    "url": "http://127.0.0.1:3000/_next/static/chunks/1f6122uxbhat6.css",
+                    "priority": "VeryHigh",
+                    "wire": 4912,
+                    "start": 67.068637,
+                    "end": 67.089057
+                  }
+                ],
+                "js_count": 10,
+                "js_wire": 266102
+              }
+            },
+            {
+              "kind": "V8_NETWORK",
+              "data": {
+                "route": "/library",
+                "lcp": [
+                  {
+                    "start": 128,
+                    "render": 128,
+                    "load": 0,
+                    "size": 23253,
+                    "element": "<p class=\"wf-docs-summary\">Browse every avatar across Doodles, Blocks, Profiles, Bloom, Stamps, and Pixels. Download<!-- --> <a href=\"/api/avatars/zip?pack=all\" download=\"\" class=\"wf-docs-link\">all <!-- -->118<!-- --> SVGs (.zip)</a> <!-- -->or jump to the <a class=\"wf-docs-link\" href=\"/docs\">docs</a>.</p>",
+                    "url": ""
+                  }
+                ],
+                "dom": 4913,
+                "svgNodes": 3419,
+                "fonts": [
+                  "Inter",
+                  "Inter",
+                  "Inter",
+                  "quicksand"
+                ],
+                "requests": 24,
+                "css": [
+                  {
+                    "url": "http://127.0.0.1:3000/_next/static/chunks/017htcpr2ktik.css",
+                    "priority": "VeryHigh",
+                    "wire": 7181,
+                    "start": 69.3405,
+                    "end": 69.358099
+                  },
+                  {
+                    "url": "http://127.0.0.1:3000/_next/static/chunks/1bnhgmt9qz6n8.css",
+                    "priority": "VeryHigh",
+                    "wire": 2454,
+                    "start": 69.340578,
+                    "end": 69.357778
+                  },
+                  {
+                    "url": "http://127.0.0.1:3000/_next/static/chunks/3uw2dqzjm7dmv.css",
+                    "priority": "VeryHigh",
+                    "wire": 2191,
+                    "start": 69.340634,
+                    "end": 69.357988
+                  },
+                  {
+                    "url": "http://127.0.0.1:3000/_next/static/chunks/1_-s_wsi8b2yb.css",
+                    "priority": "VeryHigh",
+                    "wire": 2390,
+                    "start": 69.340687,
+                    "end": 69.358483
+                  },
+                  {
+                    "url": "http://127.0.0.1:3000/_next/static/chunks/0cflo0big_55d.css",
+                    "priority": "VeryHigh",
+                    "wire": 23334,
+                    "start": 69.340728,
+                    "end": 69.362525
+                  },
+                  {
+                    "url": "http://127.0.0.1:3000/_next/static/chunks/1f6122uxbhat6.css",
+                    "priority": "VeryHigh",
+                    "wire": 4912,
+                    "start": 69.340828,
+                    "end": 69.36276
+                  },
+                  {
+                    "url": "http://127.0.0.1:3000/_next/static/chunks/43pqgmj2huqhv.css",
+                    "priority": "VeryHigh",
+                    "wire": 10228,
+                    "start": 69.340884,
+                    "end": 69.367267
+                  }
+                ],
+                "js_count": 11,
+                "js_wire": 279574
+              }
+            },
+            {
+              "kind": "V8_NETWORK",
+              "data": {
+                "route": "/library/bloom",
+                "lcp": [
+                  {
+                    "start": 124,
+                    "render": 124,
+                    "load": 0,
+                    "size": 31464,
+                    "element": "<p class=\"wf-docs-summary\">Soft hand-painted SVG gradient characters that recolor cleanly from any custom hex array or built-in Winkfold palette. Opt-in via variant=\"bloom\" or the dedicated @winkfold/avatars/bloom subpath.</p>",
+                    "url": ""
+                  }
+                ],
+                "dom": 1029,
+                "svgNodes": 556,
+                "fonts": [
+                  "Inter",
+                  "Inter",
+                  "Inter",
+                  "quicksand"
+                ],
+                "requests": 22,
+                "css": [
+                  {
+                    "url": "http://127.0.0.1:3000/_next/static/chunks/017htcpr2ktik.css",
+                    "priority": "VeryHigh",
+                    "wire": 7181,
+                    "start": 71.567555,
+                    "end": 71.579175
+                  },
+                  {
+                    "url": "http://127.0.0.1:3000/_next/static/chunks/0cflo0big_55d.css",
+                    "priority": "VeryHigh",
+                    "wire": 23334,
+                    "start": 71.567613,
+                    "end": 71.589475
+                  },
+                  {
+                    "url": "http://127.0.0.1:3000/_next/static/chunks/1bnhgmt9qz6n8.css",
+                    "priority": "VeryHigh",
+                    "wire": 2454,
+                    "start": 71.567677,
+                    "end": 71.581714
+                  },
+                  {
+                    "url": "http://127.0.0.1:3000/_next/static/chunks/1_-s_wsi8b2yb.css",
+                    "priority": "VeryHigh",
+                    "wire": 2390,
+                    "start": 71.56777,
+                    "end": 71.582565
+                  },
+                  {
+                    "url": "http://127.0.0.1:3000/_next/static/chunks/3uw2dqzjm7dmv.css",
+                    "priority": "VeryHigh",
+                    "wire": 2191,
+                    "start": 71.567833,
+                    "end": 71.584371
+                  },
+                  {
+                    "url": "http://127.0.0.1:3000/_next/static/chunks/1f6122uxbhat6.css",
+                    "priority": "VeryHigh",
+                    "wire": 4912,
+                    "start": 71.567899,
+                    "end": 71.585377
+                  },
+                  {
+                    "url": "http://127.0.0.1:3000/_next/static/chunks/43pqgmj2huqhv.css",
+                    "priority": "VeryHigh",
+                    "wire": 10228,
+                    "start": 71.56795,
+                    "end": 71.58907
+                  }
+                ],
+                "js_count": 9,
+                "js_wire": 259417
+              }
+            },
+            {
+              "kind": "V8_NETWORK",
+              "data": {
+                "route": "/library/profiles",
+                "lcp": [
+                  {
+                    "start": 116,
+                    "render": 116,
+                    "load": 0,
+                    "size": 39556,
+                    "element": "<p class=\"wf-docs-summary\">Illustrated human and pet portrait SVG avatars with distinctive hairstyles, headwear, and glasses. Supports interactive hover, click, and keyboard reactions (delight, curious, sleepy) plus deterministic palette recoloring.</p>",
+                    "url": ""
+                  }
+                ],
+                "dom": 1635,
+                "svgNodes": 1013,
+                "fonts": [
+                  "Inter",
+                  "Inter",
+                  "Inter",
+                  "quicksand"
+                ],
+                "requests": 22,
+                "css": [
+                  {
+                    "url": "http://127.0.0.1:3000/_next/static/chunks/017htcpr2ktik.css",
+                    "priority": "VeryHigh",
+                    "wire": 7181,
+                    "start": 73.778286,
+                    "end": 73.79172
+                  },
+                  {
+                    "url": "http://127.0.0.1:3000/_next/static/chunks/0cflo0big_55d.css",
+                    "priority": "VeryHigh",
+                    "wire": 23334,
+                    "start": 73.778349,
+                    "end": 73.797231
+                  },
+                  {
+                    "url": "http://127.0.0.1:3000/_next/static/chunks/1bnhgmt9qz6n8.css",
+                    "priority": "VeryHigh",
+                    "wire": 2454,
+                    "start": 73.778396,
+                    "end": 73.791911
+                  },
+                  {
+                    "url": "http://127.0.0.1:3000/_next/static/chunks/1_-s_wsi8b2yb.css",
+                    "priority": "VeryHigh",
+                    "wire": 2390,
+                    "start": 73.778443,
+                    "end": 73.79286
+                  },
+                  {
+                    "url": "http://127.0.0.1:3000/_next/static/chunks/3uw2dqzjm7dmv.css",
+                    "priority": "VeryHigh",
+                    "wire": 2191,
+                    "start": 73.778481,
+                    "end": 73.793158
+                  },
+                  {
+                    "url": "http://127.0.0.1:3000/_next/static/chunks/1f6122uxbhat6.css",
+                    "priority": "VeryHigh",
+                    "wire": 4912,
+                    "start": 73.77856,
+                    "end": 73.795815
+                  },
+                  {
+                    "url": "http://127.0.0.1:3000/_next/static/chunks/43pqgmj2huqhv.css",
+                    "priority": "VeryHigh",
+                    "wire": 10228,
+                    "start": 73.778612,
+                    "end": 73.801237
+                  }
+                ],
+                "js_count": 9,
+                "js_wire": 259417
+              }
+            }
+          ],
+          "errors": []
+        }
+      ]
+    },
+    {
+      "run": 49460601117,
+      "jobs": [
+        {
+          "job": "trace",
+          "job_id": 152256409168,
+          "conclusion": "success",
+          "records": [
+            {
+              "kind": "V8_DEPENDENCY",
+              "data": {
+                "entry": "app/library/[pack]/page.tsx",
+                "reachable": 57,
+                "generated": [
+                  "packages/avatars/dist/generated/index.js",
+                  "packages/avatars/dist/generated/doodles.js",
+                  "packages/avatars/dist/generated/blocks.js",
+                  "packages/avatars/dist/generated/profiles.js",
+                  "packages/avatars/dist/generated/bloom.js",
+                  "packages/avatars/dist/generated/stamps.js",
+                  "packages/avatars/dist/generated/pixels.js",
+                  "packages/avatars/dist/generated/profile-reactions.js"
+                ],
+                "generated_bytes": 416081
+              }
+            },
+            {
+              "kind": "V8_DEPENDENCY",
+              "data": {
+                "entry": "app/library/page.tsx",
+                "reachable": 58,
+                "generated": [
+                  "packages/avatars/dist/generated/index.js",
+                  "packages/avatars/dist/generated/doodles.js",
+                  "packages/avatars/dist/generated/blocks.js",
+                  "packages/avatars/dist/generated/profiles.js",
+                  "packages/avatars/dist/generated/bloom.js",
+                  "packages/avatars/dist/generated/stamps.js",
+                  "packages/avatars/dist/generated/pixels.js",
+                  "packages/avatars/dist/generated/profile-reactions.js"
+                ],
+                "generated_bytes": 416081
+              }
+            },
+            {
+              "kind": "V8_DEPENDENCY",
+              "data": {
+                "entry": "app/docs/page.tsx",
+                "reachable": 57,
+                "generated": [
+                  "packages/avatars/dist/generated/index.js",
+                  "packages/avatars/dist/generated/doodles.js",
+                  "packages/avatars/dist/generated/blocks.js",
+                  "packages/avatars/dist/generated/profiles.js",
+                  "packages/avatars/dist/generated/bloom.js",
+                  "packages/avatars/dist/generated/stamps.js",
+                  "packages/avatars/dist/generated/pixels.js",
+                  "packages/avatars/dist/generated/profile-reactions.js"
+                ],
+                "generated_bytes": 416081
+              }
+            },
+            {
+              "kind": "V8_DEPENDENCY",
+              "data": {
+                "entry": "packages/avatars/dist/index.js",
+                "reachable": 28,
+                "generated": [
+                  "packages/avatars/dist/generated/index.js",
+                  "packages/avatars/dist/generated/doodles.js",
+                  "packages/avatars/dist/generated/blocks.js",
+                  "packages/avatars/dist/generated/profiles.js",
+                  "packages/avatars/dist/generated/bloom.js",
+                  "packages/avatars/dist/generated/stamps.js",
+                  "packages/avatars/dist/generated/pixels.js",
+                  "packages/avatars/dist/generated/profile-reactions.js"
+                ],
+                "generated_bytes": 416081
+              }
+            },
+            {
+              "kind": "V8_DEPENDENCY",
+              "data": {
+                "entry": "packages/avatars/dist/doodles.js",
+                "reachable": 16,
+                "generated": [
+                  "packages/avatars/dist/generated/doodles.js",
+                  "packages/avatars/dist/generated/profile-reactions.js"
+                ],
+                "generated_bytes": 114479
+              }
+            },
+            {
+              "kind": "V8_DEPENDENCY",
+              "data": {
+                "entry": "packages/avatars/dist/blocks.js",
+                "reachable": 16,
+                "generated": [
+                  "packages/avatars/dist/generated/blocks.js",
+                  "packages/avatars/dist/generated/profile-reactions.js"
+                ],
+                "generated_bytes": 58131
+              }
+            },
+            {
+              "kind": "V8_DEPENDENCY",
+              "data": {
+                "entry": "packages/avatars/dist/profiles.js",
+                "reachable": 16,
+                "generated": [
+                  "packages/avatars/dist/generated/profiles.js",
+                  "packages/avatars/dist/generated/profile-reactions.js"
+                ],
+                "generated_bytes": 127906
+              }
+            },
+            {
+              "kind": "V8_DEPENDENCY",
+              "data": {
+                "entry": "packages/avatars/dist/bloom.js",
+                "reachable": 16,
+                "generated": [
+                  "packages/avatars/dist/generated/bloom.js",
+                  "packages/avatars/dist/generated/profile-reactions.js"
+                ],
+                "generated_bytes": 48908
+              }
+            },
+            {
+              "kind": "V8_DEPENDENCY",
+              "data": {
+                "entry": "packages/avatars/dist/stamps.js",
+                "reachable": 16,
+                "generated": [
+                  "packages/avatars/dist/generated/stamps.js",
+                  "packages/avatars/dist/generated/profile-reactions.js"
+                ],
+                "generated_bytes": 38119
+              }
+            },
+            {
+              "kind": "V8_DEPENDENCY",
+              "data": {
+                "entry": "packages/avatars/dist/pixels.js",
+                "reachable": 16,
+                "generated": [
+                  "packages/avatars/dist/generated/pixels.js",
+                  "packages/avatars/dist/generated/profile-reactions.js"
+                ],
+                "generated_bytes": 59304
+              }
+            },
+            {
+              "kind": "V8_GRAPH",
+              "data": {
+                "nodes": 63,
+                "edges": 215
+              }
+            }
+          ],
+          "errors": []
+        }
+      ]
+    },
+    {
+      "run": 49460634657,
+      "jobs": [
+        {
+          "job": "react-profile",
+          "job_id": 152256520019,
+          "conclusion": "success",
+          "records": [
+            {
+              "kind": "V8_REACT_PROFILE",
+              "data": {
+                "route": "/library",
+                "phases": [
+                  {
+                    "phase": "mount-settled",
+                    "commits": 0,
+                    "actual_ms": 0,
+                    "max_ms": 0
+                  },
+                  {
+                    "phase": "name",
+                    "commits": 1,
+                    "actual_ms": 1.7000000000116415,
+                    "max_ms": 1.7000000000116415
+                  },
+                  {
+                    "phase": "shape",
+                    "commits": 1,
+                    "actual_ms": 5.5,
+                    "max_ms": 5.5
+                  },
+                  {
+                    "phase": "inspector",
+                    "commits": 2,
+                    "actual_ms": 5.599999999991269,
+                    "max_ms": 3.8999999999941792
+                  },
+                  {
+                    "phase": "close",
+                    "commits": 1,
+                    "actual_ms": 0.3000000000029104,
+                    "max_ms": 0.3000000000029104
+                  }
+                ],
+                "commits": [
+                  {
+                    "id": "app-client-tree",
+                    "phase": "update",
+                    "actualDuration": 0.3000000000029104,
+                    "baseDuration": 7.2999999999883585,
+                    "startTime": 5137.100000000006,
+                    "commitTime": 5137.699999999997
+                  }
+                ],
+                "mounts": 0,
+                "updates": 1,
+                "total_actual_ms": 0.3000000000029104,
+                "max_actual_ms": 0.3000000000029104
+              }
+            },
+            {
+              "kind": "V8_REACT_PROFILE",
+              "data": {
+                "route": "/library/bloom",
+                "phases": [
+                  {
+                    "phase": "mount-settled",
+                    "commits": 0,
+                    "actual_ms": 0,
+                    "max_ms": 0
+                  },
+                  {
+                    "phase": "avatar-hover",
+                    "commits": 0,
+                    "actual_ms": 0,
+                    "max_ms": 0
+                  },
+                  {
+                    "phase": "avatar-click",
+                    "commits": 0,
+                    "actual_ms": 0,
+                    "max_ms": 0
+                  }
+                ],
+                "commits": [],
+                "mounts": 0,
+                "updates": 0,
+                "total_actual_ms": 0,
+                "max_actual_ms": 0
+              }
+            },
+            {
+              "kind": "V8_REACT_PROFILE",
+              "data": {
+                "route": "/library/profiles",
+                "phases": [
+                  {
+                    "phase": "mount-settled",
+                    "commits": 0,
+                    "actual_ms": 0,
+                    "max_ms": 0
+                  },
+                  {
+                    "phase": "avatar-hover",
+                    "commits": 2,
+                    "actual_ms": 0.3000000000029104,
+                    "max_ms": 0.3000000000029104
+                  },
+                  {
+                    "phase": "avatar-click",
+                    "commits": 2,
+                    "actual_ms": 0,
+                    "max_ms": 0
+                  }
+                ],
+                "commits": [
+                  {
+                    "id": "app-client-tree",
+                    "phase": "update",
+                    "actualDuration": 0,
+                    "baseDuration": 7.400000000023283,
+                    "startTime": 3595.100000000006,
+                    "commitTime": 3595.5
+                  },
+                  {
+                    "id": "app-client-tree",
+                    "phase": "update",
+                    "actualDuration": 0,
+                    "baseDuration": 7.400000000023283,
+                    "startTime": 3608.800000000003,
+                    "commitTime": 3609
+                  }
+                ],
+                "mounts": 0,
+                "updates": 2,
+                "total_actual_ms": 0,
+                "max_actual_ms": 0
+              }
+            }
+          ],
+          "errors": []
+        }
+      ]
+    },
+    {
+      "run": 49460661429,
+      "jobs": [
+        {
+          "job": "trace",
+          "job_id": 152256609514,
+          "conclusion": "success",
+          "records": [
+            {
+              "kind": "V8_SVG_COST",
+              "data": {
+                "pack": "doodles",
+                "count": 20,
+                "exact": 20,
+                "all_ms": 0.8095769999999973,
+                "scoped_ms": 0.8047389999999979,
+                "timings": [
+                  {
+                    "mode": "scoped",
+                    "sample": 1,
+                    "ms": 2.0360609999999966,
+                    "markup_units": 5631200
+                  },
+                  {
+                    "mode": "all",
+                    "sample": 1,
+                    "ms": 1.6561900000000023,
+                    "markup_units": 5631200
+                  },
+                  {
+                    "mode": "all",
+                    "sample": 2,
+                    "ms": 0.8437079999999995,
+                    "markup_units": 5631200
+                  },
+                  {
+                    "mode": "scoped",
+                    "sample": 2,
+                    "ms": 0.8491659999999968,
+                    "markup_units": 5631200
+                  },
+                  {
+                    "mode": "scoped",
+                    "sample": 3,
+                    "ms": 0.7805129999999991,
+                    "markup_units": 5631200
+                  },
+                  {
+                    "mode": "all",
+                    "sample": 3,
+                    "ms": 0.8095769999999973,
+                    "markup_units": 5631200
+                  },
+                  {
+                    "mode": "all",
+                    "sample": 4,
+                    "ms": 0.805380999999997,
+                    "markup_units": 5631200
+                  },
+                  {
+                    "mode": "scoped",
+                    "sample": 4,
+                    "ms": 0.7680549999999968,
+                    "markup_units": 5631200
+                  },
+                  {
+                    "mode": "scoped",
+                    "sample": 5,
+                    "ms": 0.8047389999999979,
+                    "markup_units": 5631200
+                  },
+                  {
+                    "mode": "all",
+                    "sample": 5,
+                    "ms": 0.7820660000000004,
+                    "markup_units": 5631200
+                  }
+                ]
+              }
+            },
+            {
+              "kind": "V8_SVG_COST",
+              "data": {
+                "pack": "blocks",
+                "count": 26,
+                "exact": 26,
+                "all_ms": 1.0213960000000029,
+                "scoped_ms": 0.9893780000000021,
+                "timings": [
+                  {
+                    "mode": "scoped",
+                    "sample": 1,
+                    "ms": 2.0670879999999983,
+                    "markup_units": 1945900
+                  },
+                  {
+                    "mode": "all",
+                    "sample": 1,
+                    "ms": 1.058802,
+                    "markup_units": 1945900
+                  },
+                  {
+                    "mode": "all",
+                    "sample": 2,
+                    "ms": 1.056277999999999,
+                    "markup_units": 1945900
+                  },
+                  {
+                    "mode": "scoped",
+                    "sample": 2,
+                    "ms": 0.993393999999995,
+                    "markup_units": 1945900
+                  },
+                  {
+                    "mode": "scoped",
+                    "sample": 3,
+                    "ms": 0.9852509999999981,
+                    "markup_units": 1945900
+                  },
+                  {
+                    "mode": "all",
+                    "sample": 3,
+                    "ms": 1.0025580000000005,
+                    "markup_units": 1945900
+                  },
+                  {
+                    "mode": "all",
+                    "sample": 4,
+                    "ms": 1.0213960000000029,
+                    "markup_units": 1945900
+                  },
+                  {
+                    "mode": "scoped",
+                    "sample": 4,
+                    "ms": 0.9887559999999951,
+                    "markup_units": 1945900
+                  },
+                  {
+                    "mode": "scoped",
+                    "sample": 5,
+                    "ms": 0.9893780000000021,
+                    "markup_units": 1945900
+                  },
+                  {
+                    "mode": "all",
+                    "sample": 5,
+                    "ms": 0.9943150000000003,
+                    "markup_units": 1945900
+                  }
+                ]
+              }
+            },
+            {
+              "kind": "V8_SVG_COST",
+              "data": {
+                "pack": "profiles",
+                "count": 32,
+                "exact": 32,
+                "all_ms": 1.5893200000000007,
+                "scoped_ms": 1.6029199999999975,
+                "timings": [
+                  {
+                    "mode": "scoped",
+                    "sample": 1,
+                    "ms": 4.04455999999999,
+                    "markup_units": 5674600
+                  },
+                  {
+                    "mode": "all",
+                    "sample": 1,
+                    "ms": 1.6749379999999974,
+                    "markup_units": 5674600
+                  },
+                  {
+                    "mode": "all",
+                    "sample": 2,
+                    "ms": 1.5893200000000007,
+                    "markup_units": 5674600
+                  },
+                  {
+                    "mode": "scoped",
+                    "sample": 2,
+                    "ms": 1.5068250000000063,
+                    "markup_units": 5674600
+                  },
+                  {
+                    "mode": "scoped",
+                    "sample": 3,
+                    "ms": 1.5210360000000094,
+                    "markup_units": 5674600
+                  },
+                  {
+                    "mode": "all",
+                    "sample": 3,
+                    "ms": 1.520184999999998,
+                    "markup_units": 5674600
+                  },
+                  {
+                    "mode": "all",
+                    "sample": 4,
+                    "ms": 1.7245029999999986,
+                    "markup_units": 5674600
+                  },
+                  {
+                    "mode": "scoped",
+                    "sample": 4,
+                    "ms": 1.6029199999999975,
+                    "markup_units": 5674600
+                  },
+                  {
+                    "mode": "scoped",
+                    "sample": 5,
+                    "ms": 1.622640000000004,
+                    "markup_units": 5674600
+                  },
+                  {
+                    "mode": "all",
+                    "sample": 5,
+                    "ms": 1.5828400000000045,
+                    "markup_units": 5674600
+                  }
+                ]
+              }
+            },
+            {
+              "kind": "V8_SVG_COST",
+              "data": {
+                "pack": "bloom",
+                "count": 8,
+                "exact": 8,
+                "all_ms": 1.316599999999994,
+                "scoped_ms": 1.1958879999999965,
+                "timings": [
+                  {
+                    "mode": "scoped",
+                    "sample": 1,
+                    "ms": 0.7811839999999961,
+                    "markup_units": 2430800
+                  },
+                  {
+                    "mode": "all",
+                    "sample": 1,
+                    "ms": 0.8991720000000072,
+                    "markup_units": 2430800
+                  },
+                  {
+                    "mode": "all",
+                    "sample": 2,
+                    "ms": 1.5208860000000044,
+                    "markup_units": 2430800
+                  },
+                  {
+                    "mode": "scoped",
+                    "sample": 2,
+                    "ms": 1.1958879999999965,
+                    "markup_units": 2430800
+                  },
+                  {
+                    "mode": "scoped",
+                    "sample": 3,
+                    "ms": 1.2671050000000008,
+                    "markup_units": 2430800
+                  },
+                  {
+                    "mode": "all",
+                    "sample": 3,
+                    "ms": 1.316599999999994,
+                    "markup_units": 2430800
+                  },
+                  {
+                    "mode": "all",
+                    "sample": 4,
+                    "ms": 1.3212770000000091,
+                    "markup_units": 2430800
+                  },
+                  {
+                    "mode": "scoped",
+                    "sample": 4,
+                    "ms": 1.7533460000000076,
+                    "markup_units": 2430800
+                  },
+                  {
+                    "mode": "scoped",
+                    "sample": 5,
+                    "ms": 0.4702270000000084,
+                    "markup_units": 2430800
+                  },
+                  {
+                    "mode": "all",
+                    "sample": 5,
+                    "ms": 0.43194000000001154,
+                    "markup_units": 2430800
+                  }
+                ]
+              }
+            },
+            {
+              "kind": "V8_SVG_COST",
+              "data": {
+                "pack": "stamps",
+                "count": 16,
+                "exact": 16,
+                "all_ms": 1.0189120000000003,
+                "scoped_ms": 1.0443099999999959,
+                "timings": [
+                  {
+                    "mode": "scoped",
+                    "sample": 1,
+                    "ms": 2.808571999999998,
+                    "markup_units": 2693600
+                  },
+                  {
+                    "mode": "all",
+                    "sample": 1,
+                    "ms": 2.142632000000006,
+                    "markup_units": 2693600
+                  },
+                  {
+                    "mode": "all",
+                    "sample": 2,
+                    "ms": 2.2340190000000035,
+                    "markup_units": 2693600
+                  },
+                  {
+                    "mode": "scoped",
+                    "sample": 2,
+                    "ms": 1.3497289999999964,
+                    "markup_units": 2693600
+                  },
+                  {
+                    "mode": "scoped",
+                    "sample": 3,
+                    "ms": 1.019802999999996,
+                    "markup_units": 2693600
+                  },
+                  {
+                    "mode": "all",
+                    "sample": 3,
+                    "ms": 0.9987820000000056,
+                    "markup_units": 2693600
+                  },
+                  {
+                    "mode": "all",
+                    "sample": 4,
+                    "ms": 1.0189120000000003,
+                    "markup_units": 2693600
+                  },
+                  {
+                    "mode": "scoped",
+                    "sample": 4,
+                    "ms": 1.0443099999999959,
+                    "markup_units": 2693600
+                  },
+                  {
+                    "mode": "scoped",
+                    "sample": 5,
+                    "ms": 1.0225770000000125,
+                    "markup_units": 2693600
+                  },
+                  {
+                    "mode": "all",
+                    "sample": 5,
+                    "ms": 0.9258520000000203,
+                    "markup_units": 2693600
+                  }
+                ]
+              }
+            },
+            {
+              "kind": "V8_SVG_COST",
+              "data": {
+                "pack": "pixels",
+                "count": 16,
+                "exact": 16,
+                "all_ms": 1.2371200000000044,
+                "scoped_ms": 1.6917130000000213,
+                "timings": [
+                  {
+                    "mode": "scoped",
+                    "sample": 1,
+                    "ms": 1.6973120000000108,
+                    "markup_units": 3020900
+                  },
+                  {
+                    "mode": "all",
+                    "sample": 1,
+                    "ms": 1.7032299999999907,
+                    "markup_units": 3020900
+                  },
+                  {
+                    "mode": "all",
+                    "sample": 2,
+                    "ms": 1.7246830000000273,
+                    "markup_units": 3020900
+                  },
+                  {
+                    "mode": "scoped",
+                    "sample": 2,
+                    "ms": 1.9759799999999927,
+                    "markup_units": 3020900
+                  },
+                  {
+                    "mode": "scoped",
+                    "sample": 3,
+                    "ms": 1.6917130000000213,
+                    "markup_units": 3020900
+                  },
+                  {
+                    "mode": "all",
+                    "sample": 3,
+                    "ms": 1.2371200000000044,
+                    "markup_units": 3020900
+                  },
+                  {
+                    "mode": "all",
+                    "sample": 4,
+                    "ms": 0.7585699999999918,
+                    "markup_units": 3020900
+                  },
+                  {
+                    "mode": "scoped",
+                    "sample": 4,
+                    "ms": 0.7723809999999958,
+                    "markup_units": 3020900
+                  },
+                  {
+                    "mode": "scoped",
+                    "sample": 5,
+                    "ms": 0.7518199999999808,
+                    "markup_units": 3020900
+                  },
+                  {
+                    "mode": "all",
+                    "sample": 5,
+                    "ms": 0.7397829999999885,
+                    "markup_units": 3020900
+                  }
+                ]
+              }
+            }
+          ],
+          "errors": []
+        }
+      ]
+    }
+  ]
+}
