@@ -1,0 +1,1840 @@
+{
+  "version": "7.0",
+  "parent": "77cd72d6fe9a337d3fd3688d114ab8d28d463a79",
+  "historical_records": 493,
+  "runs": [
+    {
+      "run": 49456343622,
+      "jobs": [
+        {
+          "job": "heap (toss)",
+          "job_id": 152242207184,
+          "conclusion": "success",
+          "records": [
+            {
+              "kind": "V7_MEMORY",
+              "data": {
+                "mode": "toss",
+                "cycle": 1,
+                "phase": "home",
+                "heap": {
+                  "usedSize": 4732280,
+                  "totalSize": 6586368,
+                  "embedderHeapUsedSize": 8804376,
+                  "backingStorageSize": 754244
+                },
+                "dom": {
+                  "documents": 50,
+                  "nodes": 2443,
+                  "jsEventListeners": 451
+                },
+                "field": 47,
+                "url": "http://127.0.0.1:3000/"
+              }
+            },
+            {
+              "kind": "V7_MEMORY",
+              "data": {
+                "mode": "toss",
+                "cycle": 1,
+                "phase": "settled",
+                "heap": {
+                  "usedSize": 4850572,
+                  "totalSize": 6586368,
+                  "embedderHeapUsedSize": 9867856,
+                  "backingStorageSize": 754603
+                },
+                "dom": {
+                  "documents": 55,
+                  "nodes": 2809,
+                  "jsEventListeners": 465
+                },
+                "field": 52,
+                "url": "http://127.0.0.1:3000/"
+              }
+            },
+            {
+              "kind": "V7_MEMORY",
+              "data": {
+                "mode": "toss",
+                "cycle": 1,
+                "phase": "docs",
+                "heap": {
+                  "usedSize": 6505488,
+                  "totalSize": 8159232,
+                  "embedderHeapUsedSize": 11540944,
+                  "backingStorageSize": 1333168
+                },
+                "dom": {
+                  "documents": 25,
+                  "nodes": 5580,
+                  "jsEventListeners": 584
+                },
+                "field": 0,
+                "url": "http://127.0.0.1:3000/docs",
+                "snapshot": "toss-1-docs.heapsnapshot"
+              }
+            },
+            {
+              "kind": "V7_MEMORY",
+              "data": {
+                "mode": "toss",
+                "cycle": 2,
+                "phase": "home",
+                "heap": {
+                  "usedSize": 6360340,
+                  "totalSize": 7897088,
+                  "embedderHeapUsedSize": 12352152,
+                  "backingStorageSize": 1339959
+                },
+                "dom": {
+                  "documents": 71,
+                  "nodes": 3490,
+                  "jsEventListeners": 588
+                },
+                "field": 47,
+                "url": "http://127.0.0.1:3000/"
+              }
+            },
+            {
+              "kind": "V7_MEMORY",
+              "data": {
+                "mode": "toss",
+                "cycle": 2,
+                "phase": "settled",
+                "heap": {
+                  "usedSize": 6285032,
+                  "totalSize": 7897088,
+                  "embedderHeapUsedSize": 13270856,
+                  "backingStorageSize": 1338420
+                },
+                "dom": {
+                  "documents": 76,
+                  "nodes": 3856,
+                  "jsEventListeners": 600
+                },
+                "field": 52,
+                "url": "http://127.0.0.1:3000/"
+              }
+            },
+            {
+              "kind": "V7_MEMORY",
+              "data": {
+                "mode": "toss",
+                "cycle": 2,
+                "phase": "docs",
+                "heap": {
+                  "usedSize": 6674508,
+                  "totalSize": 8683520,
+                  "embedderHeapUsedSize": 13524592,
+                  "backingStorageSize": 1297677
+                },
+                "dom": {
+                  "documents": 46,
+                  "nodes": 6616,
+                  "jsEventListeners": 676
+                },
+                "field": 0,
+                "url": "http://127.0.0.1:3000/docs",
+                "snapshot": "toss-2-docs.heapsnapshot"
+              }
+            },
+            {
+              "kind": "V7_MEMORY",
+              "data": {
+                "mode": "toss",
+                "cycle": 3,
+                "phase": "home",
+                "heap": {
+                  "usedSize": 6441024,
+                  "totalSize": 7897088,
+                  "embedderHeapUsedSize": 14222712,
+                  "backingStorageSize": 1301112
+                },
+                "dom": {
+                  "documents": 92,
+                  "nodes": 4526,
+                  "jsEventListeners": 680
+                },
+                "field": 47,
+                "url": "http://127.0.0.1:3000/"
+              }
+            },
+            {
+              "kind": "V7_MEMORY",
+              "data": {
+                "mode": "toss",
+                "cycle": 3,
+                "phase": "settled",
+                "heap": {
+                  "usedSize": 6346372,
+                  "totalSize": 7897088,
+                  "embedderHeapUsedSize": 15228744,
+                  "backingStorageSize": 1299573
+                },
+                "dom": {
+                  "documents": 97,
+                  "nodes": 4892,
+                  "jsEventListeners": 694
+                },
+                "field": 52,
+                "url": "http://127.0.0.1:3000/"
+              }
+            },
+            {
+              "kind": "V7_MEMORY",
+              "data": {
+                "mode": "toss",
+                "cycle": 3,
+                "phase": "docs",
+                "heap": {
+                  "usedSize": 6742364,
+                  "totalSize": 8683520,
+                  "embedderHeapUsedSize": 15530736,
+                  "backingStorageSize": 1306209
+                },
+                "dom": {
+                  "documents": 67,
+                  "nodes": 7652,
+                  "jsEventListeners": 768
+                },
+                "field": 0,
+                "url": "http://127.0.0.1:3000/docs",
+                "snapshot": "toss-3-docs.heapsnapshot"
+              }
+            },
+            {
+              "kind": "V7_CONTROL",
+              "data": {
+                "mode": "toss",
+                "blocked": [
+                  "https://api.github.com/repos/AdityaKodez/winkfold"
+                ],
+                "snapshots": 3,
+                "rows": 9
+              }
+            }
+          ],
+          "errors": []
+        },
+        {
+          "job": "heap (no-physics)",
+          "job_id": 152242207463,
+          "conclusion": "success",
+          "records": [
+            {
+              "kind": "V7_MEMORY",
+              "data": {
+                "mode": "no-physics",
+                "cycle": 1,
+                "phase": "home",
+                "heap": {
+                  "usedSize": 3804984,
+                  "totalSize": 5537792,
+                  "embedderHeapUsedSize": 4628400,
+                  "backingStorageSize": 583106
+                },
+                "dom": {
+                  "documents": 23,
+                  "nodes": 1210,
+                  "jsEventListeners": 414
+                },
+                "field": 20,
+                "url": "http://127.0.0.1:3000/"
+              }
+            },
+            {
+              "kind": "V7_MEMORY",
+              "data": {
+                "mode": "no-physics",
+                "cycle": 1,
+                "phase": "settled",
+                "heap": {
+                  "usedSize": 4014744,
+                  "totalSize": 5799936,
+                  "embedderHeapUsedSize": 4377144,
+                  "backingStorageSize": 583399
+                },
+                "dom": {
+                  "documents": 23,
+                  "nodes": 1227,
+                  "jsEventListeners": 414
+                },
+                "field": 20,
+                "url": "http://127.0.0.1:3000/"
+              }
+            },
+            {
+              "kind": "V7_MEMORY",
+              "data": {
+                "mode": "no-physics",
+                "cycle": 1,
+                "phase": "docs",
+                "heap": {
+                  "usedSize": 5967432,
+                  "totalSize": 7897088,
+                  "embedderHeapUsedSize": 11462792,
+                  "backingStorageSize": 1127653
+                },
+                "dom": {
+                  "documents": 25,
+                  "nodes": 5561,
+                  "jsEventListeners": 583
+                },
+                "field": 0,
+                "url": "http://127.0.0.1:3000/docs",
+                "snapshot": "no-physics-1-docs.heapsnapshot"
+              }
+            },
+            {
+              "kind": "V7_MEMORY",
+              "data": {
+                "mode": "no-physics",
+                "cycle": 2,
+                "phase": "home",
+                "heap": {
+                  "usedSize": 5535940,
+                  "totalSize": 7372800,
+                  "embedderHeapUsedSize": 7979512,
+                  "backingStorageSize": 1130858
+                },
+                "dom": {
+                  "documents": 44,
+                  "nodes": 2239,
+                  "jsEventListeners": 551
+                },
+                "field": 20,
+                "url": "http://127.0.0.1:3000/"
+              }
+            },
+            {
+              "kind": "V7_MEMORY",
+              "data": {
+                "mode": "no-physics",
+                "cycle": 2,
+                "phase": "settled",
+                "heap": {
+                  "usedSize": 5555544,
+                  "totalSize": 7634944,
+                  "embedderHeapUsedSize": 7738544,
+                  "backingStorageSize": 1131159
+                },
+                "dom": {
+                  "documents": 44,
+                  "nodes": 2256,
+                  "jsEventListeners": 551
+                },
+                "field": 20,
+                "url": "http://127.0.0.1:3000/"
+              }
+            },
+            {
+              "kind": "V7_MEMORY",
+              "data": {
+                "mode": "no-physics",
+                "cycle": 2,
+                "phase": "docs",
+                "heap": {
+                  "usedSize": 6090072,
+                  "totalSize": 7897088,
+                  "embedderHeapUsedSize": 13366224,
+                  "backingStorageSize": 1139355
+                },
+                "dom": {
+                  "documents": 46,
+                  "nodes": 6579,
+                  "jsEventListeners": 675
+                },
+                "field": 0,
+                "url": "http://127.0.0.1:3000/docs",
+                "snapshot": "no-physics-2-docs.heapsnapshot"
+              }
+            },
+            {
+              "kind": "V7_MEMORY",
+              "data": {
+                "mode": "no-physics",
+                "cycle": 3,
+                "phase": "home",
+                "heap": {
+                  "usedSize": 5531044,
+                  "totalSize": 7372800,
+                  "embedderHeapUsedSize": 9827176,
+                  "backingStorageSize": 1138361
+                },
+                "dom": {
+                  "documents": 65,
+                  "nodes": 3257,
+                  "jsEventListeners": 643
+                },
+                "field": 20,
+                "url": "http://127.0.0.1:3000/"
+              }
+            },
+            {
+              "kind": "V7_MEMORY",
+              "data": {
+                "mode": "no-physics",
+                "cycle": 3,
+                "phase": "settled",
+                "heap": {
+                  "usedSize": 5537624,
+                  "totalSize": 7110656,
+                  "embedderHeapUsedSize": 9511288,
+                  "backingStorageSize": 1138662
+                },
+                "dom": {
+                  "documents": 65,
+                  "nodes": 3274,
+                  "jsEventListeners": 643
+                },
+                "field": 20,
+                "url": "http://127.0.0.1:3000/"
+              }
+            },
+            {
+              "kind": "V7_MEMORY",
+              "data": {
+                "mode": "no-physics",
+                "cycle": 3,
+                "phase": "docs",
+                "heap": {
+                  "usedSize": 6179764,
+                  "totalSize": 7897088,
+                  "embedderHeapUsedSize": 15309216,
+                  "backingStorageSize": 1139355
+                },
+                "dom": {
+                  "documents": 67,
+                  "nodes": 7597,
+                  "jsEventListeners": 767
+                },
+                "field": 0,
+                "url": "http://127.0.0.1:3000/docs",
+                "snapshot": "no-physics-3-docs.heapsnapshot"
+              }
+            },
+            {
+              "kind": "V7_CONTROL",
+              "data": {
+                "mode": "no-physics",
+                "blocked": [
+                  "https://api.github.com/repos/AdityaKodez/winkfold",
+                  "http://127.0.0.1:3000/_next/static/chunks/1x_7407rscsbm.js",
+                  "http://127.0.0.1:3000/_next/static/chunks/1x_7407rscsbm.js",
+                  "http://127.0.0.1:3000/_next/static/chunks/1x_7407rscsbm.js",
+                  "http://127.0.0.1:3000/_next/static/chunks/1x_7407rscsbm.js",
+                  "http://127.0.0.1:3000/_next/static/chunks/1x_7407rscsbm.js",
+                  "http://127.0.0.1:3000/_next/static/chunks/1x_7407rscsbm.js"
+                ],
+                "snapshots": 3,
+                "rows": 9
+              }
+            }
+          ],
+          "errors": []
+        },
+        {
+          "job": "heap (idle)",
+          "job_id": 152242207502,
+          "conclusion": "success",
+          "records": [
+            {
+              "kind": "V7_MEMORY",
+              "data": {
+                "mode": "idle",
+                "cycle": 1,
+                "phase": "home",
+                "heap": {
+                  "usedSize": 4737052,
+                  "totalSize": 6324224,
+                  "embedderHeapUsedSize": 8948232,
+                  "backingStorageSize": 754246
+                },
+                "dom": {
+                  "documents": 50,
+                  "nodes": 2443,
+                  "jsEventListeners": 451
+                },
+                "field": 47,
+                "url": "http://127.0.0.1:3000/"
+              }
+            },
+            {
+              "kind": "V7_MEMORY",
+              "data": {
+                "mode": "idle",
+                "cycle": 1,
+                "phase": "settled",
+                "heap": {
+                  "usedSize": 4664700,
+                  "totalSize": 6324224,
+                  "embedderHeapUsedSize": 8590288,
+                  "backingStorageSize": 753962
+                },
+                "dom": {
+                  "documents": 50,
+                  "nodes": 2460,
+                  "jsEventListeners": 451
+                },
+                "field": 47,
+                "url": "http://127.0.0.1:3000/"
+              }
+            },
+            {
+              "kind": "V7_MEMORY",
+              "data": {
+                "mode": "idle",
+                "cycle": 1,
+                "phase": "docs",
+                "heap": {
+                  "usedSize": 6425352,
+                  "totalSize": 8421376,
+                  "embedderHeapUsedSize": 11495200,
+                  "backingStorageSize": 1332479
+                },
+                "dom": {
+                  "documents": 25,
+                  "nodes": 5561,
+                  "jsEventListeners": 584
+                },
+                "field": 0,
+                "url": "http://127.0.0.1:3000/docs",
+                "snapshot": "idle-1-docs.heapsnapshot"
+              }
+            },
+            {
+              "kind": "V7_MEMORY",
+              "data": {
+                "mode": "idle",
+                "cycle": 2,
+                "phase": "home",
+                "heap": {
+                  "usedSize": 6300388,
+                  "totalSize": 8159232,
+                  "embedderHeapUsedSize": 12258648,
+                  "backingStorageSize": 1339266
+                },
+                "dom": {
+                  "documents": 71,
+                  "nodes": 3471,
+                  "jsEventListeners": 588
+                },
+                "field": 47,
+                "url": "http://127.0.0.1:3000/"
+              }
+            },
+            {
+              "kind": "V7_MEMORY",
+              "data": {
+                "mode": "idle",
+                "cycle": 2,
+                "phase": "settled",
+                "heap": {
+                  "usedSize": 6099744,
+                  "totalSize": 7897088,
+                  "embedderHeapUsedSize": 11962112,
+                  "backingStorageSize": 1337264
+                },
+                "dom": {
+                  "documents": 71,
+                  "nodes": 3488,
+                  "jsEventListeners": 588
+                },
+                "field": 47,
+                "url": "http://127.0.0.1:3000/"
+              }
+            },
+            {
+              "kind": "V7_MEMORY",
+              "data": {
+                "mode": "idle",
+                "cycle": 2,
+                "phase": "docs",
+                "heap": {
+                  "usedSize": 6559384,
+                  "totalSize": 8421376,
+                  "embedderHeapUsedSize": 13455568,
+                  "backingStorageSize": 1297248
+                },
+                "dom": {
+                  "documents": 46,
+                  "nodes": 6578,
+                  "jsEventListeners": 676
+                },
+                "field": 0,
+                "url": "http://127.0.0.1:3000/docs",
+                "snapshot": "idle-2-docs.heapsnapshot"
+              }
+            },
+            {
+              "kind": "V7_MEMORY",
+              "data": {
+                "mode": "idle",
+                "cycle": 3,
+                "phase": "home",
+                "heap": {
+                  "usedSize": 6341764,
+                  "totalSize": 8421376,
+                  "embedderHeapUsedSize": 14139336,
+                  "backingStorageSize": 1300067
+                },
+                "dom": {
+                  "documents": 92,
+                  "nodes": 4488,
+                  "jsEventListeners": 680
+                },
+                "field": 47,
+                "url": "http://127.0.0.1:3000/"
+              }
+            },
+            {
+              "kind": "V7_MEMORY",
+              "data": {
+                "mode": "idle",
+                "cycle": 3,
+                "phase": "settled",
+                "heap": {
+                  "usedSize": 6177220,
+                  "totalSize": 7897088,
+                  "embedderHeapUsedSize": 13953432,
+                  "backingStorageSize": 1298065
+                },
+                "dom": {
+                  "documents": 92,
+                  "nodes": 4505,
+                  "jsEventListeners": 680
+                },
+                "field": 47,
+                "url": "http://127.0.0.1:3000/"
+              }
+            },
+            {
+              "kind": "V7_MEMORY",
+              "data": {
+                "mode": "idle",
+                "cycle": 3,
+                "phase": "docs",
+                "heap": {
+                  "usedSize": 6645852,
+                  "totalSize": 8683520,
+                  "embedderHeapUsedSize": 15518560,
+                  "backingStorageSize": 1305906
+                },
+                "dom": {
+                  "documents": 67,
+                  "nodes": 7595,
+                  "jsEventListeners": 768
+                },
+                "field": 0,
+                "url": "http://127.0.0.1:3000/docs",
+                "snapshot": "idle-3-docs.heapsnapshot"
+              }
+            },
+            {
+              "kind": "V7_CONTROL",
+              "data": {
+                "mode": "idle",
+                "blocked": [
+                  "https://api.github.com/repos/AdityaKodez/winkfold"
+                ],
+                "snapshots": 3,
+                "rows": 9
+              }
+            }
+          ],
+          "errors": []
+        }
+      ]
+    },
+    {
+      "run": 49456565775,
+      "jobs": [
+        {
+          "job": "paired (bloom)",
+          "job_id": 152242955183,
+          "conclusion": "failure",
+          "records": [
+            {
+              "kind": "V7_BUNDLE",
+              "data": {
+                "mode": "bloom",
+                "variant": "baseline",
+                "js_count": 24,
+                "js_bytes": 1358885,
+                "css_bytes": 386817,
+                "js_gzip": 386507
+              }
+            },
+            {
+              "kind": "V7_BUNDLE",
+              "data": {
+                "mode": "bloom",
+                "variant": "candidate",
+                "js_count": 24,
+                "js_bytes": 1358885,
+                "css_bytes": 386817,
+                "js_gzip": 386507
+              }
+            }
+          ],
+          "errors": [
+            "2026-12-15T03:39:49.8047720Z subprocess.CalledProcessError: Command '['/home/runner/work/_temp/audit-tools/node_modules/.bin/lighthouse', 'http://127.0.0.1:3000/library/bloom', '--chrome-flags=--headless --no-sandbox --disable-dev-shm-usage --host-resolver-rules=\"MAP api.github.com ~NOTFOUND\"', '--only-categories=performance,accessibility,best-practices,seo', '--output=json', '--output-path=/home/runner/work/web_design_02/web_design_02/audit-output/library/bloom-baseline-1.json', '--quiet']' returned non-zero exit status 1.",
+            "2026-12-15T03:39:49.8244987Z ##[error]Process completed with exit code 1."
+          ]
+        },
+        {
+          "job": "paired (doodles)",
+          "job_id": 152242955610,
+          "conclusion": "failure",
+          "records": [
+            {
+              "kind": "V7_BUNDLE",
+              "data": {
+                "mode": "doodles",
+                "variant": "baseline",
+                "js_count": 24,
+                "js_bytes": 1358885,
+                "css_bytes": 386817,
+                "js_gzip": 386507
+              }
+            },
+            {
+              "kind": "V7_BUNDLE",
+              "data": {
+                "mode": "doodles",
+                "variant": "candidate",
+                "js_count": 24,
+                "js_bytes": 1358885,
+                "css_bytes": 386817,
+                "js_gzip": 386507
+              }
+            }
+          ],
+          "errors": [
+            "2026-12-15T03:39:46.3446742Z subprocess.CalledProcessError: Command '['/home/runner/work/_temp/audit-tools/node_modules/.bin/lighthouse', 'http://127.0.0.1:3000/library/doodles', '--chrome-flags=--headless --no-sandbox --disable-dev-shm-usage --host-resolver-rules=\"MAP api.github.com ~NOTFOUND\"', '--only-categories=performance,accessibility,best-practices,seo', '--output=json', '--output-path=/home/runner/work/web_design_02/web_design_02/audit-output/library/doodles-baseline-1.json', '--quiet']' returned non-zero exit status 1.",
+            "2026-12-15T03:39:46.3582477Z ##[error]Process completed with exit code 1."
+          ]
+        },
+        {
+          "job": "paired (blocks)",
+          "job_id": 152242955612,
+          "conclusion": "failure",
+          "records": [
+            {
+              "kind": "V7_BUNDLE",
+              "data": {
+                "mode": "blocks",
+                "variant": "baseline",
+                "js_count": 24,
+                "js_bytes": 1358885,
+                "css_bytes": 386817,
+                "js_gzip": 386507
+              }
+            },
+            {
+              "kind": "V7_BUNDLE",
+              "data": {
+                "mode": "blocks",
+                "variant": "candidate",
+                "js_count": 24,
+                "js_bytes": 1358885,
+                "css_bytes": 386817,
+                "js_gzip": 386507
+              }
+            }
+          ],
+          "errors": [
+            "2026-12-15T03:40:20.1424154Z subprocess.CalledProcessError: Command '['/home/runner/work/_temp/audit-tools/node_modules/.bin/lighthouse', 'http://127.0.0.1:3000/library/blocks', '--chrome-flags=--headless --no-sandbox --disable-dev-shm-usage --host-resolver-rules=\"MAP api.github.com ~NOTFOUND\"', '--only-categories=performance,accessibility,best-practices,seo', '--output=json', '--output-path=/home/runner/work/web_design_02/web_design_02/audit-output/library/blocks-baseline-1.json', '--quiet']' returned non-zero exit status 1.",
+            "2026-12-15T03:40:20.1661199Z ##[error]Process completed with exit code 1."
+          ]
+        },
+        {
+          "job": "paired (pixels)",
+          "job_id": 152242955619,
+          "conclusion": "failure",
+          "records": [
+            {
+              "kind": "V7_BUNDLE",
+              "data": {
+                "mode": "pixels",
+                "variant": "baseline",
+                "js_count": 24,
+                "js_bytes": 1358885,
+                "css_bytes": 386817,
+                "js_gzip": 386507
+              }
+            },
+            {
+              "kind": "V7_BUNDLE",
+              "data": {
+                "mode": "pixels",
+                "variant": "candidate",
+                "js_count": 24,
+                "js_bytes": 1358885,
+                "css_bytes": 386817,
+                "js_gzip": 386507
+              }
+            }
+          ],
+          "errors": [
+            "2026-12-15T03:39:40.7803970Z subprocess.CalledProcessError: Command '['/home/runner/work/_temp/audit-tools/node_modules/.bin/lighthouse', 'http://127.0.0.1:3000/library/pixels', '--chrome-flags=--headless --no-sandbox --disable-dev-shm-usage --host-resolver-rules=\"MAP api.github.com ~NOTFOUND\"', '--only-categories=performance,accessibility,best-practices,seo', '--output=json', '--output-path=/home/runner/work/web_design_02/web_design_02/audit-output/library/pixels-baseline-1.json', '--quiet']' returned non-zero exit status 1.",
+            "2026-12-15T03:39:40.7989892Z ##[error]Process completed with exit code 1."
+          ]
+        },
+        {
+          "job": "paired (stamps)",
+          "job_id": 152242955657,
+          "conclusion": "failure",
+          "records": [
+            {
+              "kind": "V7_BUNDLE",
+              "data": {
+                "mode": "stamps",
+                "variant": "baseline",
+                "js_count": 24,
+                "js_bytes": 1358885,
+                "css_bytes": 386817,
+                "js_gzip": 386507
+              }
+            },
+            {
+              "kind": "V7_BUNDLE",
+              "data": {
+                "mode": "stamps",
+                "variant": "candidate",
+                "js_count": 24,
+                "js_bytes": 1358885,
+                "css_bytes": 386817,
+                "js_gzip": 386507
+              }
+            }
+          ],
+          "errors": [
+            "2026-12-15T03:40:08.1652817Z subprocess.CalledProcessError: Command '['/home/runner/work/_temp/audit-tools/node_modules/.bin/lighthouse', 'http://127.0.0.1:3000/library/stamps', '--chrome-flags=--headless --no-sandbox --disable-dev-shm-usage --host-resolver-rules=\"MAP api.github.com ~NOTFOUND\"', '--only-categories=performance,accessibility,best-practices,seo', '--output=json', '--output-path=/home/runner/work/web_design_02/web_design_02/audit-output/library/stamps-baseline-1.json', '--quiet']' returned non-zero exit status 1.",
+            "2026-12-15T03:40:08.1803846Z ##[error]Process completed with exit code 1."
+          ]
+        },
+        {
+          "job": "paired (profiles)",
+          "job_id": 152242955677,
+          "conclusion": "failure",
+          "records": [
+            {
+              "kind": "V7_BUNDLE",
+              "data": {
+                "mode": "profiles",
+                "variant": "baseline",
+                "js_count": 24,
+                "js_bytes": 1358885,
+                "css_bytes": 386817,
+                "js_gzip": 386507
+              }
+            },
+            {
+              "kind": "V7_BUNDLE",
+              "data": {
+                "mode": "profiles",
+                "variant": "candidate",
+                "js_count": 24,
+                "js_bytes": 1358885,
+                "css_bytes": 386817,
+                "js_gzip": 386507
+              }
+            }
+          ],
+          "errors": [
+            "2026-12-15T03:39:36.3103912Z subprocess.CalledProcessError: Command '['/home/runner/work/_temp/audit-tools/node_modules/.bin/lighthouse', 'http://127.0.0.1:3000/library/profiles', '--chrome-flags=--headless --no-sandbox --disable-dev-shm-usage --host-resolver-rules=\"MAP api.github.com ~NOTFOUND\"', '--only-categories=performance,accessibility,best-practices,seo', '--output=json', '--output-path=/home/runner/work/web_design_02/web_design_02/audit-output/library/profiles-baseline-1.json', '--quiet']' returned non-zero exit status 1.",
+            "2026-12-15T03:39:36.3251069Z ##[error]Process completed with exit code 1."
+          ]
+        }
+      ]
+    },
+    {
+      "run": 49456608904,
+      "jobs": [
+        {
+          "job": "trace",
+          "job_id": 152243100054,
+          "conclusion": "success",
+          "records": [
+            {
+              "kind": "V7_ARCH",
+              "data": {
+                "route": "/",
+                "elements": 416,
+                "svg": 17,
+                "svg_nodes": 62,
+                "avatar_instances": 0,
+                "avatar_ids": 0,
+                "motion": {},
+                "js_bytes": 634586,
+                "css_bytes": 58764,
+                "chunks": [
+                  "/_next/static/chunks/1m83lge7xp4u6.css",
+                  "/_next/static/chunks/017htcpr2ktik.css",
+                  "/_next/static/chunks/226cdvmehjt1y.css",
+                  "/_next/static/chunks/3uw2dqzjm7dmv.css",
+                  "/_next/static/chunks/1oyrxi90x4jw8.js",
+                  "/_next/static/chunks/2mq-pu4_mzyzw.js",
+                  "/_next/static/chunks/0i_ds6ak-alh-.js",
+                  "/_next/static/chunks/turbopack-2lihmh2pdnr2x.js",
+                  "/_next/static/chunks/12zzghlqdi8c5.js",
+                  "/_next/static/chunks/32s0bj4dsz7vn.js",
+                  "/_next/static/chunks/23uajhggycmhu.js",
+                  "/_next/static/chunks/36r9em9jyr-0v.js",
+                  "/_next/static/chunks/06u3fo34cc4ga.js",
+                  "/_next/static/chunks/1x_7407rscsbm.js"
+                ]
+              }
+            },
+            {
+              "kind": "V7_ARCH",
+              "data": {
+                "route": "/docs",
+                "elements": 2630,
+                "svg": 148,
+                "svg_nodes": 1212,
+                "avatar_instances": 57,
+                "avatar_ids": 25,
+                "motion": {
+                  "auto": 12,
+                  "hover": 43,
+                  "off": 2
+                },
+                "js_bytes": 980356,
+                "css_bytes": 297330,
+                "chunks": [
+                  "/_next/static/chunks/017htcpr2ktik.css",
+                  "/_next/static/chunks/1bnhgmt9qz6n8.css",
+                  "/_next/static/chunks/3uw2dqzjm7dmv.css",
+                  "/_next/static/chunks/1f6122uxbhat6.css",
+                  "/_next/static/chunks/0cflo0big_55d.css",
+                  "/_next/static/chunks/2mq-pu4_mzyzw.js",
+                  "/_next/static/chunks/1oyrxi90x4jw8.js",
+                  "/_next/static/chunks/12zzghlqdi8c5.js",
+                  "/_next/static/chunks/turbopack-2lihmh2pdnr2x.js",
+                  "/_next/static/chunks/23uajhggycmhu.js",
+                  "/_next/static/chunks/3znbas9haog-x.js",
+                  "/_next/static/chunks/0i_ds6ak-alh-.js",
+                  "/_next/static/chunks/3mu-3zq9bwfi-.js",
+                  "/_next/static/chunks/06u3fo34cc4ga.js",
+                  "/_next/static/chunks/2x6hy3he2-4nq.js"
+                ]
+              }
+            },
+            {
+              "kind": "V7_ARCH",
+              "data": {
+                "route": "/docs/boring-avatars-alternative",
+                "elements": 912,
+                "svg": 38,
+                "svg_nodes": 323,
+                "avatar_instances": 10,
+                "avatar_ids": 9,
+                "motion": {
+                  "auto": 6,
+                  "hover": 4
+                },
+                "js_bytes": 947249,
+                "css_bytes": 291203,
+                "chunks": [
+                  "/_next/static/chunks/1bnhgmt9qz6n8.css",
+                  "/_next/static/chunks/017htcpr2ktik.css",
+                  "/_next/static/chunks/1f6122uxbhat6.css",
+                  "/_next/static/chunks/0cflo0big_55d.css",
+                  "/_next/static/chunks/1oyrxi90x4jw8.js",
+                  "/_next/static/chunks/2mq-pu4_mzyzw.js",
+                  "/_next/static/chunks/turbopack-2lihmh2pdnr2x.js",
+                  "/_next/static/chunks/0i_ds6ak-alh-.js",
+                  "/_next/static/chunks/12zzghlqdi8c5.js",
+                  "/_next/static/chunks/37xbc2w_72td8.js",
+                  "/_next/static/chunks/23uajhggycmhu.js",
+                  "/_next/static/chunks/06u3fo34cc4ga.js",
+                  "/_next/static/chunks/2x6hy3he2-4nq.js"
+                ]
+              }
+            },
+            {
+              "kind": "V7_ARCH",
+              "data": {
+                "route": "/library",
+                "elements": 4913,
+                "svg": 191,
+                "svg_nodes": 3419,
+                "avatar_instances": 148,
+                "avatar_ids": 118,
+                "motion": {
+                  "auto": 6,
+                  "hover": 142
+                },
+                "js_bytes": 1018904,
+                "css_bytes": 352804,
+                "chunks": [
+                  "/_next/static/chunks/1bnhgmt9qz6n8.css",
+                  "/_next/static/chunks/3uw2dqzjm7dmv.css",
+                  "/_next/static/chunks/1_-s_wsi8b2yb.css",
+                  "/_next/static/chunks/017htcpr2ktik.css",
+                  "/_next/static/chunks/1f6122uxbhat6.css",
+                  "/_next/static/chunks/0cflo0big_55d.css",
+                  "/_next/static/chunks/43pqgmj2huqhv.css",
+                  "/_next/static/chunks/1oyrxi90x4jw8.js",
+                  "/_next/static/chunks/2mq-pu4_mzyzw.js",
+                  "/_next/static/chunks/0i_ds6ak-alh-.js",
+                  "/_next/static/chunks/3894-7txlclxv.js",
+                  "/_next/static/chunks/12zzghlqdi8c5.js",
+                  "/_next/static/chunks/turbopack-2lihmh2pdnr2x.js",
+                  "/_next/static/chunks/23uajhggycmhu.js",
+                  "/_next/static/chunks/06u3fo34cc4ga.js",
+                  "/_next/static/chunks/1pz_nkrobr9w3.js",
+                  "/_next/static/chunks/3mu-3zq9bwfi-.js",
+                  "/_next/static/chunks/2x6hy3he2-4nq.js"
+                ]
+              }
+            },
+            {
+              "kind": "V7_ARCH",
+              "data": {
+                "route": "/library/doodles",
+                "elements": 1012,
+                "svg": 51,
+                "svg_nodes": 465,
+                "avatar_instances": 25,
+                "avatar_ids": 25,
+                "motion": {
+                  "hover": 25
+                },
+                "js_bytes": 961874,
+                "css_bytes": 352804,
+                "chunks": [
+                  "/_next/static/chunks/1bnhgmt9qz6n8.css",
+                  "/_next/static/chunks/1_-s_wsi8b2yb.css",
+                  "/_next/static/chunks/017htcpr2ktik.css",
+                  "/_next/static/chunks/3uw2dqzjm7dmv.css",
+                  "/_next/static/chunks/1f6122uxbhat6.css",
+                  "/_next/static/chunks/1oyrxi90x4jw8.js",
+                  "/_next/static/chunks/0cflo0big_55d.css",
+                  "/_next/static/chunks/43pqgmj2huqhv.css",
+                  "/_next/static/chunks/2mq-pu4_mzyzw.js",
+                  "/_next/static/chunks/turbopack-2lihmh2pdnr2x.js",
+                  "/_next/static/chunks/12zzghlqdi8c5.js",
+                  "/_next/static/chunks/23uajhggycmhu.js",
+                  "/_next/static/chunks/2e-70u0y7ath3.js",
+                  "/_next/static/chunks/0i_ds6ak-alh-.js",
+                  "/_next/static/chunks/06u3fo34cc4ga.js",
+                  "/_next/static/chunks/2x6hy3he2-4nq.js"
+                ]
+              }
+            },
+            {
+              "kind": "V7_ARCH",
+              "data": {
+                "route": "/library/blocks",
+                "elements": 1124,
+                "svg": 57,
+                "svg_nodes": 539,
+                "avatar_instances": 31,
+                "avatar_ids": 31,
+                "motion": {
+                  "hover": 31
+                },
+                "js_bytes": 961874,
+                "css_bytes": 352804,
+                "chunks": [
+                  "/_next/static/chunks/017htcpr2ktik.css",
+                  "/_next/static/chunks/1bnhgmt9qz6n8.css",
+                  "/_next/static/chunks/3uw2dqzjm7dmv.css",
+                  "/_next/static/chunks/1f6122uxbhat6.css",
+                  "/_next/static/chunks/1_-s_wsi8b2yb.css",
+                  "/_next/static/chunks/0cflo0big_55d.css",
+                  "/_next/static/chunks/43pqgmj2huqhv.css",
+                  "/_next/static/chunks/1oyrxi90x4jw8.js",
+                  "/_next/static/chunks/2mq-pu4_mzyzw.js",
+                  "/_next/static/chunks/turbopack-2lihmh2pdnr2x.js",
+                  "/_next/static/chunks/12zzghlqdi8c5.js",
+                  "/_next/static/chunks/23uajhggycmhu.js",
+                  "/_next/static/chunks/2e-70u0y7ath3.js",
+                  "/_next/static/chunks/0i_ds6ak-alh-.js",
+                  "/_next/static/chunks/06u3fo34cc4ga.js",
+                  "/_next/static/chunks/2x6hy3he2-4nq.js"
+                ]
+              }
+            },
+            {
+              "kind": "V7_ARCH",
+              "data": {
+                "route": "/library/profiles",
+                "elements": 1635,
+                "svg": 63,
+                "svg_nodes": 1013,
+                "avatar_instances": 37,
+                "avatar_ids": 37,
+                "motion": {
+                  "hover": 37
+                },
+                "js_bytes": 961874,
+                "css_bytes": 352804,
+                "chunks": [
+                  "/_next/static/chunks/017htcpr2ktik.css",
+                  "/_next/static/chunks/1bnhgmt9qz6n8.css",
+                  "/_next/static/chunks/1_-s_wsi8b2yb.css",
+                  "/_next/static/chunks/1f6122uxbhat6.css",
+                  "/_next/static/chunks/3uw2dqzjm7dmv.css",
+                  "/_next/static/chunks/0cflo0big_55d.css",
+                  "/_next/static/chunks/43pqgmj2huqhv.css",
+                  "/_next/static/chunks/1oyrxi90x4jw8.js",
+                  "/_next/static/chunks/turbopack-2lihmh2pdnr2x.js",
+                  "/_next/static/chunks/12zzghlqdi8c5.js",
+                  "/_next/static/chunks/2mq-pu4_mzyzw.js",
+                  "/_next/static/chunks/23uajhggycmhu.js",
+                  "/_next/static/chunks/2e-70u0y7ath3.js",
+                  "/_next/static/chunks/0i_ds6ak-alh-.js",
+                  "/_next/static/chunks/06u3fo34cc4ga.js",
+                  "/_next/static/chunks/2x6hy3he2-4nq.js"
+                ]
+              }
+            },
+            {
+              "kind": "V7_ARCH",
+              "data": {
+                "route": "/library/bloom",
+                "elements": 1029,
+                "svg": 39,
+                "svg_nodes": 556,
+                "avatar_instances": 13,
+                "avatar_ids": 13,
+                "motion": {
+                  "hover": 13
+                },
+                "js_bytes": 961874,
+                "css_bytes": 352804,
+                "chunks": [
+                  "/_next/static/chunks/017htcpr2ktik.css",
+                  "/_next/static/chunks/1bnhgmt9qz6n8.css",
+                  "/_next/static/chunks/1_-s_wsi8b2yb.css",
+                  "/_next/static/chunks/3uw2dqzjm7dmv.css",
+                  "/_next/static/chunks/1f6122uxbhat6.css",
+                  "/_next/static/chunks/0cflo0big_55d.css",
+                  "/_next/static/chunks/43pqgmj2huqhv.css",
+                  "/_next/static/chunks/1oyrxi90x4jw8.js",
+                  "/_next/static/chunks/2mq-pu4_mzyzw.js",
+                  "/_next/static/chunks/turbopack-2lihmh2pdnr2x.js",
+                  "/_next/static/chunks/2e-70u0y7ath3.js",
+                  "/_next/static/chunks/12zzghlqdi8c5.js",
+                  "/_next/static/chunks/23uajhggycmhu.js",
+                  "/_next/static/chunks/06u3fo34cc4ga.js",
+                  "/_next/static/chunks/0i_ds6ak-alh-.js",
+                  "/_next/static/chunks/2x6hy3he2-4nq.js"
+                ]
+              }
+            },
+            {
+              "kind": "V7_ARCH",
+              "data": {
+                "route": "/library/stamps",
+                "elements": 1134,
+                "svg": 47,
+                "svg_nodes": 611,
+                "avatar_instances": 21,
+                "avatar_ids": 21,
+                "motion": {
+                  "hover": 21
+                },
+                "js_bytes": 961874,
+                "css_bytes": 352804,
+                "chunks": [
+                  "/_next/static/chunks/017htcpr2ktik.css",
+                  "/_next/static/chunks/1bnhgmt9qz6n8.css",
+                  "/_next/static/chunks/1_-s_wsi8b2yb.css",
+                  "/_next/static/chunks/3uw2dqzjm7dmv.css",
+                  "/_next/static/chunks/0cflo0big_55d.css",
+                  "/_next/static/chunks/1f6122uxbhat6.css",
+                  "/_next/static/chunks/43pqgmj2huqhv.css",
+                  "/_next/static/chunks/1oyrxi90x4jw8.js",
+                  "/_next/static/chunks/2mq-pu4_mzyzw.js",
+                  "/_next/static/chunks/turbopack-2lihmh2pdnr2x.js",
+                  "/_next/static/chunks/12zzghlqdi8c5.js",
+                  "/_next/static/chunks/23uajhggycmhu.js",
+                  "/_next/static/chunks/2e-70u0y7ath3.js",
+                  "/_next/static/chunks/0i_ds6ak-alh-.js",
+                  "/_next/static/chunks/06u3fo34cc4ga.js",
+                  "/_next/static/chunks/2x6hy3he2-4nq.js"
+                ]
+              }
+            },
+            {
+              "kind": "V7_ARCH",
+              "data": {
+                "route": "/library/pixels",
+                "elements": 1133,
+                "svg": 47,
+                "svg_nodes": 610,
+                "avatar_instances": 21,
+                "avatar_ids": 21,
+                "motion": {
+                  "hover": 21
+                },
+                "js_bytes": 961874,
+                "css_bytes": 352804,
+                "chunks": [
+                  "/_next/static/chunks/017htcpr2ktik.css",
+                  "/_next/static/chunks/1_-s_wsi8b2yb.css",
+                  "/_next/static/chunks/1bnhgmt9qz6n8.css",
+                  "/_next/static/chunks/3uw2dqzjm7dmv.css",
+                  "/_next/static/chunks/1f6122uxbhat6.css",
+                  "/_next/static/chunks/0cflo0big_55d.css",
+                  "/_next/static/chunks/43pqgmj2huqhv.css",
+                  "/_next/static/chunks/1oyrxi90x4jw8.js",
+                  "/_next/static/chunks/2mq-pu4_mzyzw.js",
+                  "/_next/static/chunks/turbopack-2lihmh2pdnr2x.js",
+                  "/_next/static/chunks/12zzghlqdi8c5.js",
+                  "/_next/static/chunks/0i_ds6ak-alh-.js",
+                  "/_next/static/chunks/23uajhggycmhu.js",
+                  "/_next/static/chunks/2e-70u0y7ath3.js",
+                  "/_next/static/chunks/06u3fo34cc4ga.js",
+                  "/_next/static/chunks/2x6hy3he2-4nq.js"
+                ]
+              }
+            },
+            {
+              "kind": "V7_ARCH",
+              "data": {
+                "route": "/sponsor",
+                "elements": 409,
+                "svg": 27,
+                "svg_nodes": 118,
+                "avatar_instances": 0,
+                "avatar_ids": 0,
+                "motion": {},
+                "js_bytes": 504943,
+                "css_bytes": 67266,
+                "chunks": [
+                  "/_next/static/chunks/3uw2dqzjm7dmv.css",
+                  "/_next/static/chunks/017htcpr2ktik.css",
+                  "/_next/static/chunks/0hmhq2u-hbr3f.css",
+                  "/_next/static/chunks/2s19defq0tcs5.css",
+                  "/_next/static/chunks/1f6122uxbhat6.css",
+                  "/_next/static/chunks/1oyrxi90x4jw8.js",
+                  "/_next/static/chunks/2mq-pu4_mzyzw.js",
+                  "/_next/static/chunks/turbopack-2lihmh2pdnr2x.js",
+                  "/_next/static/chunks/12zzghlqdi8c5.js",
+                  "/_next/static/chunks/23uajhggycmhu.js",
+                  "/_next/static/chunks/0fom8odsqe2g6.js",
+                  "/_next/static/chunks/0i_ds6ak-alh-.js",
+                  "/_next/static/chunks/06u3fo34cc4ga.js"
+                ]
+              }
+            },
+            {
+              "kind": "V7_ARCH",
+              "data": {
+                "route": "/sponsor/checkout/title",
+                "elements": 201,
+                "svg": 16,
+                "svg_nodes": 53,
+                "avatar_instances": 0,
+                "avatar_ids": 0,
+                "motion": {},
+                "js_bytes": 501065,
+                "css_bytes": 60716,
+                "chunks": [
+                  "/_next/static/chunks/017htcpr2ktik.css",
+                  "/_next/static/chunks/1f6122uxbhat6.css",
+                  "/_next/static/chunks/2s19defq0tcs5.css",
+                  "/_next/static/chunks/0dsl7urwoopuc.css",
+                  "/_next/static/chunks/1oyrxi90x4jw8.js",
+                  "/_next/static/chunks/2mq-pu4_mzyzw.js",
+                  "/_next/static/chunks/12zzghlqdi8c5.js",
+                  "/_next/static/chunks/turbopack-2lihmh2pdnr2x.js",
+                  "/_next/static/chunks/23uajhggycmhu.js",
+                  "/_next/static/chunks/391t60535rxu0.js",
+                  "/_next/static/chunks/0i_ds6ak-alh-.js",
+                  "/_next/static/chunks/06u3fo34cc4ga.js"
+                ]
+              }
+            },
+            {
+              "kind": "V7_ARCH",
+              "data": {
+                "route": "/sponsor/checkout/doodles",
+                "elements": 201,
+                "svg": 16,
+                "svg_nodes": 53,
+                "avatar_instances": 0,
+                "avatar_ids": 0,
+                "motion": {},
+                "js_bytes": 501065,
+                "css_bytes": 60716,
+                "chunks": [
+                  "/_next/static/chunks/2s19defq0tcs5.css",
+                  "/_next/static/chunks/0dsl7urwoopuc.css",
+                  "/_next/static/chunks/1f6122uxbhat6.css",
+                  "/_next/static/chunks/017htcpr2ktik.css",
+                  "/_next/static/chunks/1oyrxi90x4jw8.js",
+                  "/_next/static/chunks/2mq-pu4_mzyzw.js",
+                  "/_next/static/chunks/12zzghlqdi8c5.js",
+                  "/_next/static/chunks/turbopack-2lihmh2pdnr2x.js",
+                  "/_next/static/chunks/06u3fo34cc4ga.js",
+                  "/_next/static/chunks/391t60535rxu0.js",
+                  "/_next/static/chunks/0i_ds6ak-alh-.js",
+                  "/_next/static/chunks/23uajhggycmhu.js"
+                ]
+              }
+            },
+            {
+              "kind": "V7_ARCH",
+              "data": {
+                "route": "/sponsor/checkout/blocks",
+                "elements": 201,
+                "svg": 16,
+                "svg_nodes": 53,
+                "avatar_instances": 0,
+                "avatar_ids": 0,
+                "motion": {},
+                "js_bytes": 501065,
+                "css_bytes": 60716,
+                "chunks": [
+                  "/_next/static/chunks/017htcpr2ktik.css",
+                  "/_next/static/chunks/2s19defq0tcs5.css",
+                  "/_next/static/chunks/0dsl7urwoopuc.css",
+                  "/_next/static/chunks/1f6122uxbhat6.css",
+                  "/_next/static/chunks/1oyrxi90x4jw8.js",
+                  "/_next/static/chunks/turbopack-2lihmh2pdnr2x.js",
+                  "/_next/static/chunks/2mq-pu4_mzyzw.js",
+                  "/_next/static/chunks/12zzghlqdi8c5.js",
+                  "/_next/static/chunks/23uajhggycmhu.js",
+                  "/_next/static/chunks/0i_ds6ak-alh-.js",
+                  "/_next/static/chunks/391t60535rxu0.js",
+                  "/_next/static/chunks/06u3fo34cc4ga.js"
+                ]
+              }
+            },
+            {
+              "kind": "V7_ARCH",
+              "data": {
+                "route": "/sponsor/checkout/profiles",
+                "elements": 201,
+                "svg": 16,
+                "svg_nodes": 53,
+                "avatar_instances": 0,
+                "avatar_ids": 0,
+                "motion": {},
+                "js_bytes": 501065,
+                "css_bytes": 60716,
+                "chunks": [
+                  "/_next/static/chunks/017htcpr2ktik.css",
+                  "/_next/static/chunks/1f6122uxbhat6.css",
+                  "/_next/static/chunks/0dsl7urwoopuc.css",
+                  "/_next/static/chunks/2s19defq0tcs5.css",
+                  "/_next/static/chunks/1oyrxi90x4jw8.js",
+                  "/_next/static/chunks/2mq-pu4_mzyzw.js",
+                  "/_next/static/chunks/12zzghlqdi8c5.js",
+                  "/_next/static/chunks/turbopack-2lihmh2pdnr2x.js",
+                  "/_next/static/chunks/0i_ds6ak-alh-.js",
+                  "/_next/static/chunks/391t60535rxu0.js",
+                  "/_next/static/chunks/06u3fo34cc4ga.js",
+                  "/_next/static/chunks/23uajhggycmhu.js"
+                ]
+              }
+            },
+            {
+              "kind": "V7_ARCH",
+              "data": {
+                "route": "/sponsor/checkout/bloom",
+                "elements": 201,
+                "svg": 16,
+                "svg_nodes": 53,
+                "avatar_instances": 0,
+                "avatar_ids": 0,
+                "motion": {},
+                "js_bytes": 501065,
+                "css_bytes": 60716,
+                "chunks": [
+                  "/_next/static/chunks/017htcpr2ktik.css",
+                  "/_next/static/chunks/1f6122uxbhat6.css",
+                  "/_next/static/chunks/2s19defq0tcs5.css",
+                  "/_next/static/chunks/0dsl7urwoopuc.css",
+                  "/_next/static/chunks/1oyrxi90x4jw8.js",
+                  "/_next/static/chunks/2mq-pu4_mzyzw.js",
+                  "/_next/static/chunks/turbopack-2lihmh2pdnr2x.js",
+                  "/_next/static/chunks/12zzghlqdi8c5.js",
+                  "/_next/static/chunks/23uajhggycmhu.js",
+                  "/_next/static/chunks/0i_ds6ak-alh-.js",
+                  "/_next/static/chunks/391t60535rxu0.js",
+                  "/_next/static/chunks/06u3fo34cc4ga.js"
+                ]
+              }
+            },
+            {
+              "kind": "V7_ARCH",
+              "data": {
+                "route": "/sponsor/checkout/stamps",
+                "elements": 201,
+                "svg": 16,
+                "svg_nodes": 53,
+                "avatar_instances": 0,
+                "avatar_ids": 0,
+                "motion": {},
+                "js_bytes": 501065,
+                "css_bytes": 60716,
+                "chunks": [
+                  "/_next/static/chunks/017htcpr2ktik.css",
+                  "/_next/static/chunks/1f6122uxbhat6.css",
+                  "/_next/static/chunks/2s19defq0tcs5.css",
+                  "/_next/static/chunks/0dsl7urwoopuc.css",
+                  "/_next/static/chunks/1oyrxi90x4jw8.js",
+                  "/_next/static/chunks/turbopack-2lihmh2pdnr2x.js",
+                  "/_next/static/chunks/2mq-pu4_mzyzw.js",
+                  "/_next/static/chunks/12zzghlqdi8c5.js",
+                  "/_next/static/chunks/23uajhggycmhu.js",
+                  "/_next/static/chunks/391t60535rxu0.js",
+                  "/_next/static/chunks/0i_ds6ak-alh-.js",
+                  "/_next/static/chunks/06u3fo34cc4ga.js"
+                ]
+              }
+            },
+            {
+              "kind": "V7_ARCH",
+              "data": {
+                "route": "/sponsor/checkout/pixels",
+                "elements": 201,
+                "svg": 16,
+                "svg_nodes": 53,
+                "avatar_instances": 0,
+                "avatar_ids": 0,
+                "motion": {},
+                "js_bytes": 501065,
+                "css_bytes": 60716,
+                "chunks": [
+                  "/_next/static/chunks/017htcpr2ktik.css",
+                  "/_next/static/chunks/0dsl7urwoopuc.css",
+                  "/_next/static/chunks/2s19defq0tcs5.css",
+                  "/_next/static/chunks/1f6122uxbhat6.css",
+                  "/_next/static/chunks/1oyrxi90x4jw8.js",
+                  "/_next/static/chunks/2mq-pu4_mzyzw.js",
+                  "/_next/static/chunks/0i_ds6ak-alh-.js",
+                  "/_next/static/chunks/12zzghlqdi8c5.js",
+                  "/_next/static/chunks/391t60535rxu0.js",
+                  "/_next/static/chunks/23uajhggycmhu.js",
+                  "/_next/static/chunks/turbopack-2lihmh2pdnr2x.js",
+                  "/_next/static/chunks/06u3fo34cc4ga.js"
+                ]
+              }
+            },
+            {
+              "kind": "V7_CHUNKS",
+              "data": {
+                "routes": 18,
+                "js_chunks": 19,
+                "css_chunks": 12,
+                "shared_all": 8,
+                "route_specific": 11
+              }
+            }
+          ],
+          "errors": []
+        }
+      ]
+    },
+    {
+      "run": 49456637535,
+      "jobs": [
+        {
+          "job": "trace",
+          "job_id": 152243197352,
+          "conclusion": "success",
+          "records": [
+            {
+              "kind": "V7_COLLISIONS",
+              "data": {
+                "viewport": [
+                  390,
+                  844
+                ],
+                "steps": 227,
+                "update_ms": 51.499999999650754,
+                "max_bodies": 57,
+                "max_pairs": 121,
+                "mean_pairs": 107.7488986784141
+              }
+            },
+            {
+              "kind": "V7_COLLISIONS",
+              "data": {
+                "viewport": [
+                  1440,
+                  900
+                ],
+                "steps": 323,
+                "update_ms": 42.600000000034925,
+                "max_bodies": 47,
+                "max_pairs": 83,
+                "mean_pairs": 69.61919504643963
+              }
+            }
+          ],
+          "errors": []
+        }
+      ]
+    },
+    {
+      "run": 49456713551,
+      "jobs": [
+        {
+          "job": "visual (chromium)",
+          "job_id": 152243453967,
+          "conclusion": "failure",
+          "records": [
+            {
+              "kind": "V7_PACK_STATE",
+              "data": {
+                "engine": "chromium",
+                "pack": "doodles",
+                "count": 25,
+                "ids_equal": true,
+                "style_equal": false,
+                "status": [
+                  200,
+                  200
+                ],
+                "inline_chars": [
+                  0,
+                  64461
+                ]
+              }
+            },
+            {
+              "kind": "V7_PACK_STATE",
+              "data": {
+                "engine": "chromium",
+                "pack": "blocks",
+                "count": 31,
+                "ids_equal": true,
+                "style_equal": false,
+                "status": [
+                  200,
+                  200
+                ],
+                "inline_chars": [
+                  0,
+                  44043
+                ]
+              }
+            },
+            {
+              "kind": "V7_PACK_STATE",
+              "data": {
+                "engine": "chromium",
+                "pack": "profiles",
+                "count": 37,
+                "ids_equal": true,
+                "style_equal": false,
+                "status": [
+                  200,
+                  200
+                ],
+                "inline_chars": [
+                  0,
+                  71233
+                ]
+              }
+            },
+            {
+              "kind": "V7_PACK_STATE",
+              "data": {
+                "engine": "chromium",
+                "pack": "bloom",
+                "count": 13,
+                "ids_equal": true,
+                "style_equal": false,
+                "status": [
+                  200,
+                  200
+                ],
+                "inline_chars": [
+                  0,
+                  32932
+                ]
+              }
+            },
+            {
+              "kind": "V7_PACK_STATE",
+              "data": {
+                "engine": "chromium",
+                "pack": "stamps",
+                "count": 21,
+                "ids_equal": true,
+                "style_equal": false,
+                "status": [
+                  200,
+                  200
+                ],
+                "inline_chars": [
+                  0,
+                  29013
+                ]
+              }
+            },
+            {
+              "kind": "V7_PACK_STATE",
+              "data": {
+                "engine": "chromium",
+                "pack": "pixels",
+                "count": 21,
+                "ids_equal": true,
+                "style_equal": false,
+                "status": [
+                  200,
+                  200
+                ],
+                "inline_chars": [
+                  0,
+                  33277
+                ]
+              }
+            }
+          ],
+          "errors": [
+            "2026-12-15T03:41:02.0642094Z ##[error]Process completed with exit code 1."
+          ]
+        },
+        {
+          "job": "visual (firefox)",
+          "job_id": 152243454194,
+          "conclusion": "failure",
+          "records": [
+            {
+              "kind": "V7_PACK_STATE",
+              "data": {
+                "engine": "firefox",
+                "pack": "doodles",
+                "count": 25,
+                "ids_equal": true,
+                "style_equal": false,
+                "status": [
+                  200,
+                  200
+                ],
+                "inline_chars": [
+                  0,
+                  64461
+                ]
+              }
+            },
+            {
+              "kind": "V7_PACK_STATE",
+              "data": {
+                "engine": "firefox",
+                "pack": "blocks",
+                "count": 31,
+                "ids_equal": true,
+                "style_equal": false,
+                "status": [
+                  200,
+                  200
+                ],
+                "inline_chars": [
+                  0,
+                  44043
+                ]
+              }
+            },
+            {
+              "kind": "V7_PACK_STATE",
+              "data": {
+                "engine": "firefox",
+                "pack": "profiles",
+                "count": 37,
+                "ids_equal": true,
+                "style_equal": false,
+                "status": [
+                  200,
+                  200
+                ],
+                "inline_chars": [
+                  0,
+                  71233
+                ]
+              }
+            },
+            {
+              "kind": "V7_PACK_STATE",
+              "data": {
+                "engine": "firefox",
+                "pack": "bloom",
+                "count": 13,
+                "ids_equal": true,
+                "style_equal": false,
+                "status": [
+                  200,
+                  200
+                ],
+                "inline_chars": [
+                  0,
+                  32932
+                ]
+              }
+            },
+            {
+              "kind": "V7_PACK_STATE",
+              "data": {
+                "engine": "firefox",
+                "pack": "stamps",
+                "count": 21,
+                "ids_equal": true,
+                "style_equal": false,
+                "status": [
+                  200,
+                  200
+                ],
+                "inline_chars": [
+                  0,
+                  29013
+                ]
+              }
+            },
+            {
+              "kind": "V7_PACK_STATE",
+              "data": {
+                "engine": "firefox",
+                "pack": "pixels",
+                "count": 21,
+                "ids_equal": true,
+                "style_equal": false,
+                "status": [
+                  200,
+                  200
+                ],
+                "inline_chars": [
+                  0,
+                  33277
+                ]
+              }
+            }
+          ],
+          "errors": [
+            "2026-12-15T03:41:32.8414865Z ##[error]Process completed with exit code 1."
+          ]
+        },
+        {
+          "job": "visual (webkit)",
+          "job_id": 152243454323,
+          "conclusion": "failure",
+          "records": [
+            {
+              "kind": "V7_PACK_STATE",
+              "data": {
+                "engine": "webkit",
+                "pack": "doodles",
+                "count": 25,
+                "ids_equal": true,
+                "style_equal": false,
+                "status": [
+                  200,
+                  200
+                ],
+                "inline_chars": [
+                  0,
+                  64461
+                ]
+              }
+            },
+            {
+              "kind": "V7_PACK_STATE",
+              "data": {
+                "engine": "webkit",
+                "pack": "blocks",
+                "count": 31,
+                "ids_equal": true,
+                "style_equal": false,
+                "status": [
+                  200,
+                  200
+                ],
+                "inline_chars": [
+                  0,
+                  44043
+                ]
+              }
+            },
+            {
+              "kind": "V7_PACK_STATE",
+              "data": {
+                "engine": "webkit",
+                "pack": "profiles",
+                "count": 37,
+                "ids_equal": true,
+                "style_equal": false,
+                "status": [
+                  200,
+                  200
+                ],
+                "inline_chars": [
+                  0,
+                  71233
+                ]
+              }
+            },
+            {
+              "kind": "V7_PACK_STATE",
+              "data": {
+                "engine": "webkit",
+                "pack": "bloom",
+                "count": 13,
+                "ids_equal": true,
+                "style_equal": false,
+                "status": [
+                  200,
+                  200
+                ],
+                "inline_chars": [
+                  0,
+                  32932
+                ]
+              }
+            },
+            {
+              "kind": "V7_PACK_STATE",
+              "data": {
+                "engine": "webkit",
+                "pack": "stamps",
+                "count": 21,
+                "ids_equal": true,
+                "style_equal": false,
+                "status": [
+                  200,
+                  200
+                ],
+                "inline_chars": [
+                  0,
+                  29013
+                ]
+              }
+            },
+            {
+              "kind": "V7_PACK_STATE",
+              "data": {
+                "engine": "webkit",
+                "pack": "pixels",
+                "count": 21,
+                "ids_equal": true,
+                "style_equal": false,
+                "status": [
+                  200,
+                  200
+                ],
+                "inline_chars": [
+                  0,
+                  33277
+                ]
+              }
+            }
+          ],
+          "errors": [
+            "2026-12-15T03:41:40.2244342Z ##[error]Process completed with exit code 1."
+          ]
+        }
+      ]
+    }
+  ]
+}
