@@ -19891,6 +19891,4261 @@
           "errors": []
         }
       ]
+    },
+    {
+      "run": 49459157487,
+      "jobs": [
+        {
+          "job": "analyze",
+          "job_id": 152251623217,
+          "conclusion": "success",
+          "records": [
+            {
+              "kind": "V7_DETACHED",
+              "data": {
+                "file": "locator-click-1-docs.heapsnapshot",
+                "groups": [],
+                "paths": []
+              }
+            },
+            {
+              "kind": "V7_DOMINATORS",
+              "data": {
+                "file": "locator-click-1-docs.heapsnapshot",
+                "nodes": 155135,
+                "reachable": 153528,
+                "rounds": 17,
+                "strong_edges": 655774,
+                "detached_nodes": 0,
+                "targets_count": 922,
+                "detached_groups": [],
+                "detached_paths": []
+              }
+            },
+            {
+              "kind": "V7_RETAINERS",
+              "data": {
+                "file": "locator-click-1-docs.heapsnapshot",
+                "top": [
+                  {
+                    "name": "Window / http://127.0.0.1:3000",
+                    "type": "object",
+                    "id": 6549,
+                    "self_bytes": 20,
+                    "retained_self_bytes": 49960,
+                    "immediate_dominator": "",
+                    "root_path": [
+                      {
+                        "node": "Window / http://127.0.0.1:3000",
+                        "type": "object",
+                        "id": 6549
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Window / ://",
+                    "type": "object",
+                    "id": 6553,
+                    "self_bytes": 20,
+                    "retained_self_bytes": 43032,
+                    "immediate_dominator": "",
+                    "root_path": [
+                      {
+                        "node": "Window / ://",
+                        "type": "object",
+                        "id": 6553
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Window",
+                    "type": "object",
+                    "id": 112091,
+                    "self_bytes": 16,
+                    "retained_self_bytes": 26656,
+                    "immediate_dominator": "",
+                    "root_path": [
+                      {
+                        "node": "(GC roots)",
+                        "type": "synthetic",
+                        "id": 3
+                      },
+                      {
+                        "node": "(Global handles)",
+                        "type": "synthetic",
+                        "id": 23
+                      },
+                      {
+                        "node": "system / NativeContext",
+                        "type": "hidden",
+                        "id": 6547
+                      },
+                      {
+                        "node": "",
+                        "type": "array",
+                        "id": 106029
+                      },
+                      {
+                        "node": "",
+                        "type": "closure",
+                        "id": 111811
+                      },
+                      {
+                        "node": "Window",
+                        "type": "object",
+                        "id": 112091
+                      }
+                    ]
+                  }
+                ]
+              }
+            },
+            {
+              "kind": "V7_DETACHED",
+              "data": {
+                "file": "locator-click-2-docs.heapsnapshot",
+                "groups": [],
+                "paths": []
+              }
+            },
+            {
+              "kind": "V7_DOMINATORS",
+              "data": {
+                "file": "locator-click-2-docs.heapsnapshot",
+                "nodes": 154709,
+                "reachable": 152963,
+                "rounds": 17,
+                "strong_edges": 649295,
+                "detached_nodes": 0,
+                "targets_count": 922,
+                "detached_groups": [],
+                "detached_paths": []
+              }
+            },
+            {
+              "kind": "V7_RETAINERS",
+              "data": {
+                "file": "locator-click-2-docs.heapsnapshot",
+                "top": [
+                  {
+                    "name": "Window / http://127.0.0.1:3000",
+                    "type": "object",
+                    "id": 6549,
+                    "self_bytes": 20,
+                    "retained_self_bytes": 49752,
+                    "immediate_dominator": "",
+                    "root_path": [
+                      {
+                        "node": "Window / http://127.0.0.1:3000",
+                        "type": "object",
+                        "id": 6549
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Window / ://",
+                    "type": "object",
+                    "id": 6553,
+                    "self_bytes": 20,
+                    "retained_self_bytes": 43032,
+                    "immediate_dominator": "",
+                    "root_path": [
+                      {
+                        "node": "Window / ://",
+                        "type": "object",
+                        "id": 6553
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Window",
+                    "type": "object",
+                    "id": 112091,
+                    "self_bytes": 16,
+                    "retained_self_bytes": 26656,
+                    "immediate_dominator": "",
+                    "root_path": [
+                      {
+                        "node": "(GC roots)",
+                        "type": "synthetic",
+                        "id": 3
+                      },
+                      {
+                        "node": "(Global handles)",
+                        "type": "synthetic",
+                        "id": 23
+                      },
+                      {
+                        "node": "system / NativeContext",
+                        "type": "hidden",
+                        "id": 6547
+                      },
+                      {
+                        "node": "",
+                        "type": "array",
+                        "id": 106029
+                      },
+                      {
+                        "node": "",
+                        "type": "closure",
+                        "id": 111811
+                      },
+                      {
+                        "node": "Window",
+                        "type": "object",
+                        "id": 112091
+                      }
+                    ]
+                  }
+                ]
+              }
+            },
+            {
+              "kind": "V7_DETACHED",
+              "data": {
+                "file": "locator-click-3-docs.heapsnapshot",
+                "groups": [],
+                "paths": []
+              }
+            },
+            {
+              "kind": "V7_DOMINATORS",
+              "data": {
+                "file": "locator-click-3-docs.heapsnapshot",
+                "nodes": 155061,
+                "reachable": 153313,
+                "rounds": 17,
+                "strong_edges": 650734,
+                "detached_nodes": 0,
+                "targets_count": 922,
+                "detached_groups": [],
+                "detached_paths": []
+              }
+            },
+            {
+              "kind": "V7_RETAINERS",
+              "data": {
+                "file": "locator-click-3-docs.heapsnapshot",
+                "top": [
+                  {
+                    "name": "Window / http://127.0.0.1:3000",
+                    "type": "object",
+                    "id": 6549,
+                    "self_bytes": 20,
+                    "retained_self_bytes": 49792,
+                    "immediate_dominator": "",
+                    "root_path": [
+                      {
+                        "node": "Window / http://127.0.0.1:3000",
+                        "type": "object",
+                        "id": 6549
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Window / ://",
+                    "type": "object",
+                    "id": 6553,
+                    "self_bytes": 20,
+                    "retained_self_bytes": 43032,
+                    "immediate_dominator": "",
+                    "root_path": [
+                      {
+                        "node": "Window / ://",
+                        "type": "object",
+                        "id": 6553
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Window",
+                    "type": "object",
+                    "id": 112091,
+                    "self_bytes": 16,
+                    "retained_self_bytes": 26656,
+                    "immediate_dominator": "",
+                    "root_path": [
+                      {
+                        "node": "(GC roots)",
+                        "type": "synthetic",
+                        "id": 3
+                      },
+                      {
+                        "node": "(Global handles)",
+                        "type": "synthetic",
+                        "id": 23
+                      },
+                      {
+                        "node": "system / NativeContext",
+                        "type": "hidden",
+                        "id": 6547
+                      },
+                      {
+                        "node": "",
+                        "type": "array",
+                        "id": 106029
+                      },
+                      {
+                        "node": "",
+                        "type": "closure",
+                        "id": 111811
+                      },
+                      {
+                        "node": "Window",
+                        "type": "object",
+                        "id": 112091
+                      }
+                    ]
+                  }
+                ]
+              }
+            },
+            {
+              "kind": "V7_DETACHED",
+              "data": {
+                "file": "locator-count-1-docs.heapsnapshot",
+                "groups": [],
+                "paths": []
+              }
+            },
+            {
+              "kind": "V7_DOMINATORS",
+              "data": {
+                "file": "locator-count-1-docs.heapsnapshot",
+                "nodes": 143912,
+                "reachable": 143907,
+                "rounds": 17,
+                "strong_edges": 621211,
+                "detached_nodes": 0,
+                "targets_count": 911,
+                "detached_groups": [],
+                "detached_paths": []
+              }
+            },
+            {
+              "kind": "V7_RETAINERS",
+              "data": {
+                "file": "locator-count-1-docs.heapsnapshot",
+                "top": [
+                  {
+                    "name": "Window / http://127.0.0.1:3000",
+                    "type": "object",
+                    "id": 6549,
+                    "self_bytes": 20,
+                    "retained_self_bytes": 49980,
+                    "immediate_dominator": "",
+                    "root_path": [
+                      {
+                        "node": "Window / http://127.0.0.1:3000",
+                        "type": "object",
+                        "id": 6549
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Window / ://",
+                    "type": "object",
+                    "id": 6553,
+                    "self_bytes": 20,
+                    "retained_self_bytes": 43032,
+                    "immediate_dominator": "",
+                    "root_path": [
+                      {
+                        "node": "Window / ://",
+                        "type": "object",
+                        "id": 6553
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Window",
+                    "type": "object",
+                    "id": 106167,
+                    "self_bytes": 16,
+                    "retained_self_bytes": 26656,
+                    "immediate_dominator": "",
+                    "root_path": [
+                      {
+                        "node": "(GC roots)",
+                        "type": "synthetic",
+                        "id": 3
+                      },
+                      {
+                        "node": "(Global handles)",
+                        "type": "synthetic",
+                        "id": 23
+                      },
+                      {
+                        "node": "system / NativeContext",
+                        "type": "hidden",
+                        "id": 6547
+                      },
+                      {
+                        "node": "",
+                        "type": "array",
+                        "id": 105409
+                      },
+                      {
+                        "node": "",
+                        "type": "closure",
+                        "id": 105521
+                      },
+                      {
+                        "node": "Window",
+                        "type": "object",
+                        "id": 106167
+                      }
+                    ]
+                  }
+                ]
+              }
+            },
+            {
+              "kind": "V7_DETACHED",
+              "data": {
+                "file": "locator-count-2-docs.heapsnapshot",
+                "groups": [],
+                "paths": []
+              }
+            },
+            {
+              "kind": "V7_DOMINATORS",
+              "data": {
+                "file": "locator-count-2-docs.heapsnapshot",
+                "nodes": 144614,
+                "reachable": 144608,
+                "rounds": 17,
+                "strong_edges": 620000,
+                "detached_nodes": 0,
+                "targets_count": 911,
+                "detached_groups": [],
+                "detached_paths": []
+              }
+            },
+            {
+              "kind": "V7_RETAINERS",
+              "data": {
+                "file": "locator-count-2-docs.heapsnapshot",
+                "top": [
+                  {
+                    "name": "Window / http://127.0.0.1:3000",
+                    "type": "object",
+                    "id": 6549,
+                    "self_bytes": 20,
+                    "retained_self_bytes": 49772,
+                    "immediate_dominator": "",
+                    "root_path": [
+                      {
+                        "node": "Window / http://127.0.0.1:3000",
+                        "type": "object",
+                        "id": 6549
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Window / ://",
+                    "type": "object",
+                    "id": 6553,
+                    "self_bytes": 20,
+                    "retained_self_bytes": 43032,
+                    "immediate_dominator": "",
+                    "root_path": [
+                      {
+                        "node": "Window / ://",
+                        "type": "object",
+                        "id": 6553
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Window",
+                    "type": "object",
+                    "id": 106167,
+                    "self_bytes": 16,
+                    "retained_self_bytes": 26656,
+                    "immediate_dominator": "",
+                    "root_path": [
+                      {
+                        "node": "(GC roots)",
+                        "type": "synthetic",
+                        "id": 3
+                      },
+                      {
+                        "node": "(Global handles)",
+                        "type": "synthetic",
+                        "id": 23
+                      },
+                      {
+                        "node": "system / NativeContext",
+                        "type": "hidden",
+                        "id": 6547
+                      },
+                      {
+                        "node": "",
+                        "type": "array",
+                        "id": 105409
+                      },
+                      {
+                        "node": "",
+                        "type": "closure",
+                        "id": 105521
+                      },
+                      {
+                        "node": "Window",
+                        "type": "object",
+                        "id": 106167
+                      }
+                    ]
+                  }
+                ]
+              }
+            },
+            {
+              "kind": "V7_DETACHED",
+              "data": {
+                "file": "locator-count-3-docs.heapsnapshot",
+                "groups": [],
+                "paths": []
+              }
+            },
+            {
+              "kind": "V7_DOMINATORS",
+              "data": {
+                "file": "locator-count-3-docs.heapsnapshot",
+                "nodes": 144890,
+                "reachable": 144879,
+                "rounds": 17,
+                "strong_edges": 621014,
+                "detached_nodes": 0,
+                "targets_count": 911,
+                "detached_groups": [],
+                "detached_paths": []
+              }
+            },
+            {
+              "kind": "V7_RETAINERS",
+              "data": {
+                "file": "locator-count-3-docs.heapsnapshot",
+                "top": [
+                  {
+                    "name": "Window / http://127.0.0.1:3000",
+                    "type": "object",
+                    "id": 6549,
+                    "self_bytes": 20,
+                    "retained_self_bytes": 49812,
+                    "immediate_dominator": "",
+                    "root_path": [
+                      {
+                        "node": "Window / http://127.0.0.1:3000",
+                        "type": "object",
+                        "id": 6549
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Window / ://",
+                    "type": "object",
+                    "id": 6553,
+                    "self_bytes": 20,
+                    "retained_self_bytes": 43032,
+                    "immediate_dominator": "",
+                    "root_path": [
+                      {
+                        "node": "Window / ://",
+                        "type": "object",
+                        "id": 6553
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Window",
+                    "type": "object",
+                    "id": 106167,
+                    "self_bytes": 16,
+                    "retained_self_bytes": 26656,
+                    "immediate_dominator": "",
+                    "root_path": [
+                      {
+                        "node": "(GC roots)",
+                        "type": "synthetic",
+                        "id": 3
+                      },
+                      {
+                        "node": "(Global handles)",
+                        "type": "synthetic",
+                        "id": 23
+                      },
+                      {
+                        "node": "system / NativeContext",
+                        "type": "hidden",
+                        "id": 6547
+                      },
+                      {
+                        "node": "",
+                        "type": "array",
+                        "id": 105409
+                      },
+                      {
+                        "node": "",
+                        "type": "closure",
+                        "id": 105521
+                      },
+                      {
+                        "node": "Window",
+                        "type": "object",
+                        "id": 106167
+                      }
+                    ]
+                  }
+                ]
+              }
+            },
+            {
+              "kind": "V7_DETACHED",
+              "data": {
+                "file": "locator-wait-1-docs.heapsnapshot",
+                "groups": [
+                  {
+                    "type": "native",
+                    "name": "<span>",
+                    "count": 20
+                  },
+                  {
+                    "type": "native",
+                    "name": "<picture>",
+                    "count": 20
+                  },
+                  {
+                    "type": "native",
+                    "name": "Text",
+                    "count": 13
+                  },
+                  {
+                    "type": "native",
+                    "name": "SVGStopElement",
+                    "count": 8
+                  },
+                  {
+                    "type": "native",
+                    "name": "SVGPathElement",
+                    "count": 7
+                  },
+                  {
+                    "type": "native",
+                    "name": "SVGSVGElement",
+                    "count": 6
+                  },
+                  {
+                    "type": "native",
+                    "name": "SVGRectElement",
+                    "count": 5
+                  },
+                  {
+                    "type": "native",
+                    "name": "SVGLinearGradientElement",
+                    "count": 4
+                  },
+                  {
+                    "type": "native",
+                    "name": "<canvas width=\"114\" height=\"44\">",
+                    "count": 2
+                  },
+                  {
+                    "type": "native",
+                    "name": "SVGDefsElement",
+                    "count": 2
+                  },
+                  {
+                    "type": "native",
+                    "name": "<span class=\"wf-headline-line\">",
+                    "count": 2
+                  },
+                  {
+                    "type": "native",
+                    "name": "<source media=\"(prefers-reduced-motion: reduce)\" srcset=\"/art/stamps/still/wink.svg?v=6a38d9ddfd970a25\">",
+                    "count": 2
+                  },
+                  {
+                    "type": "native",
+                    "name": "<div class=\"physics-field\" role=\"group\" aria-label=\"Draggable avatars\">",
+                    "count": 1
+                  },
+                  {
+                    "type": "native",
+                    "name": "<main class=\"wf-hero\">",
+                    "count": 1
+                  },
+                  {
+                    "type": "native",
+                    "name": "<div class=\"wf-snow\" data-bank=\"right\" aria-hidden=\"true\">",
+                    "count": 1
+                  },
+                  {
+                    "type": "native",
+                    "name": "<div class=\"wf-snow\" data-bank=\"left\" aria-hidden=\"true\">",
+                    "count": 1
+                  },
+                  {
+                    "type": "native",
+                    "name": "<img alt=\"\" loading=\"lazy\" decoding=\"async\" data-nimg=\"fill\" style=\"position:absolute;height:100%;width:100%;left:0;top:0;right:0;bottom:0;color:transparent\" src=\"/_next/static/media/snow-left.43jbey7d2hlg-.webp\">",
+                    "count": 1
+                  },
+                  {
+                    "type": "native",
+                    "name": "<img alt=\"\" loading=\"lazy\" decoding=\"async\" data-nimg=\"fill\" style=\"position:absolute;height:100%;width:100%;left:0;top:0;right:0;bottom:0;color:transparent\" src=\"/_next/static/media/snow-right.0_02duetkxew5.webp\">",
+                    "count": 1
+                  },
+                  {
+                    "type": "native",
+                    "name": "<div class=\"wf-surface\" aria-hidden=\"true\">",
+                    "count": 1
+                  },
+                  {
+                    "type": "native",
+                    "name": "<div class=\"wf-overlay\">",
+                    "count": 1
+                  }
+                ],
+                "paths": [
+                  {
+                    "count": 20,
+                    "type": "native",
+                    "name": "<span>",
+                    "retained_self_bytes": 328,
+                    "path": [
+                      {
+                        "name": "(GC roots)",
+                        "type": "synthetic",
+                        "dominator": "",
+                        "parent": ""
+                      },
+                      {
+                        "name": "(Global handles)",
+                        "type": "synthetic",
+                        "dominator": "(GC roots)",
+                        "parent": "(GC roots)"
+                      },
+                      {
+                        "name": "<div class=\"physics-field\" role=\"group\" aria-label=\"Draggable avatars\">",
+                        "type": "native",
+                        "dominator": "(Global handles)",
+                        "parent": "(Global handles)"
+                      },
+                      {
+                        "name": "<div class=\"wf-overlay\">",
+                        "type": "native",
+                        "dominator": "<div class=\"physics-field\" role=\"group\" aria-label=\"Draggable avatars\">",
+                        "parent": "<div class=\"physics-field\" role=\"group\" aria-label=\"Draggable avatars\">"
+                      },
+                      {
+                        "name": "<div class=\"wf-center\">",
+                        "type": "native",
+                        "dominator": "<div class=\"wf-overlay\">",
+                        "parent": "<div class=\"wf-overlay\">"
+                      },
+                      {
+                        "name": "<div class=\"wf-reveal  wf-actions-wrap\" style=\"animation-delay:0.54s;--reveal-duration:0.38s;--reveal-y:10px;--reveal-blur:8px\">",
+                        "type": "native",
+                        "dominator": "<div class=\"wf-center\">",
+                        "parent": "<div class=\"wf-center\">"
+                      },
+                      {
+                        "name": "<div class=\"wf-actions-impact\">",
+                        "type": "native",
+                        "dominator": "<div class=\"wf-reveal  wf-actions-wrap\" style=\"animation-delay:0.54s;--reveal-duration:0.38s;--reveal-y:10px;--reveal-blur:8px\">",
+                        "parent": "<div class=\"wf-reveal  wf-actions-wrap\" style=\"animation-delay:0.54s;--reveal-duration:0.38s;--reveal-y:10px;--reveal-blur:8px\">"
+                      },
+                      {
+                        "name": "<nav class=\"wf-actions\" aria-label=\"Avatar package\">",
+                        "type": "native",
+                        "dominator": "<div class=\"wf-actions-impact\">",
+                        "parent": "<div class=\"wf-actions-impact\">"
+                      },
+                      {
+                        "name": "<a class=\"wf-library-link\" data-collider-pill=\"\" href=\"/docs\">",
+                        "type": "native",
+                        "dominator": "<nav class=\"wf-actions\" aria-label=\"Avatar package\">",
+                        "parent": "<nav class=\"wf-actions\" aria-label=\"Avatar package\">"
+                      },
+                      {
+                        "name": "<span class=\"wf-pill-content\">",
+                        "type": "native",
+                        "dominator": "<a class=\"wf-library-link\" data-collider-pill=\"\" href=\"/docs\">",
+                        "parent": "<a class=\"wf-library-link\" data-collider-pill=\"\" href=\"/docs\">"
+                      },
+                      {
+                        "name": "<span>",
+                        "type": "native",
+                        "dominator": "<span class=\"wf-pill-content\">",
+                        "parent": "<span class=\"wf-pill-content\">"
+                      }
+                    ]
+                  },
+                  {
+                    "count": 20,
+                    "type": "native",
+                    "name": "<picture>",
+                    "retained_self_bytes": 1556,
+                    "path": [
+                      {
+                        "name": "(GC roots)",
+                        "type": "synthetic",
+                        "dominator": "",
+                        "parent": ""
+                      },
+                      {
+                        "name": "(Global handles)",
+                        "type": "synthetic",
+                        "dominator": "(GC roots)",
+                        "parent": "(GC roots)"
+                      },
+                      {
+                        "name": "<div class=\"physics-field\" role=\"group\" aria-label=\"Draggable avatars\">",
+                        "type": "native",
+                        "dominator": "(Global handles)",
+                        "parent": "(Global handles)"
+                      },
+                      {
+                        "name": "<button type=\"button\" class=\"field-piece slot-19\" data-shape=\"block\" aria-label=\"Toss Wink Swagger\">",
+                        "type": "native",
+                        "dominator": "<div class=\"physics-field\" role=\"group\" aria-label=\"Draggable avatars\">",
+                        "parent": "<div class=\"physics-field\" role=\"group\" aria-label=\"Draggable avatars\">"
+                      },
+                      {
+                        "name": "<picture>",
+                        "type": "native",
+                        "dominator": "<button type=\"button\" class=\"field-piece slot-19\" data-shape=\"block\" aria-label=\"Toss Wink Swagger\">",
+                        "parent": "<button type=\"button\" class=\"field-piece slot-19\" data-shape=\"block\" aria-label=\"Toss Wink Swagger\">"
+                      }
+                    ]
+                  },
+                  {
+                    "count": 13,
+                    "type": "native",
+                    "name": "Text",
+                    "retained_self_bytes": 232,
+                    "path": [
+                      {
+                        "name": "(GC roots)",
+                        "type": "synthetic",
+                        "dominator": "",
+                        "parent": ""
+                      },
+                      {
+                        "name": "(Global handles)",
+                        "type": "synthetic",
+                        "dominator": "(GC roots)",
+                        "parent": "(GC roots)"
+                      },
+                      {
+                        "name": "<div class=\"physics-field\" role=\"group\" aria-label=\"Draggable avatars\">",
+                        "type": "native",
+                        "dominator": "(Global handles)",
+                        "parent": "(Global handles)"
+                      },
+                      {
+                        "name": "<div class=\"wf-overlay\">",
+                        "type": "native",
+                        "dominator": "<div class=\"physics-field\" role=\"group\" aria-label=\"Draggable avatars\">",
+                        "parent": "<div class=\"physics-field\" role=\"group\" aria-label=\"Draggable avatars\">"
+                      },
+                      {
+                        "name": "<div class=\"wf-center\">",
+                        "type": "native",
+                        "dominator": "<div class=\"wf-overlay\">",
+                        "parent": "<div class=\"wf-overlay\">"
+                      },
+                      {
+                        "name": "<div class=\"wf-reveal  wf-actions-wrap\" style=\"animation-delay:0.54s;--reveal-duration:0.38s;--reveal-y:10px;--reveal-blur:8px\">",
+                        "type": "native",
+                        "dominator": "<div class=\"wf-center\">",
+                        "parent": "<div class=\"wf-center\">"
+                      },
+                      {
+                        "name": "<p class=\"wf-description\">",
+                        "type": "native",
+                        "dominator": "<div class=\"wf-center\">",
+                        "parent": "<div class=\"wf-reveal  wf-actions-wrap\" style=\"animation-delay:0.54s;--reveal-duration:0.38s;--reveal-y:10px;--reveal-blur:8px\">"
+                      },
+                      {
+                        "name": "<span>",
+                        "type": "native",
+                        "dominator": "<p class=\"wf-description\">",
+                        "parent": "<p class=\"wf-description\">"
+                      },
+                      {
+                        "name": "<span>",
+                        "type": "native",
+                        "dominator": "<span>",
+                        "parent": "<span>"
+                      },
+                      {
+                        "name": "<span>",
+                        "type": "native",
+                        "dominator": "<span>",
+                        "parent": "<span>"
+                      },
+                      {
+                        "name": "Text",
+                        "type": "native",
+                        "dominator": "<span>",
+                        "parent": "<span>"
+                      }
+                    ]
+                  },
+                  {
+                    "count": 8,
+                    "type": "native",
+                    "name": "SVGStopElement",
+                    "retained_self_bytes": 408,
+                    "path": [
+                      {
+                        "name": "(GC roots)",
+                        "type": "synthetic",
+                        "dominator": "",
+                        "parent": ""
+                      },
+                      {
+                        "name": "(Global handles)",
+                        "type": "synthetic",
+                        "dominator": "(GC roots)",
+                        "parent": "(GC roots)"
+                      },
+                      {
+                        "name": "<div class=\"physics-field\" role=\"group\" aria-label=\"Draggable avatars\">",
+                        "type": "native",
+                        "dominator": "(Global handles)",
+                        "parent": "(Global handles)"
+                      },
+                      {
+                        "name": "<div class=\"wf-overlay\">",
+                        "type": "native",
+                        "dominator": "<div class=\"physics-field\" role=\"group\" aria-label=\"Draggable avatars\">",
+                        "parent": "<div class=\"physics-field\" role=\"group\" aria-label=\"Draggable avatars\">"
+                      },
+                      {
+                        "name": "<div class=\"wf-center\">",
+                        "type": "native",
+                        "dominator": "<div class=\"wf-overlay\">",
+                        "parent": "<div class=\"wf-overlay\">"
+                      },
+                      {
+                        "name": "<div class=\"wf-reveal  wf-actions-wrap\" style=\"animation-delay:0.54s;--reveal-duration:0.38s;--reveal-y:10px;--reveal-blur:8px\">",
+                        "type": "native",
+                        "dominator": "<div class=\"wf-center\">",
+                        "parent": "<div class=\"wf-center\">"
+                      },
+                      {
+                        "name": "<div class=\"wf-actions-impact\">",
+                        "type": "native",
+                        "dominator": "<div class=\"wf-reveal  wf-actions-wrap\" style=\"animation-delay:0.54s;--reveal-duration:0.38s;--reveal-y:10px;--reveal-blur:8px\">",
+                        "parent": "<div class=\"wf-reveal  wf-actions-wrap\" style=\"animation-delay:0.54s;--reveal-duration:0.38s;--reveal-y:10px;--reveal-blur:8px\">"
+                      },
+                      {
+                        "name": "<nav class=\"wf-actions\" aria-label=\"Avatar package\">",
+                        "type": "native",
+                        "dominator": "<div class=\"wf-actions-impact\">",
+                        "parent": "<div class=\"wf-actions-impact\">"
+                      },
+                      {
+                        "name": "<a class=\"wf-library-link\" data-collider-pill=\"\" href=\"/docs\">",
+                        "type": "native",
+                        "dominator": "<nav class=\"wf-actions\" aria-label=\"Avatar package\">",
+                        "parent": "<nav class=\"wf-actions\" aria-label=\"Avatar package\">"
+                      },
+                      {
+                        "name": "<span class=\"wf-goo-bridge\" aria-hidden=\"true\">",
+                        "type": "native",
+                        "dominator": "<nav class=\"wf-actions\" aria-label=\"Avatar package\">",
+                        "parent": "<a class=\"wf-library-link\" data-collider-pill=\"\" href=\"/docs\">"
+                      },
+                      {
+                        "name": "SVGSVGElement",
+                        "type": "native",
+                        "dominator": "<span class=\"wf-goo-bridge\" aria-hidden=\"true\">",
+                        "parent": "<span class=\"wf-goo-bridge\" aria-hidden=\"true\">"
+                      },
+                      {
+                        "name": "SVGDefsElement",
+                        "type": "native",
+                        "dominator": "SVGSVGElement",
+                        "parent": "SVGSVGElement"
+                      },
+                      {
+                        "name": "SVGLinearGradientElement",
+                        "type": "native",
+                        "dominator": "SVGDefsElement",
+                        "parent": "SVGDefsElement"
+                      },
+                      {
+                        "name": "SVGStopElement",
+                        "type": "native",
+                        "dominator": "SVGLinearGradientElement",
+                        "parent": "SVGLinearGradientElement"
+                      }
+                    ]
+                  }
+                ]
+              }
+            },
+            {
+              "kind": "V7_DOMINATORS",
+              "data": {
+                "file": "locator-wait-1-docs.heapsnapshot",
+                "nodes": 158418,
+                "reachable": 158413,
+                "rounds": 20,
+                "strong_edges": 667370,
+                "detached_nodes": 205,
+                "targets_count": 1249,
+                "detached_groups": [
+                  {
+                    "type": "native",
+                    "name": "<span>",
+                    "count": 20
+                  },
+                  {
+                    "type": "native",
+                    "name": "<picture>",
+                    "count": 20
+                  },
+                  {
+                    "type": "native",
+                    "name": "Text",
+                    "count": 13
+                  },
+                  {
+                    "type": "native",
+                    "name": "SVGStopElement",
+                    "count": 8
+                  },
+                  {
+                    "type": "native",
+                    "name": "SVGPathElement",
+                    "count": 7
+                  },
+                  {
+                    "type": "native",
+                    "name": "SVGSVGElement",
+                    "count": 6
+                  },
+                  {
+                    "type": "native",
+                    "name": "SVGRectElement",
+                    "count": 5
+                  },
+                  {
+                    "type": "native",
+                    "name": "SVGLinearGradientElement",
+                    "count": 4
+                  },
+                  {
+                    "type": "native",
+                    "name": "<canvas width=\"114\" height=\"44\">",
+                    "count": 2
+                  },
+                  {
+                    "type": "native",
+                    "name": "SVGDefsElement",
+                    "count": 2
+                  },
+                  {
+                    "type": "native",
+                    "name": "<span class=\"wf-headline-line\">",
+                    "count": 2
+                  },
+                  {
+                    "type": "native",
+                    "name": "<source media=\"(prefers-reduced-motion: reduce)\" srcset=\"/art/stamps/still/wink.svg?v=6a38d9ddfd970a25\">",
+                    "count": 2
+                  },
+                  {
+                    "type": "native",
+                    "name": "<div class=\"physics-field\" role=\"group\" aria-label=\"Draggable avatars\">",
+                    "count": 1
+                  },
+                  {
+                    "type": "native",
+                    "name": "<main class=\"wf-hero\">",
+                    "count": 1
+                  },
+                  {
+                    "type": "native",
+                    "name": "<div class=\"wf-snow\" data-bank=\"right\" aria-hidden=\"true\">",
+                    "count": 1
+                  },
+                  {
+                    "type": "native",
+                    "name": "<div class=\"wf-snow\" data-bank=\"left\" aria-hidden=\"true\">",
+                    "count": 1
+                  },
+                  {
+                    "type": "native",
+                    "name": "<img alt=\"\" loading=\"lazy\" decoding=\"async\" data-nimg=\"fill\" style=\"position:absolute;height:100%;width:100%;left:0;top:0;right:0;bottom:0;color:transparent\" src=\"/_next/static/media/snow-left.43jbey7d2hlg-.webp\">",
+                    "count": 1
+                  },
+                  {
+                    "type": "native",
+                    "name": "<img alt=\"\" loading=\"lazy\" decoding=\"async\" data-nimg=\"fill\" style=\"position:absolute;height:100%;width:100%;left:0;top:0;right:0;bottom:0;color:transparent\" src=\"/_next/static/media/snow-right.0_02duetkxew5.webp\">",
+                    "count": 1
+                  },
+                  {
+                    "type": "native",
+                    "name": "<div class=\"wf-surface\" aria-hidden=\"true\">",
+                    "count": 1
+                  },
+                  {
+                    "type": "native",
+                    "name": "<div class=\"wf-overlay\">",
+                    "count": 1
+                  }
+                ],
+                "detached_paths": [
+                  {
+                    "count": 20,
+                    "type": "native",
+                    "name": "<span>",
+                    "retained_self_bytes": 328,
+                    "path": [
+                      {
+                        "name": "(GC roots)",
+                        "type": "synthetic",
+                        "dominator": "",
+                        "parent": ""
+                      },
+                      {
+                        "name": "(Global handles)",
+                        "type": "synthetic",
+                        "dominator": "(GC roots)",
+                        "parent": "(GC roots)"
+                      },
+                      {
+                        "name": "<div class=\"physics-field\" role=\"group\" aria-label=\"Draggable avatars\">",
+                        "type": "native",
+                        "dominator": "(Global handles)",
+                        "parent": "(Global handles)"
+                      },
+                      {
+                        "name": "<div class=\"wf-overlay\">",
+                        "type": "native",
+                        "dominator": "<div class=\"physics-field\" role=\"group\" aria-label=\"Draggable avatars\">",
+                        "parent": "<div class=\"physics-field\" role=\"group\" aria-label=\"Draggable avatars\">"
+                      },
+                      {
+                        "name": "<div class=\"wf-center\">",
+                        "type": "native",
+                        "dominator": "<div class=\"wf-overlay\">",
+                        "parent": "<div class=\"wf-overlay\">"
+                      },
+                      {
+                        "name": "<div class=\"wf-reveal  wf-actions-wrap\" style=\"animation-delay:0.54s;--reveal-duration:0.38s;--reveal-y:10px;--reveal-blur:8px\">",
+                        "type": "native",
+                        "dominator": "<div class=\"wf-center\">",
+                        "parent": "<div class=\"wf-center\">"
+                      },
+                      {
+                        "name": "<div class=\"wf-actions-impact\">",
+                        "type": "native",
+                        "dominator": "<div class=\"wf-reveal  wf-actions-wrap\" style=\"animation-delay:0.54s;--reveal-duration:0.38s;--reveal-y:10px;--reveal-blur:8px\">",
+                        "parent": "<div class=\"wf-reveal  wf-actions-wrap\" style=\"animation-delay:0.54s;--reveal-duration:0.38s;--reveal-y:10px;--reveal-blur:8px\">"
+                      },
+                      {
+                        "name": "<nav class=\"wf-actions\" aria-label=\"Avatar package\">",
+                        "type": "native",
+                        "dominator": "<div class=\"wf-actions-impact\">",
+                        "parent": "<div class=\"wf-actions-impact\">"
+                      },
+                      {
+                        "name": "<a class=\"wf-library-link\" data-collider-pill=\"\" href=\"/docs\">",
+                        "type": "native",
+                        "dominator": "<nav class=\"wf-actions\" aria-label=\"Avatar package\">",
+                        "parent": "<nav class=\"wf-actions\" aria-label=\"Avatar package\">"
+                      },
+                      {
+                        "name": "<span class=\"wf-pill-content\">",
+                        "type": "native",
+                        "dominator": "<a class=\"wf-library-link\" data-collider-pill=\"\" href=\"/docs\">",
+                        "parent": "<a class=\"wf-library-link\" data-collider-pill=\"\" href=\"/docs\">"
+                      },
+                      {
+                        "name": "<span>",
+                        "type": "native",
+                        "dominator": "<span class=\"wf-pill-content\">",
+                        "parent": "<span class=\"wf-pill-content\">"
+                      }
+                    ]
+                  },
+                  {
+                    "count": 20,
+                    "type": "native",
+                    "name": "<picture>",
+                    "retained_self_bytes": 1556,
+                    "path": [
+                      {
+                        "name": "(GC roots)",
+                        "type": "synthetic",
+                        "dominator": "",
+                        "parent": ""
+                      },
+                      {
+                        "name": "(Global handles)",
+                        "type": "synthetic",
+                        "dominator": "(GC roots)",
+                        "parent": "(GC roots)"
+                      },
+                      {
+                        "name": "<div class=\"physics-field\" role=\"group\" aria-label=\"Draggable avatars\">",
+                        "type": "native",
+                        "dominator": "(Global handles)",
+                        "parent": "(Global handles)"
+                      },
+                      {
+                        "name": "<button type=\"button\" class=\"field-piece slot-19\" data-shape=\"block\" aria-label=\"Toss Wink Swagger\">",
+                        "type": "native",
+                        "dominator": "<div class=\"physics-field\" role=\"group\" aria-label=\"Draggable avatars\">",
+                        "parent": "<div class=\"physics-field\" role=\"group\" aria-label=\"Draggable avatars\">"
+                      },
+                      {
+                        "name": "<picture>",
+                        "type": "native",
+                        "dominator": "<button type=\"button\" class=\"field-piece slot-19\" data-shape=\"block\" aria-label=\"Toss Wink Swagger\">",
+                        "parent": "<button type=\"button\" class=\"field-piece slot-19\" data-shape=\"block\" aria-label=\"Toss Wink Swagger\">"
+                      }
+                    ]
+                  },
+                  {
+                    "count": 13,
+                    "type": "native",
+                    "name": "Text",
+                    "retained_self_bytes": 232,
+                    "path": [
+                      {
+                        "name": "(GC roots)",
+                        "type": "synthetic",
+                        "dominator": "",
+                        "parent": ""
+                      },
+                      {
+                        "name": "(Global handles)",
+                        "type": "synthetic",
+                        "dominator": "(GC roots)",
+                        "parent": "(GC roots)"
+                      },
+                      {
+                        "name": "<div class=\"physics-field\" role=\"group\" aria-label=\"Draggable avatars\">",
+                        "type": "native",
+                        "dominator": "(Global handles)",
+                        "parent": "(Global handles)"
+                      },
+                      {
+                        "name": "<div class=\"wf-overlay\">",
+                        "type": "native",
+                        "dominator": "<div class=\"physics-field\" role=\"group\" aria-label=\"Draggable avatars\">",
+                        "parent": "<div class=\"physics-field\" role=\"group\" aria-label=\"Draggable avatars\">"
+                      },
+                      {
+                        "name": "<div class=\"wf-center\">",
+                        "type": "native",
+                        "dominator": "<div class=\"wf-overlay\">",
+                        "parent": "<div class=\"wf-overlay\">"
+                      },
+                      {
+                        "name": "<div class=\"wf-reveal  wf-actions-wrap\" style=\"animation-delay:0.54s;--reveal-duration:0.38s;--reveal-y:10px;--reveal-blur:8px\">",
+                        "type": "native",
+                        "dominator": "<div class=\"wf-center\">",
+                        "parent": "<div class=\"wf-center\">"
+                      },
+                      {
+                        "name": "<p class=\"wf-description\">",
+                        "type": "native",
+                        "dominator": "<div class=\"wf-center\">",
+                        "parent": "<div class=\"wf-reveal  wf-actions-wrap\" style=\"animation-delay:0.54s;--reveal-duration:0.38s;--reveal-y:10px;--reveal-blur:8px\">"
+                      },
+                      {
+                        "name": "<span>",
+                        "type": "native",
+                        "dominator": "<p class=\"wf-description\">",
+                        "parent": "<p class=\"wf-description\">"
+                      },
+                      {
+                        "name": "<span>",
+                        "type": "native",
+                        "dominator": "<span>",
+                        "parent": "<span>"
+                      },
+                      {
+                        "name": "<span>",
+                        "type": "native",
+                        "dominator": "<span>",
+                        "parent": "<span>"
+                      },
+                      {
+                        "name": "Text",
+                        "type": "native",
+                        "dominator": "<span>",
+                        "parent": "<span>"
+                      }
+                    ]
+                  },
+                  {
+                    "count": 8,
+                    "type": "native",
+                    "name": "SVGStopElement",
+                    "retained_self_bytes": 408,
+                    "path": [
+                      {
+                        "name": "(GC roots)",
+                        "type": "synthetic",
+                        "dominator": "",
+                        "parent": ""
+                      },
+                      {
+                        "name": "(Global handles)",
+                        "type": "synthetic",
+                        "dominator": "(GC roots)",
+                        "parent": "(GC roots)"
+                      },
+                      {
+                        "name": "<div class=\"physics-field\" role=\"group\" aria-label=\"Draggable avatars\">",
+                        "type": "native",
+                        "dominator": "(Global handles)",
+                        "parent": "(Global handles)"
+                      },
+                      {
+                        "name": "<div class=\"wf-overlay\">",
+                        "type": "native",
+                        "dominator": "<div class=\"physics-field\" role=\"group\" aria-label=\"Draggable avatars\">",
+                        "parent": "<div class=\"physics-field\" role=\"group\" aria-label=\"Draggable avatars\">"
+                      },
+                      {
+                        "name": "<div class=\"wf-center\">",
+                        "type": "native",
+                        "dominator": "<div class=\"wf-overlay\">",
+                        "parent": "<div class=\"wf-overlay\">"
+                      },
+                      {
+                        "name": "<div class=\"wf-reveal  wf-actions-wrap\" style=\"animation-delay:0.54s;--reveal-duration:0.38s;--reveal-y:10px;--reveal-blur:8px\">",
+                        "type": "native",
+                        "dominator": "<div class=\"wf-center\">",
+                        "parent": "<div class=\"wf-center\">"
+                      },
+                      {
+                        "name": "<div class=\"wf-actions-impact\">",
+                        "type": "native",
+                        "dominator": "<div class=\"wf-reveal  wf-actions-wrap\" style=\"animation-delay:0.54s;--reveal-duration:0.38s;--reveal-y:10px;--reveal-blur:8px\">",
+                        "parent": "<div class=\"wf-reveal  wf-actions-wrap\" style=\"animation-delay:0.54s;--reveal-duration:0.38s;--reveal-y:10px;--reveal-blur:8px\">"
+                      },
+                      {
+                        "name": "<nav class=\"wf-actions\" aria-label=\"Avatar package\">",
+                        "type": "native",
+                        "dominator": "<div class=\"wf-actions-impact\">",
+                        "parent": "<div class=\"wf-actions-impact\">"
+                      },
+                      {
+                        "name": "<a class=\"wf-library-link\" data-collider-pill=\"\" href=\"/docs\">",
+                        "type": "native",
+                        "dominator": "<nav class=\"wf-actions\" aria-label=\"Avatar package\">",
+                        "parent": "<nav class=\"wf-actions\" aria-label=\"Avatar package\">"
+                      },
+                      {
+                        "name": "<span class=\"wf-goo-bridge\" aria-hidden=\"true\">",
+                        "type": "native",
+                        "dominator": "<nav class=\"wf-actions\" aria-label=\"Avatar package\">",
+                        "parent": "<a class=\"wf-library-link\" data-collider-pill=\"\" href=\"/docs\">"
+                      },
+                      {
+                        "name": "SVGSVGElement",
+                        "type": "native",
+                        "dominator": "<span class=\"wf-goo-bridge\" aria-hidden=\"true\">",
+                        "parent": "<span class=\"wf-goo-bridge\" aria-hidden=\"true\">"
+                      },
+                      {
+                        "name": "SVGDefsElement",
+                        "type": "native",
+                        "dominator": "SVGSVGElement",
+                        "parent": "SVGSVGElement"
+                      },
+                      {
+                        "name": "SVGLinearGradientElement",
+                        "type": "native",
+                        "dominator": "SVGDefsElement",
+                        "parent": "SVGDefsElement"
+                      },
+                      {
+                        "name": "SVGStopElement",
+                        "type": "native",
+                        "dominator": "SVGLinearGradientElement",
+                        "parent": "SVGLinearGradientElement"
+                      }
+                    ]
+                  },
+                  {
+                    "count": 7,
+                    "type": "native",
+                    "name": "SVGPathElement",
+                    "retained_self_bytes": 496,
+                    "path": [
+                      {
+                        "name": "(GC roots)",
+                        "type": "synthetic",
+                        "dominator": "",
+                        "parent": ""
+                      },
+                      {
+                        "name": "(Global handles)",
+                        "type": "synthetic",
+                        "dominator": "(GC roots)",
+                        "parent": "(GC roots)"
+                      },
+                      {
+                        "name": "<div class=\"physics-field\" role=\"group\" aria-label=\"Draggable avatars\">",
+                        "type": "native",
+                        "dominator": "(Global handles)",
+                        "parent": "(Global handles)"
+                      },
+                      {
+                        "name": "<div class=\"wf-overlay\">",
+                        "type": "native",
+                        "dominator": "<div class=\"physics-field\" role=\"group\" aria-label=\"Draggable avatars\">",
+                        "parent": "<div class=\"physics-field\" role=\"group\" aria-label=\"Draggable avatars\">"
+                      },
+                      {
+                        "name": "<div class=\"wf-center\">",
+                        "type": "native",
+                        "dominator": "<div class=\"wf-overlay\">",
+                        "parent": "<div class=\"wf-overlay\">"
+                      },
+                      {
+                        "name": "<div class=\"wf-reveal  wf-actions-wrap\" style=\"animation-delay:0.54s;--reveal-duration:0.38s;--reveal-y:10px;--reveal-blur:8px\">",
+                        "type": "native",
+                        "dominator": "<div class=\"wf-center\">",
+                        "parent": "<div class=\"wf-center\">"
+                      },
+                      {
+                        "name": "<div class=\"wf-actions-impact\">",
+                        "type": "native",
+                        "dominator": "<div class=\"wf-reveal  wf-actions-wrap\" style=\"animation-delay:0.54s;--reveal-duration:0.38s;--reveal-y:10px;--reveal-blur:8px\">",
+                        "parent": "<div class=\"wf-reveal  wf-actions-wrap\" style=\"animation-delay:0.54s;--reveal-duration:0.38s;--reveal-y:10px;--reveal-blur:8px\">"
+                      },
+                      {
+                        "name": "<nav class=\"wf-actions\" aria-label=\"Avatar package\">",
+                        "type": "native",
+                        "dominator": "<div class=\"wf-actions-impact\">",
+                        "parent": "<div class=\"wf-actions-impact\">"
+                      },
+                      {
+                        "name": "<div class=\"wf-install\" data-status=\"idle\">",
+                        "type": "native",
+                        "dominator": "<nav class=\"wf-actions\" aria-label=\"Avatar package\">",
+                        "parent": "<nav class=\"wf-actions\" aria-label=\"Avatar package\">"
+                      },
+                      {
+                        "name": "<button type=\"button\" class=\"wf-command\" data-collider-pill=\"\" aria-label=\"Copy npm install command\" title=\"npm i @winkfold/avatars\">",
+                        "type": "native",
+                        "dominator": "<div class=\"wf-install\" data-status=\"idle\">",
+                        "parent": "<div class=\"wf-install\" data-status=\"idle\">"
+                      },
+                      {
+                        "name": "<span class=\"wf-pill-content wf-command-inner\">",
+                        "type": "native",
+                        "dominator": "<button type=\"button\" class=\"wf-command\" data-collider-pill=\"\" aria-label=\"Copy npm install command\" title=\"npm i @winkfold/avatars\">",
+                        "parent": "<button type=\"button\" class=\"wf-command\" data-collider-pill=\"\" aria-label=\"Copy npm install command\" title=\"npm i @winkfold/avatars\">"
+                      },
+                      {
+                        "name": "<span class=\"wf-copy-badge\" aria-hidden=\"true\">",
+                        "type": "native",
+                        "dominator": "<span class=\"wf-pill-content wf-command-inner\">",
+                        "parent": "<span class=\"wf-pill-content wf-command-inner\">"
+                      },
+                      {
+                        "name": "<span class=\"wf-copy-icon\">",
+                        "type": "native",
+                        "dominator": "<span class=\"wf-copy-badge\" aria-hidden=\"true\">",
+                        "parent": "<span class=\"wf-copy-badge\" aria-hidden=\"true\">"
+                      },
+                      {
+                        "name": "SVGSVGElement",
+                        "type": "native",
+                        "dominator": "<span class=\"wf-copy-icon\">",
+                        "parent": "<span class=\"wf-copy-icon\">"
+                      },
+                      {
+                        "name": "SVGPathElement",
+                        "type": "native",
+                        "dominator": "SVGSVGElement",
+                        "parent": "SVGSVGElement"
+                      }
+                    ]
+                  },
+                  {
+                    "count": 6,
+                    "type": "native",
+                    "name": "SVGSVGElement",
+                    "retained_self_bytes": 2272,
+                    "path": [
+                      {
+                        "name": "(GC roots)",
+                        "type": "synthetic",
+                        "dominator": "",
+                        "parent": ""
+                      },
+                      {
+                        "name": "(Global handles)",
+                        "type": "synthetic",
+                        "dominator": "(GC roots)",
+                        "parent": "(GC roots)"
+                      },
+                      {
+                        "name": "<div class=\"physics-field\" role=\"group\" aria-label=\"Draggable avatars\">",
+                        "type": "native",
+                        "dominator": "(Global handles)",
+                        "parent": "(Global handles)"
+                      },
+                      {
+                        "name": "<div class=\"wf-overlay\">",
+                        "type": "native",
+                        "dominator": "<div class=\"physics-field\" role=\"group\" aria-label=\"Draggable avatars\">",
+                        "parent": "<div class=\"physics-field\" role=\"group\" aria-label=\"Draggable avatars\">"
+                      },
+                      {
+                        "name": "<div class=\"wf-center\">",
+                        "type": "native",
+                        "dominator": "<div class=\"wf-overlay\">",
+                        "parent": "<div class=\"wf-overlay\">"
+                      },
+                      {
+                        "name": "<div class=\"wf-reveal  wf-actions-wrap\" style=\"animation-delay:0.54s;--reveal-duration:0.38s;--reveal-y:10px;--reveal-blur:8px\">",
+                        "type": "native",
+                        "dominator": "<div class=\"wf-center\">",
+                        "parent": "<div class=\"wf-center\">"
+                      },
+                      {
+                        "name": "<div class=\"wf-actions-impact\">",
+                        "type": "native",
+                        "dominator": "<div class=\"wf-reveal  wf-actions-wrap\" style=\"animation-delay:0.54s;--reveal-duration:0.38s;--reveal-y:10px;--reveal-blur:8px\">",
+                        "parent": "<div class=\"wf-reveal  wf-actions-wrap\" style=\"animation-delay:0.54s;--reveal-duration:0.38s;--reveal-y:10px;--reveal-blur:8px\">"
+                      },
+                      {
+                        "name": "<nav class=\"wf-actions\" aria-label=\"Avatar package\">",
+                        "type": "native",
+                        "dominator": "<div class=\"wf-actions-impact\">",
+                        "parent": "<div class=\"wf-actions-impact\">"
+                      },
+                      {
+                        "name": "<div class=\"wf-install\" data-status=\"idle\">",
+                        "type": "native",
+                        "dominator": "<nav class=\"wf-actions\" aria-label=\"Avatar package\">",
+                        "parent": "<nav class=\"wf-actions\" aria-label=\"Avatar package\">"
+                      },
+                      {
+                        "name": "<button type=\"button\" class=\"wf-command\" data-collider-pill=\"\" aria-label=\"Copy npm install command\" title=\"npm i @winkfold/avatars\">",
+                        "type": "native",
+                        "dominator": "<div class=\"wf-install\" data-status=\"idle\">",
+                        "parent": "<div class=\"wf-install\" data-status=\"idle\">"
+                      },
+                      {
+                        "name": "<span class=\"wf-pill-content wf-command-inner\">",
+                        "type": "native",
+                        "dominator": "<button type=\"button\" class=\"wf-command\" data-collider-pill=\"\" aria-label=\"Copy npm install command\" title=\"npm i @winkfold/avatars\">",
+                        "parent": "<button type=\"button\" class=\"wf-command\" data-collider-pill=\"\" aria-label=\"Copy npm install command\" title=\"npm i @winkfold/avatars\">"
+                      },
+                      {
+                        "name": "<span class=\"wf-copy-badge\" aria-hidden=\"true\">",
+                        "type": "native",
+                        "dominator": "<span class=\"wf-pill-content wf-command-inner\">",
+                        "parent": "<span class=\"wf-pill-content wf-command-inner\">"
+                      },
+                      {
+                        "name": "<span class=\"wf-copy-icon\">",
+                        "type": "native",
+                        "dominator": "<span class=\"wf-copy-badge\" aria-hidden=\"true\">",
+                        "parent": "<span class=\"wf-copy-badge\" aria-hidden=\"true\">"
+                      },
+                      {
+                        "name": "SVGSVGElement",
+                        "type": "native",
+                        "dominator": "<span class=\"wf-copy-icon\">",
+                        "parent": "<span class=\"wf-copy-icon\">"
+                      }
+                    ]
+                  },
+                  {
+                    "count": 5,
+                    "type": "native",
+                    "name": "SVGRectElement",
+                    "retained_self_bytes": 904,
+                    "path": [
+                      {
+                        "name": "(GC roots)",
+                        "type": "synthetic",
+                        "dominator": "",
+                        "parent": ""
+                      },
+                      {
+                        "name": "(Global handles)",
+                        "type": "synthetic",
+                        "dominator": "(GC roots)",
+                        "parent": "(GC roots)"
+                      },
+                      {
+                        "name": "<div class=\"physics-field\" role=\"group\" aria-label=\"Draggable avatars\">",
+                        "type": "native",
+                        "dominator": "(Global handles)",
+                        "parent": "(Global handles)"
+                      },
+                      {
+                        "name": "<div class=\"wf-overlay\">",
+                        "type": "native",
+                        "dominator": "<div class=\"physics-field\" role=\"group\" aria-label=\"Draggable avatars\">",
+                        "parent": "<div class=\"physics-field\" role=\"group\" aria-label=\"Draggable avatars\">"
+                      },
+                      {
+                        "name": "<div class=\"wf-center\">",
+                        "type": "native",
+                        "dominator": "<div class=\"wf-overlay\">",
+                        "parent": "<div class=\"wf-overlay\">"
+                      },
+                      {
+                        "name": "<div class=\"wf-reveal  wf-actions-wrap\" style=\"animation-delay:0.54s;--reveal-duration:0.38s;--reveal-y:10px;--reveal-blur:8px\">",
+                        "type": "native",
+                        "dominator": "<div class=\"wf-center\">",
+                        "parent": "<div class=\"wf-center\">"
+                      },
+                      {
+                        "name": "<div class=\"wf-actions-impact\">",
+                        "type": "native",
+                        "dominator": "<div class=\"wf-reveal  wf-actions-wrap\" style=\"animation-delay:0.54s;--reveal-duration:0.38s;--reveal-y:10px;--reveal-blur:8px\">",
+                        "parent": "<div class=\"wf-reveal  wf-actions-wrap\" style=\"animation-delay:0.54s;--reveal-duration:0.38s;--reveal-y:10px;--reveal-blur:8px\">"
+                      },
+                      {
+                        "name": "<nav class=\"wf-actions\" aria-label=\"Avatar package\">",
+                        "type": "native",
+                        "dominator": "<div class=\"wf-actions-impact\">",
+                        "parent": "<div class=\"wf-actions-impact\">"
+                      },
+                      {
+                        "name": "<div class=\"wf-install\" data-status=\"idle\">",
+                        "type": "native",
+                        "dominator": "<nav class=\"wf-actions\" aria-label=\"Avatar package\">",
+                        "parent": "<nav class=\"wf-actions\" aria-label=\"Avatar package\">"
+                      },
+                      {
+                        "name": "<button type=\"button\" class=\"wf-command\" data-collider-pill=\"\" aria-label=\"Copy npm install command\" title=\"npm i @winkfold/avatars\">",
+                        "type": "native",
+                        "dominator": "<div class=\"wf-install\" data-status=\"idle\">",
+                        "parent": "<div class=\"wf-install\" data-status=\"idle\">"
+                      },
+                      {
+                        "name": "<span class=\"wf-pill-content wf-command-inner\">",
+                        "type": "native",
+                        "dominator": "<button type=\"button\" class=\"wf-command\" data-collider-pill=\"\" aria-label=\"Copy npm install command\" title=\"npm i @winkfold/avatars\">",
+                        "parent": "<button type=\"button\" class=\"wf-command\" data-collider-pill=\"\" aria-label=\"Copy npm install command\" title=\"npm i @winkfold/avatars\">"
+                      },
+                      {
+                        "name": "<span class=\"wf-copy-badge\" aria-hidden=\"true\">",
+                        "type": "native",
+                        "dominator": "<span class=\"wf-pill-content wf-command-inner\">",
+                        "parent": "<span class=\"wf-pill-content wf-command-inner\">"
+                      },
+                      {
+                        "name": "<span class=\"wf-copy-icon\">",
+                        "type": "native",
+                        "dominator": "<span class=\"wf-copy-badge\" aria-hidden=\"true\">",
+                        "parent": "<span class=\"wf-copy-badge\" aria-hidden=\"true\">"
+                      },
+                      {
+                        "name": "SVGSVGElement",
+                        "type": "native",
+                        "dominator": "<span class=\"wf-copy-icon\">",
+                        "parent": "<span class=\"wf-copy-icon\">"
+                      },
+                      {
+                        "name": "SVGRectElement",
+                        "type": "native",
+                        "dominator": "SVGSVGElement",
+                        "parent": "SVGSVGElement"
+                      }
+                    ]
+                  },
+                  {
+                    "count": 4,
+                    "type": "native",
+                    "name": "SVGLinearGradientElement",
+                    "retained_self_bytes": 1752,
+                    "path": [
+                      {
+                        "name": "(GC roots)",
+                        "type": "synthetic",
+                        "dominator": "",
+                        "parent": ""
+                      },
+                      {
+                        "name": "(Global handles)",
+                        "type": "synthetic",
+                        "dominator": "(GC roots)",
+                        "parent": "(GC roots)"
+                      },
+                      {
+                        "name": "<div class=\"physics-field\" role=\"group\" aria-label=\"Draggable avatars\">",
+                        "type": "native",
+                        "dominator": "(Global handles)",
+                        "parent": "(Global handles)"
+                      },
+                      {
+                        "name": "<div class=\"wf-overlay\">",
+                        "type": "native",
+                        "dominator": "<div class=\"physics-field\" role=\"group\" aria-label=\"Draggable avatars\">",
+                        "parent": "<div class=\"physics-field\" role=\"group\" aria-label=\"Draggable avatars\">"
+                      },
+                      {
+                        "name": "<div class=\"wf-center\">",
+                        "type": "native",
+                        "dominator": "<div class=\"wf-overlay\">",
+                        "parent": "<div class=\"wf-overlay\">"
+                      },
+                      {
+                        "name": "<div class=\"wf-reveal  wf-actions-wrap\" style=\"animation-delay:0.54s;--reveal-duration:0.38s;--reveal-y:10px;--reveal-blur:8px\">",
+                        "type": "native",
+                        "dominator": "<div class=\"wf-center\">",
+                        "parent": "<div class=\"wf-center\">"
+                      },
+                      {
+                        "name": "<div class=\"wf-actions-impact\">",
+                        "type": "native",
+                        "dominator": "<div class=\"wf-reveal  wf-actions-wrap\" style=\"animation-delay:0.54s;--reveal-duration:0.38s;--reveal-y:10px;--reveal-blur:8px\">",
+                        "parent": "<div class=\"wf-reveal  wf-actions-wrap\" style=\"animation-delay:0.54s;--reveal-duration:0.38s;--reveal-y:10px;--reveal-blur:8px\">"
+                      },
+                      {
+                        "name": "<nav class=\"wf-actions\" aria-label=\"Avatar package\">",
+                        "type": "native",
+                        "dominator": "<div class=\"wf-actions-impact\">",
+                        "parent": "<div class=\"wf-actions-impact\">"
+                      },
+                      {
+                        "name": "<a class=\"wf-library-link\" data-collider-pill=\"\" href=\"/docs\">",
+                        "type": "native",
+                        "dominator": "<nav class=\"wf-actions\" aria-label=\"Avatar package\">",
+                        "parent": "<nav class=\"wf-actions\" aria-label=\"Avatar package\">"
+                      },
+                      {
+                        "name": "<span class=\"wf-goo-bridge\" aria-hidden=\"true\">",
+                        "type": "native",
+                        "dominator": "<nav class=\"wf-actions\" aria-label=\"Avatar package\">",
+                        "parent": "<a class=\"wf-library-link\" data-collider-pill=\"\" href=\"/docs\">"
+                      },
+                      {
+                        "name": "SVGSVGElement",
+                        "type": "native",
+                        "dominator": "<span class=\"wf-goo-bridge\" aria-hidden=\"true\">",
+                        "parent": "<span class=\"wf-goo-bridge\" aria-hidden=\"true\">"
+                      },
+                      {
+                        "name": "SVGDefsElement",
+                        "type": "native",
+                        "dominator": "SVGSVGElement",
+                        "parent": "SVGSVGElement"
+                      },
+                      {
+                        "name": "SVGLinearGradientElement",
+                        "type": "native",
+                        "dominator": "SVGDefsElement",
+                        "parent": "SVGDefsElement"
+                      }
+                    ]
+                  }
+                ]
+              }
+            },
+            {
+              "kind": "V7_RETAINERS",
+              "data": {
+                "file": "locator-wait-1-docs.heapsnapshot",
+                "top": [
+                  {
+                    "name": "Window / http://127.0.0.1:3000",
+                    "type": "object",
+                    "id": 6555,
+                    "self_bytes": 20,
+                    "retained_self_bytes": 50000,
+                    "immediate_dominator": "",
+                    "root_path": [
+                      {
+                        "node": "Window / http://127.0.0.1:3000",
+                        "type": "object",
+                        "id": 6555
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Window / ://",
+                    "type": "object",
+                    "id": 6559,
+                    "self_bytes": 20,
+                    "retained_self_bytes": 43032,
+                    "immediate_dominator": "",
+                    "root_path": [
+                      {
+                        "node": "Window / ://",
+                        "type": "object",
+                        "id": 6559
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Window",
+                    "type": "object",
+                    "id": 87509,
+                    "self_bytes": 16,
+                    "retained_self_bytes": 26656,
+                    "immediate_dominator": "",
+                    "root_path": [
+                      {
+                        "node": "(GC roots)",
+                        "type": "synthetic",
+                        "id": 3
+                      },
+                      {
+                        "node": "(Global handles)",
+                        "type": "synthetic",
+                        "id": 23
+                      },
+                      {
+                        "node": "system / NativeContext",
+                        "type": "hidden",
+                        "id": 6553
+                      },
+                      {
+                        "node": "",
+                        "type": "array",
+                        "id": 80063
+                      },
+                      {
+                        "node": "",
+                        "type": "closure",
+                        "id": 86811
+                      },
+                      {
+                        "node": "Window",
+                        "type": "object",
+                        "id": 87509
+                      }
+                    ]
+                  }
+                ]
+              }
+            },
+            {
+              "kind": "V7_DETACHED",
+              "data": {
+                "file": "locator-wait-2-docs.heapsnapshot",
+                "groups": [
+                  {
+                    "type": "native",
+                    "name": "<span>",
+                    "count": 40
+                  },
+                  {
+                    "type": "native",
+                    "name": "<picture>",
+                    "count": 40
+                  },
+                  {
+                    "type": "native",
+                    "name": "Text",
+                    "count": 26
+                  },
+                  {
+                    "type": "native",
+                    "name": "SVGStopElement",
+                    "count": 16
+                  },
+                  {
+                    "type": "native",
+                    "name": "<span class=\"wf-reveal wf-reveal-inline\">",
+                    "count": 16
+                  },
+                  {
+                    "type": "native",
+                    "name": "SVGPathElement",
+                    "count": 14
+                  },
+                  {
+                    "type": "native",
+                    "name": "SVGSVGElement",
+                    "count": 12
+                  },
+                  {
+                    "type": "native",
+                    "name": "SVGRectElement",
+                    "count": 10
+                  },
+                  {
+                    "type": "native",
+                    "name": "SVGLinearGradientElement",
+                    "count": 8
+                  },
+                  {
+                    "type": "native",
+                    "name": "<canvas width=\"114\" height=\"44\">",
+                    "count": 4
+                  },
+                  {
+                    "type": "native",
+                    "name": "SVGDefsElement",
+                    "count": 4
+                  },
+                  {
+                    "type": "native",
+                    "name": "<span class=\"wf-headline-line\">",
+                    "count": 4
+                  },
+                  {
+                    "type": "native",
+                    "name": "<source media=\"(prefers-reduced-motion: reduce)\" srcset=\"/art/stamps/still/wink.svg?v=6a38d9ddfd970a25\">",
+                    "count": 4
+                  },
+                  {
+                    "type": "native",
+                    "name": "<div class=\"physics-field\" role=\"group\" aria-label=\"Draggable avatars\">",
+                    "count": 2
+                  },
+                  {
+                    "type": "native",
+                    "name": "<main class=\"wf-hero\">",
+                    "count": 2
+                  },
+                  {
+                    "type": "native",
+                    "name": "<div class=\"wf-snow\" data-bank=\"right\" aria-hidden=\"true\">",
+                    "count": 2
+                  },
+                  {
+                    "type": "native",
+                    "name": "<div class=\"wf-snow\" data-bank=\"left\" aria-hidden=\"true\">",
+                    "count": 2
+                  },
+                  {
+                    "type": "native",
+                    "name": "<div class=\"wf-surface\" aria-hidden=\"true\">",
+                    "count": 2
+                  },
+                  {
+                    "type": "native",
+                    "name": "<div class=\"wf-overlay\">",
+                    "count": 2
+                  },
+                  {
+                    "type": "native",
+                    "name": "<div class=\"wf-center\">",
+                    "count": 2
+                  }
+                ],
+                "paths": [
+                  {
+                    "count": 40,
+                    "type": "native",
+                    "name": "<span>",
+                    "retained_self_bytes": 328,
+                    "path": [
+                      {
+                        "name": "(GC roots)",
+                        "type": "synthetic",
+                        "dominator": "",
+                        "parent": ""
+                      },
+                      {
+                        "name": "(Global handles)",
+                        "type": "synthetic",
+                        "dominator": "(GC roots)",
+                        "parent": "(GC roots)"
+                      },
+                      {
+                        "name": "<div class=\"physics-field\" role=\"group\" aria-label=\"Draggable avatars\">",
+                        "type": "native",
+                        "dominator": "(Global handles)",
+                        "parent": "(Global handles)"
+                      },
+                      {
+                        "name": "<div class=\"wf-overlay\">",
+                        "type": "native",
+                        "dominator": "<div class=\"physics-field\" role=\"group\" aria-label=\"Draggable avatars\">",
+                        "parent": "<div class=\"physics-field\" role=\"group\" aria-label=\"Draggable avatars\">"
+                      },
+                      {
+                        "name": "<div class=\"wf-center\">",
+                        "type": "native",
+                        "dominator": "<div class=\"wf-overlay\">",
+                        "parent": "<div class=\"wf-overlay\">"
+                      },
+                      {
+                        "name": "<div class=\"wf-reveal  wf-actions-wrap\">",
+                        "type": "native",
+                        "dominator": "<div class=\"wf-center\">",
+                        "parent": "<div class=\"wf-center\">"
+                      },
+                      {
+                        "name": "<div class=\"wf-actions-impact\">",
+                        "type": "native",
+                        "dominator": "<div class=\"wf-reveal  wf-actions-wrap\">",
+                        "parent": "<div class=\"wf-reveal  wf-actions-wrap\">"
+                      },
+                      {
+                        "name": "<nav class=\"wf-actions\" aria-label=\"Avatar package\">",
+                        "type": "native",
+                        "dominator": "<div class=\"wf-actions-impact\">",
+                        "parent": "<div class=\"wf-actions-impact\">"
+                      },
+                      {
+                        "name": "<a class=\"wf-library-link\" data-collider-pill=\"\" href=\"/docs\">",
+                        "type": "native",
+                        "dominator": "<nav class=\"wf-actions\" aria-label=\"Avatar package\">",
+                        "parent": "<nav class=\"wf-actions\" aria-label=\"Avatar package\">"
+                      },
+                      {
+                        "name": "<span class=\"wf-pill-content\">",
+                        "type": "native",
+                        "dominator": "<a class=\"wf-library-link\" data-collider-pill=\"\" href=\"/docs\">",
+                        "parent": "<a class=\"wf-library-link\" data-collider-pill=\"\" href=\"/docs\">"
+                      },
+                      {
+                        "name": "<span>",
+                        "type": "native",
+                        "dominator": "<span class=\"wf-pill-content\">",
+                        "parent": "<span class=\"wf-pill-content\">"
+                      }
+                    ]
+                  },
+                  {
+                    "count": 40,
+                    "type": "native",
+                    "name": "<picture>",
+                    "retained_self_bytes": 1688,
+                    "path": [
+                      {
+                        "name": "(GC roots)",
+                        "type": "synthetic",
+                        "dominator": "",
+                        "parent": ""
+                      },
+                      {
+                        "name": "(Global handles)",
+                        "type": "synthetic",
+                        "dominator": "(GC roots)",
+                        "parent": "(GC roots)"
+                      },
+                      {
+                        "name": "<div class=\"physics-field\" role=\"group\" aria-label=\"Draggable avatars\">",
+                        "type": "native",
+                        "dominator": "(Global handles)",
+                        "parent": "(Global handles)"
+                      },
+                      {
+                        "name": "<button type=\"button\" class=\"field-piece slot-19\" data-shape=\"block\" aria-label=\"Toss Wink Swagger\">",
+                        "type": "native",
+                        "dominator": "<div class=\"physics-field\" role=\"group\" aria-label=\"Draggable avatars\">",
+                        "parent": "<div class=\"physics-field\" role=\"group\" aria-label=\"Draggable avatars\">"
+                      },
+                      {
+                        "name": "<picture>",
+                        "type": "native",
+                        "dominator": "<button type=\"button\" class=\"field-piece slot-19\" data-shape=\"block\" aria-label=\"Toss Wink Swagger\">",
+                        "parent": "<button type=\"button\" class=\"field-piece slot-19\" data-shape=\"block\" aria-label=\"Toss Wink Swagger\">"
+                      }
+                    ]
+                  },
+                  {
+                    "count": 26,
+                    "type": "native",
+                    "name": "Text",
+                    "retained_self_bytes": 232,
+                    "path": [
+                      {
+                        "name": "(GC roots)",
+                        "type": "synthetic",
+                        "dominator": "",
+                        "parent": ""
+                      },
+                      {
+                        "name": "(Global handles)",
+                        "type": "synthetic",
+                        "dominator": "(GC roots)",
+                        "parent": "(GC roots)"
+                      },
+                      {
+                        "name": "<div class=\"physics-field\" role=\"group\" aria-label=\"Draggable avatars\">",
+                        "type": "native",
+                        "dominator": "(Global handles)",
+                        "parent": "(Global handles)"
+                      },
+                      {
+                        "name": "<div class=\"wf-overlay\">",
+                        "type": "native",
+                        "dominator": "<div class=\"physics-field\" role=\"group\" aria-label=\"Draggable avatars\">",
+                        "parent": "<div class=\"physics-field\" role=\"group\" aria-label=\"Draggable avatars\">"
+                      },
+                      {
+                        "name": "<div class=\"wf-center\">",
+                        "type": "native",
+                        "dominator": "<div class=\"wf-overlay\">",
+                        "parent": "<div class=\"wf-overlay\">"
+                      },
+                      {
+                        "name": "<div class=\"wf-reveal  wf-actions-wrap\">",
+                        "type": "native",
+                        "dominator": "<div class=\"wf-center\">",
+                        "parent": "<div class=\"wf-center\">"
+                      },
+                      {
+                        "name": "<p class=\"wf-description\">",
+                        "type": "native",
+                        "dominator": "<div class=\"wf-center\">",
+                        "parent": "<div class=\"wf-reveal  wf-actions-wrap\">"
+                      },
+                      {
+                        "name": "<span>",
+                        "type": "native",
+                        "dominator": "<p class=\"wf-description\">",
+                        "parent": "<p class=\"wf-description\">"
+                      },
+                      {
+                        "name": "<span>",
+                        "type": "native",
+                        "dominator": "<span>",
+                        "parent": "<span>"
+                      },
+                      {
+                        "name": "<span>",
+                        "type": "native",
+                        "dominator": "<span>",
+                        "parent": "<span>"
+                      },
+                      {
+                        "name": "Text",
+                        "type": "native",
+                        "dominator": "<span>",
+                        "parent": "<span>"
+                      }
+                    ]
+                  },
+                  {
+                    "count": 16,
+                    "type": "native",
+                    "name": "SVGStopElement",
+                    "retained_self_bytes": 408,
+                    "path": [
+                      {
+                        "name": "(GC roots)",
+                        "type": "synthetic",
+                        "dominator": "",
+                        "parent": ""
+                      },
+                      {
+                        "name": "(Global handles)",
+                        "type": "synthetic",
+                        "dominator": "(GC roots)",
+                        "parent": "(GC roots)"
+                      },
+                      {
+                        "name": "<div class=\"physics-field\" role=\"group\" aria-label=\"Draggable avatars\">",
+                        "type": "native",
+                        "dominator": "(Global handles)",
+                        "parent": "(Global handles)"
+                      },
+                      {
+                        "name": "<div class=\"wf-overlay\">",
+                        "type": "native",
+                        "dominator": "<div class=\"physics-field\" role=\"group\" aria-label=\"Draggable avatars\">",
+                        "parent": "<div class=\"physics-field\" role=\"group\" aria-label=\"Draggable avatars\">"
+                      },
+                      {
+                        "name": "<div class=\"wf-center\">",
+                        "type": "native",
+                        "dominator": "<div class=\"wf-overlay\">",
+                        "parent": "<div class=\"wf-overlay\">"
+                      },
+                      {
+                        "name": "<div class=\"wf-reveal  wf-actions-wrap\">",
+                        "type": "native",
+                        "dominator": "<div class=\"wf-center\">",
+                        "parent": "<div class=\"wf-center\">"
+                      },
+                      {
+                        "name": "<div class=\"wf-actions-impact\">",
+                        "type": "native",
+                        "dominator": "<div class=\"wf-reveal  wf-actions-wrap\">",
+                        "parent": "<div class=\"wf-reveal  wf-actions-wrap\">"
+                      },
+                      {
+                        "name": "<nav class=\"wf-actions\" aria-label=\"Avatar package\">",
+                        "type": "native",
+                        "dominator": "<div class=\"wf-actions-impact\">",
+                        "parent": "<div class=\"wf-actions-impact\">"
+                      },
+                      {
+                        "name": "<a class=\"wf-library-link\" data-collider-pill=\"\" href=\"/docs\">",
+                        "type": "native",
+                        "dominator": "<nav class=\"wf-actions\" aria-label=\"Avatar package\">",
+                        "parent": "<nav class=\"wf-actions\" aria-label=\"Avatar package\">"
+                      },
+                      {
+                        "name": "<span class=\"wf-goo-bridge\" aria-hidden=\"true\">",
+                        "type": "native",
+                        "dominator": "<nav class=\"wf-actions\" aria-label=\"Avatar package\">",
+                        "parent": "<a class=\"wf-library-link\" data-collider-pill=\"\" href=\"/docs\">"
+                      },
+                      {
+                        "name": "SVGSVGElement",
+                        "type": "native",
+                        "dominator": "<span class=\"wf-goo-bridge\" aria-hidden=\"true\">",
+                        "parent": "<span class=\"wf-goo-bridge\" aria-hidden=\"true\">"
+                      },
+                      {
+                        "name": "SVGDefsElement",
+                        "type": "native",
+                        "dominator": "SVGSVGElement",
+                        "parent": "SVGSVGElement"
+                      },
+                      {
+                        "name": "SVGLinearGradientElement",
+                        "type": "native",
+                        "dominator": "SVGDefsElement",
+                        "parent": "SVGDefsElement"
+                      },
+                      {
+                        "name": "SVGStopElement",
+                        "type": "native",
+                        "dominator": "SVGLinearGradientElement",
+                        "parent": "SVGLinearGradientElement"
+                      }
+                    ]
+                  }
+                ]
+              }
+            },
+            {
+              "kind": "V7_DOMINATORS",
+              "data": {
+                "file": "locator-wait-2-docs.heapsnapshot",
+                "nodes": 167636,
+                "reachable": 167628,
+                "rounds": 20,
+                "strong_edges": 687908,
+                "detached_nodes": 410,
+                "targets_count": 1451,
+                "detached_groups": [
+                  {
+                    "type": "native",
+                    "name": "<span>",
+                    "count": 40
+                  },
+                  {
+                    "type": "native",
+                    "name": "<picture>",
+                    "count": 40
+                  },
+                  {
+                    "type": "native",
+                    "name": "Text",
+                    "count": 26
+                  },
+                  {
+                    "type": "native",
+                    "name": "SVGStopElement",
+                    "count": 16
+                  },
+                  {
+                    "type": "native",
+                    "name": "<span class=\"wf-reveal wf-reveal-inline\">",
+                    "count": 16
+                  },
+                  {
+                    "type": "native",
+                    "name": "SVGPathElement",
+                    "count": 14
+                  },
+                  {
+                    "type": "native",
+                    "name": "SVGSVGElement",
+                    "count": 12
+                  },
+                  {
+                    "type": "native",
+                    "name": "SVGRectElement",
+                    "count": 10
+                  },
+                  {
+                    "type": "native",
+                    "name": "SVGLinearGradientElement",
+                    "count": 8
+                  },
+                  {
+                    "type": "native",
+                    "name": "<canvas width=\"114\" height=\"44\">",
+                    "count": 4
+                  },
+                  {
+                    "type": "native",
+                    "name": "SVGDefsElement",
+                    "count": 4
+                  },
+                  {
+                    "type": "native",
+                    "name": "<span class=\"wf-headline-line\">",
+                    "count": 4
+                  },
+                  {
+                    "type": "native",
+                    "name": "<source media=\"(prefers-reduced-motion: reduce)\" srcset=\"/art/stamps/still/wink.svg?v=6a38d9ddfd970a25\">",
+                    "count": 4
+                  },
+                  {
+                    "type": "native",
+                    "name": "<div class=\"physics-field\" role=\"group\" aria-label=\"Draggable avatars\">",
+                    "count": 2
+                  },
+                  {
+                    "type": "native",
+                    "name": "<main class=\"wf-hero\">",
+                    "count": 2
+                  },
+                  {
+                    "type": "native",
+                    "name": "<div class=\"wf-snow\" data-bank=\"right\" aria-hidden=\"true\">",
+                    "count": 2
+                  },
+                  {
+                    "type": "native",
+                    "name": "<div class=\"wf-snow\" data-bank=\"left\" aria-hidden=\"true\">",
+                    "count": 2
+                  },
+                  {
+                    "type": "native",
+                    "name": "<div class=\"wf-surface\" aria-hidden=\"true\">",
+                    "count": 2
+                  },
+                  {
+                    "type": "native",
+                    "name": "<div class=\"wf-overlay\">",
+                    "count": 2
+                  },
+                  {
+                    "type": "native",
+                    "name": "<div class=\"wf-center\">",
+                    "count": 2
+                  }
+                ],
+                "detached_paths": [
+                  {
+                    "count": 40,
+                    "type": "native",
+                    "name": "<span>",
+                    "retained_self_bytes": 328,
+                    "path": [
+                      {
+                        "name": "(GC roots)",
+                        "type": "synthetic",
+                        "dominator": "",
+                        "parent": ""
+                      },
+                      {
+                        "name": "(Global handles)",
+                        "type": "synthetic",
+                        "dominator": "(GC roots)",
+                        "parent": "(GC roots)"
+                      },
+                      {
+                        "name": "<div class=\"physics-field\" role=\"group\" aria-label=\"Draggable avatars\">",
+                        "type": "native",
+                        "dominator": "(Global handles)",
+                        "parent": "(Global handles)"
+                      },
+                      {
+                        "name": "<div class=\"wf-overlay\">",
+                        "type": "native",
+                        "dominator": "<div class=\"physics-field\" role=\"group\" aria-label=\"Draggable avatars\">",
+                        "parent": "<div class=\"physics-field\" role=\"group\" aria-label=\"Draggable avatars\">"
+                      },
+                      {
+                        "name": "<div class=\"wf-center\">",
+                        "type": "native",
+                        "dominator": "<div class=\"wf-overlay\">",
+                        "parent": "<div class=\"wf-overlay\">"
+                      },
+                      {
+                        "name": "<div class=\"wf-reveal  wf-actions-wrap\">",
+                        "type": "native",
+                        "dominator": "<div class=\"wf-center\">",
+                        "parent": "<div class=\"wf-center\">"
+                      },
+                      {
+                        "name": "<div class=\"wf-actions-impact\">",
+                        "type": "native",
+                        "dominator": "<div class=\"wf-reveal  wf-actions-wrap\">",
+                        "parent": "<div class=\"wf-reveal  wf-actions-wrap\">"
+                      },
+                      {
+                        "name": "<nav class=\"wf-actions\" aria-label=\"Avatar package\">",
+                        "type": "native",
+                        "dominator": "<div class=\"wf-actions-impact\">",
+                        "parent": "<div class=\"wf-actions-impact\">"
+                      },
+                      {
+                        "name": "<a class=\"wf-library-link\" data-collider-pill=\"\" href=\"/docs\">",
+                        "type": "native",
+                        "dominator": "<nav class=\"wf-actions\" aria-label=\"Avatar package\">",
+                        "parent": "<nav class=\"wf-actions\" aria-label=\"Avatar package\">"
+                      },
+                      {
+                        "name": "<span class=\"wf-pill-content\">",
+                        "type": "native",
+                        "dominator": "<a class=\"wf-library-link\" data-collider-pill=\"\" href=\"/docs\">",
+                        "parent": "<a class=\"wf-library-link\" data-collider-pill=\"\" href=\"/docs\">"
+                      },
+                      {
+                        "name": "<span>",
+                        "type": "native",
+                        "dominator": "<span class=\"wf-pill-content\">",
+                        "parent": "<span class=\"wf-pill-content\">"
+                      }
+                    ]
+                  },
+                  {
+                    "count": 40,
+                    "type": "native",
+                    "name": "<picture>",
+                    "retained_self_bytes": 1688,
+                    "path": [
+                      {
+                        "name": "(GC roots)",
+                        "type": "synthetic",
+                        "dominator": "",
+                        "parent": ""
+                      },
+                      {
+                        "name": "(Global handles)",
+                        "type": "synthetic",
+                        "dominator": "(GC roots)",
+                        "parent": "(GC roots)"
+                      },
+                      {
+                        "name": "<div class=\"physics-field\" role=\"group\" aria-label=\"Draggable avatars\">",
+                        "type": "native",
+                        "dominator": "(Global handles)",
+                        "parent": "(Global handles)"
+                      },
+                      {
+                        "name": "<button type=\"button\" class=\"field-piece slot-19\" data-shape=\"block\" aria-label=\"Toss Wink Swagger\">",
+                        "type": "native",
+                        "dominator": "<div class=\"physics-field\" role=\"group\" aria-label=\"Draggable avatars\">",
+                        "parent": "<div class=\"physics-field\" role=\"group\" aria-label=\"Draggable avatars\">"
+                      },
+                      {
+                        "name": "<picture>",
+                        "type": "native",
+                        "dominator": "<button type=\"button\" class=\"field-piece slot-19\" data-shape=\"block\" aria-label=\"Toss Wink Swagger\">",
+                        "parent": "<button type=\"button\" class=\"field-piece slot-19\" data-shape=\"block\" aria-label=\"Toss Wink Swagger\">"
+                      }
+                    ]
+                  },
+                  {
+                    "count": 26,
+                    "type": "native",
+                    "name": "Text",
+                    "retained_self_bytes": 232,
+                    "path": [
+                      {
+                        "name": "(GC roots)",
+                        "type": "synthetic",
+                        "dominator": "",
+                        "parent": ""
+                      },
+                      {
+                        "name": "(Global handles)",
+                        "type": "synthetic",
+                        "dominator": "(GC roots)",
+                        "parent": "(GC roots)"
+                      },
+                      {
+                        "name": "<div class=\"physics-field\" role=\"group\" aria-label=\"Draggable avatars\">",
+                        "type": "native",
+                        "dominator": "(Global handles)",
+                        "parent": "(Global handles)"
+                      },
+                      {
+                        "name": "<div class=\"wf-overlay\">",
+                        "type": "native",
+                        "dominator": "<div class=\"physics-field\" role=\"group\" aria-label=\"Draggable avatars\">",
+                        "parent": "<div class=\"physics-field\" role=\"group\" aria-label=\"Draggable avatars\">"
+                      },
+                      {
+                        "name": "<div class=\"wf-center\">",
+                        "type": "native",
+                        "dominator": "<div class=\"wf-overlay\">",
+                        "parent": "<div class=\"wf-overlay\">"
+                      },
+                      {
+                        "name": "<div class=\"wf-reveal  wf-actions-wrap\">",
+                        "type": "native",
+                        "dominator": "<div class=\"wf-center\">",
+                        "parent": "<div class=\"wf-center\">"
+                      },
+                      {
+                        "name": "<p class=\"wf-description\">",
+                        "type": "native",
+                        "dominator": "<div class=\"wf-center\">",
+                        "parent": "<div class=\"wf-reveal  wf-actions-wrap\">"
+                      },
+                      {
+                        "name": "<span>",
+                        "type": "native",
+                        "dominator": "<p class=\"wf-description\">",
+                        "parent": "<p class=\"wf-description\">"
+                      },
+                      {
+                        "name": "<span>",
+                        "type": "native",
+                        "dominator": "<span>",
+                        "parent": "<span>"
+                      },
+                      {
+                        "name": "<span>",
+                        "type": "native",
+                        "dominator": "<span>",
+                        "parent": "<span>"
+                      },
+                      {
+                        "name": "Text",
+                        "type": "native",
+                        "dominator": "<span>",
+                        "parent": "<span>"
+                      }
+                    ]
+                  },
+                  {
+                    "count": 16,
+                    "type": "native",
+                    "name": "SVGStopElement",
+                    "retained_self_bytes": 408,
+                    "path": [
+                      {
+                        "name": "(GC roots)",
+                        "type": "synthetic",
+                        "dominator": "",
+                        "parent": ""
+                      },
+                      {
+                        "name": "(Global handles)",
+                        "type": "synthetic",
+                        "dominator": "(GC roots)",
+                        "parent": "(GC roots)"
+                      },
+                      {
+                        "name": "<div class=\"physics-field\" role=\"group\" aria-label=\"Draggable avatars\">",
+                        "type": "native",
+                        "dominator": "(Global handles)",
+                        "parent": "(Global handles)"
+                      },
+                      {
+                        "name": "<div class=\"wf-overlay\">",
+                        "type": "native",
+                        "dominator": "<div class=\"physics-field\" role=\"group\" aria-label=\"Draggable avatars\">",
+                        "parent": "<div class=\"physics-field\" role=\"group\" aria-label=\"Draggable avatars\">"
+                      },
+                      {
+                        "name": "<div class=\"wf-center\">",
+                        "type": "native",
+                        "dominator": "<div class=\"wf-overlay\">",
+                        "parent": "<div class=\"wf-overlay\">"
+                      },
+                      {
+                        "name": "<div class=\"wf-reveal  wf-actions-wrap\">",
+                        "type": "native",
+                        "dominator": "<div class=\"wf-center\">",
+                        "parent": "<div class=\"wf-center\">"
+                      },
+                      {
+                        "name": "<div class=\"wf-actions-impact\">",
+                        "type": "native",
+                        "dominator": "<div class=\"wf-reveal  wf-actions-wrap\">",
+                        "parent": "<div class=\"wf-reveal  wf-actions-wrap\">"
+                      },
+                      {
+                        "name": "<nav class=\"wf-actions\" aria-label=\"Avatar package\">",
+                        "type": "native",
+                        "dominator": "<div class=\"wf-actions-impact\">",
+                        "parent": "<div class=\"wf-actions-impact\">"
+                      },
+                      {
+                        "name": "<a class=\"wf-library-link\" data-collider-pill=\"\" href=\"/docs\">",
+                        "type": "native",
+                        "dominator": "<nav class=\"wf-actions\" aria-label=\"Avatar package\">",
+                        "parent": "<nav class=\"wf-actions\" aria-label=\"Avatar package\">"
+                      },
+                      {
+                        "name": "<span class=\"wf-goo-bridge\" aria-hidden=\"true\">",
+                        "type": "native",
+                        "dominator": "<nav class=\"wf-actions\" aria-label=\"Avatar package\">",
+                        "parent": "<a class=\"wf-library-link\" data-collider-pill=\"\" href=\"/docs\">"
+                      },
+                      {
+                        "name": "SVGSVGElement",
+                        "type": "native",
+                        "dominator": "<span class=\"wf-goo-bridge\" aria-hidden=\"true\">",
+                        "parent": "<span class=\"wf-goo-bridge\" aria-hidden=\"true\">"
+                      },
+                      {
+                        "name": "SVGDefsElement",
+                        "type": "native",
+                        "dominator": "SVGSVGElement",
+                        "parent": "SVGSVGElement"
+                      },
+                      {
+                        "name": "SVGLinearGradientElement",
+                        "type": "native",
+                        "dominator": "SVGDefsElement",
+                        "parent": "SVGDefsElement"
+                      },
+                      {
+                        "name": "SVGStopElement",
+                        "type": "native",
+                        "dominator": "SVGLinearGradientElement",
+                        "parent": "SVGLinearGradientElement"
+                      }
+                    ]
+                  },
+                  {
+                    "count": 16,
+                    "type": "native",
+                    "name": "<span class=\"wf-reveal wf-reveal-inline\">",
+                    "retained_self_bytes": 400,
+                    "path": [
+                      {
+                        "name": "(GC roots)",
+                        "type": "synthetic",
+                        "dominator": "",
+                        "parent": ""
+                      },
+                      {
+                        "name": "(Global handles)",
+                        "type": "synthetic",
+                        "dominator": "(GC roots)",
+                        "parent": "(GC roots)"
+                      },
+                      {
+                        "name": "<div class=\"physics-field\" role=\"group\" aria-label=\"Draggable avatars\">",
+                        "type": "native",
+                        "dominator": "(Global handles)",
+                        "parent": "(Global handles)"
+                      },
+                      {
+                        "name": "<div class=\"wf-overlay\">",
+                        "type": "native",
+                        "dominator": "<div class=\"physics-field\" role=\"group\" aria-label=\"Draggable avatars\">",
+                        "parent": "<div class=\"physics-field\" role=\"group\" aria-label=\"Draggable avatars\">"
+                      },
+                      {
+                        "name": "<div class=\"wf-center\">",
+                        "type": "native",
+                        "dominator": "<div class=\"wf-overlay\">",
+                        "parent": "<div class=\"wf-overlay\">"
+                      },
+                      {
+                        "name": "<div class=\"wf-reveal  wf-actions-wrap\">",
+                        "type": "native",
+                        "dominator": "<div class=\"wf-center\">",
+                        "parent": "<div class=\"wf-center\">"
+                      },
+                      {
+                        "name": "<p class=\"wf-description\">",
+                        "type": "native",
+                        "dominator": "<div class=\"wf-center\">",
+                        "parent": "<div class=\"wf-reveal  wf-actions-wrap\">"
+                      },
+                      {
+                        "name": "<span>",
+                        "type": "native",
+                        "dominator": "<p class=\"wf-description\">",
+                        "parent": "<p class=\"wf-description\">"
+                      },
+                      {
+                        "name": "<span>",
+                        "type": "native",
+                        "dominator": "<span>",
+                        "parent": "<span>"
+                      },
+                      {
+                        "name": "<span class=\"wf-reveal wf-reveal-inline\">",
+                        "type": "native",
+                        "dominator": "<span>",
+                        "parent": "<span>"
+                      }
+                    ]
+                  },
+                  {
+                    "count": 14,
+                    "type": "native",
+                    "name": "SVGPathElement",
+                    "retained_self_bytes": 496,
+                    "path": [
+                      {
+                        "name": "(GC roots)",
+                        "type": "synthetic",
+                        "dominator": "",
+                        "parent": ""
+                      },
+                      {
+                        "name": "(Global handles)",
+                        "type": "synthetic",
+                        "dominator": "(GC roots)",
+                        "parent": "(GC roots)"
+                      },
+                      {
+                        "name": "<div class=\"physics-field\" role=\"group\" aria-label=\"Draggable avatars\">",
+                        "type": "native",
+                        "dominator": "(Global handles)",
+                        "parent": "(Global handles)"
+                      },
+                      {
+                        "name": "<div class=\"wf-overlay\">",
+                        "type": "native",
+                        "dominator": "<div class=\"physics-field\" role=\"group\" aria-label=\"Draggable avatars\">",
+                        "parent": "<div class=\"physics-field\" role=\"group\" aria-label=\"Draggable avatars\">"
+                      },
+                      {
+                        "name": "<div class=\"wf-center\">",
+                        "type": "native",
+                        "dominator": "<div class=\"wf-overlay\">",
+                        "parent": "<div class=\"wf-overlay\">"
+                      },
+                      {
+                        "name": "<div class=\"wf-reveal  wf-actions-wrap\">",
+                        "type": "native",
+                        "dominator": "<div class=\"wf-center\">",
+                        "parent": "<div class=\"wf-center\">"
+                      },
+                      {
+                        "name": "<div class=\"wf-actions-impact\">",
+                        "type": "native",
+                        "dominator": "<div class=\"wf-reveal  wf-actions-wrap\">",
+                        "parent": "<div class=\"wf-reveal  wf-actions-wrap\">"
+                      },
+                      {
+                        "name": "<nav class=\"wf-actions\" aria-label=\"Avatar package\">",
+                        "type": "native",
+                        "dominator": "<div class=\"wf-actions-impact\">",
+                        "parent": "<div class=\"wf-actions-impact\">"
+                      },
+                      {
+                        "name": "<div class=\"wf-install\" data-status=\"idle\">",
+                        "type": "native",
+                        "dominator": "<nav class=\"wf-actions\" aria-label=\"Avatar package\">",
+                        "parent": "<nav class=\"wf-actions\" aria-label=\"Avatar package\">"
+                      },
+                      {
+                        "name": "<button type=\"button\" class=\"wf-command\" data-collider-pill=\"\" aria-label=\"Copy npm install command\" title=\"npm i @winkfold/avatars\">",
+                        "type": "native",
+                        "dominator": "<div class=\"wf-install\" data-status=\"idle\">",
+                        "parent": "<div class=\"wf-install\" data-status=\"idle\">"
+                      },
+                      {
+                        "name": "<span class=\"wf-pill-content wf-command-inner\">",
+                        "type": "native",
+                        "dominator": "<button type=\"button\" class=\"wf-command\" data-collider-pill=\"\" aria-label=\"Copy npm install command\" title=\"npm i @winkfold/avatars\">",
+                        "parent": "<button type=\"button\" class=\"wf-command\" data-collider-pill=\"\" aria-label=\"Copy npm install command\" title=\"npm i @winkfold/avatars\">"
+                      },
+                      {
+                        "name": "<span class=\"wf-copy-badge\" aria-hidden=\"true\">",
+                        "type": "native",
+                        "dominator": "<span class=\"wf-pill-content wf-command-inner\">",
+                        "parent": "<span class=\"wf-pill-content wf-command-inner\">"
+                      },
+                      {
+                        "name": "<span class=\"wf-copy-icon\">",
+                        "type": "native",
+                        "dominator": "<span class=\"wf-copy-badge\" aria-hidden=\"true\">",
+                        "parent": "<span class=\"wf-copy-badge\" aria-hidden=\"true\">"
+                      },
+                      {
+                        "name": "SVGSVGElement",
+                        "type": "native",
+                        "dominator": "<span class=\"wf-copy-icon\">",
+                        "parent": "<span class=\"wf-copy-icon\">"
+                      },
+                      {
+                        "name": "SVGPathElement",
+                        "type": "native",
+                        "dominator": "SVGSVGElement",
+                        "parent": "SVGSVGElement"
+                      }
+                    ]
+                  },
+                  {
+                    "count": 12,
+                    "type": "native",
+                    "name": "SVGSVGElement",
+                    "retained_self_bytes": 2272,
+                    "path": [
+                      {
+                        "name": "(GC roots)",
+                        "type": "synthetic",
+                        "dominator": "",
+                        "parent": ""
+                      },
+                      {
+                        "name": "(Global handles)",
+                        "type": "synthetic",
+                        "dominator": "(GC roots)",
+                        "parent": "(GC roots)"
+                      },
+                      {
+                        "name": "<div class=\"physics-field\" role=\"group\" aria-label=\"Draggable avatars\">",
+                        "type": "native",
+                        "dominator": "(Global handles)",
+                        "parent": "(Global handles)"
+                      },
+                      {
+                        "name": "<div class=\"wf-overlay\">",
+                        "type": "native",
+                        "dominator": "<div class=\"physics-field\" role=\"group\" aria-label=\"Draggable avatars\">",
+                        "parent": "<div class=\"physics-field\" role=\"group\" aria-label=\"Draggable avatars\">"
+                      },
+                      {
+                        "name": "<div class=\"wf-center\">",
+                        "type": "native",
+                        "dominator": "<div class=\"wf-overlay\">",
+                        "parent": "<div class=\"wf-overlay\">"
+                      },
+                      {
+                        "name": "<div class=\"wf-reveal  wf-actions-wrap\">",
+                        "type": "native",
+                        "dominator": "<div class=\"wf-center\">",
+                        "parent": "<div class=\"wf-center\">"
+                      },
+                      {
+                        "name": "<div class=\"wf-actions-impact\">",
+                        "type": "native",
+                        "dominator": "<div class=\"wf-reveal  wf-actions-wrap\">",
+                        "parent": "<div class=\"wf-reveal  wf-actions-wrap\">"
+                      },
+                      {
+                        "name": "<nav class=\"wf-actions\" aria-label=\"Avatar package\">",
+                        "type": "native",
+                        "dominator": "<div class=\"wf-actions-impact\">",
+                        "parent": "<div class=\"wf-actions-impact\">"
+                      },
+                      {
+                        "name": "<div class=\"wf-install\" data-status=\"idle\">",
+                        "type": "native",
+                        "dominator": "<nav class=\"wf-actions\" aria-label=\"Avatar package\">",
+                        "parent": "<nav class=\"wf-actions\" aria-label=\"Avatar package\">"
+                      },
+                      {
+                        "name": "<button type=\"button\" class=\"wf-command\" data-collider-pill=\"\" aria-label=\"Copy npm install command\" title=\"npm i @winkfold/avatars\">",
+                        "type": "native",
+                        "dominator": "<div class=\"wf-install\" data-status=\"idle\">",
+                        "parent": "<div class=\"wf-install\" data-status=\"idle\">"
+                      },
+                      {
+                        "name": "<span class=\"wf-pill-content wf-command-inner\">",
+                        "type": "native",
+                        "dominator": "<button type=\"button\" class=\"wf-command\" data-collider-pill=\"\" aria-label=\"Copy npm install command\" title=\"npm i @winkfold/avatars\">",
+                        "parent": "<button type=\"button\" class=\"wf-command\" data-collider-pill=\"\" aria-label=\"Copy npm install command\" title=\"npm i @winkfold/avatars\">"
+                      },
+                      {
+                        "name": "<span class=\"wf-copy-badge\" aria-hidden=\"true\">",
+                        "type": "native",
+                        "dominator": "<span class=\"wf-pill-content wf-command-inner\">",
+                        "parent": "<span class=\"wf-pill-content wf-command-inner\">"
+                      },
+                      {
+                        "name": "<span class=\"wf-copy-icon\">",
+                        "type": "native",
+                        "dominator": "<span class=\"wf-copy-badge\" aria-hidden=\"true\">",
+                        "parent": "<span class=\"wf-copy-badge\" aria-hidden=\"true\">"
+                      },
+                      {
+                        "name": "SVGSVGElement",
+                        "type": "native",
+                        "dominator": "<span class=\"wf-copy-icon\">",
+                        "parent": "<span class=\"wf-copy-icon\">"
+                      }
+                    ]
+                  },
+                  {
+                    "count": 10,
+                    "type": "native",
+                    "name": "SVGRectElement",
+                    "retained_self_bytes": 904,
+                    "path": [
+                      {
+                        "name": "(GC roots)",
+                        "type": "synthetic",
+                        "dominator": "",
+                        "parent": ""
+                      },
+                      {
+                        "name": "(Global handles)",
+                        "type": "synthetic",
+                        "dominator": "(GC roots)",
+                        "parent": "(GC roots)"
+                      },
+                      {
+                        "name": "<div class=\"physics-field\" role=\"group\" aria-label=\"Draggable avatars\">",
+                        "type": "native",
+                        "dominator": "(Global handles)",
+                        "parent": "(Global handles)"
+                      },
+                      {
+                        "name": "<div class=\"wf-overlay\">",
+                        "type": "native",
+                        "dominator": "<div class=\"physics-field\" role=\"group\" aria-label=\"Draggable avatars\">",
+                        "parent": "<div class=\"physics-field\" role=\"group\" aria-label=\"Draggable avatars\">"
+                      },
+                      {
+                        "name": "<div class=\"wf-center\">",
+                        "type": "native",
+                        "dominator": "<div class=\"wf-overlay\">",
+                        "parent": "<div class=\"wf-overlay\">"
+                      },
+                      {
+                        "name": "<div class=\"wf-reveal  wf-actions-wrap\">",
+                        "type": "native",
+                        "dominator": "<div class=\"wf-center\">",
+                        "parent": "<div class=\"wf-center\">"
+                      },
+                      {
+                        "name": "<div class=\"wf-actions-impact\">",
+                        "type": "native",
+                        "dominator": "<div class=\"wf-reveal  wf-actions-wrap\">",
+                        "parent": "<div class=\"wf-reveal  wf-actions-wrap\">"
+                      },
+                      {
+                        "name": "<nav class=\"wf-actions\" aria-label=\"Avatar package\">",
+                        "type": "native",
+                        "dominator": "<div class=\"wf-actions-impact\">",
+                        "parent": "<div class=\"wf-actions-impact\">"
+                      },
+                      {
+                        "name": "<div class=\"wf-install\" data-status=\"idle\">",
+                        "type": "native",
+                        "dominator": "<nav class=\"wf-actions\" aria-label=\"Avatar package\">",
+                        "parent": "<nav class=\"wf-actions\" aria-label=\"Avatar package\">"
+                      },
+                      {
+                        "name": "<button type=\"button\" class=\"wf-command\" data-collider-pill=\"\" aria-label=\"Copy npm install command\" title=\"npm i @winkfold/avatars\">",
+                        "type": "native",
+                        "dominator": "<div class=\"wf-install\" data-status=\"idle\">",
+                        "parent": "<div class=\"wf-install\" data-status=\"idle\">"
+                      },
+                      {
+                        "name": "<span class=\"wf-pill-content wf-command-inner\">",
+                        "type": "native",
+                        "dominator": "<button type=\"button\" class=\"wf-command\" data-collider-pill=\"\" aria-label=\"Copy npm install command\" title=\"npm i @winkfold/avatars\">",
+                        "parent": "<button type=\"button\" class=\"wf-command\" data-collider-pill=\"\" aria-label=\"Copy npm install command\" title=\"npm i @winkfold/avatars\">"
+                      },
+                      {
+                        "name": "<span class=\"wf-copy-badge\" aria-hidden=\"true\">",
+                        "type": "native",
+                        "dominator": "<span class=\"wf-pill-content wf-command-inner\">",
+                        "parent": "<span class=\"wf-pill-content wf-command-inner\">"
+                      },
+                      {
+                        "name": "<span class=\"wf-copy-icon\">",
+                        "type": "native",
+                        "dominator": "<span class=\"wf-copy-badge\" aria-hidden=\"true\">",
+                        "parent": "<span class=\"wf-copy-badge\" aria-hidden=\"true\">"
+                      },
+                      {
+                        "name": "SVGSVGElement",
+                        "type": "native",
+                        "dominator": "<span class=\"wf-copy-icon\">",
+                        "parent": "<span class=\"wf-copy-icon\">"
+                      },
+                      {
+                        "name": "SVGRectElement",
+                        "type": "native",
+                        "dominator": "SVGSVGElement",
+                        "parent": "SVGSVGElement"
+                      }
+                    ]
+                  }
+                ]
+              }
+            },
+            {
+              "kind": "V7_RETAINERS",
+              "data": {
+                "file": "locator-wait-2-docs.heapsnapshot",
+                "top": [
+                  {
+                    "name": "Window / http://127.0.0.1:3000",
+                    "type": "object",
+                    "id": 6555,
+                    "self_bytes": 20,
+                    "retained_self_bytes": 49792,
+                    "immediate_dominator": "",
+                    "root_path": [
+                      {
+                        "node": "Window / http://127.0.0.1:3000",
+                        "type": "object",
+                        "id": 6555
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Window / ://",
+                    "type": "object",
+                    "id": 6559,
+                    "self_bytes": 20,
+                    "retained_self_bytes": 43032,
+                    "immediate_dominator": "",
+                    "root_path": [
+                      {
+                        "node": "Window / ://",
+                        "type": "object",
+                        "id": 6559
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Window",
+                    "type": "object",
+                    "id": 87509,
+                    "self_bytes": 16,
+                    "retained_self_bytes": 26656,
+                    "immediate_dominator": "",
+                    "root_path": [
+                      {
+                        "node": "(GC roots)",
+                        "type": "synthetic",
+                        "id": 3
+                      },
+                      {
+                        "node": "(Global handles)",
+                        "type": "synthetic",
+                        "id": 23
+                      },
+                      {
+                        "node": "system / NativeContext",
+                        "type": "hidden",
+                        "id": 6553
+                      },
+                      {
+                        "node": "",
+                        "type": "array",
+                        "id": 80063
+                      },
+                      {
+                        "node": "",
+                        "type": "closure",
+                        "id": 86811
+                      },
+                      {
+                        "node": "Window",
+                        "type": "object",
+                        "id": 87509
+                      }
+                    ]
+                  }
+                ]
+              }
+            },
+            {
+              "kind": "V7_DETACHED",
+              "data": {
+                "file": "locator-wait-3-docs.heapsnapshot",
+                "groups": [
+                  {
+                    "type": "native",
+                    "name": "<span>",
+                    "count": 60
+                  },
+                  {
+                    "type": "native",
+                    "name": "<picture>",
+                    "count": 60
+                  },
+                  {
+                    "type": "native",
+                    "name": "Text",
+                    "count": 39
+                  },
+                  {
+                    "type": "native",
+                    "name": "<span class=\"wf-reveal wf-reveal-inline\">",
+                    "count": 32
+                  },
+                  {
+                    "type": "native",
+                    "name": "SVGStopElement",
+                    "count": 24
+                  },
+                  {
+                    "type": "native",
+                    "name": "SVGPathElement",
+                    "count": 21
+                  },
+                  {
+                    "type": "native",
+                    "name": "SVGSVGElement",
+                    "count": 18
+                  },
+                  {
+                    "type": "native",
+                    "name": "SVGRectElement",
+                    "count": 15
+                  },
+                  {
+                    "type": "native",
+                    "name": "SVGLinearGradientElement",
+                    "count": 12
+                  },
+                  {
+                    "type": "native",
+                    "name": "<canvas width=\"114\" height=\"44\">",
+                    "count": 6
+                  },
+                  {
+                    "type": "native",
+                    "name": "SVGDefsElement",
+                    "count": 6
+                  },
+                  {
+                    "type": "native",
+                    "name": "<span class=\"wf-headline-line\">",
+                    "count": 6
+                  },
+                  {
+                    "type": "native",
+                    "name": "<source media=\"(prefers-reduced-motion: reduce)\" srcset=\"/art/stamps/still/wink.svg?v=6a38d9ddfd970a25\">",
+                    "count": 6
+                  },
+                  {
+                    "type": "native",
+                    "name": "<div class=\"physics-field\" role=\"group\" aria-label=\"Draggable avatars\">",
+                    "count": 3
+                  },
+                  {
+                    "type": "native",
+                    "name": "<main class=\"wf-hero\">",
+                    "count": 3
+                  },
+                  {
+                    "type": "native",
+                    "name": "<div class=\"wf-snow\" data-bank=\"right\" aria-hidden=\"true\">",
+                    "count": 3
+                  },
+                  {
+                    "type": "native",
+                    "name": "<div class=\"wf-snow\" data-bank=\"left\" aria-hidden=\"true\">",
+                    "count": 3
+                  },
+                  {
+                    "type": "native",
+                    "name": "<div class=\"wf-surface\" aria-hidden=\"true\">",
+                    "count": 3
+                  },
+                  {
+                    "type": "native",
+                    "name": "<div class=\"wf-overlay\">",
+                    "count": 3
+                  },
+                  {
+                    "type": "native",
+                    "name": "<div class=\"wf-center\">",
+                    "count": 3
+                  }
+                ],
+                "paths": [
+                  {
+                    "count": 60,
+                    "type": "native",
+                    "name": "<span>",
+                    "retained_self_bytes": 328,
+                    "path": [
+                      {
+                        "name": "(GC roots)",
+                        "type": "synthetic",
+                        "dominator": "",
+                        "parent": ""
+                      },
+                      {
+                        "name": "(Global handles)",
+                        "type": "synthetic",
+                        "dominator": "(GC roots)",
+                        "parent": "(GC roots)"
+                      },
+                      {
+                        "name": "<div class=\"physics-field\" role=\"group\" aria-label=\"Draggable avatars\">",
+                        "type": "native",
+                        "dominator": "(Global handles)",
+                        "parent": "(Global handles)"
+                      },
+                      {
+                        "name": "<div class=\"wf-overlay\">",
+                        "type": "native",
+                        "dominator": "<div class=\"physics-field\" role=\"group\" aria-label=\"Draggable avatars\">",
+                        "parent": "<div class=\"physics-field\" role=\"group\" aria-label=\"Draggable avatars\">"
+                      },
+                      {
+                        "name": "<div class=\"wf-center\">",
+                        "type": "native",
+                        "dominator": "<div class=\"wf-overlay\">",
+                        "parent": "<div class=\"wf-overlay\">"
+                      },
+                      {
+                        "name": "<div class=\"wf-reveal  wf-actions-wrap\">",
+                        "type": "native",
+                        "dominator": "<div class=\"wf-center\">",
+                        "parent": "<div class=\"wf-center\">"
+                      },
+                      {
+                        "name": "<div class=\"wf-actions-impact\">",
+                        "type": "native",
+                        "dominator": "<div class=\"wf-reveal  wf-actions-wrap\">",
+                        "parent": "<div class=\"wf-reveal  wf-actions-wrap\">"
+                      },
+                      {
+                        "name": "<nav class=\"wf-actions\" aria-label=\"Avatar package\">",
+                        "type": "native",
+                        "dominator": "<div class=\"wf-actions-impact\">",
+                        "parent": "<div class=\"wf-actions-impact\">"
+                      },
+                      {
+                        "name": "<a class=\"wf-library-link\" data-collider-pill=\"\" href=\"/docs\">",
+                        "type": "native",
+                        "dominator": "<nav class=\"wf-actions\" aria-label=\"Avatar package\">",
+                        "parent": "<nav class=\"wf-actions\" aria-label=\"Avatar package\">"
+                      },
+                      {
+                        "name": "<span class=\"wf-pill-content\">",
+                        "type": "native",
+                        "dominator": "<a class=\"wf-library-link\" data-collider-pill=\"\" href=\"/docs\">",
+                        "parent": "<a class=\"wf-library-link\" data-collider-pill=\"\" href=\"/docs\">"
+                      },
+                      {
+                        "name": "<span>",
+                        "type": "native",
+                        "dominator": "<span class=\"wf-pill-content\">",
+                        "parent": "<span class=\"wf-pill-content\">"
+                      }
+                    ]
+                  },
+                  {
+                    "count": 60,
+                    "type": "native",
+                    "name": "<picture>",
+                    "retained_self_bytes": 1688,
+                    "path": [
+                      {
+                        "name": "(GC roots)",
+                        "type": "synthetic",
+                        "dominator": "",
+                        "parent": ""
+                      },
+                      {
+                        "name": "(Global handles)",
+                        "type": "synthetic",
+                        "dominator": "(GC roots)",
+                        "parent": "(GC roots)"
+                      },
+                      {
+                        "name": "<div class=\"physics-field\" role=\"group\" aria-label=\"Draggable avatars\">",
+                        "type": "native",
+                        "dominator": "(Global handles)",
+                        "parent": "(Global handles)"
+                      },
+                      {
+                        "name": "<button type=\"button\" class=\"field-piece slot-19\" data-shape=\"block\" aria-label=\"Toss Wink Swagger\">",
+                        "type": "native",
+                        "dominator": "<div class=\"physics-field\" role=\"group\" aria-label=\"Draggable avatars\">",
+                        "parent": "<div class=\"physics-field\" role=\"group\" aria-label=\"Draggable avatars\">"
+                      },
+                      {
+                        "name": "<picture>",
+                        "type": "native",
+                        "dominator": "<button type=\"button\" class=\"field-piece slot-19\" data-shape=\"block\" aria-label=\"Toss Wink Swagger\">",
+                        "parent": "<button type=\"button\" class=\"field-piece slot-19\" data-shape=\"block\" aria-label=\"Toss Wink Swagger\">"
+                      }
+                    ]
+                  },
+                  {
+                    "count": 39,
+                    "type": "native",
+                    "name": "Text",
+                    "retained_self_bytes": 232,
+                    "path": [
+                      {
+                        "name": "(GC roots)",
+                        "type": "synthetic",
+                        "dominator": "",
+                        "parent": ""
+                      },
+                      {
+                        "name": "(Global handles)",
+                        "type": "synthetic",
+                        "dominator": "(GC roots)",
+                        "parent": "(GC roots)"
+                      },
+                      {
+                        "name": "<div class=\"physics-field\" role=\"group\" aria-label=\"Draggable avatars\">",
+                        "type": "native",
+                        "dominator": "(Global handles)",
+                        "parent": "(Global handles)"
+                      },
+                      {
+                        "name": "<div class=\"wf-overlay\">",
+                        "type": "native",
+                        "dominator": "<div class=\"physics-field\" role=\"group\" aria-label=\"Draggable avatars\">",
+                        "parent": "<div class=\"physics-field\" role=\"group\" aria-label=\"Draggable avatars\">"
+                      },
+                      {
+                        "name": "<div class=\"wf-center\">",
+                        "type": "native",
+                        "dominator": "<div class=\"wf-overlay\">",
+                        "parent": "<div class=\"wf-overlay\">"
+                      },
+                      {
+                        "name": "<div class=\"wf-reveal  wf-actions-wrap\">",
+                        "type": "native",
+                        "dominator": "<div class=\"wf-center\">",
+                        "parent": "<div class=\"wf-center\">"
+                      },
+                      {
+                        "name": "<p class=\"wf-description\">",
+                        "type": "native",
+                        "dominator": "<div class=\"wf-center\">",
+                        "parent": "<div class=\"wf-reveal  wf-actions-wrap\">"
+                      },
+                      {
+                        "name": "<span>",
+                        "type": "native",
+                        "dominator": "<p class=\"wf-description\">",
+                        "parent": "<p class=\"wf-description\">"
+                      },
+                      {
+                        "name": "<span>",
+                        "type": "native",
+                        "dominator": "<span>",
+                        "parent": "<span>"
+                      },
+                      {
+                        "name": "<span>",
+                        "type": "native",
+                        "dominator": "<span>",
+                        "parent": "<span>"
+                      },
+                      {
+                        "name": "Text",
+                        "type": "native",
+                        "dominator": "<span>",
+                        "parent": "<span>"
+                      }
+                    ]
+                  },
+                  {
+                    "count": 32,
+                    "type": "native",
+                    "name": "<span class=\"wf-reveal wf-reveal-inline\">",
+                    "retained_self_bytes": 400,
+                    "path": [
+                      {
+                        "name": "(GC roots)",
+                        "type": "synthetic",
+                        "dominator": "",
+                        "parent": ""
+                      },
+                      {
+                        "name": "(Global handles)",
+                        "type": "synthetic",
+                        "dominator": "(GC roots)",
+                        "parent": "(GC roots)"
+                      },
+                      {
+                        "name": "<div class=\"physics-field\" role=\"group\" aria-label=\"Draggable avatars\">",
+                        "type": "native",
+                        "dominator": "(Global handles)",
+                        "parent": "(Global handles)"
+                      },
+                      {
+                        "name": "<div class=\"wf-overlay\">",
+                        "type": "native",
+                        "dominator": "<div class=\"physics-field\" role=\"group\" aria-label=\"Draggable avatars\">",
+                        "parent": "<div class=\"physics-field\" role=\"group\" aria-label=\"Draggable avatars\">"
+                      },
+                      {
+                        "name": "<div class=\"wf-center\">",
+                        "type": "native",
+                        "dominator": "<div class=\"wf-overlay\">",
+                        "parent": "<div class=\"wf-overlay\">"
+                      },
+                      {
+                        "name": "<div class=\"wf-reveal  wf-actions-wrap\">",
+                        "type": "native",
+                        "dominator": "<div class=\"wf-center\">",
+                        "parent": "<div class=\"wf-center\">"
+                      },
+                      {
+                        "name": "<p class=\"wf-description\">",
+                        "type": "native",
+                        "dominator": "<div class=\"wf-center\">",
+                        "parent": "<div class=\"wf-reveal  wf-actions-wrap\">"
+                      },
+                      {
+                        "name": "<span>",
+                        "type": "native",
+                        "dominator": "<p class=\"wf-description\">",
+                        "parent": "<p class=\"wf-description\">"
+                      },
+                      {
+                        "name": "<span>",
+                        "type": "native",
+                        "dominator": "<span>",
+                        "parent": "<span>"
+                      },
+                      {
+                        "name": "<span class=\"wf-reveal wf-reveal-inline\">",
+                        "type": "native",
+                        "dominator": "<span>",
+                        "parent": "<span>"
+                      }
+                    ]
+                  }
+                ]
+              }
+            },
+            {
+              "kind": "V7_DOMINATORS",
+              "data": {
+                "file": "locator-wait-3-docs.heapsnapshot",
+                "nodes": 176904,
+                "reachable": 176896,
+                "rounds": 20,
+                "strong_edges": 712175,
+                "detached_nodes": 615,
+                "targets_count": 1653,
+                "detached_groups": [
+                  {
+                    "type": "native",
+                    "name": "<span>",
+                    "count": 60
+                  },
+                  {
+                    "type": "native",
+                    "name": "<picture>",
+                    "count": 60
+                  },
+                  {
+                    "type": "native",
+                    "name": "Text",
+                    "count": 39
+                  },
+                  {
+                    "type": "native",
+                    "name": "<span class=\"wf-reveal wf-reveal-inline\">",
+                    "count": 32
+                  },
+                  {
+                    "type": "native",
+                    "name": "SVGStopElement",
+                    "count": 24
+                  },
+                  {
+                    "type": "native",
+                    "name": "SVGPathElement",
+                    "count": 21
+                  },
+                  {
+                    "type": "native",
+                    "name": "SVGSVGElement",
+                    "count": 18
+                  },
+                  {
+                    "type": "native",
+                    "name": "SVGRectElement",
+                    "count": 15
+                  },
+                  {
+                    "type": "native",
+                    "name": "SVGLinearGradientElement",
+                    "count": 12
+                  },
+                  {
+                    "type": "native",
+                    "name": "<canvas width=\"114\" height=\"44\">",
+                    "count": 6
+                  },
+                  {
+                    "type": "native",
+                    "name": "SVGDefsElement",
+                    "count": 6
+                  },
+                  {
+                    "type": "native",
+                    "name": "<span class=\"wf-headline-line\">",
+                    "count": 6
+                  },
+                  {
+                    "type": "native",
+                    "name": "<source media=\"(prefers-reduced-motion: reduce)\" srcset=\"/art/stamps/still/wink.svg?v=6a38d9ddfd970a25\">",
+                    "count": 6
+                  },
+                  {
+                    "type": "native",
+                    "name": "<div class=\"physics-field\" role=\"group\" aria-label=\"Draggable avatars\">",
+                    "count": 3
+                  },
+                  {
+                    "type": "native",
+                    "name": "<main class=\"wf-hero\">",
+                    "count": 3
+                  },
+                  {
+                    "type": "native",
+                    "name": "<div class=\"wf-snow\" data-bank=\"right\" aria-hidden=\"true\">",
+                    "count": 3
+                  },
+                  {
+                    "type": "native",
+                    "name": "<div class=\"wf-snow\" data-bank=\"left\" aria-hidden=\"true\">",
+                    "count": 3
+                  },
+                  {
+                    "type": "native",
+                    "name": "<div class=\"wf-surface\" aria-hidden=\"true\">",
+                    "count": 3
+                  },
+                  {
+                    "type": "native",
+                    "name": "<div class=\"wf-overlay\">",
+                    "count": 3
+                  },
+                  {
+                    "type": "native",
+                    "name": "<div class=\"wf-center\">",
+                    "count": 3
+                  }
+                ],
+                "detached_paths": [
+                  {
+                    "count": 60,
+                    "type": "native",
+                    "name": "<span>",
+                    "retained_self_bytes": 328,
+                    "path": [
+                      {
+                        "name": "(GC roots)",
+                        "type": "synthetic",
+                        "dominator": "",
+                        "parent": ""
+                      },
+                      {
+                        "name": "(Global handles)",
+                        "type": "synthetic",
+                        "dominator": "(GC roots)",
+                        "parent": "(GC roots)"
+                      },
+                      {
+                        "name": "<div class=\"physics-field\" role=\"group\" aria-label=\"Draggable avatars\">",
+                        "type": "native",
+                        "dominator": "(Global handles)",
+                        "parent": "(Global handles)"
+                      },
+                      {
+                        "name": "<div class=\"wf-overlay\">",
+                        "type": "native",
+                        "dominator": "<div class=\"physics-field\" role=\"group\" aria-label=\"Draggable avatars\">",
+                        "parent": "<div class=\"physics-field\" role=\"group\" aria-label=\"Draggable avatars\">"
+                      },
+                      {
+                        "name": "<div class=\"wf-center\">",
+                        "type": "native",
+                        "dominator": "<div class=\"wf-overlay\">",
+                        "parent": "<div class=\"wf-overlay\">"
+                      },
+                      {
+                        "name": "<div class=\"wf-reveal  wf-actions-wrap\">",
+                        "type": "native",
+                        "dominator": "<div class=\"wf-center\">",
+                        "parent": "<div class=\"wf-center\">"
+                      },
+                      {
+                        "name": "<div class=\"wf-actions-impact\">",
+                        "type": "native",
+                        "dominator": "<div class=\"wf-reveal  wf-actions-wrap\">",
+                        "parent": "<div class=\"wf-reveal  wf-actions-wrap\">"
+                      },
+                      {
+                        "name": "<nav class=\"wf-actions\" aria-label=\"Avatar package\">",
+                        "type": "native",
+                        "dominator": "<div class=\"wf-actions-impact\">",
+                        "parent": "<div class=\"wf-actions-impact\">"
+                      },
+                      {
+                        "name": "<a class=\"wf-library-link\" data-collider-pill=\"\" href=\"/docs\">",
+                        "type": "native",
+                        "dominator": "<nav class=\"wf-actions\" aria-label=\"Avatar package\">",
+                        "parent": "<nav class=\"wf-actions\" aria-label=\"Avatar package\">"
+                      },
+                      {
+                        "name": "<span class=\"wf-pill-content\">",
+                        "type": "native",
+                        "dominator": "<a class=\"wf-library-link\" data-collider-pill=\"\" href=\"/docs\">",
+                        "parent": "<a class=\"wf-library-link\" data-collider-pill=\"\" href=\"/docs\">"
+                      },
+                      {
+                        "name": "<span>",
+                        "type": "native",
+                        "dominator": "<span class=\"wf-pill-content\">",
+                        "parent": "<span class=\"wf-pill-content\">"
+                      }
+                    ]
+                  },
+                  {
+                    "count": 60,
+                    "type": "native",
+                    "name": "<picture>",
+                    "retained_self_bytes": 1688,
+                    "path": [
+                      {
+                        "name": "(GC roots)",
+                        "type": "synthetic",
+                        "dominator": "",
+                        "parent": ""
+                      },
+                      {
+                        "name": "(Global handles)",
+                        "type": "synthetic",
+                        "dominator": "(GC roots)",
+                        "parent": "(GC roots)"
+                      },
+                      {
+                        "name": "<div class=\"physics-field\" role=\"group\" aria-label=\"Draggable avatars\">",
+                        "type": "native",
+                        "dominator": "(Global handles)",
+                        "parent": "(Global handles)"
+                      },
+                      {
+                        "name": "<button type=\"button\" class=\"field-piece slot-19\" data-shape=\"block\" aria-label=\"Toss Wink Swagger\">",
+                        "type": "native",
+                        "dominator": "<div class=\"physics-field\" role=\"group\" aria-label=\"Draggable avatars\">",
+                        "parent": "<div class=\"physics-field\" role=\"group\" aria-label=\"Draggable avatars\">"
+                      },
+                      {
+                        "name": "<picture>",
+                        "type": "native",
+                        "dominator": "<button type=\"button\" class=\"field-piece slot-19\" data-shape=\"block\" aria-label=\"Toss Wink Swagger\">",
+                        "parent": "<button type=\"button\" class=\"field-piece slot-19\" data-shape=\"block\" aria-label=\"Toss Wink Swagger\">"
+                      }
+                    ]
+                  },
+                  {
+                    "count": 39,
+                    "type": "native",
+                    "name": "Text",
+                    "retained_self_bytes": 232,
+                    "path": [
+                      {
+                        "name": "(GC roots)",
+                        "type": "synthetic",
+                        "dominator": "",
+                        "parent": ""
+                      },
+                      {
+                        "name": "(Global handles)",
+                        "type": "synthetic",
+                        "dominator": "(GC roots)",
+                        "parent": "(GC roots)"
+                      },
+                      {
+                        "name": "<div class=\"physics-field\" role=\"group\" aria-label=\"Draggable avatars\">",
+                        "type": "native",
+                        "dominator": "(Global handles)",
+                        "parent": "(Global handles)"
+                      },
+                      {
+                        "name": "<div class=\"wf-overlay\">",
+                        "type": "native",
+                        "dominator": "<div class=\"physics-field\" role=\"group\" aria-label=\"Draggable avatars\">",
+                        "parent": "<div class=\"physics-field\" role=\"group\" aria-label=\"Draggable avatars\">"
+                      },
+                      {
+                        "name": "<div class=\"wf-center\">",
+                        "type": "native",
+                        "dominator": "<div class=\"wf-overlay\">",
+                        "parent": "<div class=\"wf-overlay\">"
+                      },
+                      {
+                        "name": "<div class=\"wf-reveal  wf-actions-wrap\">",
+                        "type": "native",
+                        "dominator": "<div class=\"wf-center\">",
+                        "parent": "<div class=\"wf-center\">"
+                      },
+                      {
+                        "name": "<p class=\"wf-description\">",
+                        "type": "native",
+                        "dominator": "<div class=\"wf-center\">",
+                        "parent": "<div class=\"wf-reveal  wf-actions-wrap\">"
+                      },
+                      {
+                        "name": "<span>",
+                        "type": "native",
+                        "dominator": "<p class=\"wf-description\">",
+                        "parent": "<p class=\"wf-description\">"
+                      },
+                      {
+                        "name": "<span>",
+                        "type": "native",
+                        "dominator": "<span>",
+                        "parent": "<span>"
+                      },
+                      {
+                        "name": "<span>",
+                        "type": "native",
+                        "dominator": "<span>",
+                        "parent": "<span>"
+                      },
+                      {
+                        "name": "Text",
+                        "type": "native",
+                        "dominator": "<span>",
+                        "parent": "<span>"
+                      }
+                    ]
+                  },
+                  {
+                    "count": 32,
+                    "type": "native",
+                    "name": "<span class=\"wf-reveal wf-reveal-inline\">",
+                    "retained_self_bytes": 400,
+                    "path": [
+                      {
+                        "name": "(GC roots)",
+                        "type": "synthetic",
+                        "dominator": "",
+                        "parent": ""
+                      },
+                      {
+                        "name": "(Global handles)",
+                        "type": "synthetic",
+                        "dominator": "(GC roots)",
+                        "parent": "(GC roots)"
+                      },
+                      {
+                        "name": "<div class=\"physics-field\" role=\"group\" aria-label=\"Draggable avatars\">",
+                        "type": "native",
+                        "dominator": "(Global handles)",
+                        "parent": "(Global handles)"
+                      },
+                      {
+                        "name": "<div class=\"wf-overlay\">",
+                        "type": "native",
+                        "dominator": "<div class=\"physics-field\" role=\"group\" aria-label=\"Draggable avatars\">",
+                        "parent": "<div class=\"physics-field\" role=\"group\" aria-label=\"Draggable avatars\">"
+                      },
+                      {
+                        "name": "<div class=\"wf-center\">",
+                        "type": "native",
+                        "dominator": "<div class=\"wf-overlay\">",
+                        "parent": "<div class=\"wf-overlay\">"
+                      },
+                      {
+                        "name": "<div class=\"wf-reveal  wf-actions-wrap\">",
+                        "type": "native",
+                        "dominator": "<div class=\"wf-center\">",
+                        "parent": "<div class=\"wf-center\">"
+                      },
+                      {
+                        "name": "<p class=\"wf-description\">",
+                        "type": "native",
+                        "dominator": "<div class=\"wf-center\">",
+                        "parent": "<div class=\"wf-reveal  wf-actions-wrap\">"
+                      },
+                      {
+                        "name": "<span>",
+                        "type": "native",
+                        "dominator": "<p class=\"wf-description\">",
+                        "parent": "<p class=\"wf-description\">"
+                      },
+                      {
+                        "name": "<span>",
+                        "type": "native",
+                        "dominator": "<span>",
+                        "parent": "<span>"
+                      },
+                      {
+                        "name": "<span class=\"wf-reveal wf-reveal-inline\">",
+                        "type": "native",
+                        "dominator": "<span>",
+                        "parent": "<span>"
+                      }
+                    ]
+                  },
+                  {
+                    "count": 24,
+                    "type": "native",
+                    "name": "SVGStopElement",
+                    "retained_self_bytes": 408,
+                    "path": [
+                      {
+                        "name": "(GC roots)",
+                        "type": "synthetic",
+                        "dominator": "",
+                        "parent": ""
+                      },
+                      {
+                        "name": "(Global handles)",
+                        "type": "synthetic",
+                        "dominator": "(GC roots)",
+                        "parent": "(GC roots)"
+                      },
+                      {
+                        "name": "<div class=\"physics-field\" role=\"group\" aria-label=\"Draggable avatars\">",
+                        "type": "native",
+                        "dominator": "(Global handles)",
+                        "parent": "(Global handles)"
+                      },
+                      {
+                        "name": "<div class=\"wf-overlay\">",
+                        "type": "native",
+                        "dominator": "<div class=\"physics-field\" role=\"group\" aria-label=\"Draggable avatars\">",
+                        "parent": "<div class=\"physics-field\" role=\"group\" aria-label=\"Draggable avatars\">"
+                      },
+                      {
+                        "name": "<div class=\"wf-center\">",
+                        "type": "native",
+                        "dominator": "<div class=\"wf-overlay\">",
+                        "parent": "<div class=\"wf-overlay\">"
+                      },
+                      {
+                        "name": "<div class=\"wf-reveal  wf-actions-wrap\">",
+                        "type": "native",
+                        "dominator": "<div class=\"wf-center\">",
+                        "parent": "<div class=\"wf-center\">"
+                      },
+                      {
+                        "name": "<div class=\"wf-actions-impact\">",
+                        "type": "native",
+                        "dominator": "<div class=\"wf-reveal  wf-actions-wrap\">",
+                        "parent": "<div class=\"wf-reveal  wf-actions-wrap\">"
+                      },
+                      {
+                        "name": "<nav class=\"wf-actions\" aria-label=\"Avatar package\">",
+                        "type": "native",
+                        "dominator": "<div class=\"wf-actions-impact\">",
+                        "parent": "<div class=\"wf-actions-impact\">"
+                      },
+                      {
+                        "name": "<a class=\"wf-library-link\" data-collider-pill=\"\" href=\"/docs\">",
+                        "type": "native",
+                        "dominator": "<nav class=\"wf-actions\" aria-label=\"Avatar package\">",
+                        "parent": "<nav class=\"wf-actions\" aria-label=\"Avatar package\">"
+                      },
+                      {
+                        "name": "<span class=\"wf-goo-bridge\" aria-hidden=\"true\">",
+                        "type": "native",
+                        "dominator": "<nav class=\"wf-actions\" aria-label=\"Avatar package\">",
+                        "parent": "<a class=\"wf-library-link\" data-collider-pill=\"\" href=\"/docs\">"
+                      },
+                      {
+                        "name": "SVGSVGElement",
+                        "type": "native",
+                        "dominator": "<span class=\"wf-goo-bridge\" aria-hidden=\"true\">",
+                        "parent": "<span class=\"wf-goo-bridge\" aria-hidden=\"true\">"
+                      },
+                      {
+                        "name": "SVGDefsElement",
+                        "type": "native",
+                        "dominator": "SVGSVGElement",
+                        "parent": "SVGSVGElement"
+                      },
+                      {
+                        "name": "SVGLinearGradientElement",
+                        "type": "native",
+                        "dominator": "SVGDefsElement",
+                        "parent": "SVGDefsElement"
+                      },
+                      {
+                        "name": "SVGStopElement",
+                        "type": "native",
+                        "dominator": "SVGLinearGradientElement",
+                        "parent": "SVGLinearGradientElement"
+                      }
+                    ]
+                  },
+                  {
+                    "count": 21,
+                    "type": "native",
+                    "name": "SVGPathElement",
+                    "retained_self_bytes": 496,
+                    "path": [
+                      {
+                        "name": "(GC roots)",
+                        "type": "synthetic",
+                        "dominator": "",
+                        "parent": ""
+                      },
+                      {
+                        "name": "(Global handles)",
+                        "type": "synthetic",
+                        "dominator": "(GC roots)",
+                        "parent": "(GC roots)"
+                      },
+                      {
+                        "name": "<div class=\"physics-field\" role=\"group\" aria-label=\"Draggable avatars\">",
+                        "type": "native",
+                        "dominator": "(Global handles)",
+                        "parent": "(Global handles)"
+                      },
+                      {
+                        "name": "<div class=\"wf-overlay\">",
+                        "type": "native",
+                        "dominator": "<div class=\"physics-field\" role=\"group\" aria-label=\"Draggable avatars\">",
+                        "parent": "<div class=\"physics-field\" role=\"group\" aria-label=\"Draggable avatars\">"
+                      },
+                      {
+                        "name": "<div class=\"wf-center\">",
+                        "type": "native",
+                        "dominator": "<div class=\"wf-overlay\">",
+                        "parent": "<div class=\"wf-overlay\">"
+                      },
+                      {
+                        "name": "<div class=\"wf-reveal  wf-actions-wrap\">",
+                        "type": "native",
+                        "dominator": "<div class=\"wf-center\">",
+                        "parent": "<div class=\"wf-center\">"
+                      },
+                      {
+                        "name": "<div class=\"wf-actions-impact\">",
+                        "type": "native",
+                        "dominator": "<div class=\"wf-reveal  wf-actions-wrap\">",
+                        "parent": "<div class=\"wf-reveal  wf-actions-wrap\">"
+                      },
+                      {
+                        "name": "<nav class=\"wf-actions\" aria-label=\"Avatar package\">",
+                        "type": "native",
+                        "dominator": "<div class=\"wf-actions-impact\">",
+                        "parent": "<div class=\"wf-actions-impact\">"
+                      },
+                      {
+                        "name": "<div class=\"wf-install\" data-status=\"idle\">",
+                        "type": "native",
+                        "dominator": "<nav class=\"wf-actions\" aria-label=\"Avatar package\">",
+                        "parent": "<nav class=\"wf-actions\" aria-label=\"Avatar package\">"
+                      },
+                      {
+                        "name": "<button type=\"button\" class=\"wf-command\" data-collider-pill=\"\" aria-label=\"Copy npm install command\" title=\"npm i @winkfold/avatars\">",
+                        "type": "native",
+                        "dominator": "<div class=\"wf-install\" data-status=\"idle\">",
+                        "parent": "<div class=\"wf-install\" data-status=\"idle\">"
+                      },
+                      {
+                        "name": "<span class=\"wf-pill-content wf-command-inner\">",
+                        "type": "native",
+                        "dominator": "<button type=\"button\" class=\"wf-command\" data-collider-pill=\"\" aria-label=\"Copy npm install command\" title=\"npm i @winkfold/avatars\">",
+                        "parent": "<button type=\"button\" class=\"wf-command\" data-collider-pill=\"\" aria-label=\"Copy npm install command\" title=\"npm i @winkfold/avatars\">"
+                      },
+                      {
+                        "name": "<span class=\"wf-copy-badge\" aria-hidden=\"true\">",
+                        "type": "native",
+                        "dominator": "<span class=\"wf-pill-content wf-command-inner\">",
+                        "parent": "<span class=\"wf-pill-content wf-command-inner\">"
+                      },
+                      {
+                        "name": "<span class=\"wf-copy-icon\">",
+                        "type": "native",
+                        "dominator": "<span class=\"wf-copy-badge\" aria-hidden=\"true\">",
+                        "parent": "<span class=\"wf-copy-badge\" aria-hidden=\"true\">"
+                      },
+                      {
+                        "name": "SVGSVGElement",
+                        "type": "native",
+                        "dominator": "<span class=\"wf-copy-icon\">",
+                        "parent": "<span class=\"wf-copy-icon\">"
+                      },
+                      {
+                        "name": "SVGPathElement",
+                        "type": "native",
+                        "dominator": "SVGSVGElement",
+                        "parent": "SVGSVGElement"
+                      }
+                    ]
+                  },
+                  {
+                    "count": 18,
+                    "type": "native",
+                    "name": "SVGSVGElement",
+                    "retained_self_bytes": 2272,
+                    "path": [
+                      {
+                        "name": "(GC roots)",
+                        "type": "synthetic",
+                        "dominator": "",
+                        "parent": ""
+                      },
+                      {
+                        "name": "(Global handles)",
+                        "type": "synthetic",
+                        "dominator": "(GC roots)",
+                        "parent": "(GC roots)"
+                      },
+                      {
+                        "name": "<div class=\"physics-field\" role=\"group\" aria-label=\"Draggable avatars\">",
+                        "type": "native",
+                        "dominator": "(Global handles)",
+                        "parent": "(Global handles)"
+                      },
+                      {
+                        "name": "<div class=\"wf-overlay\">",
+                        "type": "native",
+                        "dominator": "<div class=\"physics-field\" role=\"group\" aria-label=\"Draggable avatars\">",
+                        "parent": "<div class=\"physics-field\" role=\"group\" aria-label=\"Draggable avatars\">"
+                      },
+                      {
+                        "name": "<div class=\"wf-center\">",
+                        "type": "native",
+                        "dominator": "<div class=\"wf-overlay\">",
+                        "parent": "<div class=\"wf-overlay\">"
+                      },
+                      {
+                        "name": "<div class=\"wf-reveal  wf-actions-wrap\">",
+                        "type": "native",
+                        "dominator": "<div class=\"wf-center\">",
+                        "parent": "<div class=\"wf-center\">"
+                      },
+                      {
+                        "name": "<div class=\"wf-actions-impact\">",
+                        "type": "native",
+                        "dominator": "<div class=\"wf-reveal  wf-actions-wrap\">",
+                        "parent": "<div class=\"wf-reveal  wf-actions-wrap\">"
+                      },
+                      {
+                        "name": "<nav class=\"wf-actions\" aria-label=\"Avatar package\">",
+                        "type": "native",
+                        "dominator": "<div class=\"wf-actions-impact\">",
+                        "parent": "<div class=\"wf-actions-impact\">"
+                      },
+                      {
+                        "name": "<div class=\"wf-install\" data-status=\"idle\">",
+                        "type": "native",
+                        "dominator": "<nav class=\"wf-actions\" aria-label=\"Avatar package\">",
+                        "parent": "<nav class=\"wf-actions\" aria-label=\"Avatar package\">"
+                      },
+                      {
+                        "name": "<button type=\"button\" class=\"wf-command\" data-collider-pill=\"\" aria-label=\"Copy npm install command\" title=\"npm i @winkfold/avatars\">",
+                        "type": "native",
+                        "dominator": "<div class=\"wf-install\" data-status=\"idle\">",
+                        "parent": "<div class=\"wf-install\" data-status=\"idle\">"
+                      },
+                      {
+                        "name": "<span class=\"wf-pill-content wf-command-inner\">",
+                        "type": "native",
+                        "dominator": "<button type=\"button\" class=\"wf-command\" data-collider-pill=\"\" aria-label=\"Copy npm install command\" title=\"npm i @winkfold/avatars\">",
+                        "parent": "<button type=\"button\" class=\"wf-command\" data-collider-pill=\"\" aria-label=\"Copy npm install command\" title=\"npm i @winkfold/avatars\">"
+                      },
+                      {
+                        "name": "<span class=\"wf-copy-badge\" aria-hidden=\"true\">",
+                        "type": "native",
+                        "dominator": "<span class=\"wf-pill-content wf-command-inner\">",
+                        "parent": "<span class=\"wf-pill-content wf-command-inner\">"
+                      },
+                      {
+                        "name": "<span class=\"wf-copy-icon\">",
+                        "type": "native",
+                        "dominator": "<span class=\"wf-copy-badge\" aria-hidden=\"true\">",
+                        "parent": "<span class=\"wf-copy-badge\" aria-hidden=\"true\">"
+                      },
+                      {
+                        "name": "SVGSVGElement",
+                        "type": "native",
+                        "dominator": "<span class=\"wf-copy-icon\">",
+                        "parent": "<span class=\"wf-copy-icon\">"
+                      }
+                    ]
+                  },
+                  {
+                    "count": 15,
+                    "type": "native",
+                    "name": "SVGRectElement",
+                    "retained_self_bytes": 904,
+                    "path": [
+                      {
+                        "name": "(GC roots)",
+                        "type": "synthetic",
+                        "dominator": "",
+                        "parent": ""
+                      },
+                      {
+                        "name": "(Global handles)",
+                        "type": "synthetic",
+                        "dominator": "(GC roots)",
+                        "parent": "(GC roots)"
+                      },
+                      {
+                        "name": "<div class=\"physics-field\" role=\"group\" aria-label=\"Draggable avatars\">",
+                        "type": "native",
+                        "dominator": "(Global handles)",
+                        "parent": "(Global handles)"
+                      },
+                      {
+                        "name": "<div class=\"wf-overlay\">",
+                        "type": "native",
+                        "dominator": "<div class=\"physics-field\" role=\"group\" aria-label=\"Draggable avatars\">",
+                        "parent": "<div class=\"physics-field\" role=\"group\" aria-label=\"Draggable avatars\">"
+                      },
+                      {
+                        "name": "<div class=\"wf-center\">",
+                        "type": "native",
+                        "dominator": "<div class=\"wf-overlay\">",
+                        "parent": "<div class=\"wf-overlay\">"
+                      },
+                      {
+                        "name": "<div class=\"wf-reveal  wf-actions-wrap\">",
+                        "type": "native",
+                        "dominator": "<div class=\"wf-center\">",
+                        "parent": "<div class=\"wf-center\">"
+                      },
+                      {
+                        "name": "<div class=\"wf-actions-impact\">",
+                        "type": "native",
+                        "dominator": "<div class=\"wf-reveal  wf-actions-wrap\">",
+                        "parent": "<div class=\"wf-reveal  wf-actions-wrap\">"
+                      },
+                      {
+                        "name": "<nav class=\"wf-actions\" aria-label=\"Avatar package\">",
+                        "type": "native",
+                        "dominator": "<div class=\"wf-actions-impact\">",
+                        "parent": "<div class=\"wf-actions-impact\">"
+                      },
+                      {
+                        "name": "<div class=\"wf-install\" data-status=\"idle\">",
+                        "type": "native",
+                        "dominator": "<nav class=\"wf-actions\" aria-label=\"Avatar package\">",
+                        "parent": "<nav class=\"wf-actions\" aria-label=\"Avatar package\">"
+                      },
+                      {
+                        "name": "<button type=\"button\" class=\"wf-command\" data-collider-pill=\"\" aria-label=\"Copy npm install command\" title=\"npm i @winkfold/avatars\">",
+                        "type": "native",
+                        "dominator": "<div class=\"wf-install\" data-status=\"idle\">",
+                        "parent": "<div class=\"wf-install\" data-status=\"idle\">"
+                      },
+                      {
+                        "name": "<span class=\"wf-pill-content wf-command-inner\">",
+                        "type": "native",
+                        "dominator": "<button type=\"button\" class=\"wf-command\" data-collider-pill=\"\" aria-label=\"Copy npm install command\" title=\"npm i @winkfold/avatars\">",
+                        "parent": "<button type=\"button\" class=\"wf-command\" data-collider-pill=\"\" aria-label=\"Copy npm install command\" title=\"npm i @winkfold/avatars\">"
+                      },
+                      {
+                        "name": "<span class=\"wf-copy-badge\" aria-hidden=\"true\">",
+                        "type": "native",
+                        "dominator": "<span class=\"wf-pill-content wf-command-inner\">",
+                        "parent": "<span class=\"wf-pill-content wf-command-inner\">"
+                      },
+                      {
+                        "name": "<span class=\"wf-copy-icon\">",
+                        "type": "native",
+                        "dominator": "<span class=\"wf-copy-badge\" aria-hidden=\"true\">",
+                        "parent": "<span class=\"wf-copy-badge\" aria-hidden=\"true\">"
+                      },
+                      {
+                        "name": "SVGSVGElement",
+                        "type": "native",
+                        "dominator": "<span class=\"wf-copy-icon\">",
+                        "parent": "<span class=\"wf-copy-icon\">"
+                      },
+                      {
+                        "name": "SVGRectElement",
+                        "type": "native",
+                        "dominator": "SVGSVGElement",
+                        "parent": "SVGSVGElement"
+                      }
+                    ]
+                  }
+                ]
+              }
+            },
+            {
+              "kind": "V7_RETAINERS",
+              "data": {
+                "file": "locator-wait-3-docs.heapsnapshot",
+                "top": [
+                  {
+                    "name": "Window / http://127.0.0.1:3000",
+                    "type": "object",
+                    "id": 6555,
+                    "self_bytes": 20,
+                    "retained_self_bytes": 49872,
+                    "immediate_dominator": "",
+                    "root_path": [
+                      {
+                        "node": "Window / http://127.0.0.1:3000",
+                        "type": "object",
+                        "id": 6555
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Window / ://",
+                    "type": "object",
+                    "id": 6559,
+                    "self_bytes": 20,
+                    "retained_self_bytes": 43032,
+                    "immediate_dominator": "",
+                    "root_path": [
+                      {
+                        "node": "Window / ://",
+                        "type": "object",
+                        "id": 6559
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Window",
+                    "type": "object",
+                    "id": 87509,
+                    "self_bytes": 16,
+                    "retained_self_bytes": 26656,
+                    "immediate_dominator": "",
+                    "root_path": [
+                      {
+                        "node": "(GC roots)",
+                        "type": "synthetic",
+                        "id": 3
+                      },
+                      {
+                        "node": "(Global handles)",
+                        "type": "synthetic",
+                        "id": 23
+                      },
+                      {
+                        "node": "system / NativeContext",
+                        "type": "hidden",
+                        "id": 6553
+                      },
+                      {
+                        "node": "",
+                        "type": "array",
+                        "id": 80063
+                      },
+                      {
+                        "node": "",
+                        "type": "closure",
+                        "id": 86811
+                      },
+                      {
+                        "node": "Window",
+                        "type": "object",
+                        "id": 87509
+                      }
+                    ]
+                  }
+                ]
+              }
+            }
+          ],
+          "errors": []
+        }
+      ]
     }
   ]
 }
