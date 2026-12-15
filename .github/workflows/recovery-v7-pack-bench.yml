@@ -1,4 +1,4 @@
-name: Winkfold V7 pack CSS performance experiment
+name: Winkfold V7 pack CSS benchmark corrected filenames
 on:
   push:
     branches: [recovery/architecture-memory-v7]
