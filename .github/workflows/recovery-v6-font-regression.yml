@@ -1,0 +1,52 @@
+name: Winkfold V6 font candidate regression
+on:
+  push:
+    branches: [recovery/deep-runtime-v6]
+    paths: ['.github/workflows/recovery-v6-font-regression.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+env:
+  NEXT_TELEMETRY_DISABLED: '1'
+  NEXT_PUBLIC_SITE_URL: https://recovery.example.invalid
+  NEXT_PUBLIC_SITE_INDEXABLE: 'false'
+  DODO_PAYMENTS_MODE: test
+jobs:
+  visual:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    env:
+      MODE: final
+      V5_PATHS: /,/docs,/library
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: |
+          mkdir -p "$RUNNER_TEMP/v6" audit-output
+          git worktree add --detach "$RUNNER_TEMP/v6/baseline" a4eb815a72a597cfd0965ca8da45984d46476975
+          git worktree add --detach "$RUNNER_TEMP/v6/candidate" a4eb815a72a597cfd0965ca8da45984d46476975
+          python recovery/v6_font_candidate.py "$RUNNER_TEMP/v6/candidate"
+          for side in baseline candidate; do (cd "$RUNNER_TEMP/v6/$side" && npm ci && npm run build); done
+      - run: |
+          python -m pip install playwright==1.51.0 pillow==11.1.0
+          python -m playwright install --with-deps chromium firefox webkit
+          npm install --prefix "$RUNNER_TEMP/audit-tools" --no-audit --no-fund axe-core@4.10.3
+      - run: |
+          (cd "$RUNNER_TEMP/v6/baseline" && npm run start -- --hostname 127.0.0.1 --port 3000) >audit-output/base.log 2>&1 &
+          (cd "$RUNNER_TEMP/v6/candidate" && npm run start -- --hostname 127.0.0.1 --port 3001) >audit-output/candidate.log 2>&1 &
+          for port in 3000 3001; do for i in $(seq 1 45); do if curl -fsS "http://127.0.0.1:$port/" >/dev/null; then break; fi; sleep 1; done; done
+          python recovery/v6_font_hint.py
+          AXE_PATH="$RUNNER_TEMP/audit-tools/node_modules/axe-core/axe.min.js" python recovery/v6_visual.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: v6-font-regression
+          path: audit-output/
