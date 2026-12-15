@@ -1835,6 +1835,3504 @@
           ]
         }
       ]
+    },
+    {
+      "run": 49456748691,
+      "jobs": [
+        {
+          "job": "analyze",
+          "job_id": 152243574644,
+          "conclusion": "success",
+          "records": [
+            {
+              "kind": "V7_DOMINATORS",
+              "data": {
+                "file": "idle-1-docs.heapsnapshot",
+                "nodes": 160906,
+                "reachable": 160900,
+                "rounds": 20,
+                "strong_edges": 678634,
+                "detached_nodes": 205,
+                "targets_count": 1247
+              }
+            },
+            {
+              "kind": "V7_RETAINERS",
+              "data": {
+                "file": "idle-1-docs.heapsnapshot",
+                "top": [
+                  {
+                    "name": "Window / http://127.0.0.1:3000",
+                    "type": "object",
+                    "id": 6555,
+                    "self_bytes": 20,
+                    "retained_self_bytes": 49960,
+                    "immediate_dominator": "",
+                    "root_path": [
+                      {
+                        "node": "Window / http://127.0.0.1:3000",
+                        "type": "object",
+                        "id": 6555
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Window / ://",
+                    "type": "object",
+                    "id": 6559,
+                    "self_bytes": 20,
+                    "retained_self_bytes": 43032,
+                    "immediate_dominator": "",
+                    "root_path": [
+                      {
+                        "node": "Window / ://",
+                        "type": "object",
+                        "id": 6559
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Window",
+                    "type": "object",
+                    "id": 210099,
+                    "self_bytes": 16,
+                    "retained_self_bytes": 26656,
+                    "immediate_dominator": "",
+                    "root_path": [
+                      {
+                        "node": "(GC roots)",
+                        "type": "synthetic",
+                        "id": 3
+                      },
+                      {
+                        "node": "(Global handles)",
+                        "type": "synthetic",
+                        "id": 23
+                      },
+                      {
+                        "node": "system / NativeContext",
+                        "type": "hidden",
+                        "id": 6553
+                      },
+                      {
+                        "node": "",
+                        "type": "array",
+                        "id": 97543
+                      },
+                      {
+                        "node": "",
+                        "type": "closure",
+                        "id": 210019
+                      },
+                      {
+                        "node": "Window",
+                        "type": "object",
+                        "id": 210099
+                      }
+                    ]
+                  }
+                ],
+                "groups": [
+                  {
+                    "name": "(()=>{\"use strict\";(globalThis.TURBOPACK||(globalThis.TURBOPACK=[])).push([\"object\"==typeof document?document.currentScript:void 0,2272,a=>{var b=a.i(43476),c=a.i(71645);let d=new Set([\"import\",\"from\",\"export\",\"default\",\"function\",\"return\",\"const\",\"let\",\"var\",\"type\",\"interface\",\"as\",\"if\",\"else\",\"for\",\"of\",\"in\",\"new\",\"true\",\"false\",\"null\",\"undefined\",\"async\",\"await\",\"typeof\",\"readonly\"]),e=new Set([\"npm\",\"npx\",\"pnpm\",\"yarn\",\"bun\",\"bunx\",\"curl\",\"cd\",\"mkdir\",\"ls\",\"git\",\"node\"]),f=new Set([\"install\",\"i\",\"add\",\"run\",\"dev\",\"build\",\"start\",\"test\",\"pack\"]),g=new Set(\"{}[]().,;:=<>+-*/!?&|\"),h=/\\s+/y,i=/[^\\s]+/y,j=/\"(?:\\\\[\\s\\S]|[^\"\\\\])*\"|'(?:\\\\[\\s\\S]|[^'\\\\])*'|`(?:\\\\[\\s\\S]|[^`\\\\])*`/y,k=/<(\\/?)([A-Za-z_][\\w.-]*)/y,l=/\\d+(?:\\.\\d+)?/y,m=/[A-Za-z_$][\\w$-]*/y,n=(a,b,c)=>(a.lastIndex=c,a.exec(b)),o=new class{store=new Map;maxEntries;constructor(a){this.maxEntries=Math.max(1,a)}get(a){if(!this.store.has(a))return;let b=this.store.get(a);return this.store.delete(a),this.store.set(a,b),b}set(a,b){if(this.store.has(a))this.sto",
+                    "type": "string",
+                    "count": 1,
+                    "self_bytes": 455079
+                  },
+                  {
+                    "name": "system / FunctionTemplateInfo",
+                    "type": "hidden",
+                    "count": 5437,
+                    "self_bytes": 347968
+                  },
+                  {
+                    "name": "system / BytecodeArray",
+                    "type": "code",
+                    "count": 1398,
+                    "self_bytes": 326876
+                  },
+                  {
+                    "name": "Object",
+                    "type": "object",
+                    "count": 10819,
+                    "self_bytes": 296992
+                  },
+                  {
+                    "name": "\n        (() => {\n        const module = {};\n        \nvar __commonJS = obj => {\n  let required = false;\n  let result;\n  return function __require() {\n    if (!required) {\n      required = true;\n      let fn;\n      for (const name in obj) { fn = obj[name]; break; }\n      const module = { exports: {} };\n      fn(module.exports, module);\n      result = module.exports;\n    }\n    return result;\n  }\n};\nvar __export = (target, all) => {for (var name in all) target[name] = all[name];};\nvar __toESM = mod => ({ ...mod, 'default': mod });\nvar __toCommonJS = mod => ({ ...mod, __esModule: true });\n\n\n// packages/playwright-core/src/server/injected/injectedScript.ts\nvar injectedScript_exports = {};\n__export(injectedScript_exports, {\n  InjectedScript: () => InjectedScript\n});\nmodule.exports = __toCommonJS(injectedScript_exports);\n\n// packages/playwright-core/src/utils/isomorphic/ariaSnapshot.ts\nfunction parseAriaSnapshot(yaml, text, options = {}) {\n  var _a;\n  const lineCounter = new yaml.LineCounter();\n  const parseOptions ",
+                    "type": "string",
+                    "count": 1,
+                    "self_bytes": 268768
+                  },
+                  {
+                    "name": "(BASELINE instruction stream)",
+                    "type": "code",
+                    "count": 114,
+                    "self_bytes": 263808
+                  },
+                  {
+                    "name": "(globalThis.TURBOPACK||(globalThis.TURBOPACK=[])).push([\"object\"==typeof document?document.currentScript:void 0,(()=>{\"use strict\";return[96517,(a,b,c)=>{Object.defineProperty(c,\"__esModule\",{value:!0}),Object.defineProperty(c,\"appBootstrap\",{enumerable:!0,get:function(){return e}});let d=a.r(22737);function e(a){var b,c;b=self.__next_s,c=()=>{a()},b&&b.length?b.reduce((a,[b,c])=>a.then(()=>new Promise((a,e)=>{let f=document.createElement(\"script\");c&&(0,d.setAttributesFromProps)(f,c),b?(f.src=b,f.onload=()=>a(),f.onerror=e):c&&(f.innerHTML=c.children,setTimeout(a)),document.head.appendChild(f)})),Promise.resolve()).catch(a=>{console.error(a)}).then(()=>{c()}):c()}window.next={version:\"16.5.0\",appDir:!0},(\"function\"==typeof c.default||\"object\"==typeof c.default&&null!==c.default)&&void 0===c.default.__esModule&&(Object.defineProperty(c.default,\"__esModule\",{value:!0}),Object.assign(c.default,c),b.exports=c.default)},23911,(a,b,c)=>{Object.defineProperty(c,\"__esModule\",{value:!0}),a.r(66849),(\"function\"==typeo",
+                    "type": "string",
+                    "count": 1,
+                    "self_bytes": 229337
+                  },
+                  {
+                    "name": "dy",
+                    "type": "object",
+                    "count": 2183,
+                    "self_bytes": 227032
+                  }
+                ]
+              }
+            },
+            {
+              "kind": "V7_DOMINATORS",
+              "data": {
+                "file": "idle-2-docs.heapsnapshot",
+                "nodes": 169458,
+                "reachable": 169453,
+                "rounds": 20,
+                "strong_edges": 695802,
+                "detached_nodes": 410,
+                "targets_count": 1459
+              }
+            },
+            {
+              "kind": "V7_RETAINERS",
+              "data": {
+                "file": "idle-2-docs.heapsnapshot",
+                "top": [
+                  {
+                    "name": "Window / http://127.0.0.1:3000",
+                    "type": "object",
+                    "id": 6555,
+                    "self_bytes": 20,
+                    "retained_self_bytes": 49752,
+                    "immediate_dominator": "",
+                    "root_path": [
+                      {
+                        "node": "Window / http://127.0.0.1:3000",
+                        "type": "object",
+                        "id": 6555
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Window / ://",
+                    "type": "object",
+                    "id": 6559,
+                    "self_bytes": 20,
+                    "retained_self_bytes": 43032,
+                    "immediate_dominator": "",
+                    "root_path": [
+                      {
+                        "node": "Window / ://",
+                        "type": "object",
+                        "id": 6559
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Window",
+                    "type": "object",
+                    "id": 210099,
+                    "self_bytes": 16,
+                    "retained_self_bytes": 26656,
+                    "immediate_dominator": "",
+                    "root_path": [
+                      {
+                        "node": "(GC roots)",
+                        "type": "synthetic",
+                        "id": 3
+                      },
+                      {
+                        "node": "(Global handles)",
+                        "type": "synthetic",
+                        "id": 23
+                      },
+                      {
+                        "node": "system / NativeContext",
+                        "type": "hidden",
+                        "id": 6553
+                      },
+                      {
+                        "node": "",
+                        "type": "array",
+                        "id": 97543
+                      },
+                      {
+                        "node": "",
+                        "type": "closure",
+                        "id": 210019
+                      },
+                      {
+                        "node": "Window",
+                        "type": "object",
+                        "id": 210099
+                      }
+                    ]
+                  }
+                ],
+                "groups": [
+                  {
+                    "name": "(()=>{\"use strict\";(globalThis.TURBOPACK||(globalThis.TURBOPACK=[])).push([\"object\"==typeof document?document.currentScript:void 0,2272,a=>{var b=a.i(43476),c=a.i(71645);let d=new Set([\"import\",\"from\",\"export\",\"default\",\"function\",\"return\",\"const\",\"let\",\"var\",\"type\",\"interface\",\"as\",\"if\",\"else\",\"for\",\"of\",\"in\",\"new\",\"true\",\"false\",\"null\",\"undefined\",\"async\",\"await\",\"typeof\",\"readonly\"]),e=new Set([\"npm\",\"npx\",\"pnpm\",\"yarn\",\"bun\",\"bunx\",\"curl\",\"cd\",\"mkdir\",\"ls\",\"git\",\"node\"]),f=new Set([\"install\",\"i\",\"add\",\"run\",\"dev\",\"build\",\"start\",\"test\",\"pack\"]),g=new Set(\"{}[]().,;:=<>+-*/!?&|\"),h=/\\s+/y,i=/[^\\s]+/y,j=/\"(?:\\\\[\\s\\S]|[^\"\\\\])*\"|'(?:\\\\[\\s\\S]|[^'\\\\])*'|`(?:\\\\[\\s\\S]|[^`\\\\])*`/y,k=/<(\\/?)([A-Za-z_][\\w.-]*)/y,l=/\\d+(?:\\.\\d+)?/y,m=/[A-Za-z_$][\\w$-]*/y,n=(a,b,c)=>(a.lastIndex=c,a.exec(b)),o=new class{store=new Map;maxEntries;constructor(a){this.maxEntries=Math.max(1,a)}get(a){if(!this.store.has(a))return;let b=this.store.get(a);return this.store.delete(a),this.store.set(a,b),b}set(a,b){if(this.store.has(a))this.sto",
+                    "type": "string",
+                    "count": 1,
+                    "self_bytes": 455079
+                  },
+                  {
+                    "name": "system / FunctionTemplateInfo",
+                    "type": "hidden",
+                    "count": 5441,
+                    "self_bytes": 348224
+                  },
+                  {
+                    "name": "Object",
+                    "type": "object",
+                    "count": 10723,
+                    "self_bytes": 294788
+                  },
+                  {
+                    "name": "system / BytecodeArray",
+                    "type": "code",
+                    "count": 1200,
+                    "self_bytes": 294268
+                  },
+                  {
+                    "name": "",
+                    "type": "code",
+                    "count": 155,
+                    "self_bytes": 282784
+                  },
+                  {
+                    "name": "(BASELINE instruction stream)",
+                    "type": "code",
+                    "count": 131,
+                    "self_bytes": 271744
+                  },
+                  {
+                    "name": "\n        (() => {\n        const module = {};\n        \nvar __commonJS = obj => {\n  let required = false;\n  let result;\n  return function __require() {\n    if (!required) {\n      required = true;\n      let fn;\n      for (const name in obj) { fn = obj[name]; break; }\n      const module = { exports: {} };\n      fn(module.exports, module);\n      result = module.exports;\n    }\n    return result;\n  }\n};\nvar __export = (target, all) => {for (var name in all) target[name] = all[name];};\nvar __toESM = mod => ({ ...mod, 'default': mod });\nvar __toCommonJS = mod => ({ ...mod, __esModule: true });\n\n\n// packages/playwright-core/src/server/injected/injectedScript.ts\nvar injectedScript_exports = {};\n__export(injectedScript_exports, {\n  InjectedScript: () => InjectedScript\n});\nmodule.exports = __toCommonJS(injectedScript_exports);\n\n// packages/playwright-core/src/utils/isomorphic/ariaSnapshot.ts\nfunction parseAriaSnapshot(yaml, text, options = {}) {\n  var _a;\n  const lineCounter = new yaml.LineCounter();\n  const parseOptions ",
+                    "type": "string",
+                    "count": 1,
+                    "self_bytes": 268768
+                  },
+                  {
+                    "name": "system / TrustedByteArray",
+                    "type": "code",
+                    "count": 2080,
+                    "self_bytes": 235680
+                  }
+                ]
+              }
+            },
+            {
+              "kind": "V7_DOMINATORS",
+              "data": {
+                "file": "idle-3-docs.heapsnapshot",
+                "nodes": 178601,
+                "reachable": 178592,
+                "rounds": 20,
+                "strong_edges": 719729,
+                "detached_nodes": 615,
+                "targets_count": 1671
+              }
+            },
+            {
+              "kind": "V7_RETAINERS",
+              "data": {
+                "file": "idle-3-docs.heapsnapshot",
+                "top": [
+                  {
+                    "name": "Window / http://127.0.0.1:3000",
+                    "type": "object",
+                    "id": 6555,
+                    "self_bytes": 20,
+                    "retained_self_bytes": 49792,
+                    "immediate_dominator": "",
+                    "root_path": [
+                      {
+                        "node": "Window / http://127.0.0.1:3000",
+                        "type": "object",
+                        "id": 6555
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Window / ://",
+                    "type": "object",
+                    "id": 6559,
+                    "self_bytes": 20,
+                    "retained_self_bytes": 43032,
+                    "immediate_dominator": "",
+                    "root_path": [
+                      {
+                        "node": "Window / ://",
+                        "type": "object",
+                        "id": 6559
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Window",
+                    "type": "object",
+                    "id": 210099,
+                    "self_bytes": 16,
+                    "retained_self_bytes": 26656,
+                    "immediate_dominator": "",
+                    "root_path": [
+                      {
+                        "node": "(GC roots)",
+                        "type": "synthetic",
+                        "id": 3
+                      },
+                      {
+                        "node": "(Global handles)",
+                        "type": "synthetic",
+                        "id": 23
+                      },
+                      {
+                        "node": "system / NativeContext",
+                        "type": "hidden",
+                        "id": 6553
+                      },
+                      {
+                        "node": "",
+                        "type": "array",
+                        "id": 97543
+                      },
+                      {
+                        "node": "",
+                        "type": "closure",
+                        "id": 210019
+                      },
+                      {
+                        "node": "Window",
+                        "type": "object",
+                        "id": 210099
+                      }
+                    ]
+                  }
+                ],
+                "groups": [
+                  {
+                    "name": "(()=>{\"use strict\";(globalThis.TURBOPACK||(globalThis.TURBOPACK=[])).push([\"object\"==typeof document?document.currentScript:void 0,2272,a=>{var b=a.i(43476),c=a.i(71645);let d=new Set([\"import\",\"from\",\"export\",\"default\",\"function\",\"return\",\"const\",\"let\",\"var\",\"type\",\"interface\",\"as\",\"if\",\"else\",\"for\",\"of\",\"in\",\"new\",\"true\",\"false\",\"null\",\"undefined\",\"async\",\"await\",\"typeof\",\"readonly\"]),e=new Set([\"npm\",\"npx\",\"pnpm\",\"yarn\",\"bun\",\"bunx\",\"curl\",\"cd\",\"mkdir\",\"ls\",\"git\",\"node\"]),f=new Set([\"install\",\"i\",\"add\",\"run\",\"dev\",\"build\",\"start\",\"test\",\"pack\"]),g=new Set(\"{}[]().,;:=<>+-*/!?&|\"),h=/\\s+/y,i=/[^\\s]+/y,j=/\"(?:\\\\[\\s\\S]|[^\"\\\\])*\"|'(?:\\\\[\\s\\S]|[^'\\\\])*'|`(?:\\\\[\\s\\S]|[^`\\\\])*`/y,k=/<(\\/?)([A-Za-z_][\\w.-]*)/y,l=/\\d+(?:\\.\\d+)?/y,m=/[A-Za-z_$][\\w$-]*/y,n=(a,b,c)=>(a.lastIndex=c,a.exec(b)),o=new class{store=new Map;maxEntries;constructor(a){this.maxEntries=Math.max(1,a)}get(a){if(!this.store.has(a))return;let b=this.store.get(a);return this.store.delete(a),this.store.set(a,b),b}set(a,b){if(this.store.has(a))this.sto",
+                    "type": "string",
+                    "count": 1,
+                    "self_bytes": 455079
+                  },
+                  {
+                    "name": "system / FunctionTemplateInfo",
+                    "type": "hidden",
+                    "count": 5441,
+                    "self_bytes": 348224
+                  },
+                  {
+                    "name": "",
+                    "type": "code",
+                    "count": 178,
+                    "self_bytes": 306592
+                  },
+                  {
+                    "name": "Object",
+                    "type": "object",
+                    "count": 10728,
+                    "self_bytes": 294900
+                  },
+                  {
+                    "name": "system / BytecodeArray",
+                    "type": "code",
+                    "count": 1196,
+                    "self_bytes": 294076
+                  },
+                  {
+                    "name": "(BASELINE instruction stream)",
+                    "type": "code",
+                    "count": 135,
+                    "self_bytes": 273408
+                  },
+                  {
+                    "name": "\n        (() => {\n        const module = {};\n        \nvar __commonJS = obj => {\n  let required = false;\n  let result;\n  return function __require() {\n    if (!required) {\n      required = true;\n      let fn;\n      for (const name in obj) { fn = obj[name]; break; }\n      const module = { exports: {} };\n      fn(module.exports, module);\n      result = module.exports;\n    }\n    return result;\n  }\n};\nvar __export = (target, all) => {for (var name in all) target[name] = all[name];};\nvar __toESM = mod => ({ ...mod, 'default': mod });\nvar __toCommonJS = mod => ({ ...mod, __esModule: true });\n\n\n// packages/playwright-core/src/server/injected/injectedScript.ts\nvar injectedScript_exports = {};\n__export(injectedScript_exports, {\n  InjectedScript: () => InjectedScript\n});\nmodule.exports = __toCommonJS(injectedScript_exports);\n\n// packages/playwright-core/src/utils/isomorphic/ariaSnapshot.ts\nfunction parseAriaSnapshot(yaml, text, options = {}) {\n  var _a;\n  const lineCounter = new yaml.LineCounter();\n  const parseOptions ",
+                    "type": "string",
+                    "count": 1,
+                    "self_bytes": 268768
+                  },
+                  {
+                    "name": "SVGAnimatedLength",
+                    "type": "native",
+                    "count": 4185,
+                    "self_bytes": 267840
+                  }
+                ]
+              }
+            },
+            {
+              "kind": "V7_DOMINATORS",
+              "data": {
+                "file": "no-physics-1-docs.heapsnapshot",
+                "nodes": 154782,
+                "reachable": 154777,
+                "rounds": 20,
+                "strong_edges": 658293,
+                "detached_nodes": 205,
+                "targets_count": 1246
+              }
+            },
+            {
+              "kind": "V7_RETAINERS",
+              "data": {
+                "file": "no-physics-1-docs.heapsnapshot",
+                "top": [
+                  {
+                    "name": "Window / http://127.0.0.1:3000",
+                    "type": "object",
+                    "id": 6549,
+                    "self_bytes": 20,
+                    "retained_self_bytes": 49428,
+                    "immediate_dominator": "",
+                    "root_path": [
+                      {
+                        "node": "Window / http://127.0.0.1:3000",
+                        "type": "object",
+                        "id": 6549
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Window / ://",
+                    "type": "object",
+                    "id": 6553,
+                    "self_bytes": 20,
+                    "retained_self_bytes": 43032,
+                    "immediate_dominator": "",
+                    "root_path": [
+                      {
+                        "node": "Window / ://",
+                        "type": "object",
+                        "id": 6553
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Window",
+                    "type": "object",
+                    "id": 63245,
+                    "self_bytes": 16,
+                    "retained_self_bytes": 26656,
+                    "immediate_dominator": "",
+                    "root_path": [
+                      {
+                        "node": "(GC roots)",
+                        "type": "synthetic",
+                        "id": 3
+                      },
+                      {
+                        "node": "(Global handles)",
+                        "type": "synthetic",
+                        "id": 23
+                      },
+                      {
+                        "node": "system / NativeContext",
+                        "type": "hidden",
+                        "id": 6547
+                      },
+                      {
+                        "node": "",
+                        "type": "array",
+                        "id": 55005
+                      },
+                      {
+                        "node": "",
+                        "type": "closure",
+                        "id": 62513
+                      },
+                      {
+                        "node": "Window",
+                        "type": "object",
+                        "id": 63245
+                      }
+                    ]
+                  }
+                ],
+                "groups": [
+                  {
+                    "name": "(()=>{\"use strict\";(globalThis.TURBOPACK||(globalThis.TURBOPACK=[])).push([\"object\"==typeof document?document.currentScript:void 0,2272,a=>{var b=a.i(43476),c=a.i(71645);let d=new Set([\"import\",\"from\",\"export\",\"default\",\"function\",\"return\",\"const\",\"let\",\"var\",\"type\",\"interface\",\"as\",\"if\",\"else\",\"for\",\"of\",\"in\",\"new\",\"true\",\"false\",\"null\",\"undefined\",\"async\",\"await\",\"typeof\",\"readonly\"]),e=new Set([\"npm\",\"npx\",\"pnpm\",\"yarn\",\"bun\",\"bunx\",\"curl\",\"cd\",\"mkdir\",\"ls\",\"git\",\"node\"]),f=new Set([\"install\",\"i\",\"add\",\"run\",\"dev\",\"build\",\"start\",\"test\",\"pack\"]),g=new Set(\"{}[]().,;:=<>+-*/!?&|\"),h=/\\s+/y,i=/[^\\s]+/y,j=/\"(?:\\\\[\\s\\S]|[^\"\\\\])*\"|'(?:\\\\[\\s\\S]|[^'\\\\])*'|`(?:\\\\[\\s\\S]|[^`\\\\])*`/y,k=/<(\\/?)([A-Za-z_][\\w.-]*)/y,l=/\\d+(?:\\.\\d+)?/y,m=/[A-Za-z_$][\\w$-]*/y,n=(a,b,c)=>(a.lastIndex=c,a.exec(b)),o=new class{store=new Map;maxEntries;constructor(a){this.maxEntries=Math.max(1,a)}get(a){if(!this.store.has(a))return;let b=this.store.get(a);return this.store.delete(a),this.store.set(a,b),b}set(a,b){if(this.store.has(a))this.sto",
+                    "type": "string",
+                    "count": 1,
+                    "self_bytes": 455079
+                  },
+                  {
+                    "name": "system / BytecodeArray",
+                    "type": "code",
+                    "count": 1642,
+                    "self_bytes": 373368
+                  },
+                  {
+                    "name": "system / FunctionTemplateInfo",
+                    "type": "hidden",
+                    "count": 5396,
+                    "self_bytes": 345344
+                  },
+                  {
+                    "name": "Object",
+                    "type": "object",
+                    "count": 10520,
+                    "self_bytes": 289272
+                  },
+                  {
+                    "name": "\n        (() => {\n        const module = {};\n        \nvar __commonJS = obj => {\n  let required = false;\n  let result;\n  return function __require() {\n    if (!required) {\n      required = true;\n      let fn;\n      for (const name in obj) { fn = obj[name]; break; }\n      const module = { exports: {} };\n      fn(module.exports, module);\n      result = module.exports;\n    }\n    return result;\n  }\n};\nvar __export = (target, all) => {for (var name in all) target[name] = all[name];};\nvar __toESM = mod => ({ ...mod, 'default': mod });\nvar __toCommonJS = mod => ({ ...mod, __esModule: true });\n\n\n// packages/playwright-core/src/server/injected/injectedScript.ts\nvar injectedScript_exports = {};\n__export(injectedScript_exports, {\n  InjectedScript: () => InjectedScript\n});\nmodule.exports = __toCommonJS(injectedScript_exports);\n\n// packages/playwright-core/src/utils/isomorphic/ariaSnapshot.ts\nfunction parseAriaSnapshot(yaml, text, options = {}) {\n  var _a;\n  const lineCounter = new yaml.LineCounter();\n  const parseOptions ",
+                    "type": "string",
+                    "count": 1,
+                    "self_bytes": 268768
+                  },
+                  {
+                    "name": "(BASELINE instruction stream)",
+                    "type": "code",
+                    "count": 102,
+                    "self_bytes": 251776
+                  },
+                  {
+                    "name": "(globalThis.TURBOPACK||(globalThis.TURBOPACK=[])).push([\"object\"==typeof document?document.currentScript:void 0,(()=>{\"use strict\";return[96517,(a,b,c)=>{Object.defineProperty(c,\"__esModule\",{value:!0}),Object.defineProperty(c,\"appBootstrap\",{enumerable:!0,get:function(){return e}});let d=a.r(22737);function e(a){var b,c;b=self.__next_s,c=()=>{a()},b&&b.length?b.reduce((a,[b,c])=>a.then(()=>new Promise((a,e)=>{let f=document.createElement(\"script\");c&&(0,d.setAttributesFromProps)(f,c),b?(f.src=b,f.onload=()=>a(),f.onerror=e):c&&(f.innerHTML=c.children,setTimeout(a)),document.head.appendChild(f)})),Promise.resolve()).catch(a=>{console.error(a)}).then(()=>{c()}):c()}window.next={version:\"16.5.0\",appDir:!0},(\"function\"==typeof c.default||\"object\"==typeof c.default&&null!==c.default)&&void 0===c.default.__esModule&&(Object.defineProperty(c.default,\"__esModule\",{value:!0}),Object.assign(c.default,c),b.exports=c.default)},23911,(a,b,c)=>{Object.defineProperty(c,\"__esModule\",{value:!0}),a.r(66849),(\"function\"==typeo",
+                    "type": "string",
+                    "count": 1,
+                    "self_bytes": 229337
+                  },
+                  {
+                    "name": "dy",
+                    "type": "object",
+                    "count": 2184,
+                    "self_bytes": 227136
+                  }
+                ]
+              }
+            },
+            {
+              "kind": "V7_DOMINATORS",
+              "data": {
+                "file": "no-physics-2-docs.heapsnapshot",
+                "nodes": 163113,
+                "reachable": 163106,
+                "rounds": 20,
+                "strong_edges": 676805,
+                "detached_nodes": 414,
+                "targets_count": 1448
+              }
+            },
+            {
+              "kind": "V7_RETAINERS",
+              "data": {
+                "file": "no-physics-2-docs.heapsnapshot",
+                "top": [
+                  {
+                    "name": "Window / http://127.0.0.1:3000",
+                    "type": "object",
+                    "id": 6549,
+                    "self_bytes": 20,
+                    "retained_self_bytes": 49456,
+                    "immediate_dominator": "",
+                    "root_path": [
+                      {
+                        "node": "Window / http://127.0.0.1:3000",
+                        "type": "object",
+                        "id": 6549
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Window / ://",
+                    "type": "object",
+                    "id": 6553,
+                    "self_bytes": 20,
+                    "retained_self_bytes": 43032,
+                    "immediate_dominator": "",
+                    "root_path": [
+                      {
+                        "node": "Window / ://",
+                        "type": "object",
+                        "id": 6553
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Window",
+                    "type": "object",
+                    "id": 63245,
+                    "self_bytes": 16,
+                    "retained_self_bytes": 26656,
+                    "immediate_dominator": "",
+                    "root_path": [
+                      {
+                        "node": "(GC roots)",
+                        "type": "synthetic",
+                        "id": 3
+                      },
+                      {
+                        "node": "(Global handles)",
+                        "type": "synthetic",
+                        "id": 23
+                      },
+                      {
+                        "node": "system / NativeContext",
+                        "type": "hidden",
+                        "id": 6547
+                      },
+                      {
+                        "node": "",
+                        "type": "array",
+                        "id": 55005
+                      },
+                      {
+                        "node": "",
+                        "type": "closure",
+                        "id": 62513
+                      },
+                      {
+                        "node": "Window",
+                        "type": "object",
+                        "id": 63245
+                      }
+                    ]
+                  }
+                ],
+                "groups": [
+                  {
+                    "name": "(()=>{\"use strict\";(globalThis.TURBOPACK||(globalThis.TURBOPACK=[])).push([\"object\"==typeof document?document.currentScript:void 0,2272,a=>{var b=a.i(43476),c=a.i(71645);let d=new Set([\"import\",\"from\",\"export\",\"default\",\"function\",\"return\",\"const\",\"let\",\"var\",\"type\",\"interface\",\"as\",\"if\",\"else\",\"for\",\"of\",\"in\",\"new\",\"true\",\"false\",\"null\",\"undefined\",\"async\",\"await\",\"typeof\",\"readonly\"]),e=new Set([\"npm\",\"npx\",\"pnpm\",\"yarn\",\"bun\",\"bunx\",\"curl\",\"cd\",\"mkdir\",\"ls\",\"git\",\"node\"]),f=new Set([\"install\",\"i\",\"add\",\"run\",\"dev\",\"build\",\"start\",\"test\",\"pack\"]),g=new Set(\"{}[]().,;:=<>+-*/!?&|\"),h=/\\s+/y,i=/[^\\s]+/y,j=/\"(?:\\\\[\\s\\S]|[^\"\\\\])*\"|'(?:\\\\[\\s\\S]|[^'\\\\])*'|`(?:\\\\[\\s\\S]|[^`\\\\])*`/y,k=/<(\\/?)([A-Za-z_][\\w.-]*)/y,l=/\\d+(?:\\.\\d+)?/y,m=/[A-Za-z_$][\\w$-]*/y,n=(a,b,c)=>(a.lastIndex=c,a.exec(b)),o=new class{store=new Map;maxEntries;constructor(a){this.maxEntries=Math.max(1,a)}get(a){if(!this.store.has(a))return;let b=this.store.get(a);return this.store.delete(a),this.store.set(a,b),b}set(a,b){if(this.store.has(a))this.sto",
+                    "type": "string",
+                    "count": 1,
+                    "self_bytes": 455079
+                  },
+                  {
+                    "name": "system / FunctionTemplateInfo",
+                    "type": "hidden",
+                    "count": 5400,
+                    "self_bytes": 345600
+                  },
+                  {
+                    "name": "system / BytecodeArray",
+                    "type": "code",
+                    "count": 1333,
+                    "self_bytes": 301268
+                  },
+                  {
+                    "name": "Object",
+                    "type": "object",
+                    "count": 10571,
+                    "self_bytes": 290632
+                  },
+                  {
+                    "name": "(BASELINE instruction stream)",
+                    "type": "code",
+                    "count": 127,
+                    "self_bytes": 270080
+                  },
+                  {
+                    "name": "\n        (() => {\n        const module = {};\n        \nvar __commonJS = obj => {\n  let required = false;\n  let result;\n  return function __require() {\n    if (!required) {\n      required = true;\n      let fn;\n      for (const name in obj) { fn = obj[name]; break; }\n      const module = { exports: {} };\n      fn(module.exports, module);\n      result = module.exports;\n    }\n    return result;\n  }\n};\nvar __export = (target, all) => {for (var name in all) target[name] = all[name];};\nvar __toESM = mod => ({ ...mod, 'default': mod });\nvar __toCommonJS = mod => ({ ...mod, __esModule: true });\n\n\n// packages/playwright-core/src/server/injected/injectedScript.ts\nvar injectedScript_exports = {};\n__export(injectedScript_exports, {\n  InjectedScript: () => InjectedScript\n});\nmodule.exports = __toCommonJS(injectedScript_exports);\n\n// packages/playwright-core/src/utils/isomorphic/ariaSnapshot.ts\nfunction parseAriaSnapshot(yaml, text, options = {}) {\n  var _a;\n  const lineCounter = new yaml.LineCounter();\n  const parseOptions ",
+                    "type": "string",
+                    "count": 1,
+                    "self_bytes": 268768
+                  },
+                  {
+                    "name": "SVGAnimatedLength",
+                    "type": "native",
+                    "count": 3618,
+                    "self_bytes": 231552
+                  },
+                  {
+                    "name": "(globalThis.TURBOPACK||(globalThis.TURBOPACK=[])).push([\"object\"==typeof document?document.currentScript:void 0,(()=>{\"use strict\";return[96517,(a,b,c)=>{Object.defineProperty(c,\"__esModule\",{value:!0}),Object.defineProperty(c,\"appBootstrap\",{enumerable:!0,get:function(){return e}});let d=a.r(22737);function e(a){var b,c;b=self.__next_s,c=()=>{a()},b&&b.length?b.reduce((a,[b,c])=>a.then(()=>new Promise((a,e)=>{let f=document.createElement(\"script\");c&&(0,d.setAttributesFromProps)(f,c),b?(f.src=b,f.onload=()=>a(),f.onerror=e):c&&(f.innerHTML=c.children,setTimeout(a)),document.head.appendChild(f)})),Promise.resolve()).catch(a=>{console.error(a)}).then(()=>{c()}):c()}window.next={version:\"16.5.0\",appDir:!0},(\"function\"==typeof c.default||\"object\"==typeof c.default&&null!==c.default)&&void 0===c.default.__esModule&&(Object.defineProperty(c.default,\"__esModule\",{value:!0}),Object.assign(c.default,c),b.exports=c.default)},23911,(a,b,c)=>{Object.defineProperty(c,\"__esModule\",{value:!0}),a.r(66849),(\"function\"==typeo",
+                    "type": "string",
+                    "count": 1,
+                    "self_bytes": 229337
+                  }
+                ]
+              }
+            },
+            {
+              "kind": "V7_DOMINATORS",
+              "data": {
+                "file": "no-physics-3-docs.heapsnapshot",
+                "nodes": 171748,
+                "reachable": 171743,
+                "rounds": 20,
+                "strong_edges": 696006,
+                "detached_nodes": 623,
+                "targets_count": 1660
+              }
+            },
+            {
+              "kind": "V7_RETAINERS",
+              "data": {
+                "file": "no-physics-3-docs.heapsnapshot",
+                "top": [
+                  {
+                    "name": "Window / http://127.0.0.1:3000",
+                    "type": "object",
+                    "id": 6549,
+                    "self_bytes": 20,
+                    "retained_self_bytes": 49220,
+                    "immediate_dominator": "",
+                    "root_path": [
+                      {
+                        "node": "Window / http://127.0.0.1:3000",
+                        "type": "object",
+                        "id": 6549
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Window / ://",
+                    "type": "object",
+                    "id": 6553,
+                    "self_bytes": 20,
+                    "retained_self_bytes": 43032,
+                    "immediate_dominator": "",
+                    "root_path": [
+                      {
+                        "node": "Window / ://",
+                        "type": "object",
+                        "id": 6553
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Window",
+                    "type": "object",
+                    "id": 63245,
+                    "self_bytes": 16,
+                    "retained_self_bytes": 26656,
+                    "immediate_dominator": "",
+                    "root_path": [
+                      {
+                        "node": "(GC roots)",
+                        "type": "synthetic",
+                        "id": 3
+                      },
+                      {
+                        "node": "(Global handles)",
+                        "type": "synthetic",
+                        "id": 23
+                      },
+                      {
+                        "node": "system / NativeContext",
+                        "type": "hidden",
+                        "id": 6547
+                      },
+                      {
+                        "node": "",
+                        "type": "array",
+                        "id": 55005
+                      },
+                      {
+                        "node": "",
+                        "type": "closure",
+                        "id": 62513
+                      },
+                      {
+                        "node": "Window",
+                        "type": "object",
+                        "id": 63245
+                      }
+                    ]
+                  }
+                ],
+                "groups": [
+                  {
+                    "name": "(()=>{\"use strict\";(globalThis.TURBOPACK||(globalThis.TURBOPACK=[])).push([\"object\"==typeof document?document.currentScript:void 0,2272,a=>{var b=a.i(43476),c=a.i(71645);let d=new Set([\"import\",\"from\",\"export\",\"default\",\"function\",\"return\",\"const\",\"let\",\"var\",\"type\",\"interface\",\"as\",\"if\",\"else\",\"for\",\"of\",\"in\",\"new\",\"true\",\"false\",\"null\",\"undefined\",\"async\",\"await\",\"typeof\",\"readonly\"]),e=new Set([\"npm\",\"npx\",\"pnpm\",\"yarn\",\"bun\",\"bunx\",\"curl\",\"cd\",\"mkdir\",\"ls\",\"git\",\"node\"]),f=new Set([\"install\",\"i\",\"add\",\"run\",\"dev\",\"build\",\"start\",\"test\",\"pack\"]),g=new Set(\"{}[]().,;:=<>+-*/!?&|\"),h=/\\s+/y,i=/[^\\s]+/y,j=/\"(?:\\\\[\\s\\S]|[^\"\\\\])*\"|'(?:\\\\[\\s\\S]|[^'\\\\])*'|`(?:\\\\[\\s\\S]|[^`\\\\])*`/y,k=/<(\\/?)([A-Za-z_][\\w.-]*)/y,l=/\\d+(?:\\.\\d+)?/y,m=/[A-Za-z_$][\\w$-]*/y,n=(a,b,c)=>(a.lastIndex=c,a.exec(b)),o=new class{store=new Map;maxEntries;constructor(a){this.maxEntries=Math.max(1,a)}get(a){if(!this.store.has(a))return;let b=this.store.get(a);return this.store.delete(a),this.store.set(a,b),b}set(a,b){if(this.store.has(a))this.sto",
+                    "type": "string",
+                    "count": 1,
+                    "self_bytes": 455079
+                  },
+                  {
+                    "name": "system / FunctionTemplateInfo",
+                    "type": "hidden",
+                    "count": 5400,
+                    "self_bytes": 345600
+                  },
+                  {
+                    "name": "Object",
+                    "type": "object",
+                    "count": 10610,
+                    "self_bytes": 291720
+                  },
+                  {
+                    "name": "(BASELINE instruction stream)",
+                    "type": "code",
+                    "count": 145,
+                    "self_bytes": 280064
+                  },
+                  {
+                    "name": "system / BytecodeArray",
+                    "type": "code",
+                    "count": 1173,
+                    "self_bytes": 274956
+                  },
+                  {
+                    "name": "\n        (() => {\n        const module = {};\n        \nvar __commonJS = obj => {\n  let required = false;\n  let result;\n  return function __require() {\n    if (!required) {\n      required = true;\n      let fn;\n      for (const name in obj) { fn = obj[name]; break; }\n      const module = { exports: {} };\n      fn(module.exports, module);\n      result = module.exports;\n    }\n    return result;\n  }\n};\nvar __export = (target, all) => {for (var name in all) target[name] = all[name];};\nvar __toESM = mod => ({ ...mod, 'default': mod });\nvar __toCommonJS = mod => ({ ...mod, __esModule: true });\n\n\n// packages/playwright-core/src/server/injected/injectedScript.ts\nvar injectedScript_exports = {};\n__export(injectedScript_exports, {\n  InjectedScript: () => InjectedScript\n});\nmodule.exports = __toCommonJS(injectedScript_exports);\n\n// packages/playwright-core/src/utils/isomorphic/ariaSnapshot.ts\nfunction parseAriaSnapshot(yaml, text, options = {}) {\n  var _a;\n  const lineCounter = new yaml.LineCounter();\n  const parseOptions ",
+                    "type": "string",
+                    "count": 1,
+                    "self_bytes": 268768
+                  },
+                  {
+                    "name": "SVGAnimatedLength",
+                    "type": "native",
+                    "count": 4185,
+                    "self_bytes": 267840
+                  },
+                  {
+                    "name": "dy",
+                    "type": "object",
+                    "count": 2212,
+                    "self_bytes": 230048
+                  }
+                ]
+              }
+            },
+            {
+              "kind": "V7_DOMINATORS",
+              "data": {
+                "file": "toss-1-docs.heapsnapshot",
+                "nodes": 161769,
+                "reachable": 161764,
+                "rounds": 20,
+                "strong_edges": 682251,
+                "detached_nodes": 212,
+                "targets_count": 1247
+              }
+            },
+            {
+              "kind": "V7_RETAINERS",
+              "data": {
+                "file": "toss-1-docs.heapsnapshot",
+                "top": [
+                  {
+                    "name": "Window / http://127.0.0.1:3000",
+                    "type": "object",
+                    "id": 6555,
+                    "self_bytes": 20,
+                    "retained_self_bytes": 50008,
+                    "immediate_dominator": "",
+                    "root_path": [
+                      {
+                        "node": "Window / http://127.0.0.1:3000",
+                        "type": "object",
+                        "id": 6555
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Window / ://",
+                    "type": "object",
+                    "id": 6559,
+                    "self_bytes": 20,
+                    "retained_self_bytes": 43032,
+                    "immediate_dominator": "",
+                    "root_path": [
+                      {
+                        "node": "Window / ://",
+                        "type": "object",
+                        "id": 6559
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Window",
+                    "type": "object",
+                    "id": 201281,
+                    "self_bytes": 16,
+                    "retained_self_bytes": 26656,
+                    "immediate_dominator": "",
+                    "root_path": [
+                      {
+                        "node": "(GC roots)",
+                        "type": "synthetic",
+                        "id": 3
+                      },
+                      {
+                        "node": "(Global handles)",
+                        "type": "synthetic",
+                        "id": 23
+                      },
+                      {
+                        "node": "system / NativeContext",
+                        "type": "hidden",
+                        "id": 6553
+                      },
+                      {
+                        "node": "",
+                        "type": "array",
+                        "id": 215395
+                      },
+                      {
+                        "node": "",
+                        "type": "closure",
+                        "id": 201191
+                      },
+                      {
+                        "node": "Window",
+                        "type": "object",
+                        "id": 201281
+                      }
+                    ]
+                  }
+                ],
+                "groups": [
+                  {
+                    "name": "(()=>{\"use strict\";(globalThis.TURBOPACK||(globalThis.TURBOPACK=[])).push([\"object\"==typeof document?document.currentScript:void 0,2272,a=>{var b=a.i(43476),c=a.i(71645);let d=new Set([\"import\",\"from\",\"export\",\"default\",\"function\",\"return\",\"const\",\"let\",\"var\",\"type\",\"interface\",\"as\",\"if\",\"else\",\"for\",\"of\",\"in\",\"new\",\"true\",\"false\",\"null\",\"undefined\",\"async\",\"await\",\"typeof\",\"readonly\"]),e=new Set([\"npm\",\"npx\",\"pnpm\",\"yarn\",\"bun\",\"bunx\",\"curl\",\"cd\",\"mkdir\",\"ls\",\"git\",\"node\"]),f=new Set([\"install\",\"i\",\"add\",\"run\",\"dev\",\"build\",\"start\",\"test\",\"pack\"]),g=new Set(\"{}[]().,;:=<>+-*/!?&|\"),h=/\\s+/y,i=/[^\\s]+/y,j=/\"(?:\\\\[\\s\\S]|[^\"\\\\])*\"|'(?:\\\\[\\s\\S]|[^'\\\\])*'|`(?:\\\\[\\s\\S]|[^`\\\\])*`/y,k=/<(\\/?)([A-Za-z_][\\w.-]*)/y,l=/\\d+(?:\\.\\d+)?/y,m=/[A-Za-z_$][\\w$-]*/y,n=(a,b,c)=>(a.lastIndex=c,a.exec(b)),o=new class{store=new Map;maxEntries;constructor(a){this.maxEntries=Math.max(1,a)}get(a){if(!this.store.has(a))return;let b=this.store.get(a);return this.store.delete(a),this.store.set(a,b),b}set(a,b){if(this.store.has(a))this.sto",
+                    "type": "string",
+                    "count": 1,
+                    "self_bytes": 455079
+                  },
+                  {
+                    "name": "system / FunctionTemplateInfo",
+                    "type": "hidden",
+                    "count": 5483,
+                    "self_bytes": 350912
+                  },
+                  {
+                    "name": "system / BytecodeArray",
+                    "type": "code",
+                    "count": 1401,
+                    "self_bytes": 328376
+                  },
+                  {
+                    "name": "Object",
+                    "type": "object",
+                    "count": 10833,
+                    "self_bytes": 297316
+                  },
+                  {
+                    "name": "\n        (() => {\n        const module = {};\n        \nvar __commonJS = obj => {\n  let required = false;\n  let result;\n  return function __require() {\n    if (!required) {\n      required = true;\n      let fn;\n      for (const name in obj) { fn = obj[name]; break; }\n      const module = { exports: {} };\n      fn(module.exports, module);\n      result = module.exports;\n    }\n    return result;\n  }\n};\nvar __export = (target, all) => {for (var name in all) target[name] = all[name];};\nvar __toESM = mod => ({ ...mod, 'default': mod });\nvar __toCommonJS = mod => ({ ...mod, __esModule: true });\n\n\n// packages/playwright-core/src/server/injected/injectedScript.ts\nvar injectedScript_exports = {};\n__export(injectedScript_exports, {\n  InjectedScript: () => InjectedScript\n});\nmodule.exports = __toCommonJS(injectedScript_exports);\n\n// packages/playwright-core/src/utils/isomorphic/ariaSnapshot.ts\nfunction parseAriaSnapshot(yaml, text, options = {}) {\n  var _a;\n  const lineCounter = new yaml.LineCounter();\n  const parseOptions ",
+                    "type": "string",
+                    "count": 1,
+                    "self_bytes": 268768
+                  },
+                  {
+                    "name": "(BASELINE instruction stream)",
+                    "type": "code",
+                    "count": 118,
+                    "self_bytes": 265920
+                  },
+                  {
+                    "name": "(globalThis.TURBOPACK||(globalThis.TURBOPACK=[])).push([\"object\"==typeof document?document.currentScript:void 0,(()=>{\"use strict\";return[96517,(a,b,c)=>{Object.defineProperty(c,\"__esModule\",{value:!0}),Object.defineProperty(c,\"appBootstrap\",{enumerable:!0,get:function(){return e}});let d=a.r(22737);function e(a){var b,c;b=self.__next_s,c=()=>{a()},b&&b.length?b.reduce((a,[b,c])=>a.then(()=>new Promise((a,e)=>{let f=document.createElement(\"script\");c&&(0,d.setAttributesFromProps)(f,c),b?(f.src=b,f.onload=()=>a(),f.onerror=e):c&&(f.innerHTML=c.children,setTimeout(a)),document.head.appendChild(f)})),Promise.resolve()).catch(a=>{console.error(a)}).then(()=>{c()}):c()}window.next={version:\"16.5.0\",appDir:!0},(\"function\"==typeof c.default||\"object\"==typeof c.default&&null!==c.default)&&void 0===c.default.__esModule&&(Object.defineProperty(c.default,\"__esModule\",{value:!0}),Object.assign(c.default,c),b.exports=c.default)},23911,(a,b,c)=>{Object.defineProperty(c,\"__esModule\",{value:!0}),a.r(66849),(\"function\"==typeo",
+                    "type": "string",
+                    "count": 1,
+                    "self_bytes": 229337
+                  },
+                  {
+                    "name": "dy",
+                    "type": "object",
+                    "count": 2183,
+                    "self_bytes": 227032
+                  }
+                ]
+              }
+            },
+            {
+              "kind": "V7_DOMINATORS",
+              "data": {
+                "file": "toss-2-docs.heapsnapshot",
+                "nodes": 170315,
+                "reachable": 170310,
+                "rounds": 20,
+                "strong_edges": 699923,
+                "detached_nodes": 424,
+                "targets_count": 1449
+              }
+            },
+            {
+              "kind": "V7_RETAINERS",
+              "data": {
+                "file": "toss-2-docs.heapsnapshot",
+                "top": [
+                  {
+                    "name": "Window / http://127.0.0.1:3000",
+                    "type": "object",
+                    "id": 6555,
+                    "self_bytes": 20,
+                    "retained_self_bytes": 49796,
+                    "immediate_dominator": "",
+                    "root_path": [
+                      {
+                        "node": "Window / http://127.0.0.1:3000",
+                        "type": "object",
+                        "id": 6555
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Window / ://",
+                    "type": "object",
+                    "id": 6559,
+                    "self_bytes": 20,
+                    "retained_self_bytes": 43032,
+                    "immediate_dominator": "",
+                    "root_path": [
+                      {
+                        "node": "Window / ://",
+                        "type": "object",
+                        "id": 6559
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Window",
+                    "type": "object",
+                    "id": 201281,
+                    "self_bytes": 16,
+                    "retained_self_bytes": 26656,
+                    "immediate_dominator": "",
+                    "root_path": [
+                      {
+                        "node": "(GC roots)",
+                        "type": "synthetic",
+                        "id": 3
+                      },
+                      {
+                        "node": "(Global handles)",
+                        "type": "synthetic",
+                        "id": 23
+                      },
+                      {
+                        "node": "system / NativeContext",
+                        "type": "hidden",
+                        "id": 6553
+                      },
+                      {
+                        "node": "",
+                        "type": "array",
+                        "id": 215395
+                      },
+                      {
+                        "node": "",
+                        "type": "closure",
+                        "id": 201191
+                      },
+                      {
+                        "node": "Window",
+                        "type": "object",
+                        "id": 201281
+                      }
+                    ]
+                  }
+                ],
+                "groups": [
+                  {
+                    "name": "(()=>{\"use strict\";(globalThis.TURBOPACK||(globalThis.TURBOPACK=[])).push([\"object\"==typeof document?document.currentScript:void 0,2272,a=>{var b=a.i(43476),c=a.i(71645);let d=new Set([\"import\",\"from\",\"export\",\"default\",\"function\",\"return\",\"const\",\"let\",\"var\",\"type\",\"interface\",\"as\",\"if\",\"else\",\"for\",\"of\",\"in\",\"new\",\"true\",\"false\",\"null\",\"undefined\",\"async\",\"await\",\"typeof\",\"readonly\"]),e=new Set([\"npm\",\"npx\",\"pnpm\",\"yarn\",\"bun\",\"bunx\",\"curl\",\"cd\",\"mkdir\",\"ls\",\"git\",\"node\"]),f=new Set([\"install\",\"i\",\"add\",\"run\",\"dev\",\"build\",\"start\",\"test\",\"pack\"]),g=new Set(\"{}[]().,;:=<>+-*/!?&|\"),h=/\\s+/y,i=/[^\\s]+/y,j=/\"(?:\\\\[\\s\\S]|[^\"\\\\])*\"|'(?:\\\\[\\s\\S]|[^'\\\\])*'|`(?:\\\\[\\s\\S]|[^`\\\\])*`/y,k=/<(\\/?)([A-Za-z_][\\w.-]*)/y,l=/\\d+(?:\\.\\d+)?/y,m=/[A-Za-z_$][\\w$-]*/y,n=(a,b,c)=>(a.lastIndex=c,a.exec(b)),o=new class{store=new Map;maxEntries;constructor(a){this.maxEntries=Math.max(1,a)}get(a){if(!this.store.has(a))return;let b=this.store.get(a);return this.store.delete(a),this.store.set(a,b),b}set(a,b){if(this.store.has(a))this.sto",
+                    "type": "string",
+                    "count": 1,
+                    "self_bytes": 455079
+                  },
+                  {
+                    "name": "system / FunctionTemplateInfo",
+                    "type": "hidden",
+                    "count": 5487,
+                    "self_bytes": 351168
+                  },
+                  {
+                    "name": "system / BytecodeArray",
+                    "type": "code",
+                    "count": 1242,
+                    "self_bytes": 302492
+                  },
+                  {
+                    "name": "",
+                    "type": "code",
+                    "count": 163,
+                    "self_bytes": 299680
+                  },
+                  {
+                    "name": "Object",
+                    "type": "object",
+                    "count": 10753,
+                    "self_bytes": 295624
+                  },
+                  {
+                    "name": "(BASELINE instruction stream)",
+                    "type": "code",
+                    "count": 133,
+                    "self_bytes": 272832
+                  },
+                  {
+                    "name": "\n        (() => {\n        const module = {};\n        \nvar __commonJS = obj => {\n  let required = false;\n  let result;\n  return function __require() {\n    if (!required) {\n      required = true;\n      let fn;\n      for (const name in obj) { fn = obj[name]; break; }\n      const module = { exports: {} };\n      fn(module.exports, module);\n      result = module.exports;\n    }\n    return result;\n  }\n};\nvar __export = (target, all) => {for (var name in all) target[name] = all[name];};\nvar __toESM = mod => ({ ...mod, 'default': mod });\nvar __toCommonJS = mod => ({ ...mod, __esModule: true });\n\n\n// packages/playwright-core/src/server/injected/injectedScript.ts\nvar injectedScript_exports = {};\n__export(injectedScript_exports, {\n  InjectedScript: () => InjectedScript\n});\nmodule.exports = __toCommonJS(injectedScript_exports);\n\n// packages/playwright-core/src/utils/isomorphic/ariaSnapshot.ts\nfunction parseAriaSnapshot(yaml, text, options = {}) {\n  var _a;\n  const lineCounter = new yaml.LineCounter();\n  const parseOptions ",
+                    "type": "string",
+                    "count": 1,
+                    "self_bytes": 268768
+                  },
+                  {
+                    "name": "system / TrustedByteArray",
+                    "type": "code",
+                    "count": 2207,
+                    "self_bytes": 248548
+                  }
+                ]
+              }
+            },
+            {
+              "kind": "V7_DOMINATORS",
+              "data": {
+                "file": "toss-3-docs.heapsnapshot",
+                "nodes": 179085,
+                "reachable": 179078,
+                "rounds": 20,
+                "strong_edges": 722604,
+                "detached_nodes": 636,
+                "targets_count": 1653
+              }
+            },
+            {
+              "kind": "V7_RETAINERS",
+              "data": {
+                "file": "toss-3-docs.heapsnapshot",
+                "top": [
+                  {
+                    "name": "Window / http://127.0.0.1:3000",
+                    "type": "object",
+                    "id": 6555,
+                    "self_bytes": 20,
+                    "retained_self_bytes": 49816,
+                    "immediate_dominator": "",
+                    "root_path": [
+                      {
+                        "node": "Window / http://127.0.0.1:3000",
+                        "type": "object",
+                        "id": 6555
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Window / ://",
+                    "type": "object",
+                    "id": 6559,
+                    "self_bytes": 20,
+                    "retained_self_bytes": 43032,
+                    "immediate_dominator": "",
+                    "root_path": [
+                      {
+                        "node": "Window / ://",
+                        "type": "object",
+                        "id": 6559
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Window",
+                    "type": "object",
+                    "id": 201281,
+                    "self_bytes": 16,
+                    "retained_self_bytes": 26656,
+                    "immediate_dominator": "",
+                    "root_path": [
+                      {
+                        "node": "(GC roots)",
+                        "type": "synthetic",
+                        "id": 3
+                      },
+                      {
+                        "node": "(Global handles)",
+                        "type": "synthetic",
+                        "id": 23
+                      },
+                      {
+                        "node": "system / NativeContext",
+                        "type": "hidden",
+                        "id": 6553
+                      },
+                      {
+                        "node": "",
+                        "type": "array",
+                        "id": 215395
+                      },
+                      {
+                        "node": "",
+                        "type": "closure",
+                        "id": 201191
+                      },
+                      {
+                        "node": "Window",
+                        "type": "object",
+                        "id": 201281
+                      }
+                    ]
+                  }
+                ],
+                "groups": [
+                  {
+                    "name": "(()=>{\"use strict\";(globalThis.TURBOPACK||(globalThis.TURBOPACK=[])).push([\"object\"==typeof document?document.currentScript:void 0,2272,a=>{var b=a.i(43476),c=a.i(71645);let d=new Set([\"import\",\"from\",\"export\",\"default\",\"function\",\"return\",\"const\",\"let\",\"var\",\"type\",\"interface\",\"as\",\"if\",\"else\",\"for\",\"of\",\"in\",\"new\",\"true\",\"false\",\"null\",\"undefined\",\"async\",\"await\",\"typeof\",\"readonly\"]),e=new Set([\"npm\",\"npx\",\"pnpm\",\"yarn\",\"bun\",\"bunx\",\"curl\",\"cd\",\"mkdir\",\"ls\",\"git\",\"node\"]),f=new Set([\"install\",\"i\",\"add\",\"run\",\"dev\",\"build\",\"start\",\"test\",\"pack\"]),g=new Set(\"{}[]().,;:=<>+-*/!?&|\"),h=/\\s+/y,i=/[^\\s]+/y,j=/\"(?:\\\\[\\s\\S]|[^\"\\\\])*\"|'(?:\\\\[\\s\\S]|[^'\\\\])*'|`(?:\\\\[\\s\\S]|[^`\\\\])*`/y,k=/<(\\/?)([A-Za-z_][\\w.-]*)/y,l=/\\d+(?:\\.\\d+)?/y,m=/[A-Za-z_$][\\w$-]*/y,n=(a,b,c)=>(a.lastIndex=c,a.exec(b)),o=new class{store=new Map;maxEntries;constructor(a){this.maxEntries=Math.max(1,a)}get(a){if(!this.store.has(a))return;let b=this.store.get(a);return this.store.delete(a),this.store.set(a,b),b}set(a,b){if(this.store.has(a))this.sto",
+                    "type": "string",
+                    "count": 1,
+                    "self_bytes": 455079
+                  },
+                  {
+                    "name": "system / FunctionTemplateInfo",
+                    "type": "hidden",
+                    "count": 5487,
+                    "self_bytes": 351168
+                  },
+                  {
+                    "name": "",
+                    "type": "code",
+                    "count": 184,
+                    "self_bytes": 316384
+                  },
+                  {
+                    "name": "system / BytecodeArray",
+                    "type": "code",
+                    "count": 1228,
+                    "self_bytes": 301064
+                  },
+                  {
+                    "name": "Object",
+                    "type": "object",
+                    "count": 10760,
+                    "self_bytes": 295780
+                  },
+                  {
+                    "name": "(BASELINE instruction stream)",
+                    "type": "code",
+                    "count": 133,
+                    "self_bytes": 272832
+                  },
+                  {
+                    "name": "\n        (() => {\n        const module = {};\n        \nvar __commonJS = obj => {\n  let required = false;\n  let result;\n  return function __require() {\n    if (!required) {\n      required = true;\n      let fn;\n      for (const name in obj) { fn = obj[name]; break; }\n      const module = { exports: {} };\n      fn(module.exports, module);\n      result = module.exports;\n    }\n    return result;\n  }\n};\nvar __export = (target, all) => {for (var name in all) target[name] = all[name];};\nvar __toESM = mod => ({ ...mod, 'default': mod });\nvar __toCommonJS = mod => ({ ...mod, __esModule: true });\n\n\n// packages/playwright-core/src/server/injected/injectedScript.ts\nvar injectedScript_exports = {};\n__export(injectedScript_exports, {\n  InjectedScript: () => InjectedScript\n});\nmodule.exports = __toCommonJS(injectedScript_exports);\n\n// packages/playwright-core/src/utils/isomorphic/ariaSnapshot.ts\nfunction parseAriaSnapshot(yaml, text, options = {}) {\n  var _a;\n  const lineCounter = new yaml.LineCounter();\n  const parseOptions ",
+                    "type": "string",
+                    "count": 1,
+                    "self_bytes": 268768
+                  },
+                  {
+                    "name": "SVGAnimatedLength",
+                    "type": "native",
+                    "count": 4101,
+                    "self_bytes": 262464
+                  }
+                ]
+              }
+            }
+          ],
+          "errors": []
+        }
+      ]
+    },
+    {
+      "run": 49456866532,
+      "jobs": [
+        {
+          "job": "paired (profiles)",
+          "job_id": 152243964420,
+          "conclusion": "success",
+          "records": [
+            {
+              "kind": "V7_BUNDLE",
+              "data": {
+                "mode": "profiles",
+                "variant": "baseline",
+                "js_count": 24,
+                "js_bytes": 1358885,
+                "css_bytes": 386817,
+                "js_gzip": 386507
+              }
+            },
+            {
+              "kind": "V7_BUNDLE",
+              "data": {
+                "mode": "profiles",
+                "variant": "candidate",
+                "js_count": 24,
+                "js_bytes": 1358885,
+                "css_bytes": 386817,
+                "js_gzip": 386507
+              }
+            },
+            {
+              "kind": "V7_SAMPLE",
+              "data": {
+                "mode": "profiles",
+                "route": "/library/profiles",
+                "variant": "baseline",
+                "sample": 1,
+                "lcp": 3632.3116,
+                "tbt": 62,
+                "cls": 0,
+                "fcp": 1516.1558,
+                "performance": 90,
+                "accessibility": 100
+              }
+            },
+            {
+              "kind": "V7_SAMPLE",
+              "data": {
+                "mode": "profiles",
+                "route": "/library/profiles",
+                "variant": "candidate",
+                "sample": 1,
+                "lcp": 3637.0848,
+                "tbt": 59,
+                "cls": 0,
+                "fcp": 1518.5424,
+                "performance": 90,
+                "accessibility": 100
+              }
+            },
+            {
+              "kind": "V7_SAMPLE",
+              "data": {
+                "mode": "profiles",
+                "route": "/library/profiles",
+                "variant": "candidate",
+                "sample": 2,
+                "lcp": 3625.909400000001,
+                "tbt": 62,
+                "cls": 0,
+                "fcp": 1512.9547,
+                "performance": 90,
+                "accessibility": 100
+              }
+            },
+            {
+              "kind": "V7_SAMPLE",
+              "data": {
+                "mode": "profiles",
+                "route": "/library/profiles",
+                "variant": "baseline",
+                "sample": 2,
+                "lcp": 3625.1718,
+                "tbt": 62,
+                "cls": 0,
+                "fcp": 1512.5859,
+                "performance": 90,
+                "accessibility": 100
+              }
+            },
+            {
+              "kind": "V7_SAMPLE",
+              "data": {
+                "mode": "profiles",
+                "route": "/library/profiles",
+                "variant": "baseline",
+                "sample": 3,
+                "lcp": 3626.8462,
+                "tbt": 56,
+                "cls": 0,
+                "fcp": 1513.4231,
+                "performance": 90,
+                "accessibility": 100
+              }
+            },
+            {
+              "kind": "V7_SAMPLE",
+              "data": {
+                "mode": "profiles",
+                "route": "/library/profiles",
+                "variant": "candidate",
+                "sample": 3,
+                "lcp": 3621.0743999999995,
+                "tbt": 62,
+                "cls": 0,
+                "fcp": 1510.5372,
+                "performance": 90,
+                "accessibility": 100
+              }
+            },
+            {
+              "kind": "V7_SAMPLE",
+              "data": {
+                "mode": "profiles",
+                "route": "/library/profiles",
+                "variant": "candidate",
+                "sample": 4,
+                "lcp": 3634.333399999999,
+                "tbt": 60,
+                "cls": 0,
+                "fcp": 1517.1667,
+                "performance": 90,
+                "accessibility": 100
+              }
+            },
+            {
+              "kind": "V7_SAMPLE",
+              "data": {
+                "mode": "profiles",
+                "route": "/library/profiles",
+                "variant": "baseline",
+                "sample": 4,
+                "lcp": 3618.8732,
+                "tbt": 48,
+                "cls": 0,
+                "fcp": 1509.4366,
+                "performance": 90,
+                "accessibility": 100
+              }
+            },
+            {
+              "kind": "V7_SAMPLE",
+              "data": {
+                "mode": "profiles",
+                "route": "/library/profiles",
+                "variant": "baseline",
+                "sample": 5,
+                "lcp": 3618.9456,
+                "tbt": 61,
+                "cls": 0,
+                "fcp": 1509.4728,
+                "performance": 90,
+                "accessibility": 100
+              }
+            },
+            {
+              "kind": "V7_SAMPLE",
+              "data": {
+                "mode": "profiles",
+                "route": "/library/profiles",
+                "variant": "candidate",
+                "sample": 5,
+                "lcp": 3621.8296,
+                "tbt": 57,
+                "cls": 0,
+                "fcp": 1510.9148,
+                "performance": 90,
+                "accessibility": 100
+              }
+            },
+            {
+              "kind": "V7_MEDIAN",
+              "data": {
+                "mode": "profiles",
+                "route": "/library/profiles",
+                "baseline": {
+                  "lcp": 3625.1718,
+                  "tbt": 61,
+                  "cls": 0,
+                  "fcp": 1512.5859,
+                  "performance": 90,
+                  "accessibility": 100
+                },
+                "candidate": {
+                  "lcp": 3625.909400000001,
+                  "tbt": 60,
+                  "cls": 0,
+                  "fcp": 1512.9547,
+                  "performance": 90,
+                  "accessibility": 100
+                },
+                "gain": false,
+                "guard": true,
+                "e2e": {
+                  "baseline": 0,
+                  "candidate": 0
+                },
+                "eligible": false
+              }
+            }
+          ],
+          "errors": []
+        },
+        {
+          "job": "paired (pixels)",
+          "job_id": 152243964726,
+          "conclusion": "success",
+          "records": [
+            {
+              "kind": "V7_BUNDLE",
+              "data": {
+                "mode": "pixels",
+                "variant": "baseline",
+                "js_count": 24,
+                "js_bytes": 1358885,
+                "css_bytes": 386817,
+                "js_gzip": 386507
+              }
+            },
+            {
+              "kind": "V7_BUNDLE",
+              "data": {
+                "mode": "pixels",
+                "variant": "candidate",
+                "js_count": 24,
+                "js_bytes": 1358885,
+                "css_bytes": 386817,
+                "js_gzip": 386507
+              }
+            },
+            {
+              "kind": "V7_SAMPLE",
+              "data": {
+                "mode": "pixels",
+                "route": "/library/pixels",
+                "variant": "baseline",
+                "sample": 1,
+                "lcp": 3062.562,
+                "tbt": 30,
+                "cls": 0,
+                "fcp": 1520.854,
+                "performance": 94,
+                "accessibility": 100
+              }
+            },
+            {
+              "kind": "V7_SAMPLE",
+              "data": {
+                "mode": "pixels",
+                "route": "/library/pixels",
+                "variant": "candidate",
+                "sample": 1,
+                "lcp": 3043.4154999999996,
+                "tbt": 51.65845000000013,
+                "cls": 0,
+                "fcp": 1367.3662,
+                "performance": 94,
+                "accessibility": 100
+              }
+            },
+            {
+              "kind": "V7_SAMPLE",
+              "data": {
+                "mode": "pixels",
+                "route": "/library/pixels",
+                "variant": "candidate",
+                "sample": 2,
+                "lcp": 3480.1084,
+                "tbt": 57,
+                "cls": 0,
+                "fcp": 1365.0542,
+                "performance": 91,
+                "accessibility": 100
+              }
+            },
+            {
+              "kind": "V7_SAMPLE",
+              "data": {
+                "mode": "pixels",
+                "route": "/library/pixels",
+                "variant": "baseline",
+                "sample": 2,
+                "lcp": 3622.979,
+                "tbt": 60,
+                "cls": 0,
+                "fcp": 1511.4895,
+                "performance": 90,
+                "accessibility": 100
+              }
+            },
+            {
+              "kind": "V7_SAMPLE",
+              "data": {
+                "mode": "pixels",
+                "route": "/library/pixels",
+                "variant": "baseline",
+                "sample": 3,
+                "lcp": 3623.8160000000003,
+                "tbt": 56,
+                "cls": 0,
+                "fcp": 1511.908,
+                "performance": 90,
+                "accessibility": 100
+              }
+            },
+            {
+              "kind": "V7_SAMPLE",
+              "data": {
+                "mode": "pixels",
+                "route": "/library/pixels",
+                "variant": "candidate",
+                "sample": 3,
+                "lcp": 3471.592,
+                "tbt": 59,
+                "cls": 0,
+                "fcp": 1360.796,
+                "performance": 91,
+                "accessibility": 100
+              }
+            },
+            {
+              "kind": "V7_SAMPLE",
+              "data": {
+                "mode": "pixels",
+                "route": "/library/pixels",
+                "variant": "candidate",
+                "sample": 4,
+                "lcp": 3472.0676000000003,
+                "tbt": 59,
+                "cls": 0,
+                "fcp": 1361.0338,
+                "performance": 91,
+                "accessibility": 100
+              }
+            },
+            {
+              "kind": "V7_SAMPLE",
+              "data": {
+                "mode": "pixels",
+                "route": "/library/pixels",
+                "variant": "baseline",
+                "sample": 4,
+                "lcp": 3037.0656,
+                "tbt": 33.5,
+                "cls": 0,
+                "fcp": 1512.3552,
+                "performance": 94,
+                "accessibility": 100
+              }
+            },
+            {
+              "kind": "V7_SAMPLE",
+              "data": {
+                "mode": "pixels",
+                "route": "/library/pixels",
+                "variant": "baseline",
+                "sample": 5,
+                "lcp": 3619.5156,
+                "tbt": 63,
+                "cls": 0,
+                "fcp": 1509.7578,
+                "performance": 90,
+                "accessibility": 100
+              }
+            },
+            {
+              "kind": "V7_SAMPLE",
+              "data": {
+                "mode": "pixels",
+                "route": "/library/pixels",
+                "variant": "candidate",
+                "sample": 5,
+                "lcp": 3030.1655,
+                "tbt": 54.98344999999972,
+                "cls": 0,
+                "fcp": 1362.0662,
+                "performance": 94,
+                "accessibility": 100
+              }
+            },
+            {
+              "kind": "V7_MEDIAN",
+              "data": {
+                "mode": "pixels",
+                "route": "/library/pixels",
+                "baseline": {
+                  "lcp": 3619.5156,
+                  "tbt": 56,
+                  "cls": 0,
+                  "fcp": 1511.908,
+                  "performance": 90,
+                  "accessibility": 100
+                },
+                "candidate": {
+                  "lcp": 3471.592,
+                  "tbt": 57,
+                  "cls": 0,
+                  "fcp": 1362.0662,
+                  "performance": 91,
+                  "accessibility": 100
+                },
+                "gain": false,
+                "guard": true,
+                "e2e": {
+                  "baseline": 0,
+                  "candidate": 0
+                },
+                "eligible": false
+              }
+            }
+          ],
+          "errors": []
+        },
+        {
+          "job": "paired (doodles)",
+          "job_id": 152243964805,
+          "conclusion": "success",
+          "records": [
+            {
+              "kind": "V7_BUNDLE",
+              "data": {
+                "mode": "doodles",
+                "variant": "baseline",
+                "js_count": 24,
+                "js_bytes": 1358885,
+                "css_bytes": 386817,
+                "js_gzip": 386507
+              }
+            },
+            {
+              "kind": "V7_BUNDLE",
+              "data": {
+                "mode": "doodles",
+                "variant": "candidate",
+                "js_count": 24,
+                "js_bytes": 1358885,
+                "css_bytes": 386817,
+                "js_gzip": 386507
+              }
+            },
+            {
+              "kind": "V7_SAMPLE",
+              "data": {
+                "mode": "doodles",
+                "route": "/library/doodles",
+                "variant": "baseline",
+                "sample": 1,
+                "lcp": 3647.786,
+                "tbt": 89,
+                "cls": 0,
+                "fcp": 1523.893,
+                "performance": 89,
+                "accessibility": 100
+              }
+            },
+            {
+              "kind": "V7_SAMPLE",
+              "data": {
+                "mode": "doodles",
+                "route": "/library/doodles",
+                "variant": "candidate",
+                "sample": 1,
+                "lcp": 3649.2468,
+                "tbt": 92,
+                "cls": 0,
+                "fcp": 1524.6234,
+                "performance": 89,
+                "accessibility": 100
+              }
+            },
+            {
+              "kind": "V7_SAMPLE",
+              "data": {
+                "mode": "doodles",
+                "route": "/library/doodles",
+                "variant": "candidate",
+                "sample": 2,
+                "lcp": 3624.016400000001,
+                "tbt": 96,
+                "cls": 0,
+                "fcp": 1512.0082000000002,
+                "performance": 89,
+                "accessibility": 100
+              }
+            },
+            {
+              "kind": "V7_SAMPLE",
+              "data": {
+                "mode": "doodles",
+                "route": "/library/doodles",
+                "variant": "baseline",
+                "sample": 2,
+                "lcp": 3042.8403,
+                "tbt": 41.5,
+                "cls": 0,
+                "fcp": 1514.2801,
+                "performance": 94,
+                "accessibility": 100
+              }
+            },
+            {
+              "kind": "V7_SAMPLE",
+              "data": {
+                "mode": "doodles",
+                "route": "/library/doodles",
+                "variant": "baseline",
+                "sample": 3,
+                "lcp": 3037.1829,
+                "tbt": 42,
+                "cls": 0,
+                "fcp": 1512.3943,
+                "performance": 94,
+                "accessibility": 100
+              }
+            },
+            {
+              "kind": "V7_SAMPLE",
+              "data": {
+                "mode": "doodles",
+                "route": "/library/doodles",
+                "variant": "candidate",
+                "sample": 3,
+                "lcp": 3345.36825,
+                "tbt": 80.46317500000032,
+                "cls": 0,
+                "fcp": 1518.1473,
+                "performance": 91,
+                "accessibility": 100
+              }
+            },
+            {
+              "kind": "V7_SAMPLE",
+              "data": {
+                "mode": "doodles",
+                "route": "/library/doodles",
+                "variant": "candidate",
+                "sample": 4,
+                "lcp": 3630.811400000001,
+                "tbt": 94,
+                "cls": 0,
+                "fcp": 1515.4057,
+                "performance": 89,
+                "accessibility": 100
+              }
+            },
+            {
+              "kind": "V7_SAMPLE",
+              "data": {
+                "mode": "doodles",
+                "route": "/library/doodles",
+                "variant": "baseline",
+                "sample": 4,
+                "lcp": 3634.5682,
+                "tbt": 88,
+                "cls": 0,
+                "fcp": 1517.2841,
+                "performance": 89,
+                "accessibility": 100
+              }
+            },
+            {
+              "kind": "V7_SAMPLE",
+              "data": {
+                "mode": "doodles",
+                "route": "/library/doodles",
+                "variant": "baseline",
+                "sample": 5,
+                "lcp": 3620.6076,
+                "tbt": 102,
+                "cls": 0,
+                "fcp": 1510.3038,
+                "performance": 89,
+                "accessibility": 100
+              }
+            },
+            {
+              "kind": "V7_SAMPLE",
+              "data": {
+                "mode": "doodles",
+                "route": "/library/doodles",
+                "variant": "candidate",
+                "sample": 5,
+                "lcp": 3617.0694000000003,
+                "tbt": 65,
+                "cls": 0,
+                "fcp": 1508.5347,
+                "performance": 89,
+                "accessibility": 100
+              }
+            },
+            {
+              "kind": "V7_MEDIAN",
+              "data": {
+                "mode": "doodles",
+                "route": "/library/doodles",
+                "baseline": {
+                  "lcp": 3620.6076,
+                  "tbt": 88,
+                  "cls": 0,
+                  "fcp": 1514.2801,
+                  "performance": 89,
+                  "accessibility": 100
+                },
+                "candidate": {
+                  "lcp": 3624.016400000001,
+                  "tbt": 92,
+                  "cls": 0,
+                  "fcp": 1515.4057,
+                  "performance": 89,
+                  "accessibility": 100
+                },
+                "gain": false,
+                "guard": true,
+                "e2e": {
+                  "baseline": 0,
+                  "candidate": 0
+                },
+                "eligible": false
+              }
+            }
+          ],
+          "errors": []
+        },
+        {
+          "job": "paired (stamps)",
+          "job_id": 152243964832,
+          "conclusion": "success",
+          "records": [
+            {
+              "kind": "V7_BUNDLE",
+              "data": {
+                "mode": "stamps",
+                "variant": "baseline",
+                "js_count": 24,
+                "js_bytes": 1358885,
+                "css_bytes": 386817,
+                "js_gzip": 386507
+              }
+            },
+            {
+              "kind": "V7_BUNDLE",
+              "data": {
+                "mode": "stamps",
+                "variant": "candidate",
+                "js_count": 24,
+                "js_bytes": 1358885,
+                "css_bytes": 386817,
+                "js_gzip": 386507
+              }
+            },
+            {
+              "kind": "V7_SAMPLE",
+              "data": {
+                "mode": "stamps",
+                "route": "/library/stamps",
+                "variant": "baseline",
+                "sample": 1,
+                "lcp": 3056.1183,
+                "tbt": 25,
+                "cls": 0,
+                "fcp": 1518.7061,
+                "performance": 94,
+                "accessibility": 100
+              }
+            },
+            {
+              "kind": "V7_SAMPLE",
+              "data": {
+                "mode": "stamps",
+                "route": "/library/stamps",
+                "variant": "candidate",
+                "sample": 1,
+                "lcp": 3482.2224,
+                "tbt": 51,
+                "cls": 0,
+                "fcp": 1366.1112,
+                "performance": 91,
+                "accessibility": 100
+              }
+            },
+            {
+              "kind": "V7_SAMPLE",
+              "data": {
+                "mode": "stamps",
+                "route": "/library/stamps",
+                "variant": "candidate",
+                "sample": 2,
+                "lcp": 3032.8457500000004,
+                "tbt": 47.715425000000096,
+                "cls": 0,
+                "fcp": 1363.1383,
+                "performance": 94,
+                "accessibility": 100
+              }
+            },
+            {
+              "kind": "V7_SAMPLE",
+              "data": {
+                "mode": "stamps",
+                "route": "/library/stamps",
+                "variant": "baseline",
+                "sample": 2,
+                "lcp": 3029.2086,
+                "tbt": 24.5,
+                "cls": 0,
+                "fcp": 1509.7362,
+                "performance": 94,
+                "accessibility": 100
+              }
+            },
+            {
+              "kind": "V7_SAMPLE",
+              "data": {
+                "mode": "stamps",
+                "route": "/library/stamps",
+                "variant": "baseline",
+                "sample": 3,
+                "lcp": 3619.3716,
+                "tbt": 48,
+                "cls": 0,
+                "fcp": 1509.6857999999997,
+                "performance": 90,
+                "accessibility": 100
+              }
+            },
+            {
+              "kind": "V7_SAMPLE",
+              "data": {
+                "mode": "stamps",
+                "route": "/library/stamps",
+                "variant": "candidate",
+                "sample": 3,
+                "lcp": 3467.3768,
+                "tbt": 49,
+                "cls": 0,
+                "fcp": 1358.6884,
+                "performance": 91,
+                "accessibility": 100
+              }
+            },
+            {
+              "kind": "V7_SAMPLE",
+              "data": {
+                "mode": "stamps",
+                "route": "/library/stamps",
+                "variant": "candidate",
+                "sample": 4,
+                "lcp": 3467.2605999999996,
+                "tbt": 56,
+                "cls": 0,
+                "fcp": 1358.6303,
+                "performance": 91,
+                "accessibility": 100
+              }
+            },
+            {
+              "kind": "V7_SAMPLE",
+              "data": {
+                "mode": "stamps",
+                "route": "/library/stamps",
+                "variant": "baseline",
+                "sample": 4,
+                "lcp": 3033.1854,
+                "tbt": 25,
+                "cls": 0,
+                "fcp": 1511.0618,
+                "performance": 94,
+                "accessibility": 100
+              }
+            },
+            {
+              "kind": "V7_SAMPLE",
+              "data": {
+                "mode": "stamps",
+                "route": "/library/stamps",
+                "variant": "baseline",
+                "sample": 5,
+                "lcp": 3033.048,
+                "tbt": 26,
+                "cls": 0,
+                "fcp": 1511.016,
+                "performance": 94,
+                "accessibility": 100
+              }
+            },
+            {
+              "kind": "V7_SAMPLE",
+              "data": {
+                "mode": "stamps",
+                "route": "/library/stamps",
+                "variant": "candidate",
+                "sample": 5,
+                "lcp": 3466.744399999999,
+                "tbt": 51,
+                "cls": 0,
+                "fcp": 1358.3722,
+                "performance": 91,
+                "accessibility": 100
+              }
+            },
+            {
+              "kind": "V7_MEDIAN",
+              "data": {
+                "mode": "stamps",
+                "route": "/library/stamps",
+                "baseline": {
+                  "lcp": 3033.1854,
+                  "tbt": 25,
+                  "cls": 0,
+                  "fcp": 1511.016,
+                  "performance": 94,
+                  "accessibility": 100
+                },
+                "candidate": {
+                  "lcp": 3467.2605999999996,
+                  "tbt": 51,
+                  "cls": 0,
+                  "fcp": 1358.6884,
+                  "performance": 91,
+                  "accessibility": 100
+                },
+                "gain": false,
+                "guard": false,
+                "e2e": {
+                  "baseline": 0,
+                  "candidate": 0
+                },
+                "eligible": false
+              }
+            }
+          ],
+          "errors": []
+        },
+        {
+          "job": "paired (blocks)",
+          "job_id": 152243964923,
+          "conclusion": "success",
+          "records": [
+            {
+              "kind": "V7_BUNDLE",
+              "data": {
+                "mode": "blocks",
+                "variant": "baseline",
+                "js_count": 24,
+                "js_bytes": 1358885,
+                "css_bytes": 386817,
+                "js_gzip": 386507
+              }
+            },
+            {
+              "kind": "V7_BUNDLE",
+              "data": {
+                "mode": "blocks",
+                "variant": "candidate",
+                "js_count": 24,
+                "js_bytes": 1358885,
+                "css_bytes": 386817,
+                "js_gzip": 386507
+              }
+            },
+            {
+              "kind": "V7_SAMPLE",
+              "data": {
+                "mode": "blocks",
+                "route": "/library/blocks",
+                "variant": "baseline",
+                "sample": 1,
+                "lcp": 3061.3146,
+                "tbt": 34,
+                "cls": 0,
+                "fcp": 1520.4382,
+                "performance": 94,
+                "accessibility": 100
+              }
+            },
+            {
+              "kind": "V7_SAMPLE",
+              "data": {
+                "mode": "blocks",
+                "route": "/library/blocks",
+                "variant": "candidate",
+                "sample": 1,
+                "lcp": 3493.337400000001,
+                "tbt": 89,
+                "cls": 0,
+                "fcp": 1371.6687,
+                "performance": 90,
+                "accessibility": 100
+              }
+            },
+            {
+              "kind": "V7_SAMPLE",
+              "data": {
+                "mode": "blocks",
+                "route": "/library/blocks",
+                "variant": "candidate",
+                "sample": 2,
+                "lcp": 3475.865799999999,
+                "tbt": 86,
+                "cls": 0,
+                "fcp": 1362.9329,
+                "performance": 90,
+                "accessibility": 100
+              }
+            },
+            {
+              "kind": "V7_SAMPLE",
+              "data": {
+                "mode": "blocks",
+                "route": "/library/blocks",
+                "variant": "baseline",
+                "sample": 2,
+                "lcp": 3630.4773999999998,
+                "tbt": 96,
+                "cls": 0,
+                "fcp": 1515.2387,
+                "performance": 89,
+                "accessibility": 100
+              }
+            },
+            {
+              "kind": "V7_SAMPLE",
+              "data": {
+                "mode": "blocks",
+                "route": "/library/blocks",
+                "variant": "baseline",
+                "sample": 3,
+                "lcp": 3044.1924,
+                "tbt": 43.5,
+                "cls": 0,
+                "fcp": 1514.7308,
+                "performance": 94,
+                "accessibility": 100
+              }
+            },
+            {
+              "kind": "V7_SAMPLE",
+              "data": {
+                "mode": "blocks",
+                "route": "/library/blocks",
+                "variant": "candidate",
+                "sample": 3,
+                "lcp": 3033.46825,
+                "tbt": 83.65317499999992,
+                "cls": 0,
+                "fcp": 1363.3873,
+                "performance": 94,
+                "accessibility": 100
+              }
+            },
+            {
+              "kind": "V7_SAMPLE",
+              "data": {
+                "mode": "blocks",
+                "route": "/library/blocks",
+                "variant": "candidate",
+                "sample": 4,
+                "lcp": 3480.2960000000003,
+                "tbt": 85,
+                "cls": 0,
+                "fcp": 1365.148,
+                "performance": 90,
+                "accessibility": 100
+              }
+            },
+            {
+              "kind": "V7_SAMPLE",
+              "data": {
+                "mode": "blocks",
+                "route": "/library/blocks",
+                "variant": "baseline",
+                "sample": 4,
+                "lcp": 3037.3256999999994,
+                "tbt": 43.5,
+                "cls": 0,
+                "fcp": 1512.4419000000003,
+                "performance": 94,
+                "accessibility": 100
+              }
+            },
+            {
+              "kind": "V7_SAMPLE",
+              "data": {
+                "mode": "blocks",
+                "route": "/library/blocks",
+                "variant": "baseline",
+                "sample": 5,
+                "lcp": 3627.0427999999997,
+                "tbt": 99,
+                "cls": 0,
+                "fcp": 1513.5214,
+                "performance": 89,
+                "accessibility": 100
+              }
+            },
+            {
+              "kind": "V7_SAMPLE",
+              "data": {
+                "mode": "blocks",
+                "route": "/library/blocks",
+                "variant": "candidate",
+                "sample": 5,
+                "lcp": 3040.87675,
+                "tbt": 83.91232500000001,
+                "cls": 0,
+                "fcp": 1366.3507,
+                "performance": 94,
+                "accessibility": 100
+              }
+            },
+            {
+              "kind": "V7_MEDIAN",
+              "data": {
+                "mode": "blocks",
+                "route": "/library/blocks",
+                "baseline": {
+                  "lcp": 3061.3146,
+                  "tbt": 43.5,
+                  "cls": 0,
+                  "fcp": 1514.7308,
+                  "performance": 94,
+                  "accessibility": 100
+                },
+                "candidate": {
+                  "lcp": 3475.865799999999,
+                  "tbt": 85,
+                  "cls": 0,
+                  "fcp": 1365.148,
+                  "performance": 90,
+                  "accessibility": 100
+                },
+                "gain": false,
+                "guard": false,
+                "e2e": {
+                  "baseline": 0,
+                  "candidate": 0
+                },
+                "eligible": false
+              }
+            }
+          ],
+          "errors": []
+        },
+        {
+          "job": "paired (bloom)",
+          "job_id": 152243964967,
+          "conclusion": "success",
+          "records": [
+            {
+              "kind": "V7_BUNDLE",
+              "data": {
+                "mode": "bloom",
+                "variant": "baseline",
+                "js_count": 24,
+                "js_bytes": 1358885,
+                "css_bytes": 386817,
+                "js_gzip": 386507
+              }
+            },
+            {
+              "kind": "V7_BUNDLE",
+              "data": {
+                "mode": "bloom",
+                "variant": "candidate",
+                "js_count": 24,
+                "js_bytes": 1358885,
+                "css_bytes": 386817,
+                "js_gzip": 386507
+              }
+            },
+            {
+              "kind": "V7_SAMPLE",
+              "data": {
+                "mode": "bloom",
+                "route": "/library/bloom",
+                "variant": "baseline",
+                "sample": 1,
+                "lcp": 3632.331,
+                "tbt": 56,
+                "cls": 0,
+                "fcp": 1516.1655,
+                "performance": 90,
+                "accessibility": 100
+              }
+            },
+            {
+              "kind": "V7_SAMPLE",
+              "data": {
+                "mode": "bloom",
+                "route": "/library/bloom",
+                "variant": "candidate",
+                "sample": 1,
+                "lcp": 3491.604,
+                "tbt": 59,
+                "cls": 0,
+                "fcp": 1370.802,
+                "performance": 91,
+                "accessibility": 100
+              }
+            },
+            {
+              "kind": "V7_SAMPLE",
+              "data": {
+                "mode": "bloom",
+                "route": "/library/bloom",
+                "variant": "candidate",
+                "sample": 2,
+                "lcp": 3029.308499999999,
+                "tbt": 48.06915000000049,
+                "cls": 0,
+                "fcp": 1361.7234,
+                "performance": 94,
+                "accessibility": 100
+              }
+            },
+            {
+              "kind": "V7_SAMPLE",
+              "data": {
+                "mode": "bloom",
+                "route": "/library/bloom",
+                "variant": "baseline",
+                "sample": 2,
+                "lcp": 3619.0592,
+                "tbt": 57,
+                "cls": 0,
+                "fcp": 1509.5296,
+                "performance": 90,
+                "accessibility": 100
+              }
+            },
+            {
+              "kind": "V7_SAMPLE",
+              "data": {
+                "mode": "bloom",
+                "route": "/library/bloom",
+                "variant": "baseline",
+                "sample": 3,
+                "lcp": 3027.7098000000005,
+                "tbt": 28,
+                "cls": 0,
+                "fcp": 1509.2366,
+                "performance": 94,
+                "accessibility": 100
+              }
+            },
+            {
+              "kind": "V7_SAMPLE",
+              "data": {
+                "mode": "bloom",
+                "route": "/library/bloom",
+                "variant": "candidate",
+                "sample": 3,
+                "lcp": 3467.478600000001,
+                "tbt": 57,
+                "cls": 0,
+                "fcp": 1358.7393,
+                "performance": 91,
+                "accessibility": 100
+              }
+            },
+            {
+              "kind": "V7_SAMPLE",
+              "data": {
+                "mode": "bloom",
+                "route": "/library/bloom",
+                "variant": "candidate",
+                "sample": 4,
+                "lcp": 3480.062,
+                "tbt": 61,
+                "cls": 0,
+                "fcp": 1365.031,
+                "performance": 91,
+                "accessibility": 100
+              }
+            },
+            {
+              "kind": "V7_SAMPLE",
+              "data": {
+                "mode": "bloom",
+                "route": "/library/bloom",
+                "variant": "baseline",
+                "sample": 4,
+                "lcp": 3622.2338,
+                "tbt": 61,
+                "cls": 0,
+                "fcp": 1511.1169,
+                "performance": 90,
+                "accessibility": 100
+              }
+            },
+            {
+              "kind": "V7_SAMPLE",
+              "data": {
+                "mode": "bloom",
+                "route": "/library/bloom",
+                "variant": "baseline",
+                "sample": 5,
+                "lcp": 3618.1056,
+                "tbt": 61,
+                "cls": 0,
+                "fcp": 1509.0528,
+                "performance": 90,
+                "accessibility": 100
+              }
+            },
+            {
+              "kind": "V7_SAMPLE",
+              "data": {
+                "mode": "bloom",
+                "route": "/library/bloom",
+                "variant": "candidate",
+                "sample": 5,
+                "lcp": 3027.4532499999996,
+                "tbt": 52.25467499999991,
+                "cls": 0,
+                "fcp": 1360.9813,
+                "performance": 94,
+                "accessibility": 100
+              }
+            },
+            {
+              "kind": "V7_MEDIAN",
+              "data": {
+                "mode": "bloom",
+                "route": "/library/bloom",
+                "baseline": {
+                  "lcp": 3619.0592,
+                  "tbt": 57,
+                  "cls": 0,
+                  "fcp": 1509.5296,
+                  "performance": 90,
+                  "accessibility": 100
+                },
+                "candidate": {
+                  "lcp": 3467.478600000001,
+                  "tbt": 57,
+                  "cls": 0,
+                  "fcp": 1361.7234,
+                  "performance": 91,
+                  "accessibility": 100
+                },
+                "gain": false,
+                "guard": true,
+                "e2e": {
+                  "baseline": 0,
+                  "candidate": 0
+                },
+                "eligible": false
+              }
+            }
+          ],
+          "errors": []
+        }
+      ]
+    },
+    {
+      "run": 49457134361,
+      "jobs": [
+        {
+          "job": "analyze",
+          "job_id": 152244861282,
+          "conclusion": "success",
+          "records": [
+            {
+              "kind": "V7_STYLE_DIFF",
+              "data": {
+                "engine": "chromium",
+                "pack": "doodles",
+                "counts": {
+                  "fill": 4
+                },
+                "examples": [
+                  {
+                    "id": "bloom/chuckle",
+                    "index": 33,
+                    "property": "fill",
+                    "base": "url(\"#wf_R_bmhbsnpflb_-wash-0\")",
+                    "candidate": "url(\"#wf_R_bmlbsnpflb_-wash-0\")"
+                  },
+                  {
+                    "id": "bloom/chuckle",
+                    "index": 34,
+                    "property": "fill",
+                    "base": "url(\"#wf_R_bmhbsnpflb_-wash-1\")",
+                    "candidate": "url(\"#wf_R_bmlbsnpflb_-wash-1\")"
+                  },
+                  {
+                    "id": "bloom/chuckle",
+                    "index": 35,
+                    "property": "fill",
+                    "base": "url(\"#wf_R_bmhbsnpflb_-wash-2\")",
+                    "candidate": "url(\"#wf_R_bmlbsnpflb_-wash-2\")"
+                  },
+                  {
+                    "id": "bloom/chuckle",
+                    "index": 36,
+                    "property": "fill",
+                    "base": "url(\"#wf_R_bmhbsnpflb_-wash-3\")",
+                    "candidate": "url(\"#wf_R_bmlbsnpflb_-wash-3\")"
+                  }
+                ]
+              }
+            },
+            {
+              "kind": "V7_STYLE_DIFF",
+              "data": {
+                "engine": "chromium",
+                "pack": "blocks",
+                "counts": {
+                  "fill": 4
+                },
+                "examples": [
+                  {
+                    "id": "bloom/chuckle",
+                    "index": 33,
+                    "property": "fill",
+                    "base": "url(\"#wf_R_bmhbsnpflb_-wash-0\")",
+                    "candidate": "url(\"#wf_R_bmlbsnpflb_-wash-0\")"
+                  },
+                  {
+                    "id": "bloom/chuckle",
+                    "index": 34,
+                    "property": "fill",
+                    "base": "url(\"#wf_R_bmhbsnpflb_-wash-1\")",
+                    "candidate": "url(\"#wf_R_bmlbsnpflb_-wash-1\")"
+                  },
+                  {
+                    "id": "bloom/chuckle",
+                    "index": 35,
+                    "property": "fill",
+                    "base": "url(\"#wf_R_bmhbsnpflb_-wash-2\")",
+                    "candidate": "url(\"#wf_R_bmlbsnpflb_-wash-2\")"
+                  },
+                  {
+                    "id": "bloom/chuckle",
+                    "index": 36,
+                    "property": "fill",
+                    "base": "url(\"#wf_R_bmhbsnpflb_-wash-3\")",
+                    "candidate": "url(\"#wf_R_bmlbsnpflb_-wash-3\")"
+                  }
+                ]
+              }
+            },
+            {
+              "kind": "V7_STYLE_DIFF",
+              "data": {
+                "engine": "chromium",
+                "pack": "profiles",
+                "counts": {
+                  "fill": 4
+                },
+                "examples": [
+                  {
+                    "id": "bloom/chuckle",
+                    "index": 33,
+                    "property": "fill",
+                    "base": "url(\"#wf_R_bmhbsnpflb_-wash-0\")",
+                    "candidate": "url(\"#wf_R_bmlbsnpflb_-wash-0\")"
+                  },
+                  {
+                    "id": "bloom/chuckle",
+                    "index": 34,
+                    "property": "fill",
+                    "base": "url(\"#wf_R_bmhbsnpflb_-wash-1\")",
+                    "candidate": "url(\"#wf_R_bmlbsnpflb_-wash-1\")"
+                  },
+                  {
+                    "id": "bloom/chuckle",
+                    "index": 35,
+                    "property": "fill",
+                    "base": "url(\"#wf_R_bmhbsnpflb_-wash-2\")",
+                    "candidate": "url(\"#wf_R_bmlbsnpflb_-wash-2\")"
+                  },
+                  {
+                    "id": "bloom/chuckle",
+                    "index": 36,
+                    "property": "fill",
+                    "base": "url(\"#wf_R_bmhbsnpflb_-wash-3\")",
+                    "candidate": "url(\"#wf_R_bmlbsnpflb_-wash-3\")"
+                  }
+                ]
+              }
+            },
+            {
+              "kind": "V7_STYLE_DIFF",
+              "data": {
+                "engine": "chromium",
+                "pack": "bloom",
+                "counts": {
+                  "fill": 31
+                },
+                "examples": [
+                  {
+                    "id": "bloom/chuckle",
+                    "index": 34,
+                    "property": "fill",
+                    "base": "url(\"#wf_R_26ihbsnpflb_-wash-0\")",
+                    "candidate": "url(\"#wf_R_26ilbsnpflb_-wash-0\")"
+                  },
+                  {
+                    "id": "bloom/chuckle",
+                    "index": 35,
+                    "property": "fill",
+                    "base": "url(\"#wf_R_26ihbsnpflb_-wash-1\")",
+                    "candidate": "url(\"#wf_R_26ilbsnpflb_-wash-1\")"
+                  },
+                  {
+                    "id": "bloom/chuckle",
+                    "index": 36,
+                    "property": "fill",
+                    "base": "url(\"#wf_R_26ihbsnpflb_-wash-2\")",
+                    "candidate": "url(\"#wf_R_26ilbsnpflb_-wash-2\")"
+                  },
+                  {
+                    "id": "bloom/chuckle",
+                    "index": 37,
+                    "property": "fill",
+                    "base": "url(\"#wf_R_26ihbsnpflb_-wash-3\")",
+                    "candidate": "url(\"#wf_R_26ilbsnpflb_-wash-3\")"
+                  },
+                  {
+                    "id": "bloom/peeking",
+                    "index": 34,
+                    "property": "fill",
+                    "base": "url(\"#wf_R_2aihbsnpflb_-wash-0\")",
+                    "candidate": "url(\"#wf_R_2ailbsnpflb_-wash-0\")"
+                  },
+                  {
+                    "id": "bloom/peeking",
+                    "index": 35,
+                    "property": "fill",
+                    "base": "url(\"#wf_R_2aihbsnpflb_-wash-1\")",
+                    "candidate": "url(\"#wf_R_2ailbsnpflb_-wash-1\")"
+                  },
+                  {
+                    "id": "bloom/peeking",
+                    "index": 36,
+                    "property": "fill",
+                    "base": "url(\"#wf_R_2aihbsnpflb_-wash-2\")",
+                    "candidate": "url(\"#wf_R_2ailbsnpflb_-wash-2\")"
+                  },
+                  {
+                    "id": "bloom/peeking",
+                    "index": 37,
+                    "property": "fill",
+                    "base": "url(\"#wf_R_2aihbsnpflb_-wash-3\")",
+                    "candidate": "url(\"#wf_R_2ailbsnpflb_-wash-3\")"
+                  },
+                  {
+                    "id": "bloom/drowsy",
+                    "index": 34,
+                    "property": "fill",
+                    "base": "url(\"#wf_R_2eihbsnpflb_-wash-0\")",
+                    "candidate": "url(\"#wf_R_2eilbsnpflb_-wash-0\")"
+                  },
+                  {
+                    "id": "bloom/drowsy",
+                    "index": 35,
+                    "property": "fill",
+                    "base": "url(\"#wf_R_2eihbsnpflb_-wash-1\")",
+                    "candidate": "url(\"#wf_R_2eilbsnpflb_-wash-1\")"
+                  },
+                  {
+                    "id": "bloom/drowsy",
+                    "index": 36,
+                    "property": "fill",
+                    "base": "url(\"#wf_R_2eihbsnpflb_-wash-2\")",
+                    "candidate": "url(\"#wf_R_2eilbsnpflb_-wash-2\")"
+                  },
+                  {
+                    "id": "bloom/drowsy",
+                    "index": 37,
+                    "property": "fill",
+                    "base": "url(\"#wf_R_2eihbsnpflb_-wash-3\")",
+                    "candidate": "url(\"#wf_R_2eilbsnpflb_-wash-3\")"
+                  }
+                ]
+              }
+            },
+            {
+              "kind": "V7_STYLE_DIFF",
+              "data": {
+                "engine": "chromium",
+                "pack": "stamps",
+                "counts": {
+                  "fill": 4
+                },
+                "examples": [
+                  {
+                    "id": "bloom/chuckle",
+                    "index": 33,
+                    "property": "fill",
+                    "base": "url(\"#wf_R_cmhbsnpflb_-wash-0\")",
+                    "candidate": "url(\"#wf_R_cmlbsnpflb_-wash-0\")"
+                  },
+                  {
+                    "id": "bloom/chuckle",
+                    "index": 34,
+                    "property": "fill",
+                    "base": "url(\"#wf_R_cmhbsnpflb_-wash-1\")",
+                    "candidate": "url(\"#wf_R_cmlbsnpflb_-wash-1\")"
+                  },
+                  {
+                    "id": "bloom/chuckle",
+                    "index": 35,
+                    "property": "fill",
+                    "base": "url(\"#wf_R_cmhbsnpflb_-wash-2\")",
+                    "candidate": "url(\"#wf_R_cmlbsnpflb_-wash-2\")"
+                  },
+                  {
+                    "id": "bloom/chuckle",
+                    "index": 36,
+                    "property": "fill",
+                    "base": "url(\"#wf_R_cmhbsnpflb_-wash-3\")",
+                    "candidate": "url(\"#wf_R_cmlbsnpflb_-wash-3\")"
+                  }
+                ]
+              }
+            },
+            {
+              "kind": "V7_STYLE_DIFF",
+              "data": {
+                "engine": "chromium",
+                "pack": "pixels",
+                "counts": {
+                  "fill": 4
+                },
+                "examples": [
+                  {
+                    "id": "bloom/chuckle",
+                    "index": 33,
+                    "property": "fill",
+                    "base": "url(\"#wf_R_cmhbsnpflb_-wash-0\")",
+                    "candidate": "url(\"#wf_R_cmlbsnpflb_-wash-0\")"
+                  },
+                  {
+                    "id": "bloom/chuckle",
+                    "index": 34,
+                    "property": "fill",
+                    "base": "url(\"#wf_R_cmhbsnpflb_-wash-1\")",
+                    "candidate": "url(\"#wf_R_cmlbsnpflb_-wash-1\")"
+                  },
+                  {
+                    "id": "bloom/chuckle",
+                    "index": 35,
+                    "property": "fill",
+                    "base": "url(\"#wf_R_cmhbsnpflb_-wash-2\")",
+                    "candidate": "url(\"#wf_R_cmlbsnpflb_-wash-2\")"
+                  },
+                  {
+                    "id": "bloom/chuckle",
+                    "index": 36,
+                    "property": "fill",
+                    "base": "url(\"#wf_R_cmhbsnpflb_-wash-3\")",
+                    "candidate": "url(\"#wf_R_cmlbsnpflb_-wash-3\")"
+                  }
+                ]
+              }
+            },
+            {
+              "kind": "V7_STYLE_DIFF",
+              "data": {
+                "engine": "firefox",
+                "pack": "doodles",
+                "counts": {
+                  "fill": 4
+                },
+                "examples": [
+                  {
+                    "id": "bloom/chuckle",
+                    "index": 33,
+                    "property": "fill",
+                    "base": "url(\"#wf_R_bmhbsnpflb_-wash-0\")",
+                    "candidate": "url(\"#wf_R_bmlbsnpflb_-wash-0\")"
+                  },
+                  {
+                    "id": "bloom/chuckle",
+                    "index": 34,
+                    "property": "fill",
+                    "base": "url(\"#wf_R_bmhbsnpflb_-wash-1\")",
+                    "candidate": "url(\"#wf_R_bmlbsnpflb_-wash-1\")"
+                  },
+                  {
+                    "id": "bloom/chuckle",
+                    "index": 35,
+                    "property": "fill",
+                    "base": "url(\"#wf_R_bmhbsnpflb_-wash-2\")",
+                    "candidate": "url(\"#wf_R_bmlbsnpflb_-wash-2\")"
+                  },
+                  {
+                    "id": "bloom/chuckle",
+                    "index": 36,
+                    "property": "fill",
+                    "base": "url(\"#wf_R_bmhbsnpflb_-wash-3\")",
+                    "candidate": "url(\"#wf_R_bmlbsnpflb_-wash-3\")"
+                  }
+                ]
+              }
+            },
+            {
+              "kind": "V7_STYLE_DIFF",
+              "data": {
+                "engine": "firefox",
+                "pack": "blocks",
+                "counts": {
+                  "fill": 4
+                },
+                "examples": [
+                  {
+                    "id": "bloom/chuckle",
+                    "index": 33,
+                    "property": "fill",
+                    "base": "url(\"#wf_R_bmhbsnpflb_-wash-0\")",
+                    "candidate": "url(\"#wf_R_bmlbsnpflb_-wash-0\")"
+                  },
+                  {
+                    "id": "bloom/chuckle",
+                    "index": 34,
+                    "property": "fill",
+                    "base": "url(\"#wf_R_bmhbsnpflb_-wash-1\")",
+                    "candidate": "url(\"#wf_R_bmlbsnpflb_-wash-1\")"
+                  },
+                  {
+                    "id": "bloom/chuckle",
+                    "index": 35,
+                    "property": "fill",
+                    "base": "url(\"#wf_R_bmhbsnpflb_-wash-2\")",
+                    "candidate": "url(\"#wf_R_bmlbsnpflb_-wash-2\")"
+                  },
+                  {
+                    "id": "bloom/chuckle",
+                    "index": 36,
+                    "property": "fill",
+                    "base": "url(\"#wf_R_bmhbsnpflb_-wash-3\")",
+                    "candidate": "url(\"#wf_R_bmlbsnpflb_-wash-3\")"
+                  }
+                ]
+              }
+            },
+            {
+              "kind": "V7_STYLE_DIFF",
+              "data": {
+                "engine": "firefox",
+                "pack": "profiles",
+                "counts": {
+                  "fill": 4
+                },
+                "examples": [
+                  {
+                    "id": "bloom/chuckle",
+                    "index": 33,
+                    "property": "fill",
+                    "base": "url(\"#wf_R_bmhbsnpflb_-wash-0\")",
+                    "candidate": "url(\"#wf_R_bmlbsnpflb_-wash-0\")"
+                  },
+                  {
+                    "id": "bloom/chuckle",
+                    "index": 34,
+                    "property": "fill",
+                    "base": "url(\"#wf_R_bmhbsnpflb_-wash-1\")",
+                    "candidate": "url(\"#wf_R_bmlbsnpflb_-wash-1\")"
+                  },
+                  {
+                    "id": "bloom/chuckle",
+                    "index": 35,
+                    "property": "fill",
+                    "base": "url(\"#wf_R_bmhbsnpflb_-wash-2\")",
+                    "candidate": "url(\"#wf_R_bmlbsnpflb_-wash-2\")"
+                  },
+                  {
+                    "id": "bloom/chuckle",
+                    "index": 36,
+                    "property": "fill",
+                    "base": "url(\"#wf_R_bmhbsnpflb_-wash-3\")",
+                    "candidate": "url(\"#wf_R_bmlbsnpflb_-wash-3\")"
+                  }
+                ]
+              }
+            },
+            {
+              "kind": "V7_STYLE_DIFF",
+              "data": {
+                "engine": "firefox",
+                "pack": "bloom",
+                "counts": {
+                  "fill": 31
+                },
+                "examples": [
+                  {
+                    "id": "bloom/chuckle",
+                    "index": 34,
+                    "property": "fill",
+                    "base": "url(\"#wf_R_26ihbsnpflb_-wash-0\")",
+                    "candidate": "url(\"#wf_R_26ilbsnpflb_-wash-0\")"
+                  },
+                  {
+                    "id": "bloom/chuckle",
+                    "index": 35,
+                    "property": "fill",
+                    "base": "url(\"#wf_R_26ihbsnpflb_-wash-1\")",
+                    "candidate": "url(\"#wf_R_26ilbsnpflb_-wash-1\")"
+                  },
+                  {
+                    "id": "bloom/chuckle",
+                    "index": 36,
+                    "property": "fill",
+                    "base": "url(\"#wf_R_26ihbsnpflb_-wash-2\")",
+                    "candidate": "url(\"#wf_R_26ilbsnpflb_-wash-2\")"
+                  },
+                  {
+                    "id": "bloom/chuckle",
+                    "index": 37,
+                    "property": "fill",
+                    "base": "url(\"#wf_R_26ihbsnpflb_-wash-3\")",
+                    "candidate": "url(\"#wf_R_26ilbsnpflb_-wash-3\")"
+                  },
+                  {
+                    "id": "bloom/peeking",
+                    "index": 34,
+                    "property": "fill",
+                    "base": "url(\"#wf_R_2aihbsnpflb_-wash-0\")",
+                    "candidate": "url(\"#wf_R_2ailbsnpflb_-wash-0\")"
+                  },
+                  {
+                    "id": "bloom/peeking",
+                    "index": 35,
+                    "property": "fill",
+                    "base": "url(\"#wf_R_2aihbsnpflb_-wash-1\")",
+                    "candidate": "url(\"#wf_R_2ailbsnpflb_-wash-1\")"
+                  },
+                  {
+                    "id": "bloom/peeking",
+                    "index": 36,
+                    "property": "fill",
+                    "base": "url(\"#wf_R_2aihbsnpflb_-wash-2\")",
+                    "candidate": "url(\"#wf_R_2ailbsnpflb_-wash-2\")"
+                  },
+                  {
+                    "id": "bloom/peeking",
+                    "index": 37,
+                    "property": "fill",
+                    "base": "url(\"#wf_R_2aihbsnpflb_-wash-3\")",
+                    "candidate": "url(\"#wf_R_2ailbsnpflb_-wash-3\")"
+                  },
+                  {
+                    "id": "bloom/drowsy",
+                    "index": 34,
+                    "property": "fill",
+                    "base": "url(\"#wf_R_2eihbsnpflb_-wash-0\")",
+                    "candidate": "url(\"#wf_R_2eilbsnpflb_-wash-0\")"
+                  },
+                  {
+                    "id": "bloom/drowsy",
+                    "index": 35,
+                    "property": "fill",
+                    "base": "url(\"#wf_R_2eihbsnpflb_-wash-1\")",
+                    "candidate": "url(\"#wf_R_2eilbsnpflb_-wash-1\")"
+                  },
+                  {
+                    "id": "bloom/drowsy",
+                    "index": 36,
+                    "property": "fill",
+                    "base": "url(\"#wf_R_2eihbsnpflb_-wash-2\")",
+                    "candidate": "url(\"#wf_R_2eilbsnpflb_-wash-2\")"
+                  },
+                  {
+                    "id": "bloom/drowsy",
+                    "index": 37,
+                    "property": "fill",
+                    "base": "url(\"#wf_R_2eihbsnpflb_-wash-3\")",
+                    "candidate": "url(\"#wf_R_2eilbsnpflb_-wash-3\")"
+                  }
+                ]
+              }
+            },
+            {
+              "kind": "V7_STYLE_DIFF",
+              "data": {
+                "engine": "firefox",
+                "pack": "stamps",
+                "counts": {
+                  "fill": 4
+                },
+                "examples": [
+                  {
+                    "id": "bloom/chuckle",
+                    "index": 33,
+                    "property": "fill",
+                    "base": "url(\"#wf_R_cmhbsnpflb_-wash-0\")",
+                    "candidate": "url(\"#wf_R_cmlbsnpflb_-wash-0\")"
+                  },
+                  {
+                    "id": "bloom/chuckle",
+                    "index": 34,
+                    "property": "fill",
+                    "base": "url(\"#wf_R_cmhbsnpflb_-wash-1\")",
+                    "candidate": "url(\"#wf_R_cmlbsnpflb_-wash-1\")"
+                  },
+                  {
+                    "id": "bloom/chuckle",
+                    "index": 35,
+                    "property": "fill",
+                    "base": "url(\"#wf_R_cmhbsnpflb_-wash-2\")",
+                    "candidate": "url(\"#wf_R_cmlbsnpflb_-wash-2\")"
+                  },
+                  {
+                    "id": "bloom/chuckle",
+                    "index": 36,
+                    "property": "fill",
+                    "base": "url(\"#wf_R_cmhbsnpflb_-wash-3\")",
+                    "candidate": "url(\"#wf_R_cmlbsnpflb_-wash-3\")"
+                  }
+                ]
+              }
+            },
+            {
+              "kind": "V7_STYLE_DIFF",
+              "data": {
+                "engine": "firefox",
+                "pack": "pixels",
+                "counts": {
+                  "fill": 4
+                },
+                "examples": [
+                  {
+                    "id": "bloom/chuckle",
+                    "index": 33,
+                    "property": "fill",
+                    "base": "url(\"#wf_R_cmhbsnpflb_-wash-0\")",
+                    "candidate": "url(\"#wf_R_cmlbsnpflb_-wash-0\")"
+                  },
+                  {
+                    "id": "bloom/chuckle",
+                    "index": 34,
+                    "property": "fill",
+                    "base": "url(\"#wf_R_cmhbsnpflb_-wash-1\")",
+                    "candidate": "url(\"#wf_R_cmlbsnpflb_-wash-1\")"
+                  },
+                  {
+                    "id": "bloom/chuckle",
+                    "index": 35,
+                    "property": "fill",
+                    "base": "url(\"#wf_R_cmhbsnpflb_-wash-2\")",
+                    "candidate": "url(\"#wf_R_cmlbsnpflb_-wash-2\")"
+                  },
+                  {
+                    "id": "bloom/chuckle",
+                    "index": 36,
+                    "property": "fill",
+                    "base": "url(\"#wf_R_cmhbsnpflb_-wash-3\")",
+                    "candidate": "url(\"#wf_R_cmlbsnpflb_-wash-3\")"
+                  }
+                ]
+              }
+            },
+            {
+              "kind": "V7_STYLE_DIFF",
+              "data": {
+                "engine": "webkit",
+                "pack": "doodles",
+                "counts": {
+                  "fill": 4
+                },
+                "examples": [
+                  {
+                    "id": "bloom/chuckle",
+                    "index": 33,
+                    "property": "fill",
+                    "base": "url(\"#wf_R_bmhbsnpflb_-wash-0\")",
+                    "candidate": "url(\"#wf_R_bmlbsnpflb_-wash-0\")"
+                  },
+                  {
+                    "id": "bloom/chuckle",
+                    "index": 34,
+                    "property": "fill",
+                    "base": "url(\"#wf_R_bmhbsnpflb_-wash-1\")",
+                    "candidate": "url(\"#wf_R_bmlbsnpflb_-wash-1\")"
+                  },
+                  {
+                    "id": "bloom/chuckle",
+                    "index": 35,
+                    "property": "fill",
+                    "base": "url(\"#wf_R_bmhbsnpflb_-wash-2\")",
+                    "candidate": "url(\"#wf_R_bmlbsnpflb_-wash-2\")"
+                  },
+                  {
+                    "id": "bloom/chuckle",
+                    "index": 36,
+                    "property": "fill",
+                    "base": "url(\"#wf_R_bmhbsnpflb_-wash-3\")",
+                    "candidate": "url(\"#wf_R_bmlbsnpflb_-wash-3\")"
+                  }
+                ]
+              }
+            },
+            {
+              "kind": "V7_STYLE_DIFF",
+              "data": {
+                "engine": "webkit",
+                "pack": "blocks",
+                "counts": {
+                  "fill": 4
+                },
+                "examples": [
+                  {
+                    "id": "bloom/chuckle",
+                    "index": 33,
+                    "property": "fill",
+                    "base": "url(\"#wf_R_bmhbsnpflb_-wash-0\")",
+                    "candidate": "url(\"#wf_R_bmlbsnpflb_-wash-0\")"
+                  },
+                  {
+                    "id": "bloom/chuckle",
+                    "index": 34,
+                    "property": "fill",
+                    "base": "url(\"#wf_R_bmhbsnpflb_-wash-1\")",
+                    "candidate": "url(\"#wf_R_bmlbsnpflb_-wash-1\")"
+                  },
+                  {
+                    "id": "bloom/chuckle",
+                    "index": 35,
+                    "property": "fill",
+                    "base": "url(\"#wf_R_bmhbsnpflb_-wash-2\")",
+                    "candidate": "url(\"#wf_R_bmlbsnpflb_-wash-2\")"
+                  },
+                  {
+                    "id": "bloom/chuckle",
+                    "index": 36,
+                    "property": "fill",
+                    "base": "url(\"#wf_R_bmhbsnpflb_-wash-3\")",
+                    "candidate": "url(\"#wf_R_bmlbsnpflb_-wash-3\")"
+                  }
+                ]
+              }
+            },
+            {
+              "kind": "V7_STYLE_DIFF",
+              "data": {
+                "engine": "webkit",
+                "pack": "profiles",
+                "counts": {
+                  "animationName": 20,
+                  "animationDuration": 20,
+                  "animationTimingFunction": 5,
+                  "fill": 4
+                },
+                "examples": [
+                  {
+                    "id": "profiles/bald-moustache",
+                    "index": 8,
+                    "property": "animationName",
+                    "base": "pa-bald-moustache-brow",
+                    "candidate": "pa-reaction-delight-brow"
+                  },
+                  {
+                    "id": "profiles/bald-moustache",
+                    "index": 8,
+                    "property": "animationDuration",
+                    "base": "4.46s",
+                    "candidate": "0.98s"
+                  },
+                  {
+                    "id": "profiles/bald-moustache",
+                    "index": 10,
+                    "property": "animationName",
+                    "base": "pa-bald-moustache-eye",
+                    "candidate": "pa-reaction-delight-eye"
+                  },
+                  {
+                    "id": "profiles/bald-moustache",
+                    "index": 10,
+                    "property": "animationDuration",
+                    "base": "4.46s",
+                    "candidate": "0.98s"
+                  },
+                  {
+                    "id": "profiles/bald-moustache",
+                    "index": 13,
+                    "property": "animationName",
+                    "base": "pa-bald-moustache-lid",
+                    "candidate": "none"
+                  },
+                  {
+                    "id": "profiles/bald-moustache",
+                    "index": 13,
+                    "property": "animationDuration",
+                    "base": "4.46s",
+                    "candidate": "0s"
+                  },
+                  {
+                    "id": "profiles/bald-moustache",
+                    "index": 13,
+                    "property": "animationTimingFunction",
+                    "base": "cubic-bezier(0.42, 0, 0.35, 1)",
+                    "candidate": "ease"
+                  },
+                  {
+                    "id": "profiles/bald-moustache",
+                    "index": 15,
+                    "property": "animationName",
+                    "base": "pa-bald-moustache-smile",
+                    "candidate": "pa-reaction-delight-smile"
+                  },
+                  {
+                    "id": "profiles/bald-moustache",
+                    "index": 15,
+                    "property": "animationDuration",
+                    "base": "4.46s",
+                    "candidate": "0.98s"
+                  },
+                  {
+                    "id": "profiles/floppy-dog",
+                    "index": 8,
+                    "property": "animationName",
+                    "base": "pa-reaction-delight-eye",
+                    "candidate": "pa-floppy-dog-eye"
+                  },
+                  {
+                    "id": "profiles/floppy-dog",
+                    "index": 8,
+                    "property": "animationDuration",
+                    "base": "0.98s",
+                    "candidate": "3.7s"
+                  },
+                  {
+                    "id": "profiles/floppy-dog",
+                    "index": 11,
+                    "property": "animationName",
+                    "base": "none",
+                    "candidate": "pa-floppy-dog-lid"
+                  }
+                ]
+              }
+            },
+            {
+              "kind": "V7_STYLE_DIFF",
+              "data": {
+                "engine": "webkit",
+                "pack": "bloom",
+                "counts": {
+                  "fill": 31
+                },
+                "examples": [
+                  {
+                    "id": "bloom/chuckle",
+                    "index": 34,
+                    "property": "fill",
+                    "base": "url(\"#wf_R_26ihbsnpflb_-wash-0\")",
+                    "candidate": "url(\"#wf_R_26ilbsnpflb_-wash-0\")"
+                  },
+                  {
+                    "id": "bloom/chuckle",
+                    "index": 35,
+                    "property": "fill",
+                    "base": "url(\"#wf_R_26ihbsnpflb_-wash-1\")",
+                    "candidate": "url(\"#wf_R_26ilbsnpflb_-wash-1\")"
+                  },
+                  {
+                    "id": "bloom/chuckle",
+                    "index": 36,
+                    "property": "fill",
+                    "base": "url(\"#wf_R_26ihbsnpflb_-wash-2\")",
+                    "candidate": "url(\"#wf_R_26ilbsnpflb_-wash-2\")"
+                  },
+                  {
+                    "id": "bloom/chuckle",
+                    "index": 37,
+                    "property": "fill",
+                    "base": "url(\"#wf_R_26ihbsnpflb_-wash-3\")",
+                    "candidate": "url(\"#wf_R_26ilbsnpflb_-wash-3\")"
+                  },
+                  {
+                    "id": "bloom/peeking",
+                    "index": 34,
+                    "property": "fill",
+                    "base": "url(\"#wf_R_2aihbsnpflb_-wash-0\")",
+                    "candidate": "url(\"#wf_R_2ailbsnpflb_-wash-0\")"
+                  },
+                  {
+                    "id": "bloom/peeking",
+                    "index": 35,
+                    "property": "fill",
+                    "base": "url(\"#wf_R_2aihbsnpflb_-wash-1\")",
+                    "candidate": "url(\"#wf_R_2ailbsnpflb_-wash-1\")"
+                  },
+                  {
+                    "id": "bloom/peeking",
+                    "index": 36,
+                    "property": "fill",
+                    "base": "url(\"#wf_R_2aihbsnpflb_-wash-2\")",
+                    "candidate": "url(\"#wf_R_2ailbsnpflb_-wash-2\")"
+                  },
+                  {
+                    "id": "bloom/peeking",
+                    "index": 37,
+                    "property": "fill",
+                    "base": "url(\"#wf_R_2aihbsnpflb_-wash-3\")",
+                    "candidate": "url(\"#wf_R_2ailbsnpflb_-wash-3\")"
+                  },
+                  {
+                    "id": "bloom/drowsy",
+                    "index": 34,
+                    "property": "fill",
+                    "base": "url(\"#wf_R_2eihbsnpflb_-wash-0\")",
+                    "candidate": "url(\"#wf_R_2eilbsnpflb_-wash-0\")"
+                  },
+                  {
+                    "id": "bloom/drowsy",
+                    "index": 35,
+                    "property": "fill",
+                    "base": "url(\"#wf_R_2eihbsnpflb_-wash-1\")",
+                    "candidate": "url(\"#wf_R_2eilbsnpflb_-wash-1\")"
+                  },
+                  {
+                    "id": "bloom/drowsy",
+                    "index": 36,
+                    "property": "fill",
+                    "base": "url(\"#wf_R_2eihbsnpflb_-wash-2\")",
+                    "candidate": "url(\"#wf_R_2eilbsnpflb_-wash-2\")"
+                  },
+                  {
+                    "id": "bloom/drowsy",
+                    "index": 37,
+                    "property": "fill",
+                    "base": "url(\"#wf_R_2eihbsnpflb_-wash-3\")",
+                    "candidate": "url(\"#wf_R_2eilbsnpflb_-wash-3\")"
+                  }
+                ]
+              }
+            },
+            {
+              "kind": "V7_STYLE_DIFF",
+              "data": {
+                "engine": "webkit",
+                "pack": "stamps",
+                "counts": {
+                  "fill": 4
+                },
+                "examples": [
+                  {
+                    "id": "bloom/chuckle",
+                    "index": 33,
+                    "property": "fill",
+                    "base": "url(\"#wf_R_cmhbsnpflb_-wash-0\")",
+                    "candidate": "url(\"#wf_R_cmlbsnpflb_-wash-0\")"
+                  },
+                  {
+                    "id": "bloom/chuckle",
+                    "index": 34,
+                    "property": "fill",
+                    "base": "url(\"#wf_R_cmhbsnpflb_-wash-1\")",
+                    "candidate": "url(\"#wf_R_cmlbsnpflb_-wash-1\")"
+                  },
+                  {
+                    "id": "bloom/chuckle",
+                    "index": 35,
+                    "property": "fill",
+                    "base": "url(\"#wf_R_cmhbsnpflb_-wash-2\")",
+                    "candidate": "url(\"#wf_R_cmlbsnpflb_-wash-2\")"
+                  },
+                  {
+                    "id": "bloom/chuckle",
+                    "index": 36,
+                    "property": "fill",
+                    "base": "url(\"#wf_R_cmhbsnpflb_-wash-3\")",
+                    "candidate": "url(\"#wf_R_cmlbsnpflb_-wash-3\")"
+                  }
+                ]
+              }
+            },
+            {
+              "kind": "V7_STYLE_DIFF",
+              "data": {
+                "engine": "webkit",
+                "pack": "pixels",
+                "counts": {
+                  "fill": 4
+                },
+                "examples": [
+                  {
+                    "id": "bloom/chuckle",
+                    "index": 33,
+                    "property": "fill",
+                    "base": "url(\"#wf_R_cmhbsnpflb_-wash-0\")",
+                    "candidate": "url(\"#wf_R_cmlbsnpflb_-wash-0\")"
+                  },
+                  {
+                    "id": "bloom/chuckle",
+                    "index": 34,
+                    "property": "fill",
+                    "base": "url(\"#wf_R_cmhbsnpflb_-wash-1\")",
+                    "candidate": "url(\"#wf_R_cmlbsnpflb_-wash-1\")"
+                  },
+                  {
+                    "id": "bloom/chuckle",
+                    "index": 35,
+                    "property": "fill",
+                    "base": "url(\"#wf_R_cmhbsnpflb_-wash-2\")",
+                    "candidate": "url(\"#wf_R_cmlbsnpflb_-wash-2\")"
+                  },
+                  {
+                    "id": "bloom/chuckle",
+                    "index": 36,
+                    "property": "fill",
+                    "base": "url(\"#wf_R_cmhbsnpflb_-wash-3\")",
+                    "candidate": "url(\"#wf_R_cmlbsnpflb_-wash-3\")"
+                  }
+                ]
+              }
+            }
+          ],
+          "errors": []
+        }
+      ]
     }
   ]
 }
