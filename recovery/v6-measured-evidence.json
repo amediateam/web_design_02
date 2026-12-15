@@ -5084,6 +5084,576 @@
           }
         }
       ]
+    },
+    {
+      "run": 49447136894,
+      "job": "paired",
+      "job_id": 152211111491,
+      "conclusion": "success",
+      "records": [
+        {
+          "kind": "V6_BUNDLE",
+          "data": {
+            "mode": "font",
+            "variant": "baseline",
+            "js_count": 24,
+            "js_bytes": 1358885,
+            "css_bytes": 386817,
+            "js_gzip": 386507
+          }
+        },
+        {
+          "kind": "V6_BUNDLE",
+          "data": {
+            "mode": "font",
+            "variant": "candidate",
+            "js_count": 24,
+            "js_bytes": 1358885,
+            "css_bytes": 386815,
+            "js_gzip": 386507
+          }
+        },
+        {
+          "kind": "V6_SAMPLE",
+          "data": {
+            "mode": "font",
+            "route": "/",
+            "variant": "baseline",
+            "sample": 1,
+            "lcp": 3049.4545500000004,
+            "tbt": 24,
+            "cls": 0,
+            "fcp": 910.9899,
+            "performance": 93,
+            "accessibility": 96
+          }
+        },
+        {
+          "kind": "V6_SAMPLE",
+          "data": {
+            "mode": "font",
+            "route": "/",
+            "variant": "candidate",
+            "sample": 1,
+            "lcp": 3052.603649999999,
+            "tbt": 29,
+            "cls": 0,
+            "fcp": 911.6896999999999,
+            "performance": 93,
+            "accessibility": 96
+          }
+        },
+        {
+          "kind": "V6_SAMPLE",
+          "data": {
+            "mode": "font",
+            "route": "/",
+            "variant": "candidate",
+            "sample": 2,
+            "lcp": 3047.57445,
+            "tbt": 24.5,
+            "cls": 0,
+            "fcp": 910.5721000000001,
+            "performance": 93,
+            "accessibility": 96
+          }
+        },
+        {
+          "kind": "V6_SAMPLE",
+          "data": {
+            "mode": "font",
+            "route": "/",
+            "variant": "baseline",
+            "sample": 2,
+            "lcp": 3714.8114000000005,
+            "tbt": 23,
+            "cls": 0,
+            "fcp": 909.4057,
+            "performance": 88,
+            "accessibility": 96
+          }
+        },
+        {
+          "kind": "V6_SAMPLE",
+          "data": {
+            "mode": "font",
+            "route": "/",
+            "variant": "baseline",
+            "sample": 3,
+            "lcp": 3710.3469999999998,
+            "tbt": 25.5,
+            "cls": 0,
+            "fcp": 907.1735000000001,
+            "performance": 89,
+            "accessibility": 96
+          }
+        },
+        {
+          "kind": "V6_SAMPLE",
+          "data": {
+            "mode": "font",
+            "route": "/",
+            "variant": "candidate",
+            "sample": 3,
+            "lcp": 3583.3001999999997,
+            "tbt": 21.5,
+            "cls": 0,
+            "fcp": 908.9556,
+            "performance": 89,
+            "accessibility": 96
+          }
+        },
+        {
+          "kind": "V6_SAMPLE",
+          "data": {
+            "mode": "font",
+            "route": "/",
+            "variant": "candidate",
+            "sample": 4,
+            "lcp": 3508.78655,
+            "tbt": 21,
+            "cls": 0,
+            "fcp": 909.2859000000001,
+            "performance": 90,
+            "accessibility": 96
+          }
+        },
+        {
+          "kind": "V6_SAMPLE",
+          "data": {
+            "mode": "font",
+            "route": "/",
+            "variant": "baseline",
+            "sample": 4,
+            "lcp": 3711.3114000000005,
+            "tbt": 23,
+            "cls": 0,
+            "fcp": 907.6557,
+            "performance": 89,
+            "accessibility": 96
+          }
+        },
+        {
+          "kind": "V6_SAMPLE",
+          "data": {
+            "mode": "font",
+            "route": "/",
+            "variant": "baseline",
+            "sample": 5,
+            "lcp": 3898.7675,
+            "tbt": 24,
+            "cls": 0,
+            "fcp": 910.1534999999999,
+            "performance": 87,
+            "accessibility": 96
+          }
+        },
+        {
+          "kind": "V6_SAMPLE",
+          "data": {
+            "mode": "font",
+            "route": "/",
+            "variant": "candidate",
+            "sample": 5,
+            "lcp": 3598.085000000001,
+            "tbt": 29,
+            "cls": 0,
+            "fcp": 909.1300000000001,
+            "performance": 89,
+            "accessibility": 96
+          }
+        },
+        {
+          "kind": "V6_SAMPLE",
+          "data": {
+            "mode": "font",
+            "route": "/docs",
+            "variant": "baseline",
+            "sample": 1,
+            "lcp": 3258.75825,
+            "tbt": 57,
+            "cls": 0,
+            "fcp": 1513.5033,
+            "performance": 92,
+            "accessibility": 93
+          }
+        },
+        {
+          "kind": "V6_SAMPLE",
+          "data": {
+            "mode": "font",
+            "route": "/docs",
+            "variant": "candidate",
+            "sample": 1,
+            "lcp": 3184.4959999999996,
+            "tbt": 21,
+            "cls": 0,
+            "fcp": 1512.544,
+            "performance": 93,
+            "accessibility": 93
+          }
+        },
+        {
+          "kind": "V6_SAMPLE",
+          "data": {
+            "mode": "font",
+            "route": "/docs",
+            "variant": "candidate",
+            "sample": 2,
+            "lcp": 3696.3704,
+            "tbt": 39,
+            "cls": 0,
+            "fcp": 1510.6852,
+            "performance": 89,
+            "accessibility": 93
+          }
+        },
+        {
+          "kind": "V6_SAMPLE",
+          "data": {
+            "mode": "font",
+            "route": "/docs",
+            "variant": "baseline",
+            "sample": 2,
+            "lcp": 3768.1560000000004,
+            "tbt": 46,
+            "cls": 0,
+            "fcp": 1509.078,
+            "performance": 89,
+            "accessibility": 93
+          }
+        },
+        {
+          "kind": "V6_SAMPLE",
+          "data": {
+            "mode": "font",
+            "route": "/docs",
+            "variant": "baseline",
+            "sample": 3,
+            "lcp": 3775.928,
+            "tbt": 45,
+            "cls": 0,
+            "fcp": 1512.964,
+            "performance": 89,
+            "accessibility": 93
+          }
+        },
+        {
+          "kind": "V6_SAMPLE",
+          "data": {
+            "mode": "font",
+            "route": "/docs",
+            "variant": "candidate",
+            "sample": 3,
+            "lcp": 3179.504475,
+            "tbt": 21,
+            "cls": 0,
+            "fcp": 1510.7289,
+            "performance": 93,
+            "accessibility": 93
+          }
+        },
+        {
+          "kind": "V6_SAMPLE",
+          "data": {
+            "mode": "font",
+            "route": "/docs",
+            "variant": "candidate",
+            "sample": 4,
+            "lcp": 3771.8225999999995,
+            "tbt": 92,
+            "cls": 0,
+            "fcp": 1510.9113,
+            "performance": 88,
+            "accessibility": 93
+          }
+        },
+        {
+          "kind": "V6_SAMPLE",
+          "data": {
+            "mode": "font",
+            "route": "/docs",
+            "variant": "baseline",
+            "sample": 4,
+            "lcp": 3400.3705000000004,
+            "tbt": 41.99999999999977,
+            "cls": 0,
+            "fcp": 1510.1482,
+            "performance": 91,
+            "accessibility": 93
+          }
+        },
+        {
+          "kind": "V6_SAMPLE",
+          "data": {
+            "mode": "font",
+            "route": "/docs",
+            "variant": "baseline",
+            "sample": 5,
+            "lcp": 3764.4266000000002,
+            "tbt": 38,
+            "cls": 0,
+            "fcp": 1507.2133,
+            "performance": 89,
+            "accessibility": 93
+          }
+        },
+        {
+          "kind": "V6_SAMPLE",
+          "data": {
+            "mode": "font",
+            "route": "/docs",
+            "variant": "candidate",
+            "sample": 5,
+            "lcp": 3775.0037999999995,
+            "tbt": 57,
+            "cls": 0,
+            "fcp": 1512.5019,
+            "performance": 89,
+            "accessibility": 93
+          }
+        },
+        {
+          "kind": "V6_SAMPLE",
+          "data": {
+            "mode": "font",
+            "route": "/library",
+            "variant": "baseline",
+            "sample": 1,
+            "lcp": 3780.1499999999996,
+            "tbt": 37,
+            "cls": 0,
+            "fcp": 1815.0749999999998,
+            "performance": 88,
+            "accessibility": 93
+          }
+        },
+        {
+          "kind": "V6_SAMPLE",
+          "data": {
+            "mode": "font",
+            "route": "/library",
+            "variant": "candidate",
+            "sample": 1,
+            "lcp": 3933.2214000000004,
+            "tbt": 45,
+            "cls": 0,
+            "fcp": 1811.0738000000001,
+            "performance": 87,
+            "accessibility": 93
+          }
+        },
+        {
+          "kind": "V6_SAMPLE",
+          "data": {
+            "mode": "font",
+            "route": "/library",
+            "variant": "candidate",
+            "sample": 2,
+            "lcp": 3621.312,
+            "tbt": 42.33600000000001,
+            "cls": 0,
+            "fcp": 1810.656,
+            "performance": 89,
+            "accessibility": 93
+          }
+        },
+        {
+          "kind": "V6_SAMPLE",
+          "data": {
+            "mode": "font",
+            "route": "/library",
+            "variant": "baseline",
+            "sample": 2,
+            "lcp": 3622.8214000000007,
+            "tbt": 26,
+            "cls": 0,
+            "fcp": 1811.4107,
+            "performance": 89,
+            "accessibility": 93
+          }
+        },
+        {
+          "kind": "V6_SAMPLE",
+          "data": {
+            "mode": "font",
+            "route": "/library",
+            "variant": "baseline",
+            "sample": 3,
+            "lcp": 3932.98785,
+            "tbt": 44,
+            "cls": 0,
+            "fcp": 1809.4251,
+            "performance": 87,
+            "accessibility": 93
+          }
+        },
+        {
+          "kind": "V6_SAMPLE",
+          "data": {
+            "mode": "font",
+            "route": "/library",
+            "variant": "candidate",
+            "sample": 3,
+            "lcp": 3616.9040000000005,
+            "tbt": 34.99999999999977,
+            "cls": 0,
+            "fcp": 1808.4520000000002,
+            "performance": 89,
+            "accessibility": 93
+          }
+        },
+        {
+          "kind": "V6_SAMPLE",
+          "data": {
+            "mode": "font",
+            "route": "/library",
+            "variant": "candidate",
+            "sample": 4,
+            "lcp": 3619.101399999999,
+            "tbt": 24,
+            "cls": 0,
+            "fcp": 1809.5506999999998,
+            "performance": 89,
+            "accessibility": 93
+          }
+        },
+        {
+          "kind": "V6_SAMPLE",
+          "data": {
+            "mode": "font",
+            "route": "/library",
+            "variant": "baseline",
+            "sample": 4,
+            "lcp": 3632.0162,
+            "tbt": 25.5,
+            "cls": 0,
+            "fcp": 1816.0081,
+            "performance": 89,
+            "accessibility": 93
+          }
+        },
+        {
+          "kind": "V6_SAMPLE",
+          "data": {
+            "mode": "font",
+            "route": "/library",
+            "variant": "baseline",
+            "sample": 5,
+            "lcp": 3619.6062000000006,
+            "tbt": 27,
+            "cls": 0,
+            "fcp": 1809.8031,
+            "performance": 89,
+            "accessibility": 93
+          }
+        },
+        {
+          "kind": "V6_SAMPLE",
+          "data": {
+            "mode": "font",
+            "route": "/library",
+            "variant": "candidate",
+            "sample": 5,
+            "lcp": 3931.4793,
+            "tbt": 36,
+            "cls": 0,
+            "fcp": 1810.4931,
+            "performance": 87,
+            "accessibility": 93
+          }
+        },
+        {
+          "kind": "V6_MEDIAN",
+          "data": {
+            "mode": "font",
+            "route": "/",
+            "baseline": {
+              "lcp": 3711.3114000000005,
+              "tbt": 24,
+              "cls": 0,
+              "fcp": 909.4057,
+              "performance": 89,
+              "accessibility": 96
+            },
+            "candidate": {
+              "lcp": 3508.78655,
+              "tbt": 24.5,
+              "cls": 0,
+              "fcp": 909.2859000000001,
+              "performance": 90,
+              "accessibility": 96
+            },
+            "gain": true,
+            "guard": true,
+            "e2e": {
+              "baseline": 1,
+              "candidate": 0
+            },
+            "eligible": false
+          }
+        },
+        {
+          "kind": "V6_MEDIAN",
+          "data": {
+            "mode": "font",
+            "route": "/docs",
+            "baseline": {
+              "lcp": 3764.4266000000002,
+              "tbt": 45,
+              "cls": 0,
+              "fcp": 1510.1482,
+              "performance": 89,
+              "accessibility": 93
+            },
+            "candidate": {
+              "lcp": 3696.3704,
+              "tbt": 39,
+              "cls": 0,
+              "fcp": 1510.9113,
+              "performance": 89,
+              "accessibility": 93
+            },
+            "gain": false,
+            "guard": true,
+            "e2e": {
+              "baseline": 1,
+              "candidate": 0
+            },
+            "eligible": false
+          }
+        },
+        {
+          "kind": "V6_MEDIAN",
+          "data": {
+            "mode": "font",
+            "route": "/library",
+            "baseline": {
+              "lcp": 3632.0162,
+              "tbt": 27,
+              "cls": 0,
+              "fcp": 1811.4107,
+              "performance": 89,
+              "accessibility": 93
+            },
+            "candidate": {
+              "lcp": 3621.312,
+              "tbt": 36,
+              "cls": 0,
+              "fcp": 1810.4931,
+              "performance": 89,
+              "accessibility": 93
+            },
+            "gain": false,
+            "guard": true,
+            "e2e": {
+              "baseline": 1,
+              "candidate": 0
+            },
+            "eligible": false
+          }
+        }
+      ]
     }
   ]
 }
