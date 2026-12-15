@@ -1,0 +1,168 @@
+{
+  "version": "7.0",
+  "candidate": "RC3 engineering candidate; not public release",
+  "parent": "77cd72d6fe9a337d3fd3688d114ab8d28d463a79",
+  "immutable_baseline": "d9682b8013df6d940f1331424f067d33f25a30b6",
+  "release": "HOLD",
+  "promoted_application_changes": 0,
+  "historical_records": 493,
+  "new_log_records": 365,
+  "total_log_records": 858,
+  "lighthouse_samples": {
+    "historical": 66,
+    "new": 60,
+    "total": 126
+  },
+  "gates": [
+    {
+      "id": "V7-01",
+      "name": "Immutable original baseline",
+      "state": "PASS",
+      "evidence": "Original ref unchanged; inherited 400 blob evidence"
+    },
+    {
+      "id": "V7-02",
+      "name": "All V6 tracked files",
+      "state": "PASS",
+      "evidence": "479/479 identical Git blobs"
+    },
+    {
+      "id": "V7-03",
+      "name": "Matched memory controls",
+      "state": "PASS_BOUNDED",
+      "evidence": "27 counters and 9 full V8 graphs; growth independent of Matter"
+    },
+    {
+      "id": "V7-04",
+      "name": "Heap dominator and retaining path analysis",
+      "state": "PASS_BOUNDED",
+      "evidence": "24/24 full graphs processed; strong-edge retained self bytes only"
+    },
+    {
+      "id": "V7-05",
+      "name": "Handle-free SPA/hard navigation control",
+      "state": "PASS_BOUNDED",
+      "evidence": "6/6 zero detachedness=2; Docs counters stable across 3 cycles each"
+    },
+    {
+      "id": "V7-06",
+      "name": "V6 linear detached DOM finding",
+      "state": "TEST_HARNESS_ATTRIBUTED",
+      "evidence": "Wait sequence alone reproduces 205/410/615 detached nodes and same global-handle path; absent in handle-free control"
+    },
+    {
+      "id": "V7-07",
+      "name": "Exact individual wait/native owner, general long-run memory safety",
+      "state": "OPEN",
+      "evidence": "No universal no-leak assertion; click-only stable offset not fully explained"
+    },
+    {
+      "id": "V7-08",
+      "name": "Route JS/CSS inventory",
+      "state": "PASS_BOUNDED",
+      "evidence": "18 routes, 19 JS chunks, 12 CSS chunks"
+    },
+    {
+      "id": "V7-09",
+      "name": "SVG DOM architecture",
+      "state": "PASS_BOUNDED",
+      "evidence": "148 Library instances / 118 unique IDs; no speculative renderer removal"
+    },
+    {
+      "id": "V7-10",
+      "name": "Matter collision workload",
+      "state": "PASS_BOUNDED",
+      "evidence": "2 measured instrumented viewport scenarios; no algorithm change"
+    },
+    {
+      "id": "V7-11",
+      "name": "Pack-scoped CSS performance measurements",
+      "state": "PASS",
+      "evidence": "60/60; 5 per side per six routes"
+    },
+    {
+      "id": "V7-12",
+      "name": "Pack candidate style-state raw equivalence",
+      "state": "NOT_ACCEPTED",
+      "evidence": "0/18 strict raw arrays; 17 gradient IDs only, WebKit Profiles also sampled reaction state differences"
+    },
+    {
+      "id": "V7-13",
+      "name": "Pack candidate functional and full-page visual",
+      "state": "PASS_BOUNDED",
+      "evidence": "36/36 functional, 36/36 exact pixel, 12/12 physics tests"
+    },
+    {
+      "id": "V7-14",
+      "name": "Pack candidate SDK/build/TS/lint/E2E",
+      "state": "PASS_BOUNDED",
+      "evidence": "12/12 E2E in successful benchmark matrix"
+    },
+    {
+      "id": "V7-15",
+      "name": "Pack candidate promotion",
+      "state": "REJECTED",
+      "evidence": "0/6 meaningful gain; Blocks/Stamps fail regression guard"
+    },
+    {
+      "id": "V7-16",
+      "name": "Stable overall LCP/TBT improvement",
+      "state": "OPEN",
+      "evidence": "No V7 candidate qualifies"
+    },
+    {
+      "id": "V7-17",
+      "name": "Critical CSS / route-specific JS split promotion",
+      "state": "OPEN",
+      "evidence": "Inventory established, no safe measured split accepted"
+    },
+    {
+      "id": "V7-18",
+      "name": "V6 SVG decode and local security",
+      "state": "PASS_INHERITED",
+      "evidence": "708/708 decode, 354/354 canvas, 23/23 security in V6; unchanged application"
+    },
+    {
+      "id": "V7-19",
+      "name": "Full strict original production parity / deployed SHA / maps",
+      "state": "HOLD",
+      "evidence": "Inherited"
+    },
+    {
+      "id": "V7-20",
+      "name": "Field CWV/INP",
+      "state": "NOT_TESTED",
+      "evidence": "Lab measurements only"
+    },
+    {
+      "id": "V7-21",
+      "name": "Manual accessibility / real Safari iOS",
+      "state": "OPEN",
+      "evidence": "Inherited"
+    },
+    {
+      "id": "V7-22",
+      "name": "Actual TLS deployment edge",
+      "state": "OPEN",
+      "evidence": "Inherited"
+    },
+    {
+      "id": "V7-23",
+      "name": "Independent asset rights / domain / release authority",
+      "state": "HOLD",
+      "evidence": "Inherited"
+    },
+    {
+      "id": "V7-24",
+      "name": "Payments sandbox/live",
+      "state": "NOT_TESTED",
+      "evidence": "No credentials or transactions"
+    },
+    {
+      "id": "V7-25",
+      "name": "Public release / merge / deployment / publish",
+      "state": "NOT_PERFORMED",
+      "evidence": "No authorization for external release; release HOLD"
+    }
+  ]
+}
