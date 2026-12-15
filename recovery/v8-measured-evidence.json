@@ -7222,6 +7222,622 @@
           ]
         }
       ]
+    },
+    {
+      "run": 49460740061,
+      "jobs": [
+        {
+          "job": "heap (raw-spa)",
+          "job_id": 152256874809,
+          "conclusion": "success",
+          "records": [
+            {
+              "kind": "V8_MEMORY",
+              "data": {
+                "mode": "raw-spa",
+                "cycle": 1,
+                "phase": "home",
+                "heap": {
+                  "usedSize": 4040328,
+                  "totalSize": 5529600,
+                  "embedderHeapUsedSize": 8769792,
+                  "backingStorageSize": 754129
+                },
+                "dom": {
+                  "documents": 50,
+                  "nodes": 2439,
+                  "jsEventListeners": 423
+                },
+                "field": 47
+              }
+            },
+            {
+              "kind": "V8_MEMORY",
+              "data": {
+                "mode": "raw-spa",
+                "cycle": 1,
+                "phase": "settled",
+                "heap": {
+                  "usedSize": 3969300,
+                  "totalSize": 5529600,
+                  "embedderHeapUsedSize": 8695624,
+                  "backingStorageSize": 753845
+                },
+                "dom": {
+                  "documents": 50,
+                  "nodes": 2456,
+                  "jsEventListeners": 423
+                },
+                "field": 47
+              }
+            },
+            {
+              "kind": "V8_MEMORY",
+              "data": {
+                "mode": "raw-spa",
+                "cycle": 1,
+                "phase": "docs",
+                "heap": {
+                  "usedSize": 5438900,
+                  "totalSize": 7364608,
+                  "embedderHeapUsedSize": 9863608,
+                  "backingStorageSize": 1295982
+                },
+                "dom": {
+                  "documents": 4,
+                  "nodes": 4544,
+                  "jsEventListeners": 492
+                },
+                "field": 0,
+                "snapshot": "raw-spa-1-docs.heapsnapshot"
+              }
+            },
+            {
+              "kind": "V8_MEMORY",
+              "data": {
+                "mode": "raw-spa",
+                "cycle": 2,
+                "phase": "home",
+                "heap": {
+                  "usedSize": 5322732,
+                  "totalSize": 7102464,
+                  "embedderHeapUsedSize": 10136336,
+                  "backingStorageSize": 1302988
+                },
+                "dom": {
+                  "documents": 50,
+                  "nodes": 2450,
+                  "jsEventListeners": 496
+                },
+                "field": 47
+              }
+            },
+            {
+              "kind": "V8_MEMORY",
+              "data": {
+                "mode": "raw-spa",
+                "cycle": 2,
+                "phase": "settled",
+                "heap": {
+                  "usedSize": 5153456,
+                  "totalSize": 6840320,
+                  "embedderHeapUsedSize": 9900224,
+                  "backingStorageSize": 1301238
+                },
+                "dom": {
+                  "documents": 50,
+                  "nodes": 2467,
+                  "jsEventListeners": 496
+                },
+                "field": 47
+              }
+            },
+            {
+              "kind": "V8_MEMORY",
+              "data": {
+                "mode": "raw-spa",
+                "cycle": 2,
+                "phase": "docs",
+                "heap": {
+                  "usedSize": 5575160,
+                  "totalSize": 7626752,
+                  "embedderHeapUsedSize": 9981928,
+                  "backingStorageSize": 1294824
+                },
+                "dom": {
+                  "documents": 4,
+                  "nodes": 4544,
+                  "jsEventListeners": 492
+                },
+                "field": 0
+              }
+            },
+            {
+              "kind": "V8_MEMORY",
+              "data": {
+                "mode": "raw-spa",
+                "cycle": 3,
+                "phase": "home",
+                "heap": {
+                  "usedSize": 5377056,
+                  "totalSize": 7364608,
+                  "embedderHeapUsedSize": 10118944,
+                  "backingStorageSize": 1297752
+                },
+                "dom": {
+                  "documents": 50,
+                  "nodes": 2450,
+                  "jsEventListeners": 494
+                },
+                "field": 47
+              }
+            },
+            {
+              "kind": "V8_MEMORY",
+              "data": {
+                "mode": "raw-spa",
+                "cycle": 3,
+                "phase": "settled",
+                "heap": {
+                  "usedSize": 5208792,
+                  "totalSize": 7102464,
+                  "embedderHeapUsedSize": 10066880,
+                  "backingStorageSize": 1296015
+                },
+                "dom": {
+                  "documents": 50,
+                  "nodes": 2467,
+                  "jsEventListeners": 494
+                },
+                "field": 47
+              }
+            },
+            {
+              "kind": "V8_MEMORY",
+              "data": {
+                "mode": "raw-spa",
+                "cycle": 3,
+                "phase": "docs",
+                "heap": {
+                  "usedSize": 5632008,
+                  "totalSize": 7626752,
+                  "embedderHeapUsedSize": 10091064,
+                  "backingStorageSize": 1294824
+                },
+                "dom": {
+                  "documents": 4,
+                  "nodes": 4544,
+                  "jsEventListeners": 492
+                },
+                "field": 0
+              }
+            },
+            {
+              "kind": "V8_MEMORY",
+              "data": {
+                "mode": "raw-spa",
+                "cycle": 4,
+                "phase": "home",
+                "heap": {
+                  "usedSize": 5458756,
+                  "totalSize": 7102464,
+                  "embedderHeapUsedSize": 10198672,
+                  "backingStorageSize": 1297752
+                },
+                "dom": {
+                  "documents": 50,
+                  "nodes": 2450,
+                  "jsEventListeners": 494
+                },
+                "field": 47
+              }
+            },
+            {
+              "kind": "V8_MEMORY",
+              "data": {
+                "mode": "raw-spa",
+                "cycle": 4,
+                "phase": "settled",
+                "heap": {
+                  "usedSize": 5299984,
+                  "totalSize": 6840320,
+                  "embedderHeapUsedSize": 9968360,
+                  "backingStorageSize": 1296015
+                },
+                "dom": {
+                  "documents": 50,
+                  "nodes": 2467,
+                  "jsEventListeners": 494
+                },
+                "field": 47
+              }
+            },
+            {
+              "kind": "V8_MEMORY",
+              "data": {
+                "mode": "raw-spa",
+                "cycle": 4,
+                "phase": "docs",
+                "heap": {
+                  "usedSize": 5681920,
+                  "totalSize": 7626752,
+                  "embedderHeapUsedSize": 10000344,
+                  "backingStorageSize": 1294824
+                },
+                "dom": {
+                  "documents": 4,
+                  "nodes": 4544,
+                  "jsEventListeners": 492
+                },
+                "field": 0
+              }
+            },
+            {
+              "kind": "V8_MEMORY",
+              "data": {
+                "mode": "raw-spa",
+                "cycle": 5,
+                "phase": "home",
+                "heap": {
+                  "usedSize": 5548104,
+                  "totalSize": 7364608,
+                  "embedderHeapUsedSize": 10103352,
+                  "backingStorageSize": 1297752
+                },
+                "dom": {
+                  "documents": 50,
+                  "nodes": 2450,
+                  "jsEventListeners": 494
+                },
+                "field": 47
+              }
+            },
+            {
+              "kind": "V8_MEMORY",
+              "data": {
+                "mode": "raw-spa",
+                "cycle": 5,
+                "phase": "settled",
+                "heap": {
+                  "usedSize": 5380564,
+                  "totalSize": 6840320,
+                  "embedderHeapUsedSize": 10123704,
+                  "backingStorageSize": 1296021
+                },
+                "dom": {
+                  "documents": 50,
+                  "nodes": 2467,
+                  "jsEventListeners": 494
+                },
+                "field": 47
+              }
+            },
+            {
+              "kind": "V8_MEMORY",
+              "data": {
+                "mode": "raw-spa",
+                "cycle": 5,
+                "phase": "docs",
+                "heap": {
+                  "usedSize": 5772108,
+                  "totalSize": 7626752,
+                  "embedderHeapUsedSize": 10136560,
+                  "backingStorageSize": 1294830
+                },
+                "dom": {
+                  "documents": 4,
+                  "nodes": 4544,
+                  "jsEventListeners": 492
+                },
+                "field": 0,
+                "snapshot": "raw-spa-5-docs.heapsnapshot"
+              }
+            },
+            {
+              "kind": "V8_MEMORY",
+              "data": {
+                "mode": "raw-spa",
+                "cycle": 6,
+                "phase": "home",
+                "heap": {
+                  "usedSize": 5595716,
+                  "totalSize": 7364608,
+                  "embedderHeapUsedSize": 10057848,
+                  "backingStorageSize": 1297752
+                },
+                "dom": {
+                  "documents": 50,
+                  "nodes": 2450,
+                  "jsEventListeners": 496
+                },
+                "field": 47
+              }
+            },
+            {
+              "kind": "V8_MEMORY",
+              "data": {
+                "mode": "raw-spa",
+                "cycle": 6,
+                "phase": "settled",
+                "heap": {
+                  "usedSize": 5425316,
+                  "totalSize": 6840320,
+                  "embedderHeapUsedSize": 10071816,
+                  "backingStorageSize": 1296021
+                },
+                "dom": {
+                  "documents": 50,
+                  "nodes": 2467,
+                  "jsEventListeners": 496
+                },
+                "field": 47
+              }
+            },
+            {
+              "kind": "V8_MEMORY",
+              "data": {
+                "mode": "raw-spa",
+                "cycle": 6,
+                "phase": "docs",
+                "heap": {
+                  "usedSize": 5840772,
+                  "totalSize": 7626752,
+                  "embedderHeapUsedSize": 10151496,
+                  "backingStorageSize": 1294830
+                },
+                "dom": {
+                  "documents": 4,
+                  "nodes": 4544,
+                  "jsEventListeners": 492
+                },
+                "field": 0
+              }
+            },
+            {
+              "kind": "V8_MEMORY",
+              "data": {
+                "mode": "raw-spa",
+                "cycle": 7,
+                "phase": "home",
+                "heap": {
+                  "usedSize": 5656512,
+                  "totalSize": 7626752,
+                  "embedderHeapUsedSize": 10115320,
+                  "backingStorageSize": 1297752
+                },
+                "dom": {
+                  "documents": 50,
+                  "nodes": 2450,
+                  "jsEventListeners": 494
+                },
+                "field": 47
+              }
+            },
+            {
+              "kind": "V8_MEMORY",
+              "data": {
+                "mode": "raw-spa",
+                "cycle": 7,
+                "phase": "settled",
+                "heap": {
+                  "usedSize": 5488636,
+                  "totalSize": 7102464,
+                  "embedderHeapUsedSize": 10143480,
+                  "backingStorageSize": 1296021
+                },
+                "dom": {
+                  "documents": 50,
+                  "nodes": 2467,
+                  "jsEventListeners": 494
+                },
+                "field": 47
+              }
+            },
+            {
+              "kind": "V8_MEMORY",
+              "data": {
+                "mode": "raw-spa",
+                "cycle": 7,
+                "phase": "docs",
+                "heap": {
+                  "usedSize": 5848212,
+                  "totalSize": 7626752,
+                  "embedderHeapUsedSize": 10132728,
+                  "backingStorageSize": 1294830
+                },
+                "dom": {
+                  "documents": 4,
+                  "nodes": 4544,
+                  "jsEventListeners": 492
+                },
+                "field": 0
+              }
+            },
+            {
+              "kind": "V8_MEMORY",
+              "data": {
+                "mode": "raw-spa",
+                "cycle": 8,
+                "phase": "home",
+                "heap": {
+                  "usedSize": 5666748,
+                  "totalSize": 7364608,
+                  "embedderHeapUsedSize": 10272976,
+                  "backingStorageSize": 1297752
+                },
+                "dom": {
+                  "documents": 50,
+                  "nodes": 2450,
+                  "jsEventListeners": 494
+                },
+                "field": 47
+              }
+            },
+            {
+              "kind": "V8_MEMORY",
+              "data": {
+                "mode": "raw-spa",
+                "cycle": 8,
+                "phase": "settled",
+                "heap": {
+                  "usedSize": 5510400,
+                  "totalSize": 7364608,
+                  "embedderHeapUsedSize": 10039216,
+                  "backingStorageSize": 1296021
+                },
+                "dom": {
+                  "documents": 50,
+                  "nodes": 2467,
+                  "jsEventListeners": 494
+                },
+                "field": 47
+              }
+            },
+            {
+              "kind": "V8_MEMORY",
+              "data": {
+                "mode": "raw-spa",
+                "cycle": 8,
+                "phase": "docs",
+                "heap": {
+                  "usedSize": 5888408,
+                  "totalSize": 7888896,
+                  "embedderHeapUsedSize": 10182552,
+                  "backingStorageSize": 1294830
+                },
+                "dom": {
+                  "documents": 4,
+                  "nodes": 4544,
+                  "jsEventListeners": 492
+                },
+                "field": 0
+              }
+            },
+            {
+              "kind": "V8_MEMORY",
+              "data": {
+                "mode": "raw-spa",
+                "cycle": 9,
+                "phase": "home",
+                "heap": {
+                  "usedSize": 5695920,
+                  "totalSize": 7364608,
+                  "embedderHeapUsedSize": 10266256,
+                  "backingStorageSize": 1297752
+                },
+                "dom": {
+                  "documents": 50,
+                  "nodes": 2450,
+                  "jsEventListeners": 496
+                },
+                "field": 47
+              }
+            },
+            {
+              "kind": "V8_MEMORY",
+              "data": {
+                "mode": "raw-spa",
+                "cycle": 9,
+                "phase": "settled",
+                "heap": {
+                  "usedSize": 5530676,
+                  "totalSize": 7626752,
+                  "embedderHeapUsedSize": 10157944,
+                  "backingStorageSize": 1296080
+                },
+                "dom": {
+                  "documents": 50,
+                  "nodes": 2467,
+                  "jsEventListeners": 496
+                },
+                "field": 47
+              }
+            },
+            {
+              "kind": "V8_MEMORY",
+              "data": {
+                "mode": "raw-spa",
+                "cycle": 9,
+                "phase": "docs",
+                "heap": {
+                  "usedSize": 5956168,
+                  "totalSize": 8151040,
+                  "embedderHeapUsedSize": 10170424,
+                  "backingStorageSize": 1294873
+                },
+                "dom": {
+                  "documents": 4,
+                  "nodes": 4544,
+                  "jsEventListeners": 492
+                },
+                "field": 0
+              }
+            },
+            {
+              "kind": "V8_MEMORY",
+              "data": {
+                "mode": "raw-spa",
+                "cycle": 10,
+                "phase": "home",
+                "heap": {
+                  "usedSize": 5770956,
+                  "totalSize": 7626752,
+                  "embedderHeapUsedSize": 10542280,
+                  "backingStorageSize": 1297752
+                },
+                "dom": {
+                  "documents": 50,
+                  "nodes": 2450,
+                  "jsEventListeners": 496
+                },
+                "field": 47
+              }
+            },
+            {
+              "kind": "V8_MEMORY",
+              "data": {
+                "mode": "raw-spa",
+                "cycle": 10,
+                "phase": "settled",
+                "heap": {
+                  "usedSize": 5605824,
+                  "totalSize": 7626752,
+                  "embedderHeapUsedSize": 10349992,
+                  "backingStorageSize": 1296080
+                },
+                "dom": {
+                  "documents": 50,
+                  "nodes": 2467,
+                  "jsEventListeners": 496
+                },
+                "field": 47
+              }
+            },
+            {
+              "kind": "V8_MEMORY",
+              "data": {
+                "mode": "raw-spa",
+                "cycle": 10,
+                "phase": "docs",
+                "heap": {
+                  "usedSize": 5987580,
+                  "totalSize": 7888896,
+                  "embedderHeapUsedSize": 10205376,
+                  "backingStorageSize": 1294873
+                },
+                "dom": {
+                  "documents": 4,
+                  "nodes": 4544,
+                  "jsEventListeners": 492
+                },
+                "field": 0,
+                "snapshot": "raw-spa-10-docs.heapsnapshot"
+              }
+            }
+          ],
+          "errors": []
+        }
+      ]
     }
   ]
 }
