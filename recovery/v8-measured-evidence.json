@@ -3782,6 +3782,22 @@
                 },
                 "eligible": true
               }
+            },
+            {
+              "kind": "V8_E2E",
+              "data": {
+                "mode": "bloom",
+                "variant": "baseline",
+                "exit_code": 0
+              }
+            },
+            {
+              "kind": "V8_E2E",
+              "data": {
+                "mode": "bloom",
+                "variant": "candidate",
+                "exit_code": 0
+              }
             }
           ],
           "errors": [
@@ -3994,6 +4010,22 @@
                 },
                 "eligible": true
               }
+            },
+            {
+              "kind": "V8_E2E",
+              "data": {
+                "mode": "pixels",
+                "variant": "baseline",
+                "exit_code": 0
+              }
+            },
+            {
+              "kind": "V8_E2E",
+              "data": {
+                "mode": "pixels",
+                "variant": "candidate",
+                "exit_code": 0
+              }
             }
           ],
           "errors": [
@@ -4205,6 +4237,22 @@
                   "candidate": 0
                 },
                 "eligible": false
+              }
+            },
+            {
+              "kind": "V8_E2E",
+              "data": {
+                "mode": "profiles",
+                "variant": "baseline",
+                "exit_code": 1
+              }
+            },
+            {
+              "kind": "V8_E2E",
+              "data": {
+                "mode": "profiles",
+                "variant": "candidate",
+                "exit_code": 0
               }
             }
           ],
@@ -4419,6 +4467,22 @@
                 },
                 "eligible": false
               }
+            },
+            {
+              "kind": "V8_E2E",
+              "data": {
+                "mode": "blocks",
+                "variant": "baseline",
+                "exit_code": 1
+              }
+            },
+            {
+              "kind": "V8_E2E",
+              "data": {
+                "mode": "blocks",
+                "variant": "candidate",
+                "exit_code": 0
+              }
             }
           ],
           "errors": [
@@ -4632,6 +4696,22 @@
                 },
                 "eligible": false
               }
+            },
+            {
+              "kind": "V8_E2E",
+              "data": {
+                "mode": "doodles",
+                "variant": "baseline",
+                "exit_code": 1
+              }
+            },
+            {
+              "kind": "V8_E2E",
+              "data": {
+                "mode": "doodles",
+                "variant": "candidate",
+                "exit_code": 0
+              }
             }
           ],
           "errors": [
@@ -4844,6 +4924,22 @@
                   "candidate": 0
                 },
                 "eligible": false
+              }
+            },
+            {
+              "kind": "V8_E2E",
+              "data": {
+                "mode": "stamps",
+                "variant": "baseline",
+                "exit_code": 0
+              }
+            },
+            {
+              "kind": "V8_E2E",
+              "data": {
+                "mode": "stamps",
+                "variant": "candidate",
+                "exit_code": 0
               }
             }
           ],
