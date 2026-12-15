@@ -1,0 +1,70 @@
+name: Winkfold V6 corrected image regression
+on:
+  push:
+    branches: [recovery/deep-runtime-v6]
+    paths: ['.github/workflows/recovery-v6-regression.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+env:
+  NEXT_TELEMETRY_DISABLED: '1'
+  NEXT_PUBLIC_SITE_URL: https://recovery.example.invalid
+  NEXT_PUBLIC_SITE_INDEXABLE: 'false'
+  DODO_PAYMENTS_MODE: test
+jobs:
+  firefox:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    env:
+      ENGINE: firefox
+      MODE: final
+      V5_PATHS: /,/sponsor
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: npm ci && npm run build
+      - run: |
+          python -m pip install playwright==1.51.0 pillow==11.1.0
+          python -m playwright install --with-deps firefox
+          npm install --prefix "$RUNNER_TEMP/audit-tools" --no-audit --no-fund axe-core@4.10.3
+      - run: |
+          mkdir -p audit-output
+          npm run start -- --hostname 127.0.0.1 --port 3000 >audit-output/base.log 2>&1 &
+          npm run start -- --hostname 127.0.0.1 --port 3001 >audit-output/candidate.log 2>&1 &
+          for port in 3000 3001; do for i in $(seq 1 45); do if curl -fsS "http://127.0.0.1:$port/" >/dev/null; then break; fi; sleep 1; done; done
+          AXE_PATH="$RUNNER_TEMP/audit-tools/node_modules/axe-core/axe.min.js" python recovery/v6_visual.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: v6-firefox-regression
+          path: audit-output/
+  core:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm ci && npm run build && npm run typecheck && npm run lint && npm test
+      - run: git diff --exit-code -- packages/avatars/src/generated
+      - run: |
+          mkdir -p audit-output
+          npm run start -- --hostname 127.0.0.1 >audit-output/server.log 2>&1 &
+          for i in $(seq 1 45); do if curl -fsS http://127.0.0.1:3000/ >/dev/null; then break; fi; sleep 1; done
+          python recovery/v4_security.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: v6-core
+          path: audit-output/
