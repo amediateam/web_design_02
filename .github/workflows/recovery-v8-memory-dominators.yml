@@ -1,0 +1,29 @@
+name: Winkfold V8 ten-cycle heap graph analysis
+on:
+  push:
+    branches: [recovery/performance-architecture-v8]
+    paths: ['.github/workflows/recovery-v8-memory-dominators.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  analyze:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 49460740061
+          pattern: v8-memory-*
+          path: heaps
+      - run: python recovery/v8_memory_dominators.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: v8-memory-dominators
+          path: audit-output/
