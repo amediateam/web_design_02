@@ -7838,6 +7838,521 @@
           "errors": []
         }
       ]
+    },
+    {
+      "run": 49461402162,
+      "jobs": [
+        {
+          "job": "analyze",
+          "job_id": 152259096300,
+          "conclusion": "success",
+          "records": [
+            {
+              "kind": "V8_DETACHED",
+              "data": {
+                "file": "raw-spa-1-docs.heapsnapshot",
+                "groups": [],
+                "paths": []
+              }
+            },
+            {
+              "kind": "V8_DOMINATORS",
+              "data": {
+                "file": "raw-spa-1-docs.heapsnapshot",
+                "nodes": 136488,
+                "reachable": 136482,
+                "rounds": 17,
+                "strong_edges": 587152,
+                "detached_nodes": 0,
+                "targets_count": 880,
+                "detached_groups": [],
+                "detached_paths": []
+              }
+            },
+            {
+              "kind": "V8_RETAINERS",
+              "data": {
+                "file": "raw-spa-1-docs.heapsnapshot",
+                "top": [
+                  {
+                    "name": "Window / http://127.0.0.1:3000",
+                    "type": "object",
+                    "id": 6549,
+                    "self_bytes": 20,
+                    "retained_self_bytes": 49980,
+                    "immediate_dominator": "",
+                    "root_path": [
+                      {
+                        "node": "Window / http://127.0.0.1:3000",
+                        "type": "object",
+                        "id": 6549
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Window / ://",
+                    "type": "object",
+                    "id": 6553,
+                    "self_bytes": 20,
+                    "retained_self_bytes": 43004,
+                    "immediate_dominator": "",
+                    "root_path": [
+                      {
+                        "node": "Window / ://",
+                        "type": "object",
+                        "id": 6553
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Window",
+                    "type": "object",
+                    "id": 79093,
+                    "self_bytes": 16,
+                    "retained_self_bytes": 26656,
+                    "immediate_dominator": "",
+                    "root_path": [
+                      {
+                        "node": "(GC roots)",
+                        "type": "synthetic",
+                        "id": 3
+                      },
+                      {
+                        "node": "(Global handles)",
+                        "type": "synthetic",
+                        "id": 23
+                      },
+                      {
+                        "node": "system / NativeContext",
+                        "type": "hidden",
+                        "id": 6547
+                      },
+                      {
+                        "node": "",
+                        "type": "array",
+                        "id": 72191
+                      },
+                      {
+                        "node": "",
+                        "type": "closure",
+                        "id": 78417
+                      },
+                      {
+                        "node": "Window",
+                        "type": "object",
+                        "id": 79093
+                      }
+                    ]
+                  }
+                ]
+              }
+            },
+            {
+              "kind": "V8_DETACHED",
+              "data": {
+                "file": "raw-spa-10-docs.heapsnapshot",
+                "groups": [],
+                "paths": []
+              }
+            },
+            {
+              "kind": "V8_DOMINATORS",
+              "data": {
+                "file": "raw-spa-10-docs.heapsnapshot",
+                "nodes": 139618,
+                "reachable": 139607,
+                "rounds": 17,
+                "strong_edges": 594113,
+                "detached_nodes": 0,
+                "targets_count": 880,
+                "detached_groups": [],
+                "detached_paths": []
+              }
+            },
+            {
+              "kind": "V8_RETAINERS",
+              "data": {
+                "file": "raw-spa-10-docs.heapsnapshot",
+                "top": [
+                  {
+                    "name": "Window / http://127.0.0.1:3000",
+                    "type": "object",
+                    "id": 6549,
+                    "self_bytes": 20,
+                    "retained_self_bytes": 50132,
+                    "immediate_dominator": "",
+                    "root_path": [
+                      {
+                        "node": "Window / http://127.0.0.1:3000",
+                        "type": "object",
+                        "id": 6549
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Window / ://",
+                    "type": "object",
+                    "id": 6553,
+                    "self_bytes": 20,
+                    "retained_self_bytes": 43004,
+                    "immediate_dominator": "",
+                    "root_path": [
+                      {
+                        "node": "Window / ://",
+                        "type": "object",
+                        "id": 6553
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Window",
+                    "type": "object",
+                    "id": 79093,
+                    "self_bytes": 16,
+                    "retained_self_bytes": 26656,
+                    "immediate_dominator": "",
+                    "root_path": [
+                      {
+                        "node": "(GC roots)",
+                        "type": "synthetic",
+                        "id": 3
+                      },
+                      {
+                        "node": "(Global handles)",
+                        "type": "synthetic",
+                        "id": 23
+                      },
+                      {
+                        "node": "system / NativeContext",
+                        "type": "hidden",
+                        "id": 6547
+                      },
+                      {
+                        "node": "",
+                        "type": "array",
+                        "id": 72191
+                      },
+                      {
+                        "node": "",
+                        "type": "closure",
+                        "id": 78417
+                      },
+                      {
+                        "node": "Window",
+                        "type": "object",
+                        "id": 79093
+                      }
+                    ]
+                  }
+                ]
+              }
+            },
+            {
+              "kind": "V8_DETACHED",
+              "data": {
+                "file": "raw-spa-5-docs.heapsnapshot",
+                "groups": [],
+                "paths": []
+              }
+            },
+            {
+              "kind": "V8_DOMINATORS",
+              "data": {
+                "file": "raw-spa-5-docs.heapsnapshot",
+                "nodes": 138146,
+                "reachable": 138139,
+                "rounds": 17,
+                "strong_edges": 589210,
+                "detached_nodes": 0,
+                "targets_count": 880,
+                "detached_groups": [],
+                "detached_paths": []
+              }
+            },
+            {
+              "kind": "V8_RETAINERS",
+              "data": {
+                "file": "raw-spa-5-docs.heapsnapshot",
+                "top": [
+                  {
+                    "name": "Window / http://127.0.0.1:3000",
+                    "type": "object",
+                    "id": 6549,
+                    "self_bytes": 20,
+                    "retained_self_bytes": 50076,
+                    "immediate_dominator": "",
+                    "root_path": [
+                      {
+                        "node": "Window / http://127.0.0.1:3000",
+                        "type": "object",
+                        "id": 6549
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Window / ://",
+                    "type": "object",
+                    "id": 6553,
+                    "self_bytes": 20,
+                    "retained_self_bytes": 43004,
+                    "immediate_dominator": "",
+                    "root_path": [
+                      {
+                        "node": "Window / ://",
+                        "type": "object",
+                        "id": 6553
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Window",
+                    "type": "object",
+                    "id": 79093,
+                    "self_bytes": 16,
+                    "retained_self_bytes": 26656,
+                    "immediate_dominator": "",
+                    "root_path": [
+                      {
+                        "node": "(GC roots)",
+                        "type": "synthetic",
+                        "id": 3
+                      },
+                      {
+                        "node": "(Global handles)",
+                        "type": "synthetic",
+                        "id": 23
+                      },
+                      {
+                        "node": "system / NativeContext",
+                        "type": "hidden",
+                        "id": 6547
+                      },
+                      {
+                        "node": "",
+                        "type": "array",
+                        "id": 72191
+                      },
+                      {
+                        "node": "",
+                        "type": "closure",
+                        "id": 78417
+                      },
+                      {
+                        "node": "Window",
+                        "type": "object",
+                        "id": 79093
+                      }
+                    ]
+                  }
+                ]
+              }
+            }
+          ],
+          "errors": []
+        }
+      ]
+    },
+    {
+      "run": 49461352485,
+      "jobs": [
+        {
+          "job": "visual (chromium)",
+          "job_id": 152258929820,
+          "conclusion": "success",
+          "records": [
+            {
+              "kind": "V8_NATIVE_CACHE",
+              "data": {
+                "pack": "doodles",
+                "phase": "first",
+                "href": "http://127.0.0.1:3001/art/styles/doodles-761105398f51c97ed633f3fb.css",
+                "entries": [
+                  {
+                    "transfer": 8333,
+                    "encoded": 8033,
+                    "decoded": 64461
+                  }
+                ]
+              }
+            },
+            {
+              "kind": "V8_NATIVE_CACHE",
+              "data": {
+                "pack": "doodles",
+                "phase": "second",
+                "href": "http://127.0.0.1:3001/art/styles/doodles-761105398f51c97ed633f3fb.css",
+                "entries": [
+                  {
+                    "transfer": 0,
+                    "encoded": 8033,
+                    "decoded": 64461
+                  }
+                ]
+              }
+            },
+            {
+              "kind": "V8_NATIVE_CACHE",
+              "data": {
+                "pack": "blocks",
+                "phase": "first",
+                "href": "http://127.0.0.1:3001/art/styles/blocks-5cb6293d53bdf33700ed2e98.css",
+                "entries": [
+                  {
+                    "transfer": 7495,
+                    "encoded": 7195,
+                    "decoded": 44043
+                  }
+                ]
+              }
+            },
+            {
+              "kind": "V8_NATIVE_CACHE",
+              "data": {
+                "pack": "blocks",
+                "phase": "second",
+                "href": "http://127.0.0.1:3001/art/styles/blocks-5cb6293d53bdf33700ed2e98.css",
+                "entries": [
+                  {
+                    "transfer": 0,
+                    "encoded": 7195,
+                    "decoded": 44043
+                  }
+                ]
+              }
+            },
+            {
+              "kind": "V8_NATIVE_CACHE",
+              "data": {
+                "pack": "profiles",
+                "phase": "first",
+                "href": "http://127.0.0.1:3001/art/styles/profiles-50456c64dc572e5def692e43.css",
+                "entries": [
+                  {
+                    "transfer": 9473,
+                    "encoded": 9173,
+                    "decoded": 71233
+                  }
+                ]
+              }
+            },
+            {
+              "kind": "V8_NATIVE_CACHE",
+              "data": {
+                "pack": "profiles",
+                "phase": "second",
+                "href": "http://127.0.0.1:3001/art/styles/profiles-50456c64dc572e5def692e43.css",
+                "entries": [
+                  {
+                    "transfer": 0,
+                    "encoded": 9173,
+                    "decoded": 71233
+                  }
+                ]
+              }
+            },
+            {
+              "kind": "V8_NATIVE_CACHE",
+              "data": {
+                "pack": "bloom",
+                "phase": "first",
+                "href": "http://127.0.0.1:3001/art/styles/bloom-4c1b2ed826bb4174434b385e.css",
+                "entries": [
+                  {
+                    "transfer": 4873,
+                    "encoded": 4573,
+                    "decoded": 32932
+                  }
+                ]
+              }
+            },
+            {
+              "kind": "V8_NATIVE_CACHE",
+              "data": {
+                "pack": "bloom",
+                "phase": "second",
+                "href": "http://127.0.0.1:3001/art/styles/bloom-4c1b2ed826bb4174434b385e.css",
+                "entries": [
+                  {
+                    "transfer": 0,
+                    "encoded": 4573,
+                    "decoded": 32932
+                  }
+                ]
+              }
+            },
+            {
+              "kind": "V8_NATIVE_CACHE",
+              "data": {
+                "pack": "stamps",
+                "phase": "first",
+                "href": "http://127.0.0.1:3001/art/styles/stamps-5a458045772a0fb96e820b67.css",
+                "entries": [
+                  {
+                    "transfer": 4820,
+                    "encoded": 4520,
+                    "decoded": 29013
+                  }
+                ]
+              }
+            },
+            {
+              "kind": "V8_NATIVE_CACHE",
+              "data": {
+                "pack": "stamps",
+                "phase": "second",
+                "href": "http://127.0.0.1:3001/art/styles/stamps-5a458045772a0fb96e820b67.css",
+                "entries": [
+                  {
+                    "transfer": 0,
+                    "encoded": 4520,
+                    "decoded": 29013
+                  }
+                ]
+              }
+            },
+            {
+              "kind": "V8_NATIVE_CACHE",
+              "data": {
+                "pack": "pixels",
+                "phase": "first",
+                "href": "http://127.0.0.1:3001/art/styles/pixels-0bbd83618d8f6c7e459404f4.css",
+                "entries": [
+                  {
+                    "transfer": 5323,
+                    "encoded": 5023,
+                    "decoded": 33277
+                  }
+                ]
+              }
+            },
+            {
+              "kind": "V8_NATIVE_CACHE",
+              "data": {
+                "pack": "pixels",
+                "phase": "second",
+                "href": "http://127.0.0.1:3001/art/styles/pixels-0bbd83618d8f6c7e459404f4.css",
+                "entries": [
+                  {
+                    "transfer": 0,
+                    "encoded": 5023,
+                    "decoded": 33277
+                  }
+                ]
+              }
+            },
+            {
+              "kind": "V8_NATIVE_CACHE_SUMMARY",
+              "data": {
+                "cases": 12,
+                "second_zero_transfer": 6
+              }
+            }
+          ],
+          "errors": [
+            "Non-parseable V8_PATCH"
+          ]
+        }
+      ]
     }
   ]
 }
