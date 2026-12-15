@@ -19313,6 +19313,584 @@
           "errors": []
         }
       ]
+    },
+    {
+      "run": 49458766959,
+      "jobs": [
+        {
+          "job": "heap (locator-click)",
+          "job_id": 152250319601,
+          "conclusion": "success",
+          "records": [
+            {
+              "kind": "V7_RAW_CONTROL",
+              "data": {
+                "mode": "locator-click",
+                "cycle": 1,
+                "phase": "home",
+                "heap": {
+                  "usedSize": 4038764,
+                  "totalSize": 5529600,
+                  "embedderHeapUsedSize": 8905976,
+                  "backingStorageSize": 754127
+                },
+                "dom": {
+                  "documents": 50,
+                  "nodes": 2439,
+                  "jsEventListeners": 423
+                },
+                "field": 47
+              }
+            },
+            {
+              "kind": "V7_RAW_CONTROL",
+              "data": {
+                "mode": "locator-click",
+                "cycle": 1,
+                "phase": "settled",
+                "heap": {
+                  "usedSize": 3967744,
+                  "totalSize": 5529600,
+                  "embedderHeapUsedSize": 8673304,
+                  "backingStorageSize": 753843
+                },
+                "dom": {
+                  "documents": 50,
+                  "nodes": 2456,
+                  "jsEventListeners": 423
+                },
+                "field": 47
+              }
+            },
+            {
+              "kind": "V7_RAW_CONTROL",
+              "data": {
+                "mode": "locator-click",
+                "cycle": 1,
+                "phase": "docs",
+                "heap": {
+                  "usedSize": 6271836,
+                  "totalSize": 8421376,
+                  "embedderHeapUsedSize": 11413864,
+                  "backingStorageSize": 1332697
+                },
+                "dom": {
+                  "documents": 25,
+                  "nodes": 5558,
+                  "jsEventListeners": 571
+                },
+                "field": 0,
+                "snapshot": "locator-click-1-docs.heapsnapshot"
+              }
+            },
+            {
+              "kind": "V7_RAW_CONTROL",
+              "data": {
+                "mode": "locator-click",
+                "cycle": 2,
+                "phase": "home",
+                "heap": {
+                  "usedSize": 6130380,
+                  "totalSize": 7897088,
+                  "embedderHeapUsedSize": 12242336,
+                  "backingStorageSize": 1339482
+                },
+                "dom": {
+                  "documents": 71,
+                  "nodes": 3464,
+                  "jsEventListeners": 575
+                },
+                "field": 47
+              }
+            },
+            {
+              "kind": "V7_RAW_CONTROL",
+              "data": {
+                "mode": "locator-click",
+                "cycle": 2,
+                "phase": "settled",
+                "heap": {
+                  "usedSize": 5930268,
+                  "totalSize": 7634944,
+                  "embedderHeapUsedSize": 11951040,
+                  "backingStorageSize": 1337480
+                },
+                "dom": {
+                  "documents": 71,
+                  "nodes": 3481,
+                  "jsEventListeners": 575
+                },
+                "field": 47
+              }
+            },
+            {
+              "kind": "V7_RAW_CONTROL",
+              "data": {
+                "mode": "locator-click",
+                "cycle": 2,
+                "phase": "docs",
+                "heap": {
+                  "usedSize": 6318540,
+                  "totalSize": 8421376,
+                  "embedderHeapUsedSize": 11444096,
+                  "backingStorageSize": 1297248
+                },
+                "dom": {
+                  "documents": 25,
+                  "nodes": 5558,
+                  "jsEventListeners": 591
+                },
+                "field": 0,
+                "snapshot": "locator-click-2-docs.heapsnapshot"
+              }
+            },
+            {
+              "kind": "V7_RAW_CONTROL",
+              "data": {
+                "mode": "locator-click",
+                "cycle": 3,
+                "phase": "home",
+                "heap": {
+                  "usedSize": 6137012,
+                  "totalSize": 7897088,
+                  "embedderHeapUsedSize": 12157872,
+                  "backingStorageSize": 1300067
+                },
+                "dom": {
+                  "documents": 71,
+                  "nodes": 3464,
+                  "jsEventListeners": 595
+                },
+                "field": 47
+              }
+            },
+            {
+              "kind": "V7_RAW_CONTROL",
+              "data": {
+                "mode": "locator-click",
+                "cycle": 3,
+                "phase": "settled",
+                "heap": {
+                  "usedSize": 5959676,
+                  "totalSize": 7634944,
+                  "embedderHeapUsedSize": 12026576,
+                  "backingStorageSize": 1298065
+                },
+                "dom": {
+                  "documents": 71,
+                  "nodes": 3481,
+                  "jsEventListeners": 595
+                },
+                "field": 47
+              }
+            },
+            {
+              "kind": "V7_RAW_CONTROL",
+              "data": {
+                "mode": "locator-click",
+                "cycle": 3,
+                "phase": "docs",
+                "heap": {
+                  "usedSize": 6360128,
+                  "totalSize": 8421376,
+                  "embedderHeapUsedSize": 11521448,
+                  "backingStorageSize": 1305906
+                },
+                "dom": {
+                  "documents": 25,
+                  "nodes": 5558,
+                  "jsEventListeners": 591
+                },
+                "field": 0,
+                "snapshot": "locator-click-3-docs.heapsnapshot"
+              }
+            }
+          ],
+          "errors": []
+        },
+        {
+          "job": "heap (locator-count)",
+          "job_id": 152250319949,
+          "conclusion": "success",
+          "records": [
+            {
+              "kind": "V7_RAW_CONTROL",
+              "data": {
+                "mode": "locator-count",
+                "cycle": 1,
+                "phase": "home",
+                "heap": {
+                  "usedSize": 4637348,
+                  "totalSize": 6324224,
+                  "embedderHeapUsedSize": 8954576,
+                  "backingStorageSize": 754228
+                },
+                "dom": {
+                  "documents": 50,
+                  "nodes": 2439,
+                  "jsEventListeners": 436
+                },
+                "field": 47
+              }
+            },
+            {
+              "kind": "V7_RAW_CONTROL",
+              "data": {
+                "mode": "locator-count",
+                "cycle": 1,
+                "phase": "settled",
+                "heap": {
+                  "usedSize": 4543632,
+                  "totalSize": 6324224,
+                  "embedderHeapUsedSize": 8670696,
+                  "backingStorageSize": 753944
+                },
+                "dom": {
+                  "documents": 50,
+                  "nodes": 2456,
+                  "jsEventListeners": 436
+                },
+                "field": 47
+              }
+            },
+            {
+              "kind": "V7_RAW_CONTROL",
+              "data": {
+                "mode": "locator-count",
+                "cycle": 1,
+                "phase": "docs",
+                "heap": {
+                  "usedSize": 6018700,
+                  "totalSize": 7897088,
+                  "embedderHeapUsedSize": 9519272,
+                  "backingStorageSize": 1296454
+                },
+                "dom": {
+                  "documents": 4,
+                  "nodes": 4544,
+                  "jsEventListeners": 501
+                },
+                "field": 0,
+                "snapshot": "locator-count-1-docs.heapsnapshot"
+              }
+            },
+            {
+              "kind": "V7_RAW_CONTROL",
+              "data": {
+                "mode": "locator-count",
+                "cycle": 2,
+                "phase": "home",
+                "heap": {
+                  "usedSize": 5914408,
+                  "totalSize": 7634944,
+                  "embedderHeapUsedSize": 10020176,
+                  "backingStorageSize": 1303297
+                },
+                "dom": {
+                  "documents": 50,
+                  "nodes": 2450,
+                  "jsEventListeners": 503
+                },
+                "field": 47
+              }
+            },
+            {
+              "kind": "V7_RAW_CONTROL",
+              "data": {
+                "mode": "locator-count",
+                "cycle": 2,
+                "phase": "settled",
+                "heap": {
+                  "usedSize": 5741992,
+                  "totalSize": 7372800,
+                  "embedderHeapUsedSize": 9956232,
+                  "backingStorageSize": 1301550
+                },
+                "dom": {
+                  "documents": 50,
+                  "nodes": 2467,
+                  "jsEventListeners": 503
+                },
+                "field": 47
+              }
+            },
+            {
+              "kind": "V7_RAW_CONTROL",
+              "data": {
+                "mode": "locator-count",
+                "cycle": 2,
+                "phase": "docs",
+                "heap": {
+                  "usedSize": 6161080,
+                  "totalSize": 8421376,
+                  "embedderHeapUsedSize": 9468504,
+                  "backingStorageSize": 1294942
+                },
+                "dom": {
+                  "documents": 4,
+                  "nodes": 4544,
+                  "jsEventListeners": 501
+                },
+                "field": 0,
+                "snapshot": "locator-count-2-docs.heapsnapshot"
+              }
+            },
+            {
+              "kind": "V7_RAW_CONTROL",
+              "data": {
+                "mode": "locator-count",
+                "cycle": 3,
+                "phase": "home",
+                "heap": {
+                  "usedSize": 5982128,
+                  "totalSize": 7897088,
+                  "embedderHeapUsedSize": 10251688,
+                  "backingStorageSize": 1297867
+                },
+                "dom": {
+                  "documents": 50,
+                  "nodes": 2450,
+                  "jsEventListeners": 505
+                },
+                "field": 47
+              }
+            },
+            {
+              "kind": "V7_RAW_CONTROL",
+              "data": {
+                "mode": "locator-count",
+                "cycle": 3,
+                "phase": "settled",
+                "heap": {
+                  "usedSize": 5803236,
+                  "totalSize": 7372800,
+                  "embedderHeapUsedSize": 10092536,
+                  "backingStorageSize": 1296133
+                },
+                "dom": {
+                  "documents": 50,
+                  "nodes": 2467,
+                  "jsEventListeners": 505
+                },
+                "field": 47
+              }
+            },
+            {
+              "kind": "V7_RAW_CONTROL",
+              "data": {
+                "mode": "locator-count",
+                "cycle": 3,
+                "phase": "docs",
+                "heap": {
+                  "usedSize": 6219224,
+                  "totalSize": 8159232,
+                  "embedderHeapUsedSize": 9495288,
+                  "backingStorageSize": 1294926
+                },
+                "dom": {
+                  "documents": 4,
+                  "nodes": 4544,
+                  "jsEventListeners": 501
+                },
+                "field": 0,
+                "snapshot": "locator-count-3-docs.heapsnapshot"
+              }
+            }
+          ],
+          "errors": []
+        },
+        {
+          "job": "heap (locator-wait)",
+          "job_id": 152250320045,
+          "conclusion": "success",
+          "records": [
+            {
+              "kind": "V7_RAW_CONTROL",
+              "data": {
+                "mode": "locator-wait",
+                "cycle": 1,
+                "phase": "home",
+                "heap": {
+                  "usedSize": 4738912,
+                  "totalSize": 6324224,
+                  "embedderHeapUsedSize": 8784864,
+                  "backingStorageSize": 754283
+                },
+                "dom": {
+                  "documents": 50,
+                  "nodes": 2443,
+                  "jsEventListeners": 451
+                },
+                "field": 47
+              }
+            },
+            {
+              "kind": "V7_RAW_CONTROL",
+              "data": {
+                "mode": "locator-wait",
+                "cycle": 1,
+                "phase": "settled",
+                "heap": {
+                  "usedSize": 4654536,
+                  "totalSize": 6324224,
+                  "embedderHeapUsedSize": 8707920,
+                  "backingStorageSize": 753999
+                },
+                "dom": {
+                  "documents": 50,
+                  "nodes": 2460,
+                  "jsEventListeners": 451
+                },
+                "field": 47
+              }
+            },
+            {
+              "kind": "V7_RAW_CONTROL",
+              "data": {
+                "mode": "locator-wait",
+                "cycle": 1,
+                "phase": "docs",
+                "heap": {
+                  "usedSize": 6278892,
+                  "totalSize": 7897088,
+                  "embedderHeapUsedSize": 11622080,
+                  "backingStorageSize": 1296643
+                },
+                "dom": {
+                  "documents": 25,
+                  "nodes": 5558,
+                  "jsEventListeners": 590
+                },
+                "field": 0,
+                "snapshot": "locator-wait-1-docs.heapsnapshot"
+              }
+            },
+            {
+              "kind": "V7_RAW_CONTROL",
+              "data": {
+                "mode": "locator-wait",
+                "cycle": 2,
+                "phase": "home",
+                "heap": {
+                  "usedSize": 6105016,
+                  "totalSize": 7897088,
+                  "embedderHeapUsedSize": 12049648,
+                  "backingStorageSize": 1303705
+                },
+                "dom": {
+                  "documents": 71,
+                  "nodes": 3468,
+                  "jsEventListeners": 594
+                },
+                "field": 47
+              }
+            },
+            {
+              "kind": "V7_RAW_CONTROL",
+              "data": {
+                "mode": "locator-wait",
+                "cycle": 2,
+                "phase": "settled",
+                "heap": {
+                  "usedSize": 5935212,
+                  "totalSize": 7634944,
+                  "embedderHeapUsedSize": 11970064,
+                  "backingStorageSize": 1301958
+                },
+                "dom": {
+                  "documents": 71,
+                  "nodes": 3485,
+                  "jsEventListeners": 594
+                },
+                "field": 47
+              }
+            },
+            {
+              "kind": "V7_RAW_CONTROL",
+              "data": {
+                "mode": "locator-wait",
+                "cycle": 2,
+                "phase": "docs",
+                "heap": {
+                  "usedSize": 6427264,
+                  "totalSize": 8421376,
+                  "embedderHeapUsedSize": 13475544,
+                  "backingStorageSize": 1295113
+                },
+                "dom": {
+                  "documents": 46,
+                  "nodes": 6572,
+                  "jsEventListeners": 682
+                },
+                "field": 0,
+                "snapshot": "locator-wait-2-docs.heapsnapshot"
+              }
+            },
+            {
+              "kind": "V7_RAW_CONTROL",
+              "data": {
+                "mode": "locator-wait",
+                "cycle": 3,
+                "phase": "home",
+                "heap": {
+                  "usedSize": 6212304,
+                  "totalSize": 7897088,
+                  "embedderHeapUsedSize": 14099760,
+                  "backingStorageSize": 1297899
+                },
+                "dom": {
+                  "documents": 92,
+                  "nodes": 4482,
+                  "jsEventListeners": 684
+                },
+                "field": 47
+              }
+            },
+            {
+              "kind": "V7_RAW_CONTROL",
+              "data": {
+                "mode": "locator-wait",
+                "cycle": 3,
+                "phase": "settled",
+                "heap": {
+                  "usedSize": 6040836,
+                  "totalSize": 7634944,
+                  "embedderHeapUsedSize": 13946720,
+                  "backingStorageSize": 1296165
+                },
+                "dom": {
+                  "documents": 92,
+                  "nodes": 4499,
+                  "jsEventListeners": 684
+                },
+                "field": 47
+              }
+            },
+            {
+              "kind": "V7_RAW_CONTROL",
+              "data": {
+                "mode": "locator-wait",
+                "cycle": 3,
+                "phase": "docs",
+                "heap": {
+                  "usedSize": 6574608,
+                  "totalSize": 8421376,
+                  "embedderHeapUsedSize": 15461208,
+                  "backingStorageSize": 1295113
+                },
+                "dom": {
+                  "documents": 67,
+                  "nodes": 7586,
+                  "jsEventListeners": 774
+                },
+                "field": 0,
+                "snapshot": "locator-wait-3-docs.heapsnapshot"
+              }
+            }
+          ],
+          "errors": []
+        }
+      ]
     }
   ]
 }
