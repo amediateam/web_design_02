@@ -18700,6 +18700,619 @@
           "errors": []
         }
       ]
+    },
+    {
+      "run": 49458731768,
+      "jobs": [
+        {
+          "job": "analyze",
+          "job_id": 152250205460,
+          "conclusion": "success",
+          "records": [
+            {
+              "kind": "V7_DETACHED",
+              "data": {
+                "file": "hard-navigation-1-docs.heapsnapshot",
+                "groups": [],
+                "paths": []
+              }
+            },
+            {
+              "kind": "V7_DOMINATORS",
+              "data": {
+                "file": "hard-navigation-1-docs.heapsnapshot",
+                "nodes": 123615,
+                "reachable": 123604,
+                "rounds": 23,
+                "strong_edges": 537266,
+                "detached_nodes": 0,
+                "targets_count": 795,
+                "detached_groups": [],
+                "detached_paths": []
+              }
+            },
+            {
+              "kind": "V7_RETAINERS",
+              "data": {
+                "file": "hard-navigation-1-docs.heapsnapshot",
+                "top": [
+                  {
+                    "name": "Window / http://127.0.0.1:3000",
+                    "type": "object",
+                    "id": 6547,
+                    "self_bytes": 20,
+                    "retained_self_bytes": 49268,
+                    "immediate_dominator": "",
+                    "root_path": [
+                      {
+                        "node": "Window / http://127.0.0.1:3000",
+                        "type": "object",
+                        "id": 6547
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Window / ://",
+                    "type": "object",
+                    "id": 6561,
+                    "self_bytes": 20,
+                    "retained_self_bytes": 43004,
+                    "immediate_dominator": "",
+                    "root_path": [
+                      {
+                        "node": "Window / ://",
+                        "type": "object",
+                        "id": 6561
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Window",
+                    "type": "object",
+                    "id": 69473,
+                    "self_bytes": 16,
+                    "retained_self_bytes": 26656,
+                    "immediate_dominator": "",
+                    "root_path": [
+                      {
+                        "node": "(GC roots)",
+                        "type": "synthetic",
+                        "id": 3
+                      },
+                      {
+                        "node": "(Global handles)",
+                        "type": "synthetic",
+                        "id": 23
+                      },
+                      {
+                        "node": "system / NativeContext",
+                        "type": "hidden",
+                        "id": 6545
+                      },
+                      {
+                        "node": "",
+                        "type": "array",
+                        "id": 68819
+                      },
+                      {
+                        "node": "",
+                        "type": "closure",
+                        "id": 68951
+                      },
+                      {
+                        "node": "Window",
+                        "type": "object",
+                        "id": 69473
+                      }
+                    ]
+                  }
+                ]
+              }
+            },
+            {
+              "kind": "V7_DETACHED",
+              "data": {
+                "file": "hard-navigation-2-docs.heapsnapshot",
+                "groups": [],
+                "paths": []
+              }
+            },
+            {
+              "kind": "V7_DOMINATORS",
+              "data": {
+                "file": "hard-navigation-2-docs.heapsnapshot",
+                "nodes": 122470,
+                "reachable": 122467,
+                "rounds": 23,
+                "strong_edges": 535066,
+                "detached_nodes": 0,
+                "targets_count": 797,
+                "detached_groups": [],
+                "detached_paths": []
+              }
+            },
+            {
+              "kind": "V7_RETAINERS",
+              "data": {
+                "file": "hard-navigation-2-docs.heapsnapshot",
+                "top": [
+                  {
+                    "name": "Window / http://127.0.0.1:3000",
+                    "type": "object",
+                    "id": 183137,
+                    "self_bytes": 20,
+                    "retained_self_bytes": 49268,
+                    "immediate_dominator": "",
+                    "root_path": [
+                      {
+                        "node": "Window / http://127.0.0.1:3000",
+                        "type": "object",
+                        "id": 183137
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Window / ://",
+                    "type": "object",
+                    "id": 183141,
+                    "self_bytes": 20,
+                    "retained_self_bytes": 43004,
+                    "immediate_dominator": "",
+                    "root_path": [
+                      {
+                        "node": "Window / ://",
+                        "type": "object",
+                        "id": 183141
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Window",
+                    "type": "object",
+                    "id": 270949,
+                    "self_bytes": 16,
+                    "retained_self_bytes": 26656,
+                    "immediate_dominator": "",
+                    "root_path": [
+                      {
+                        "node": "(GC roots)",
+                        "type": "synthetic",
+                        "id": 3
+                      },
+                      {
+                        "node": "(Global handles)",
+                        "type": "synthetic",
+                        "id": 23
+                      },
+                      {
+                        "node": "system / NativeContext",
+                        "type": "hidden",
+                        "id": 183135
+                      },
+                      {
+                        "node": "",
+                        "type": "array",
+                        "id": 203921
+                      },
+                      {
+                        "node": "",
+                        "type": "closure",
+                        "id": 270675
+                      },
+                      {
+                        "node": "Window",
+                        "type": "object",
+                        "id": 270949
+                      }
+                    ]
+                  }
+                ]
+              }
+            },
+            {
+              "kind": "V7_DETACHED",
+              "data": {
+                "file": "hard-navigation-3-docs.heapsnapshot",
+                "groups": [],
+                "paths": []
+              }
+            },
+            {
+              "kind": "V7_DOMINATORS",
+              "data": {
+                "file": "hard-navigation-3-docs.heapsnapshot",
+                "nodes": 123802,
+                "reachable": 123797,
+                "rounds": 23,
+                "strong_edges": 537534,
+                "detached_nodes": 0,
+                "targets_count": 795,
+                "detached_groups": [],
+                "detached_paths": []
+              }
+            },
+            {
+              "kind": "V7_RETAINERS",
+              "data": {
+                "file": "hard-navigation-3-docs.heapsnapshot",
+                "top": [
+                  {
+                    "name": "Window / http://127.0.0.1:3000",
+                    "type": "object",
+                    "id": 317667,
+                    "self_bytes": 20,
+                    "retained_self_bytes": 49268,
+                    "immediate_dominator": "",
+                    "root_path": [
+                      {
+                        "node": "Window / http://127.0.0.1:3000",
+                        "type": "object",
+                        "id": 317667
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Window / ://",
+                    "type": "object",
+                    "id": 317671,
+                    "self_bytes": 20,
+                    "retained_self_bytes": 43004,
+                    "immediate_dominator": "",
+                    "root_path": [
+                      {
+                        "node": "Window / ://",
+                        "type": "object",
+                        "id": 317671
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Window",
+                    "type": "object",
+                    "id": 434113,
+                    "self_bytes": 16,
+                    "retained_self_bytes": 26656,
+                    "immediate_dominator": "",
+                    "root_path": [
+                      {
+                        "node": "(GC roots)",
+                        "type": "synthetic",
+                        "id": 3
+                      },
+                      {
+                        "node": "(Global handles)",
+                        "type": "synthetic",
+                        "id": 23
+                      },
+                      {
+                        "node": "system / NativeContext",
+                        "type": "hidden",
+                        "id": 317665
+                      },
+                      {
+                        "node": "",
+                        "type": "array",
+                        "id": 433745
+                      },
+                      {
+                        "node": "",
+                        "type": "closure",
+                        "id": 433813
+                      },
+                      {
+                        "node": "Window",
+                        "type": "object",
+                        "id": 434113
+                      }
+                    ]
+                  }
+                ]
+              }
+            },
+            {
+              "kind": "V7_DETACHED",
+              "data": {
+                "file": "raw-spa-1-docs.heapsnapshot",
+                "groups": [],
+                "paths": []
+              }
+            },
+            {
+              "kind": "V7_DOMINATORS",
+              "data": {
+                "file": "raw-spa-1-docs.heapsnapshot",
+                "nodes": 136369,
+                "reachable": 136365,
+                "rounds": 17,
+                "strong_edges": 586678,
+                "detached_nodes": 0,
+                "targets_count": 868,
+                "detached_groups": [],
+                "detached_paths": []
+              }
+            },
+            {
+              "kind": "V7_RETAINERS",
+              "data": {
+                "file": "raw-spa-1-docs.heapsnapshot",
+                "top": [
+                  {
+                    "name": "Window / http://127.0.0.1:3000",
+                    "type": "object",
+                    "id": 6549,
+                    "self_bytes": 20,
+                    "retained_self_bytes": 49980,
+                    "immediate_dominator": "",
+                    "root_path": [
+                      {
+                        "node": "Window / http://127.0.0.1:3000",
+                        "type": "object",
+                        "id": 6549
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Window / ://",
+                    "type": "object",
+                    "id": 6553,
+                    "self_bytes": 20,
+                    "retained_self_bytes": 43004,
+                    "immediate_dominator": "",
+                    "root_path": [
+                      {
+                        "node": "Window / ://",
+                        "type": "object",
+                        "id": 6553
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Window",
+                    "type": "object",
+                    "id": 50489,
+                    "self_bytes": 16,
+                    "retained_self_bytes": 26656,
+                    "immediate_dominator": "",
+                    "root_path": [
+                      {
+                        "node": "(GC roots)",
+                        "type": "synthetic",
+                        "id": 3
+                      },
+                      {
+                        "node": "(Global handles)",
+                        "type": "synthetic",
+                        "id": 23
+                      },
+                      {
+                        "node": "system / NativeContext",
+                        "type": "hidden",
+                        "id": 6547
+                      },
+                      {
+                        "node": "",
+                        "type": "array",
+                        "id": 49037
+                      },
+                      {
+                        "node": "",
+                        "type": "closure",
+                        "id": 49097
+                      },
+                      {
+                        "node": "Window",
+                        "type": "object",
+                        "id": 50489
+                      }
+                    ]
+                  }
+                ]
+              }
+            },
+            {
+              "kind": "V7_DETACHED",
+              "data": {
+                "file": "raw-spa-2-docs.heapsnapshot",
+                "groups": [],
+                "paths": []
+              }
+            },
+            {
+              "kind": "V7_DOMINATORS",
+              "data": {
+                "file": "raw-spa-2-docs.heapsnapshot",
+                "nodes": 137227,
+                "reachable": 137220,
+                "rounds": 17,
+                "strong_edges": 585936,
+                "detached_nodes": 0,
+                "targets_count": 868,
+                "detached_groups": [],
+                "detached_paths": []
+              }
+            },
+            {
+              "kind": "V7_RETAINERS",
+              "data": {
+                "file": "raw-spa-2-docs.heapsnapshot",
+                "top": [
+                  {
+                    "name": "Window / http://127.0.0.1:3000",
+                    "type": "object",
+                    "id": 6549,
+                    "self_bytes": 20,
+                    "retained_self_bytes": 49772,
+                    "immediate_dominator": "",
+                    "root_path": [
+                      {
+                        "node": "Window / http://127.0.0.1:3000",
+                        "type": "object",
+                        "id": 6549
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Window / ://",
+                    "type": "object",
+                    "id": 6553,
+                    "self_bytes": 20,
+                    "retained_self_bytes": 43004,
+                    "immediate_dominator": "",
+                    "root_path": [
+                      {
+                        "node": "Window / ://",
+                        "type": "object",
+                        "id": 6553
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Window",
+                    "type": "object",
+                    "id": 50489,
+                    "self_bytes": 16,
+                    "retained_self_bytes": 26656,
+                    "immediate_dominator": "",
+                    "root_path": [
+                      {
+                        "node": "(GC roots)",
+                        "type": "synthetic",
+                        "id": 3
+                      },
+                      {
+                        "node": "(Global handles)",
+                        "type": "synthetic",
+                        "id": 23
+                      },
+                      {
+                        "node": "system / NativeContext",
+                        "type": "hidden",
+                        "id": 6547
+                      },
+                      {
+                        "node": "",
+                        "type": "array",
+                        "id": 49037
+                      },
+                      {
+                        "node": "",
+                        "type": "closure",
+                        "id": 49097
+                      },
+                      {
+                        "node": "Window",
+                        "type": "object",
+                        "id": 50489
+                      }
+                    ]
+                  }
+                ]
+              }
+            },
+            {
+              "kind": "V7_DETACHED",
+              "data": {
+                "file": "raw-spa-3-docs.heapsnapshot",
+                "groups": [],
+                "paths": []
+              }
+            },
+            {
+              "kind": "V7_DOMINATORS",
+              "data": {
+                "file": "raw-spa-3-docs.heapsnapshot",
+                "nodes": 137570,
+                "reachable": 137563,
+                "rounds": 17,
+                "strong_edges": 587140,
+                "detached_nodes": 0,
+                "targets_count": 868,
+                "detached_groups": [],
+                "detached_paths": []
+              }
+            },
+            {
+              "kind": "V7_RETAINERS",
+              "data": {
+                "file": "raw-spa-3-docs.heapsnapshot",
+                "top": [
+                  {
+                    "name": "Window / http://127.0.0.1:3000",
+                    "type": "object",
+                    "id": 6549,
+                    "self_bytes": 20,
+                    "retained_self_bytes": 49812,
+                    "immediate_dominator": "",
+                    "root_path": [
+                      {
+                        "node": "Window / http://127.0.0.1:3000",
+                        "type": "object",
+                        "id": 6549
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Window / ://",
+                    "type": "object",
+                    "id": 6553,
+                    "self_bytes": 20,
+                    "retained_self_bytes": 43004,
+                    "immediate_dominator": "",
+                    "root_path": [
+                      {
+                        "node": "Window / ://",
+                        "type": "object",
+                        "id": 6553
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Window",
+                    "type": "object",
+                    "id": 50489,
+                    "self_bytes": 16,
+                    "retained_self_bytes": 26656,
+                    "immediate_dominator": "",
+                    "root_path": [
+                      {
+                        "node": "(GC roots)",
+                        "type": "synthetic",
+                        "id": 3
+                      },
+                      {
+                        "node": "(Global handles)",
+                        "type": "synthetic",
+                        "id": 23
+                      },
+                      {
+                        "node": "system / NativeContext",
+                        "type": "hidden",
+                        "id": 6547
+                      },
+                      {
+                        "node": "",
+                        "type": "array",
+                        "id": 49037
+                      },
+                      {
+                        "node": "",
+                        "type": "closure",
+                        "id": 49097
+                      },
+                      {
+                        "node": "Window",
+                        "type": "object",
+                        "id": 50489
+                      }
+                    ]
+                  }
+                ]
+              }
+            }
+          ],
+          "errors": []
+        }
+      ]
     }
   ]
 }
