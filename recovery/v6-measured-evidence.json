@@ -1,0 +1,5659 @@
+{
+  "parent": "a4eb815a72a597cfd0965ca8da45984d46476975",
+  "runs": [
+    {
+      "run": 49446804732,
+      "job": "isolate",
+      "job_id": 152209951977,
+      "conclusion": "success",
+      "records": [
+        {
+          "kind": "V6_FIREFOX_PAGE",
+          "data": {
+            "engine": "firefox",
+            "mode": "native",
+            "path": "/",
+            "images": 39,
+            "bad": [
+              {
+                "src": "http://127.0.0.1:3000/art/doodles/still/winking.svg?v=6a38d9ddfd970a25",
+                "complete": true,
+                "w": 0,
+                "h": 0
+              },
+              {
+                "src": "http://127.0.0.1:3000/art/doodles/still/starry-grin.svg?v=6a38d9ddfd970a25",
+                "complete": true,
+                "w": 0,
+                "h": 0
+              },
+              {
+                "src": "http://127.0.0.1:3000/art/profiles/still/flower-bob.svg?v=6a38d9ddfd970a25",
+                "complete": true,
+                "w": 0,
+                "h": 0
+              },
+              {
+                "src": "http://127.0.0.1:3000/art/stamps/still/wink.svg?v=6a38d9ddfd970a25",
+                "complete": true,
+                "w": 0,
+                "h": 0
+              },
+              {
+                "src": "http://127.0.0.1:3000/art/bloom/still/wink.svg?v=6a38d9ddfd970a25",
+                "complete": true,
+                "w": 0,
+                "h": 0
+              },
+              {
+                "src": "http://127.0.0.1:3000/art/profiles/still/yellow-bow.svg?v=6a38d9ddfd970a25",
+                "complete": true,
+                "w": 0,
+                "h": 0
+              },
+              {
+                "src": "http://127.0.0.1:3000/art/doodles/still/beaming.svg?v=6a38d9ddfd970a25",
+                "complete": true,
+                "w": 0,
+                "h": 0
+              },
+              {
+                "src": "http://127.0.0.1:3000/art/profiles/still/tabby-cat.svg?v=6a38d9ddfd970a25",
+                "complete": true,
+                "w": 0,
+                "h": 0
+              },
+              {
+                "src": "http://127.0.0.1:3000/art/bloom/still/chuckle.svg?v=6a38d9ddfd970a25",
+                "complete": true,
+                "w": 0,
+                "h": 0
+              },
+              {
+                "src": "http://127.0.0.1:3000/art/doodles/still/sparkling.svg?v=6a38d9ddfd970a25",
+                "complete": true,
+                "w": 0,
+                "h": 0
+              },
+              {
+                "src": "http://127.0.0.1:3000/art/profiles/still/floppy-dog.svg?v=6a38d9ddfd970a25",
+                "complete": true,
+                "w": 0,
+                "h": 0
+              },
+              {
+                "src": "http://127.0.0.1:3000/art/stamps/still/beaming.svg?v=6a38d9ddfd970a25",
+                "complete": true,
+                "w": 0,
+                "h": 0
+              },
+              {
+                "src": "http://127.0.0.1:3000/art/doodles/still/sunglasses.svg?v=6a38d9ddfd970a25",
+                "complete": true,
+                "w": 0,
+                "h": 0
+              },
+              {
+                "src": "http://127.0.0.1:3000/art/profiles/still/blue-boater.svg?v=6a38d9ddfd970a25",
+                "complete": true,
+                "w": 0,
+                "h": 0
+              },
+              {
+                "src": "http://127.0.0.1:3000/art/pixels/still/beret.svg?v=6a38d9ddfd970a25",
+                "complete": true,
+                "w": 0,
+                "h": 0
+              },
+              {
+                "src": "http://127.0.0.1:3000/art/stamps/still/shades.svg?v=6a38d9ddfd970a25",
+                "complete": true,
+                "w": 0,
+                "h": 0
+              },
+              {
+                "src": "http://127.0.0.1:3000/art/profiles/still/round-frames.svg?v=6a38d9ddfd970a25",
+                "complete": true,
+                "w": 0,
+                "h": 0
+              },
+              {
+                "src": "http://127.0.0.1:3000/art/pixels/still/headphones.svg?v=6a38d9ddfd970a25",
+                "complete": true,
+                "w": 0,
+                "h": 0
+              },
+              {
+                "src": "http://127.0.0.1:3000/art/doodles/still/winking.svg?v=6a38d9ddfd970a25",
+                "complete": true,
+                "w": 0,
+                "h": 0
+              },
+              {
+                "src": "http://127.0.0.1:3000/art/doodles/still/heart-eyes.svg?v=6a38d9ddfd970a25",
+                "complete": false,
+                "w": 0,
+                "h": 0
+              },
+              {
+                "src": "http://127.0.0.1:3000/art/doodles/still/side-eye.svg?v=6a38d9ddfd970a25",
+                "complete": false,
+                "w": 0,
+                "h": 0
+              },
+              {
+                "src": "http://127.0.0.1:3000/art/blocks/still/dismayed-towers.svg?v=6a38d9ddfd970a25",
+                "complete": false,
+                "w": 0,
+                "h": 0
+              },
+              {
+                "src": "http://127.0.0.1:3000/art/profiles/still/bald-moustache.svg?v=6a38d9ddfd970a25",
+                "complete": false,
+                "w": 0,
+                "h": 0
+              },
+              {
+                "src": "http://127.0.0.1:3000/art/doodles/still/frustrated.svg?v=6a38d9ddfd970a25",
+                "complete": false,
+                "w": 0,
+                "h": 0
+              },
+              {
+                "src": "http://127.0.0.1:3000/art/bloom/still/peeking.svg?v=6a38d9ddfd970a25",
+                "complete": false,
+                "w": 0,
+                "h": 0
+              },
+              {
+                "src": "http://127.0.0.1:3000/art/stamps/still/smirk.svg?v=6a38d9ddfd970a25",
+                "complete": false,
+                "w": 0,
+                "h": 0
+              },
+              {
+                "src": "http://127.0.0.1:3000/art/doodles/still/frowning.svg?v=6a38d9ddfd970a25",
+                "complete": false,
+                "w": 0,
+                "h": 0
+              },
+              {
+                "src": "http://127.0.0.1:3000/art/blocks/still/bummed-stagger.svg?v=6a38d9ddfd970a25",
+                "complete": false,
+                "w": 0,
+                "h": 0
+              },
+              {
+                "src": "http://127.0.0.1:3000/art/profiles/still/blue-visor.svg?v=6a38d9ddfd970a25",
+                "complete": false,
+                "w": 0,
+                "h": 0
+              },
+              {
+                "src": "http://127.0.0.1:3000/art/bloom/still/drowsy.svg?v=6a38d9ddfd970a25",
+                "complete": false,
+                "w": 0,
+                "h": 0
+              },
+              {
+                "src": "http://127.0.0.1:3000/art/stamps/still/deadpan.svg?v=6a38d9ddfd970a25",
+                "complete": false,
+                "w": 0,
+                "h": 0
+              },
+              {
+                "src": "http://127.0.0.1:3000/art/pixels/still/ball-cap.svg?v=6a38d9ddfd970a25",
+                "complete": false,
+                "w": 0,
+                "h": 0
+              },
+              {
+                "src": "http://127.0.0.1:3000/art/doodles/still/gritting-teeth.svg?v=6a38d9ddfd970a25",
+                "complete": false,
+                "w": 0,
+                "h": 0
+              }
+            ],
+            "failed": [],
+            "console": []
+          }
+        },
+        {
+          "kind": "V6_FIREFOX_PAGE",
+          "data": {
+            "engine": "firefox",
+            "mode": "native",
+            "path": "/sponsor",
+            "images": 12,
+            "bad": [
+              {
+                "src": "http://127.0.0.1:3000/art/doodles/still/winking.svg?v=6a38d9ddfd970a25",
+                "complete": true,
+                "w": 0,
+                "h": 0
+              },
+              {
+                "src": "http://127.0.0.1:3000/art/profiles/still/blue-boater.svg?v=6a38d9ddfd970a25",
+                "complete": true,
+                "w": 0,
+                "h": 0
+              },
+              {
+                "src": "http://127.0.0.1:3000/art/bloom/still/chuckle.svg?v=6a38d9ddfd970a25",
+                "complete": true,
+                "w": 0,
+                "h": 0
+              },
+              {
+                "src": "http://127.0.0.1:3000/art/stamps/still/wink.svg?v=6a38d9ddfd970a25",
+                "complete": true,
+                "w": 0,
+                "h": 0
+              },
+              {
+                "src": "http://127.0.0.1:3000/art/pixels/still/beret.svg?v=6a38d9ddfd970a25",
+                "complete": true,
+                "w": 0,
+                "h": 0
+              }
+            ],
+            "failed": [
+              [
+                "https://api.github.com/repos/AdityaKodez/winkfold",
+                "NS_BINDING_ABORTED"
+              ],
+              [
+                "http://127.0.0.1:3000/art/bloom/still/drowsy.svg?v=6a38d9ddfd970a25",
+                "NS_BINDING_ABORTED"
+              ],
+              [
+                "http://127.0.0.1:3000/art/doodles/still/frowning.svg?v=6a38d9ddfd970a25",
+                "NS_BINDING_ABORTED"
+              ],
+              [
+                "http://127.0.0.1:3000/art/bloom/still/peeking.svg?v=6a38d9ddfd970a25",
+                "NS_BINDING_ABORTED"
+              ],
+              [
+                "http://127.0.0.1:3000/art/blocks/still/bummed-stagger.svg?v=6a38d9ddfd970a25",
+                "NS_BINDING_ABORTED"
+              ],
+              [
+                "http://127.0.0.1:3000/art/pixels/still/ball-cap.svg?v=6a38d9ddfd970a25",
+                "NS_BINDING_ABORTED"
+              ],
+              [
+                "http://127.0.0.1:3000/art/profiles/still/blue-visor.svg?v=6a38d9ddfd970a25",
+                "NS_BINDING_ABORTED"
+              ],
+              [
+                "http://127.0.0.1:3000/art/doodles/still/gritting-teeth.svg?v=6a38d9ddfd970a25",
+                "NS_BINDING_ABORTED"
+              ],
+              [
+                "http://127.0.0.1:3000/art/stamps/still/smirk.svg?v=6a38d9ddfd970a25",
+                "NS_BINDING_ABORTED"
+              ],
+              [
+                "http://127.0.0.1:3000/art/profiles/still/bald-moustache.svg?v=6a38d9ddfd970a25",
+                "NS_BINDING_ABORTED"
+              ],
+              [
+                "http://127.0.0.1:3000/art/stamps/still/deadpan.svg?v=6a38d9ddfd970a25",
+                "NS_BINDING_ABORTED"
+              ],
+              [
+                "http://127.0.0.1:3000/art/doodles/still/frustrated.svg?v=6a38d9ddfd970a25",
+                "NS_BINDING_ABORTED"
+              ]
+            ],
+            "console": []
+          }
+        },
+        {
+          "kind": "V6_SVG_FIXTURE",
+          "data": {
+            "engine": "firefox",
+            "fixture": "/plain.svg",
+            "ok": true,
+            "width": 0,
+            "height": 0
+          }
+        },
+        {
+          "kind": "V6_SVG_FIXTURE",
+          "data": {
+            "engine": "firefox",
+            "fixture": "/nosniff.svg",
+            "ok": true,
+            "width": 0,
+            "height": 0
+          }
+        },
+        {
+          "kind": "V6_SVG_FIXTURE",
+          "data": {
+            "engine": "firefox",
+            "fixture": "/csp.svg",
+            "ok": true,
+            "width": 0,
+            "height": 0
+          }
+        },
+        {
+          "kind": "V6_SVG_FIXTURE",
+          "data": {
+            "engine": "firefox",
+            "fixture": "/gzip.svg",
+            "ok": true,
+            "width": 0,
+            "height": 0
+          }
+        },
+        {
+          "kind": "V6_SVG_FIXTURE",
+          "data": {
+            "engine": "firefox",
+            "fixture": "/logo.svg",
+            "ok": true,
+            "width": 0,
+            "height": 0
+          }
+        },
+        {
+          "kind": "V6_SVG_FIXTURE",
+          "data": {
+            "engine": "firefox",
+            "fixture": "/logo-nosniff-csp-gzip.svg",
+            "ok": true,
+            "width": 0,
+            "height": 0
+          }
+        },
+        {
+          "kind": "V6_SVG_DIRECT",
+          "data": {
+            "engine": "firefox",
+            "direct": "/art/doodles/still/winking.svg",
+            "ok": true,
+            "width": 0,
+            "height": 0
+          }
+        },
+        {
+          "kind": "V6_SVG_DIRECT",
+          "data": {
+            "engine": "firefox",
+            "direct": "/art/doodles/still/winking.svg?v=6a38d9ddfd970a25",
+            "ok": true,
+            "width": 0,
+            "height": 0
+          }
+        },
+        {
+          "kind": "V6_SVG_DIRECT",
+          "data": {
+            "engine": "firefox",
+            "direct": "/talvess-logo.svg",
+            "ok": true,
+            "width": 0,
+            "height": 0
+          }
+        },
+        {
+          "kind": "V6_SVG_DIRECT",
+          "data": {
+            "engine": "firefox",
+            "direct": "/talvess-logo.svg?v=6a38d9ddfd970a25",
+            "ok": true,
+            "width": 0,
+            "height": 0
+          }
+        },
+        {
+          "kind": "V6_FIREFOX_PAGE",
+          "data": {
+            "engine": "firefox",
+            "mode": "intercept",
+            "path": "/",
+            "images": 39,
+            "bad": [
+              {
+                "src": "http://127.0.0.1:3000/art/doodles/still/winking.svg?v=6a38d9ddfd970a25",
+                "complete": true,
+                "w": 0,
+                "h": 0
+              },
+              {
+                "src": "http://127.0.0.1:3000/art/doodles/still/starry-grin.svg?v=6a38d9ddfd970a25",
+                "complete": true,
+                "w": 0,
+                "h": 0
+              },
+              {
+                "src": "http://127.0.0.1:3000/art/profiles/still/flower-bob.svg?v=6a38d9ddfd970a25",
+                "complete": true,
+                "w": 0,
+                "h": 0
+              },
+              {
+                "src": "http://127.0.0.1:3000/art/stamps/still/wink.svg?v=6a38d9ddfd970a25",
+                "complete": true,
+                "w": 0,
+                "h": 0
+              },
+              {
+                "src": "http://127.0.0.1:3000/art/bloom/still/wink.svg?v=6a38d9ddfd970a25",
+                "complete": true,
+                "w": 0,
+                "h": 0
+              },
+              {
+                "src": "http://127.0.0.1:3000/art/profiles/still/yellow-bow.svg?v=6a38d9ddfd970a25",
+                "complete": true,
+                "w": 0,
+                "h": 0
+              },
+              {
+                "src": "http://127.0.0.1:3000/art/doodles/still/beaming.svg?v=6a38d9ddfd970a25",
+                "complete": true,
+                "w": 0,
+                "h": 0
+              },
+              {
+                "src": "http://127.0.0.1:3000/art/profiles/still/tabby-cat.svg?v=6a38d9ddfd970a25",
+                "complete": true,
+                "w": 0,
+                "h": 0
+              },
+              {
+                "src": "http://127.0.0.1:3000/art/bloom/still/chuckle.svg?v=6a38d9ddfd970a25",
+                "complete": true,
+                "w": 0,
+                "h": 0
+              },
+              {
+                "src": "http://127.0.0.1:3000/art/doodles/still/sparkling.svg?v=6a38d9ddfd970a25",
+                "complete": true,
+                "w": 0,
+                "h": 0
+              },
+              {
+                "src": "http://127.0.0.1:3000/art/profiles/still/floppy-dog.svg?v=6a38d9ddfd970a25",
+                "complete": true,
+                "w": 0,
+                "h": 0
+              },
+              {
+                "src": "http://127.0.0.1:3000/art/stamps/still/beaming.svg?v=6a38d9ddfd970a25",
+                "complete": true,
+                "w": 0,
+                "h": 0
+              },
+              {
+                "src": "http://127.0.0.1:3000/art/doodles/still/sunglasses.svg?v=6a38d9ddfd970a25",
+                "complete": true,
+                "w": 0,
+                "h": 0
+              },
+              {
+                "src": "http://127.0.0.1:3000/art/profiles/still/blue-boater.svg?v=6a38d9ddfd970a25",
+                "complete": true,
+                "w": 0,
+                "h": 0
+              },
+              {
+                "src": "http://127.0.0.1:3000/art/pixels/still/beret.svg?v=6a38d9ddfd970a25",
+                "complete": true,
+                "w": 0,
+                "h": 0
+              },
+              {
+                "src": "http://127.0.0.1:3000/art/stamps/still/shades.svg?v=6a38d9ddfd970a25",
+                "complete": true,
+                "w": 0,
+                "h": 0
+              },
+              {
+                "src": "http://127.0.0.1:3000/art/profiles/still/round-frames.svg?v=6a38d9ddfd970a25",
+                "complete": true,
+                "w": 0,
+                "h": 0
+              },
+              {
+                "src": "http://127.0.0.1:3000/art/pixels/still/headphones.svg?v=6a38d9ddfd970a25",
+                "complete": true,
+                "w": 0,
+                "h": 0
+              },
+              {
+                "src": "http://127.0.0.1:3000/art/doodles/still/winking.svg?v=6a38d9ddfd970a25",
+                "complete": true,
+                "w": 0,
+                "h": 0
+              },
+              {
+                "src": "http://127.0.0.1:3000/art/doodles/still/heart-eyes.svg?v=6a38d9ddfd970a25",
+                "complete": true,
+                "w": 0,
+                "h": 0
+              },
+              {
+                "src": "http://127.0.0.1:3000/art/doodles/still/side-eye.svg?v=6a38d9ddfd970a25",
+                "complete": true,
+                "w": 0,
+                "h": 0
+              },
+              {
+                "src": "http://127.0.0.1:3000/art/profiles/still/bald-moustache.svg?v=6a38d9ddfd970a25",
+                "complete": true,
+                "w": 0,
+                "h": 0
+              },
+              {
+                "src": "http://127.0.0.1:3000/art/doodles/still/frustrated.svg?v=6a38d9ddfd970a25",
+                "complete": true,
+                "w": 0,
+                "h": 0
+              },
+              {
+                "src": "http://127.0.0.1:3000/art/bloom/still/peeking.svg?v=6a38d9ddfd970a25",
+                "complete": true,
+                "w": 0,
+                "h": 0
+              },
+              {
+                "src": "http://127.0.0.1:3000/art/stamps/still/smirk.svg?v=6a38d9ddfd970a25",
+                "complete": true,
+                "w": 0,
+                "h": 0
+              },
+              {
+                "src": "http://127.0.0.1:3000/art/doodles/still/frowning.svg?v=6a38d9ddfd970a25",
+                "complete": true,
+                "w": 0,
+                "h": 0
+              },
+              {
+                "src": "http://127.0.0.1:3000/art/profiles/still/blue-visor.svg?v=6a38d9ddfd970a25",
+                "complete": true,
+                "w": 0,
+                "h": 0
+              },
+              {
+                "src": "http://127.0.0.1:3000/art/bloom/still/drowsy.svg?v=6a38d9ddfd970a25",
+                "complete": true,
+                "w": 0,
+                "h": 0
+              },
+              {
+                "src": "http://127.0.0.1:3000/art/stamps/still/deadpan.svg?v=6a38d9ddfd970a25",
+                "complete": true,
+                "w": 0,
+                "h": 0
+              },
+              {
+                "src": "http://127.0.0.1:3000/art/pixels/still/ball-cap.svg?v=6a38d9ddfd970a25",
+                "complete": true,
+                "w": 0,
+                "h": 0
+              },
+              {
+                "src": "http://127.0.0.1:3000/art/doodles/still/gritting-teeth.svg?v=6a38d9ddfd970a25",
+                "complete": true,
+                "w": 0,
+                "h": 0
+              }
+            ],
+            "failed": [
+              [
+                "https://api.github.com/repos/AdityaKodez/winkfold",
+                "NS_ERROR_FAILURE"
+              ]
+            ],
+            "console": [
+              "[JavaScript Error: \"Cross-Origin Request Blocked: The Same Origin Policy disallows reading the remote resource at https://api.github.com/repos/AdityaKodez/winkfold. (Reason: CORS request did not succeed). Status code: (null).\"]"
+            ]
+          }
+        },
+        {
+          "kind": "V6_FIREFOX_PAGE",
+          "data": {
+            "engine": "firefox",
+            "mode": "intercept",
+            "path": "/sponsor",
+            "images": 12,
+            "bad": [
+              {
+                "src": "http://127.0.0.1:3000/art/doodles/still/winking.svg?v=6a38d9ddfd970a25",
+                "complete": true,
+                "w": 0,
+                "h": 0
+              },
+              {
+                "src": "http://127.0.0.1:3000/art/profiles/still/blue-boater.svg?v=6a38d9ddfd970a25",
+                "complete": true,
+                "w": 0,
+                "h": 0
+              },
+              {
+                "src": "http://127.0.0.1:3000/art/bloom/still/chuckle.svg?v=6a38d9ddfd970a25",
+                "complete": true,
+                "w": 0,
+                "h": 0
+              },
+              {
+                "src": "http://127.0.0.1:3000/art/stamps/still/wink.svg?v=6a38d9ddfd970a25",
+                "complete": true,
+                "w": 0,
+                "h": 0
+              },
+              {
+                "src": "http://127.0.0.1:3000/art/pixels/still/beret.svg?v=6a38d9ddfd970a25",
+                "complete": true,
+                "w": 0,
+                "h": 0
+              }
+            ],
+            "failed": [
+              [
+                "https://api.github.com/repos/AdityaKodez/winkfold",
+                "NS_ERROR_FAILURE"
+              ],
+              [
+                "https://api.github.com/repos/AdityaKodez/winkfold",
+                "NS_ERROR_FAILURE"
+              ]
+            ],
+            "console": [
+              "[JavaScript Error: \"Cross-Origin Request Blocked: The Same Origin Policy disallows reading the remote resource at https://api.github.com/repos/AdityaKodez/winkfold. (Reason: CORS request did not succeed). Status code: (null).\"]",
+              "[JavaScript Error: \"Cross-Origin Request Blocked: The Same Origin Policy disallows reading the remote resource at https://api.github.com/repos/AdityaKodez/winkfold. (Reason: CORS request did not succeed). Status code: (null).\"]"
+            ]
+          }
+        },
+        {
+          "kind": "V6_FIREFOX_PAGE",
+          "data": {
+            "engine": "chromium",
+            "mode": "native",
+            "path": "/",
+            "images": 23,
+            "bad": [],
+            "failed": [],
+            "console": []
+          }
+        },
+        {
+          "kind": "V6_FIREFOX_PAGE",
+          "data": {
+            "engine": "chromium",
+            "mode": "native",
+            "path": "/sponsor",
+            "images": 15,
+            "bad": [],
+            "failed": [
+              [
+                "https://api.github.com/repos/AdityaKodez/winkfold",
+                "net::ERR_ABORTED"
+              ]
+            ],
+            "console": []
+          }
+        },
+        {
+          "kind": "V6_SVG_FIXTURE",
+          "data": {
+            "engine": "chromium",
+            "fixture": "/plain.svg",
+            "ok": true,
+            "width": 150,
+            "height": 150
+          }
+        },
+        {
+          "kind": "V6_SVG_FIXTURE",
+          "data": {
+            "engine": "chromium",
+            "fixture": "/nosniff.svg",
+            "ok": true,
+            "width": 150,
+            "height": 150
+          }
+        },
+        {
+          "kind": "V6_SVG_FIXTURE",
+          "data": {
+            "engine": "chromium",
+            "fixture": "/csp.svg",
+            "ok": true,
+            "width": 150,
+            "height": 150
+          }
+        },
+        {
+          "kind": "V6_SVG_FIXTURE",
+          "data": {
+            "engine": "chromium",
+            "fixture": "/gzip.svg",
+            "ok": true,
+            "width": 150,
+            "height": 150
+          }
+        },
+        {
+          "kind": "V6_SVG_FIXTURE",
+          "data": {
+            "engine": "chromium",
+            "fixture": "/logo.svg",
+            "ok": true,
+            "width": 188,
+            "height": 150
+          }
+        },
+        {
+          "kind": "V6_SVG_FIXTURE",
+          "data": {
+            "engine": "chromium",
+            "fixture": "/logo-nosniff-csp-gzip.svg",
+            "ok": true,
+            "width": 188,
+            "height": 150
+          }
+        },
+        {
+          "kind": "V6_SVG_DIRECT",
+          "data": {
+            "engine": "chromium",
+            "direct": "/art/doodles/still/winking.svg",
+            "ok": true,
+            "width": 150,
+            "height": 150
+          }
+        },
+        {
+          "kind": "V6_SVG_DIRECT",
+          "data": {
+            "engine": "chromium",
+            "direct": "/art/doodles/still/winking.svg?v=6a38d9ddfd970a25",
+            "ok": true,
+            "width": 150,
+            "height": 150
+          }
+        },
+        {
+          "kind": "V6_SVG_DIRECT",
+          "data": {
+            "engine": "chromium",
+            "direct": "/talvess-logo.svg",
+            "ok": true,
+            "width": 188,
+            "height": 150
+          }
+        },
+        {
+          "kind": "V6_SVG_DIRECT",
+          "data": {
+            "engine": "chromium",
+            "direct": "/talvess-logo.svg?v=6a38d9ddfd970a25",
+            "ok": true,
+            "width": 188,
+            "height": 150
+          }
+        },
+        {
+          "kind": "V6_FIREFOX_PAGE",
+          "data": {
+            "engine": "chromium",
+            "mode": "intercept",
+            "path": "/",
+            "images": 23,
+            "bad": [],
+            "failed": [
+              [
+                "https://api.github.com/repos/AdityaKodez/winkfold",
+                "net::ERR_FAILED"
+              ]
+            ],
+            "console": [
+              "Failed to load resource: net::ERR_FAILED"
+            ]
+          }
+        },
+        {
+          "kind": "V6_FIREFOX_PAGE",
+          "data": {
+            "engine": "chromium",
+            "mode": "intercept",
+            "path": "/sponsor",
+            "images": 15,
+            "bad": [],
+            "failed": [
+              [
+                "https://api.github.com/repos/AdityaKodez/winkfold",
+                "net::ERR_FAILED"
+              ],
+              [
+                "http://127.0.0.1:3000/art/blocks/still/dismayed-towers.svg?v=6a38d9ddfd970a25",
+                "net::ERR_ABORTED"
+              ],
+              [
+                "http://127.0.0.1:3000/art/blocks/still/bright-eyed.svg?v=6a38d9ddfd970a25",
+                "net::ERR_ABORTED"
+              ],
+              [
+                "http://127.0.0.1:3000/art/profiles/still/blue-visor.svg?v=6a38d9ddfd970a25",
+                "net::ERR_ABORTED"
+              ],
+              [
+                "http://127.0.0.1:3000/art/doodles/still/heart-eyes.svg?v=6a38d9ddfd970a25",
+                "net::ERR_ABORTED"
+              ],
+              [
+                "http://127.0.0.1:3000/art/doodles/still/winking.svg?v=6a38d9ddfd970a25",
+                "net::ERR_ABORTED"
+              ],
+              [
+                "http://127.0.0.1:3000/art/blocks/still/bummed-stagger.svg?v=6a38d9ddfd970a25",
+                "net::ERR_ABORTED"
+              ],
+              [
+                "http://127.0.0.1:3000/art/bloom/still/drowsy.svg?v=6a38d9ddfd970a25",
+                "net::ERR_ABORTED"
+              ],
+              [
+                "http://127.0.0.1:3000/art/pixels/still/ball-cap.svg?v=6a38d9ddfd970a25",
+                "net::ERR_ABORTED"
+              ],
+              [
+                "http://127.0.0.1:3000/art/stamps/still/smirk.svg?v=6a38d9ddfd970a25",
+                "net::ERR_ABORTED"
+              ],
+              [
+                "http://127.0.0.1:3000/art/bloom/still/peeking.svg?v=6a38d9ddfd970a25",
+                "net::ERR_ABORTED"
+              ],
+              [
+                "http://127.0.0.1:3000/art/stamps/still/deadpan.svg?v=6a38d9ddfd970a25",
+                "net::ERR_ABORTED"
+              ],
+              [
+                "http://127.0.0.1:3000/art/profiles/still/bald-moustache.svg?v=6a38d9ddfd970a25",
+                "net::ERR_ABORTED"
+              ],
+              [
+                "http://127.0.0.1:3000/art/doodles/still/side-eye.svg?v=6a38d9ddfd970a25",
+                "net::ERR_ABORTED"
+              ],
+              [
+                "http://127.0.0.1:3000/art/doodles/still/gritting-teeth.svg?v=6a38d9ddfd970a25",
+                "net::ERR_ABORTED"
+              ],
+              [
+                "http://127.0.0.1:3000/art/doodles/still/frustrated.svg?v=6a38d9ddfd970a25",
+                "net::ERR_ABORTED"
+              ],
+              [
+                "http://127.0.0.1:3000/art/doodles/still/frowning.svg?v=6a38d9ddfd970a25",
+                "net::ERR_ABORTED"
+              ],
+              [
+                "https://api.github.com/repos/AdityaKodez/winkfold",
+                "net::ERR_FAILED"
+              ]
+            ],
+            "console": [
+              "Failed to load resource: net::ERR_FAILED",
+              "Failed to load resource: net::ERR_FAILED"
+            ]
+          }
+        },
+        {
+          "kind": "V6_FIREFOX_PAGE",
+          "data": {
+            "engine": "webkit",
+            "mode": "native",
+            "path": "/",
+            "images": 39,
+            "bad": [],
+            "failed": [],
+            "console": []
+          }
+        },
+        {
+          "kind": "V6_FIREFOX_PAGE",
+          "data": {
+            "engine": "webkit",
+            "mode": "native",
+            "path": "/sponsor",
+            "images": 15,
+            "bad": [],
+            "failed": [
+              [
+                "https://api.github.com/repos/AdityaKodez/winkfold",
+                "Load request cancelled"
+              ]
+            ],
+            "console": []
+          }
+        },
+        {
+          "kind": "V6_SVG_FIXTURE",
+          "data": {
+            "engine": "webkit",
+            "fixture": "/plain.svg",
+            "ok": true,
+            "width": 100,
+            "height": 100
+          }
+        },
+        {
+          "kind": "V6_SVG_FIXTURE",
+          "data": {
+            "engine": "webkit",
+            "fixture": "/nosniff.svg",
+            "ok": true,
+            "width": 100,
+            "height": 100
+          }
+        },
+        {
+          "kind": "V6_SVG_FIXTURE",
+          "data": {
+            "engine": "webkit",
+            "fixture": "/csp.svg",
+            "ok": true,
+            "width": 100,
+            "height": 100
+          }
+        },
+        {
+          "kind": "V6_SVG_FIXTURE",
+          "data": {
+            "engine": "webkit",
+            "fixture": "/gzip.svg",
+            "ok": true,
+            "width": 100,
+            "height": 100
+          }
+        },
+        {
+          "kind": "V6_SVG_FIXTURE",
+          "data": {
+            "engine": "webkit",
+            "fixture": "/logo.svg",
+            "ok": true,
+            "width": 100,
+            "height": 80
+          }
+        },
+        {
+          "kind": "V6_SVG_FIXTURE",
+          "data": {
+            "engine": "webkit",
+            "fixture": "/logo-nosniff-csp-gzip.svg",
+            "ok": true,
+            "width": 100,
+            "height": 80
+          }
+        },
+        {
+          "kind": "V6_SVG_DIRECT",
+          "data": {
+            "engine": "webkit",
+            "direct": "/art/doodles/still/winking.svg",
+            "ok": true,
+            "width": 100,
+            "height": 100
+          }
+        },
+        {
+          "kind": "V6_SVG_DIRECT",
+          "data": {
+            "engine": "webkit",
+            "direct": "/art/doodles/still/winking.svg?v=6a38d9ddfd970a25",
+            "ok": true,
+            "width": 100,
+            "height": 100
+          }
+        },
+        {
+          "kind": "V6_SVG_DIRECT",
+          "data": {
+            "engine": "webkit",
+            "direct": "/talvess-logo.svg",
+            "ok": true,
+            "width": 100,
+            "height": 80
+          }
+        },
+        {
+          "kind": "V6_SVG_DIRECT",
+          "data": {
+            "engine": "webkit",
+            "direct": "/talvess-logo.svg?v=6a38d9ddfd970a25",
+            "ok": true,
+            "width": 100,
+            "height": 80
+          }
+        },
+        {
+          "kind": "V6_FIREFOX_PAGE",
+          "data": {
+            "engine": "webkit",
+            "mode": "intercept",
+            "path": "/",
+            "images": 23,
+            "bad": [],
+            "failed": [],
+            "console": []
+          }
+        },
+        {
+          "kind": "V6_FIREFOX_PAGE",
+          "data": {
+            "engine": "webkit",
+            "mode": "intercept",
+            "path": "/sponsor",
+            "images": 15,
+            "bad": [],
+            "failed": [
+              [
+                "https://api.github.com/repos/AdityaKodez/winkfold",
+                "Blocked by Web Inspector"
+              ],
+              [
+                "http://127.0.0.1:3000/art/blocks/still/bright-eyed.svg?v=6a38d9ddfd970a25",
+                "Load request cancelled"
+              ],
+              [
+                "http://127.0.0.1:3000/art/blocks/animated/bright-eyed.svg?v=6a38d9ddfd970a25",
+                "Load request cancelled"
+              ],
+              [
+                "http://127.0.0.1:3000/_next/static/chunks/1x_7407rscsbm.js",
+                "Load request cancelled"
+              ]
+            ],
+            "console": []
+          }
+        }
+      ]
+    },
+    {
+      "run": 49446872851,
+      "job": "trace",
+      "job_id": 152210181930,
+      "conclusion": "success",
+      "records": [
+        {
+          "kind": "V6_PROFILE",
+          "data": {
+            "route": "/",
+            "elements": 460,
+            "svg": 17,
+            "svg_nodes": 62,
+            "paths": 33,
+            "fonts": [
+              {
+                "url": "http://127.0.0.1:3000/_next/static/media/5f7025a340c0f0da-s.p.27fa3ydrbgk29.woff2",
+                "bytes": 48260,
+                "start": 19.39999999999418,
+                "duration": 16.900000000023283
+              },
+              {
+                "url": "http://127.0.0.1:3000/_next/static/media/caveat_hint-s.p.3asv85-nn75l9.woff2",
+                "bytes": 7696,
+                "start": 19.70000000001164,
+                "duration": 33.5
+              },
+              {
+                "url": "http://127.0.0.1:3000/_next/static/media/quicksand_latin_wght_normal-s.p.2upmmugdnwsod.woff2",
+                "bytes": 28244,
+                "start": 19.800000000017462,
+                "duration": 31.599999999976717
+              }
+            ],
+            "preloads": [
+              "http://127.0.0.1:3000/_next/static/media/5f7025a340c0f0da-s.p.27fa3ydrbgk29.woff2",
+              "http://127.0.0.1:3000/_next/static/media/caveat_hint-s.p.3asv85-nn75l9.woff2",
+              "http://127.0.0.1:3000/_next/static/media/quicksand_latin_wght_normal-s.p.2upmmugdnwsod.woff2"
+            ],
+            "lcp": [
+              {
+                "start": 3444,
+                "duration": 0,
+                "size": 6875,
+                "value": null,
+                "element": "IMG",
+                "cls": ""
+              }
+            ],
+            "long_tasks": 1,
+            "trace_ms": {
+              "RunTask": 3004.330000000038,
+              "ParseHTML": 6.283999999999996,
+              "EvaluateScript": 40.228,
+              "UpdateLayoutTree": 310.91599999999863,
+              "Layout": 198.92099999999928,
+              "Paint": 163.24900000000017,
+              "FunctionCall": 264.358,
+              "V8.GCScavenger": 7.082
+            },
+            "trace_events": 59377,
+            "trace_complete": true,
+            "css_rules": 261,
+            "css_used_rules": 261,
+            "js_used": 277705,
+            "js_total": 653269,
+            "cpu_top": [
+              {
+                "function": "(idle)",
+                "url": "",
+                "line": -1,
+                "self_ms": 3382.52
+              },
+              {
+                "function": "(program)",
+                "url": "",
+                "line": -1,
+                "self_ms": 1147.25
+              },
+              {
+                "function": "g._overlapAxes",
+                "url": "http://127.0.0.1:3000/_next/static/chunks/1x_7407rscsbm.js",
+                "line": 0,
+                "self_ms": 41.12
+              },
+              {
+                "function": "(garbage collector)",
+                "url": "",
+                "line": -1,
+                "self_ms": 27.44
+              },
+              {
+                "function": "",
+                "url": "http://127.0.0.1:3000/_next/static/chunks/36r9em9jyr-0v.js",
+                "line": 0,
+                "self_ms": 25.52
+              }
+            ],
+            "physics": {
+              "heap_before": {
+                "usedSize": 4963048,
+                "totalSize": 6578176,
+                "embedderHeapUsedSize": 9286776,
+                "backingStorageSize": 796868
+              },
+              "heap_after": {
+                "usedSize": 6294860,
+                "totalSize": 8159232,
+                "embedderHeapUsedSize": 10318224,
+                "backingStorageSize": 797925
+              },
+              "cpu_top": [
+                {
+                  "function": "(idle)",
+                  "url": "",
+                  "line": -1,
+                  "self_ms": 5809.25
+                },
+                {
+                  "function": "(program)",
+                  "url": "",
+                  "line": -1,
+                  "self_ms": 1707.4
+                },
+                {
+                  "function": "g._overlapAxes",
+                  "url": "http://127.0.0.1:3000/_next/static/chunks/1x_7407rscsbm.js",
+                  "line": 0,
+                  "self_ms": 57.84
+                },
+                {
+                  "function": "(garbage collector)",
+                  "url": "",
+                  "line": -1,
+                  "self_ms": 40.62
+                },
+                {
+                  "function": "d.update",
+                  "url": "http://127.0.0.1:3000/_next/static/chunks/1x_7407rscsbm.js",
+                  "line": 0,
+                  "self_ms": 25.35
+                },
+                {
+                  "function": "aI",
+                  "url": "http://127.0.0.1:3000/_next/static/chunks/36r9em9jyr-0v.js",
+                  "line": 0,
+                  "self_ms": 11.99
+                },
+                {
+                  "function": "d.collisions",
+                  "url": "http://127.0.0.1:3000/_next/static/chunks/1x_7407rscsbm.js",
+                  "line": 0,
+                  "self_ms": 10.7
+                },
+                {
+                  "function": "aF",
+                  "url": "http://127.0.0.1:3000/_next/static/chunks/36r9em9jyr-0v.js",
+                  "line": 0,
+                  "self_ms": 10.7
+                },
+                {
+                  "function": "g.collides",
+                  "url": "http://127.0.0.1:3000/_next/static/chunks/1x_7407rscsbm.js",
+                  "line": 0,
+                  "self_ms": 9.27
+                },
+                {
+                  "function": "d.rotate",
+                  "url": "http://127.0.0.1:3000/_next/static/chunks/1x_7407rscsbm.js",
+                  "line": 0,
+                  "self_ms": 8.71
+                },
+                {
+                  "function": "fill",
+                  "url": "",
+                  "line": -1,
+                  "self_ms": 7.41
+                },
+                {
+                  "function": "w",
+                  "url": "http://127.0.0.1:3000/_next/static/chunks/36r9em9jyr-0v.js",
+                  "line": 0,
+                  "self_ms": 6.27
+                },
+                {
+                  "function": "d.translate",
+                  "url": "http://127.0.0.1:3000/_next/static/chunks/1x_7407rscsbm.js",
+                  "line": 0,
+                  "self_ms": 5.35
+                },
+                {
+                  "function": "d.solvePosition",
+                  "url": "http://127.0.0.1:3000/_next/static/chunks/1x_7407rscsbm.js",
+                  "line": 0,
+                  "self_ms": 5.34
+                },
+                {
+                  "function": "getBoundingClientRect",
+                  "url": "",
+                  "line": -1,
+                  "self_ms": 5.33
+                },
+                {
+                  "function": "c.update",
+                  "url": "http://127.0.0.1:3000/_next/static/chunks/1x_7407rscsbm.js",
+                  "line": 0,
+                  "self_ms": 4.99
+                },
+                {
+                  "function": "Path2D",
+                  "url": "",
+                  "line": -1,
+                  "self_ms": 4.31
+                },
+                {
+                  "function": "requestAnimationFrame",
+                  "url": "",
+                  "line": -1,
+                  "self_ms": 4.27
+                },
+                {
+                  "function": "",
+                  "url": "http://127.0.0.1:3000/_next/static/chunks/36r9em9jyr-0v.js",
+                  "line": 0,
+                  "self_ms": 4.22
+                },
+                {
+                  "function": "elementsFromPoint",
+                  "url": "",
+                  "line": -1,
+                  "self_ms": 3.95
+                }
+              ],
+              "field_pieces": 52,
+              "tosses": 5
+            }
+          }
+        },
+        {
+          "kind": "V6_PROFILE",
+          "data": {
+            "route": "/docs",
+            "elements": 2630,
+            "svg": 148,
+            "svg_nodes": 1212,
+            "paths": 391,
+            "fonts": [
+              {
+                "url": "http://127.0.0.1:3000/_next/static/media/5f7025a340c0f0da-s.p.27fa3ydrbgk29.woff2",
+                "bytes": 48260,
+                "start": 18.5,
+                "duration": 11.10000000000582
+              },
+              {
+                "url": "http://127.0.0.1:3000/_next/static/media/caveat_hint-s.p.3asv85-nn75l9.woff2",
+                "bytes": 7696,
+                "start": 18.70000000001164,
+                "duration": 20.10000000000582
+              },
+              {
+                "url": "http://127.0.0.1:3000/_next/static/media/quicksand_latin_wght_normal-s.p.2upmmugdnwsod.woff2",
+                "bytes": 28244,
+                "start": 18.70000000001164,
+                "duration": 20.60000000000582
+              }
+            ],
+            "preloads": [
+              "http://127.0.0.1:3000/_next/static/media/5f7025a340c0f0da-s.p.27fa3ydrbgk29.woff2",
+              "http://127.0.0.1:3000/_next/static/media/caveat_hint-s.p.3asv85-nn75l9.woff2",
+              "http://127.0.0.1:3000/_next/static/media/quicksand_latin_wght_normal-s.p.2upmmugdnwsod.woff2"
+            ],
+            "lcp": [
+              {
+                "start": 236,
+                "duration": 0,
+                "size": 30456,
+                "value": null,
+                "element": "P",
+                "cls": "wf-docs-summary"
+              }
+            ],
+            "long_tasks": 3,
+            "trace_ms": {
+              "RunTask": 1047.7969999999702,
+              "ParseHTML": 13.37,
+              "EvaluateScript": 36.33500000000001,
+              "UpdateLayoutTree": 308.63899999999967,
+              "Layout": 93.44599999999996,
+              "Paint": 58.273,
+              "FunctionCall": 73.22700000000003,
+              "V8.GCScavenger": 2.17
+            },
+            "trace_events": 17116,
+            "trace_complete": true,
+            "css_rules": 309,
+            "css_used_rules": 309,
+            "js_used": 689751,
+            "js_total": 1026160,
+            "cpu_top": [
+              {
+                "function": "(idle)",
+                "url": "",
+                "line": -1,
+                "self_ms": 4125.81
+              },
+              {
+                "function": "(program)",
+                "url": "",
+                "line": -1,
+                "self_ms": 589.1
+              },
+              {
+                "function": "F",
+                "url": "http://127.0.0.1:3000/_next/static/chunks/turbopack-2lihmh2pdnr2x.js",
+                "line": 0,
+                "self_ms": 25.24
+              },
+              {
+                "function": "",
+                "url": "http://127.0.0.1:3000/_next/static/chunks/23uajhggycmhu.js",
+                "line": 0,
+                "self_ms": 8.52
+              },
+              {
+                "function": "fz",
+                "url": "http://127.0.0.1:3000/_next/static/chunks/06u3fo34cc4ga.js",
+                "line": 0,
+                "self_ms": 7.5
+              }
+            ],
+            "physics": null
+          }
+        },
+        {
+          "kind": "V6_PROFILE",
+          "data": {
+            "route": "/library",
+            "elements": 4913,
+            "svg": 191,
+            "svg_nodes": 3419,
+            "paths": 976,
+            "fonts": [
+              {
+                "url": "http://127.0.0.1:3000/_next/static/media/5f7025a340c0f0da-s.p.27fa3ydrbgk29.woff2",
+                "bytes": 48260,
+                "start": 20.10000000000582,
+                "duration": 10.700000000011642
+              },
+              {
+                "url": "http://127.0.0.1:3000/_next/static/media/caveat_hint-s.p.3asv85-nn75l9.woff2",
+                "bytes": 7696,
+                "start": 20.300000000017462,
+                "duration": 14.89999999999418
+              },
+              {
+                "url": "http://127.0.0.1:3000/_next/static/media/quicksand_latin_wght_normal-s.p.2upmmugdnwsod.woff2",
+                "bytes": 28244,
+                "start": 20.300000000017462,
+                "duration": 16.39999999999418
+              }
+            ],
+            "preloads": [
+              "http://127.0.0.1:3000/_next/static/media/5f7025a340c0f0da-s.p.27fa3ydrbgk29.woff2",
+              "http://127.0.0.1:3000/_next/static/media/caveat_hint-s.p.3asv85-nn75l9.woff2",
+              "http://127.0.0.1:3000/_next/static/media/quicksand_latin_wght_normal-s.p.2upmmugdnwsod.woff2"
+            ],
+            "lcp": [
+              {
+                "start": 196,
+                "duration": 0,
+                "size": 23253,
+                "value": null,
+                "element": "P",
+                "cls": "wf-docs-summary"
+              }
+            ],
+            "long_tasks": 1,
+            "trace_ms": {
+              "RunTask": 794.9099999999783,
+              "ParseHTML": 24.296,
+              "EvaluateScript": 38.187,
+              "UpdateLayoutTree": 102.47100000000002,
+              "Layout": 39.41599999999998,
+              "Paint": 16.920999999999996,
+              "FunctionCall": 69.04499999999997,
+              "V8.GCScavenger": 3.5679999999999996
+            },
+            "trace_events": 20186,
+            "trace_complete": true,
+            "css_rules": 327,
+            "css_used_rules": 327,
+            "js_used": 664808,
+            "js_total": 1034168,
+            "cpu_top": [
+              {
+                "function": "(idle)",
+                "url": "",
+                "line": -1,
+                "self_ms": 4410
+              },
+              {
+                "function": "(program)",
+                "url": "",
+                "line": -1,
+                "self_ms": 272.31
+              },
+              {
+                "function": "F",
+                "url": "http://127.0.0.1:3000/_next/static/chunks/turbopack-2lihmh2pdnr2x.js",
+                "line": 0,
+                "self_ms": 25.62
+              },
+              {
+                "function": "",
+                "url": "http://127.0.0.1:3000/_next/static/chunks/23uajhggycmhu.js",
+                "line": 0,
+                "self_ms": 7.45
+              },
+              {
+                "function": "",
+                "url": "http://127.0.0.1:3000/_next/static/chunks/06u3fo34cc4ga.js",
+                "line": 0,
+                "self_ms": 6.43
+              }
+            ],
+            "physics": null
+          }
+        }
+      ]
+    },
+    {
+      "run": 49446950913,
+      "job": "react-profile",
+      "job_id": 152210452212,
+      "conclusion": "success",
+      "records": [
+        {
+          "kind": "V6_REACT_PROFILE",
+          "data": {
+            "route": "/",
+            "commits": [
+              {
+                "id": "app-client-tree",
+                "phase": "mount",
+                "actualDuration": 24,
+                "baseDuration": 22.300000000104774,
+                "startTime": 276.4000000000233,
+                "commitTime": 305
+              },
+              {
+                "id": "app-client-tree",
+                "phase": "update",
+                "actualDuration": 3.8999999999650754,
+                "baseDuration": 4.5,
+                "startTime": 315.4000000000233,
+                "commitTime": 320.29999999998836
+              },
+              {
+                "id": "app-client-tree",
+                "phase": "update",
+                "actualDuration": 0.1000000000349246,
+                "baseDuration": 4.600000000034925,
+                "startTime": 340.29999999998836,
+                "commitTime": 340.5999999999767
+              },
+              {
+                "id": "app-client-tree",
+                "phase": "update",
+                "actualDuration": 0.9000000000232831,
+                "baseDuration": 4.400000000081491,
+                "startTime": 418,
+                "commitTime": 419
+              },
+              {
+                "id": "app-client-tree",
+                "phase": "update",
+                "actualDuration": 3.1000000000349246,
+                "baseDuration": 4.300000000046566,
+                "startTime": 2311.7000000000116,
+                "commitTime": 2315
+              },
+              {
+                "id": "app-client-tree",
+                "phase": "update",
+                "actualDuration": 0.9999999999417923,
+                "baseDuration": 4.2000000000116415,
+                "startTime": 2462,
+                "commitTime": 2463.2000000000116
+              },
+              {
+                "id": "app-client-tree",
+                "phase": "update",
+                "actualDuration": 0.5999999999185093,
+                "baseDuration": 4,
+                "startTime": 2471.2999999999884,
+                "commitTime": 2472.0999999999767
+              }
+            ],
+            "mounts": 1,
+            "updates": 6,
+            "total_actual_ms": 33.59999999991851,
+            "max_actual_ms": 24
+          }
+        },
+        {
+          "kind": "V6_REACT_PROFILE",
+          "data": {
+            "route": "/docs",
+            "commits": [
+              {
+                "id": "app-client-tree",
+                "phase": "mount",
+                "actualDuration": 44.20000000006985,
+                "baseDuration": 40.09999999997672,
+                "startTime": 221.69999999995343,
+                "commitTime": 270.29999999998836
+              },
+              {
+                "id": "app-client-tree",
+                "phase": "update",
+                "actualDuration": 2.4999999999417923,
+                "baseDuration": 26.999999999941792,
+                "startTime": 280.79999999998836,
+                "commitTime": 283.8999999999651
+              },
+              {
+                "id": "app-client-tree",
+                "phase": "update",
+                "actualDuration": 0.30000000004656613,
+                "baseDuration": 27.199999999953434,
+                "startTime": 316.0999999999767,
+                "commitTime": 316.5
+              },
+              {
+                "id": "app-client-tree",
+                "phase": "update",
+                "actualDuration": 0.20000000001164153,
+                "baseDuration": 26.999999999941792,
+                "startTime": 2292.899999999965,
+                "commitTime": 2293.2999999999884
+              }
+            ],
+            "mounts": 1,
+            "updates": 3,
+            "total_actual_ms": 47.20000000006985,
+            "max_actual_ms": 44.20000000006985
+          }
+        },
+        {
+          "kind": "V6_REACT_PROFILE",
+          "data": {
+            "route": "/library",
+            "commits": [
+              {
+                "id": "app-client-tree",
+                "phase": "mount",
+                "actualDuration": 50.20000000006985,
+                "baseDuration": 45.99999999994179,
+                "startTime": 233,
+                "commitTime": 287.20000000001164
+              },
+              {
+                "id": "app-client-tree",
+                "phase": "update",
+                "actualDuration": 2.900000000023283,
+                "baseDuration": 32.699999999895226,
+                "startTime": 297.70000000001164,
+                "commitTime": 301.1000000000349
+              },
+              {
+                "id": "app-client-tree",
+                "phase": "update",
+                "actualDuration": 0.09999999997671694,
+                "baseDuration": 32.79999999987194,
+                "startTime": 332.29999999998836,
+                "commitTime": 332.6000000000349
+              },
+              {
+                "id": "app-client-tree",
+                "phase": "update",
+                "actualDuration": 2.0000000000582077,
+                "baseDuration": 27,
+                "startTime": 2266.9000000000233,
+                "commitTime": 2269.100000000035
+              },
+              {
+                "id": "app-client-tree",
+                "phase": "update",
+                "actualDuration": 8.399999999906868,
+                "baseDuration": 12.199999999837019,
+                "startTime": 2332.100000000035,
+                "commitTime": 2340.9000000000233
+              },
+              {
+                "id": "app-client-tree",
+                "phase": "update",
+                "actualDuration": 2,
+                "baseDuration": 11.799999999755528,
+                "startTime": 2400.100000000035,
+                "commitTime": 2403.2999999999884
+              },
+              {
+                "id": "app-client-tree",
+                "phase": "update",
+                "actualDuration": 7,
+                "baseDuration": 15.299999999813735,
+                "startTime": 2439.7000000000116,
+                "commitTime": 2703.2000000000116
+              },
+              {
+                "id": "app-client-tree",
+                "phase": "update",
+                "actualDuration": 0.7000000000116415,
+                "baseDuration": 11.699999999778811,
+                "startTime": 2781.5,
+                "commitTime": 2782.4000000000233
+              }
+            ],
+            "mounts": 1,
+            "updates": 7,
+            "total_actual_ms": 73.30000000004657,
+            "max_actual_ms": 50.20000000006985
+          }
+        }
+      ]
+    },
+    {
+      "run": 49447055320,
+      "job": "isolate",
+      "job_id": 152210825031,
+      "conclusion": "success",
+      "records": [
+        {
+          "kind": "V6_INTRINSIC",
+          "data": {
+            "decoded": true,
+            "error": null,
+            "naturalWidth": 0,
+            "naturalHeight": 0,
+            "renderedWidth": 100,
+            "renderedHeight": 80,
+            "pixel": [
+              255,
+              0,
+              0,
+              255
+            ],
+            "drawError": null,
+            "engine": "firefox",
+            "fixture": "viewbox"
+          }
+        },
+        {
+          "kind": "V6_INTRINSIC",
+          "data": {
+            "decoded": true,
+            "error": null,
+            "naturalWidth": 100,
+            "naturalHeight": 80,
+            "renderedWidth": 100,
+            "renderedHeight": 80,
+            "pixel": [
+              255,
+              0,
+              0,
+              255
+            ],
+            "drawError": null,
+            "engine": "firefox",
+            "fixture": "dimensions"
+          }
+        },
+        {
+          "kind": "V6_INTRINSIC",
+          "data": {
+            "decoded": true,
+            "error": null,
+            "naturalWidth": 188,
+            "naturalHeight": 150,
+            "renderedWidth": 100,
+            "renderedHeight": 80,
+            "pixel": [
+              255,
+              0,
+              0,
+              255
+            ],
+            "drawError": null,
+            "engine": "chromium",
+            "fixture": "viewbox"
+          }
+        },
+        {
+          "kind": "V6_INTRINSIC",
+          "data": {
+            "decoded": true,
+            "error": null,
+            "naturalWidth": 100,
+            "naturalHeight": 80,
+            "renderedWidth": 100,
+            "renderedHeight": 80,
+            "pixel": [
+              255,
+              0,
+              0,
+              255
+            ],
+            "drawError": null,
+            "engine": "chromium",
+            "fixture": "dimensions"
+          }
+        },
+        {
+          "kind": "V6_INTRINSIC",
+          "data": {
+            "decoded": true,
+            "error": null,
+            "naturalWidth": 100,
+            "naturalHeight": 80,
+            "renderedWidth": 100,
+            "renderedHeight": 80,
+            "pixel": [
+              255,
+              0,
+              0,
+              255
+            ],
+            "drawError": null,
+            "engine": "webkit",
+            "fixture": "viewbox"
+          }
+        },
+        {
+          "kind": "V6_INTRINSIC",
+          "data": {
+            "decoded": true,
+            "error": null,
+            "naturalWidth": 100,
+            "naturalHeight": 80,
+            "renderedWidth": 100,
+            "renderedHeight": 80,
+            "pixel": [
+              255,
+              0,
+              0,
+              255
+            ],
+            "drawError": null,
+            "engine": "webkit",
+            "fixture": "dimensions"
+          }
+        },
+        {
+          "kind": "V6_FIREFOX_PAGE",
+          "data": {
+            "engine": "firefox",
+            "mode": "native",
+            "path": "/",
+            "images": 39,
+            "bad": [
+              {
+                "src": "http://127.0.0.1:3000/art/doodles/still/winking.svg?v=6a38d9ddfd970a25",
+                "complete": true,
+                "w": 0,
+                "h": 0
+              },
+              {
+                "src": "http://127.0.0.1:3000/art/doodles/still/starry-grin.svg?v=6a38d9ddfd970a25",
+                "complete": true,
+                "w": 0,
+                "h": 0
+              },
+              {
+                "src": "http://127.0.0.1:3000/art/profiles/still/flower-bob.svg?v=6a38d9ddfd970a25",
+                "complete": true,
+                "w": 0,
+                "h": 0
+              },
+              {
+                "src": "http://127.0.0.1:3000/art/stamps/still/wink.svg?v=6a38d9ddfd970a25",
+                "complete": true,
+                "w": 0,
+                "h": 0
+              },
+              {
+                "src": "http://127.0.0.1:3000/art/bloom/still/wink.svg?v=6a38d9ddfd970a25",
+                "complete": true,
+                "w": 0,
+                "h": 0
+              },
+              {
+                "src": "http://127.0.0.1:3000/art/profiles/still/yellow-bow.svg?v=6a38d9ddfd970a25",
+                "complete": true,
+                "w": 0,
+                "h": 0
+              },
+              {
+                "src": "http://127.0.0.1:3000/art/doodles/still/beaming.svg?v=6a38d9ddfd970a25",
+                "complete": true,
+                "w": 0,
+                "h": 0
+              },
+              {
+                "src": "http://127.0.0.1:3000/art/profiles/still/tabby-cat.svg?v=6a38d9ddfd970a25",
+                "complete": true,
+                "w": 0,
+                "h": 0
+              },
+              {
+                "src": "http://127.0.0.1:3000/art/bloom/still/chuckle.svg?v=6a38d9ddfd970a25",
+                "complete": true,
+                "w": 0,
+                "h": 0
+              },
+              {
+                "src": "http://127.0.0.1:3000/art/doodles/still/sparkling.svg?v=6a38d9ddfd970a25",
+                "complete": true,
+                "w": 0,
+                "h": 0
+              },
+              {
+                "src": "http://127.0.0.1:3000/art/profiles/still/floppy-dog.svg?v=6a38d9ddfd970a25",
+                "complete": true,
+                "w": 0,
+                "h": 0
+              },
+              {
+                "src": "http://127.0.0.1:3000/art/stamps/still/beaming.svg?v=6a38d9ddfd970a25",
+                "complete": true,
+                "w": 0,
+                "h": 0
+              },
+              {
+                "src": "http://127.0.0.1:3000/art/doodles/still/sunglasses.svg?v=6a38d9ddfd970a25",
+                "complete": true,
+                "w": 0,
+                "h": 0
+              },
+              {
+                "src": "http://127.0.0.1:3000/art/profiles/still/blue-boater.svg?v=6a38d9ddfd970a25",
+                "complete": true,
+                "w": 0,
+                "h": 0
+              },
+              {
+                "src": "http://127.0.0.1:3000/art/pixels/still/beret.svg?v=6a38d9ddfd970a25",
+                "complete": true,
+                "w": 0,
+                "h": 0
+              },
+              {
+                "src": "http://127.0.0.1:3000/art/stamps/still/shades.svg?v=6a38d9ddfd970a25",
+                "complete": true,
+                "w": 0,
+                "h": 0
+              },
+              {
+                "src": "http://127.0.0.1:3000/art/profiles/still/round-frames.svg?v=6a38d9ddfd970a25",
+                "complete": true,
+                "w": 0,
+                "h": 0
+              },
+              {
+                "src": "http://127.0.0.1:3000/art/pixels/still/headphones.svg?v=6a38d9ddfd970a25",
+                "complete": true,
+                "w": 0,
+                "h": 0
+              },
+              {
+                "src": "http://127.0.0.1:3000/art/doodles/still/winking.svg?v=6a38d9ddfd970a25",
+                "complete": true,
+                "w": 0,
+                "h": 0
+              },
+              {
+                "src": "http://127.0.0.1:3000/art/blocks/still/bright-eyed.svg?v=6a38d9ddfd970a25",
+                "complete": false,
+                "w": 0,
+                "h": 0
+              },
+              {
+                "src": "http://127.0.0.1:3000/art/doodles/still/heart-eyes.svg?v=6a38d9ddfd970a25",
+                "complete": false,
+                "w": 0,
+                "h": 0
+              },
+              {
+                "src": "http://127.0.0.1:3000/art/doodles/still/side-eye.svg?v=6a38d9ddfd970a25",
+                "complete": false,
+                "w": 0,
+                "h": 0
+              },
+              {
+                "src": "http://127.0.0.1:3000/art/blocks/still/dismayed-towers.svg?v=6a38d9ddfd970a25",
+                "complete": false,
+                "w": 0,
+                "h": 0
+              },
+              {
+                "src": "http://127.0.0.1:3000/art/profiles/still/bald-moustache.svg?v=6a38d9ddfd970a25",
+                "complete": false,
+                "w": 0,
+                "h": 0
+              },
+              {
+                "src": "http://127.0.0.1:3000/art/doodles/still/frustrated.svg?v=6a38d9ddfd970a25",
+                "complete": false,
+                "w": 0,
+                "h": 0
+              },
+              {
+                "src": "http://127.0.0.1:3000/art/bloom/still/peeking.svg?v=6a38d9ddfd970a25",
+                "complete": false,
+                "w": 0,
+                "h": 0
+              },
+              {
+                "src": "http://127.0.0.1:3000/art/stamps/still/smirk.svg?v=6a38d9ddfd970a25",
+                "complete": false,
+                "w": 0,
+                "h": 0
+              },
+              {
+                "src": "http://127.0.0.1:3000/art/doodles/still/frowning.svg?v=6a38d9ddfd970a25",
+                "complete": false,
+                "w": 0,
+                "h": 0
+              },
+              {
+                "src": "http://127.0.0.1:3000/art/blocks/still/bummed-stagger.svg?v=6a38d9ddfd970a25",
+                "complete": false,
+                "w": 0,
+                "h": 0
+              },
+              {
+                "src": "http://127.0.0.1:3000/art/profiles/still/blue-visor.svg?v=6a38d9ddfd970a25",
+                "complete": false,
+                "w": 0,
+                "h": 0
+              },
+              {
+                "src": "http://127.0.0.1:3000/art/bloom/still/drowsy.svg?v=6a38d9ddfd970a25",
+                "complete": false,
+                "w": 0,
+                "h": 0
+              },
+              {
+                "src": "http://127.0.0.1:3000/art/stamps/still/deadpan.svg?v=6a38d9ddfd970a25",
+                "complete": false,
+                "w": 0,
+                "h": 0
+              },
+              {
+                "src": "http://127.0.0.1:3000/art/pixels/still/ball-cap.svg?v=6a38d9ddfd970a25",
+                "complete": false,
+                "w": 0,
+                "h": 0
+              },
+              {
+                "src": "http://127.0.0.1:3000/art/doodles/still/gritting-teeth.svg?v=6a38d9ddfd970a25",
+                "complete": false,
+                "w": 0,
+                "h": 0
+              }
+            ],
+            "failed": [],
+            "console": []
+          }
+        },
+        {
+          "kind": "V6_FIREFOX_PAGE",
+          "data": {
+            "engine": "firefox",
+            "mode": "native",
+            "path": "/sponsor",
+            "images": 12,
+            "bad": [
+              {
+                "src": "http://127.0.0.1:3000/art/doodles/still/winking.svg?v=6a38d9ddfd970a25",
+                "complete": true,
+                "w": 0,
+                "h": 0
+              },
+              {
+                "src": "http://127.0.0.1:3000/art/profiles/still/blue-boater.svg?v=6a38d9ddfd970a25",
+                "complete": true,
+                "w": 0,
+                "h": 0
+              },
+              {
+                "src": "http://127.0.0.1:3000/art/bloom/still/chuckle.svg?v=6a38d9ddfd970a25",
+                "complete": true,
+                "w": 0,
+                "h": 0
+              },
+              {
+                "src": "http://127.0.0.1:3000/art/stamps/still/wink.svg?v=6a38d9ddfd970a25",
+                "complete": true,
+                "w": 0,
+                "h": 0
+              },
+              {
+                "src": "http://127.0.0.1:3000/art/pixels/still/beret.svg?v=6a38d9ddfd970a25",
+                "complete": true,
+                "w": 0,
+                "h": 0
+              }
+            ],
+            "failed": [
+              [
+                "http://127.0.0.1:3000/art/blocks/still/dismayed-towers.svg?v=6a38d9ddfd970a25",
+                "NS_BINDING_ABORTED"
+              ],
+              [
+                "https://api.github.com/repos/AdityaKodez/winkfold",
+                "NS_BINDING_ABORTED"
+              ],
+              [
+                "http://127.0.0.1:3000/art/doodles/still/side-eye.svg?v=6a38d9ddfd970a25",
+                "NS_BINDING_ABORTED"
+              ],
+              [
+                "http://127.0.0.1:3000/art/profiles/still/bald-moustache.svg?v=6a38d9ddfd970a25",
+                "NS_BINDING_ABORTED"
+              ],
+              [
+                "http://127.0.0.1:3000/art/doodles/still/frustrated.svg?v=6a38d9ddfd970a25",
+                "NS_BINDING_ABORTED"
+              ],
+              [
+                "http://127.0.0.1:3000/art/bloom/still/peeking.svg?v=6a38d9ddfd970a25",
+                "NS_BINDING_ABORTED"
+              ],
+              [
+                "http://127.0.0.1:3000/art/stamps/still/smirk.svg?v=6a38d9ddfd970a25",
+                "NS_BINDING_ABORTED"
+              ],
+              [
+                "http://127.0.0.1:3000/art/pixels/still/ball-cap.svg?v=6a38d9ddfd970a25",
+                "NS_BINDING_ABORTED"
+              ],
+              [
+                "http://127.0.0.1:3000/art/stamps/still/deadpan.svg?v=6a38d9ddfd970a25",
+                "NS_BINDING_ABORTED"
+              ],
+              [
+                "http://127.0.0.1:3000/art/blocks/still/bummed-stagger.svg?v=6a38d9ddfd970a25",
+                "NS_BINDING_ABORTED"
+              ],
+              [
+                "http://127.0.0.1:3000/art/profiles/still/blue-visor.svg?v=6a38d9ddfd970a25",
+                "NS_BINDING_ABORTED"
+              ],
+              [
+                "http://127.0.0.1:3000/art/doodles/still/gritting-teeth.svg?v=6a38d9ddfd970a25",
+                "NS_BINDING_ABORTED"
+              ],
+              [
+                "http://127.0.0.1:3000/art/bloom/still/drowsy.svg?v=6a38d9ddfd970a25",
+                "NS_BINDING_ABORTED"
+              ],
+              [
+                "http://127.0.0.1:3000/art/doodles/still/frowning.svg?v=6a38d9ddfd970a25",
+                "NS_BINDING_ABORTED"
+              ]
+            ],
+            "console": []
+          }
+        },
+        {
+          "kind": "V6_SVG_FIXTURE",
+          "data": {
+            "engine": "firefox",
+            "fixture": "/plain.svg",
+            "ok": true,
+            "width": 0,
+            "height": 0
+          }
+        },
+        {
+          "kind": "V6_SVG_FIXTURE",
+          "data": {
+            "engine": "firefox",
+            "fixture": "/nosniff.svg",
+            "ok": true,
+            "width": 0,
+            "height": 0
+          }
+        },
+        {
+          "kind": "V6_SVG_FIXTURE",
+          "data": {
+            "engine": "firefox",
+            "fixture": "/csp.svg",
+            "ok": true,
+            "width": 0,
+            "height": 0
+          }
+        },
+        {
+          "kind": "V6_SVG_FIXTURE",
+          "data": {
+            "engine": "firefox",
+            "fixture": "/gzip.svg",
+            "ok": true,
+            "width": 0,
+            "height": 0
+          }
+        },
+        {
+          "kind": "V6_SVG_FIXTURE",
+          "data": {
+            "engine": "firefox",
+            "fixture": "/logo.svg",
+            "ok": true,
+            "width": 0,
+            "height": 0
+          }
+        },
+        {
+          "kind": "V6_SVG_FIXTURE",
+          "data": {
+            "engine": "firefox",
+            "fixture": "/logo-nosniff-csp-gzip.svg",
+            "ok": true,
+            "width": 0,
+            "height": 0
+          }
+        },
+        {
+          "kind": "V6_SVG_DIRECT",
+          "data": {
+            "engine": "firefox",
+            "direct": "/art/doodles/still/winking.svg",
+            "ok": true,
+            "width": 0,
+            "height": 0
+          }
+        },
+        {
+          "kind": "V6_SVG_DIRECT",
+          "data": {
+            "engine": "firefox",
+            "direct": "/art/doodles/still/winking.svg?v=6a38d9ddfd970a25",
+            "ok": true,
+            "width": 0,
+            "height": 0
+          }
+        },
+        {
+          "kind": "V6_SVG_DIRECT",
+          "data": {
+            "engine": "firefox",
+            "direct": "/talvess-logo.svg",
+            "ok": true,
+            "width": 0,
+            "height": 0
+          }
+        },
+        {
+          "kind": "V6_SVG_DIRECT",
+          "data": {
+            "engine": "firefox",
+            "direct": "/talvess-logo.svg?v=6a38d9ddfd970a25",
+            "ok": true,
+            "width": 0,
+            "height": 0
+          }
+        },
+        {
+          "kind": "V6_FIREFOX_PAGE",
+          "data": {
+            "engine": "firefox",
+            "mode": "intercept",
+            "path": "/",
+            "images": 23,
+            "bad": [
+              {
+                "src": "http://127.0.0.1:3000/art/doodles/still/winking.svg?v=6a38d9ddfd970a25",
+                "complete": true,
+                "w": 0,
+                "h": 0
+              },
+              {
+                "src": "http://127.0.0.1:3000/art/doodles/still/starry-grin.svg?v=6a38d9ddfd970a25",
+                "complete": true,
+                "w": 0,
+                "h": 0
+              },
+              {
+                "src": "http://127.0.0.1:3000/art/profiles/still/flower-bob.svg?v=6a38d9ddfd970a25",
+                "complete": true,
+                "w": 0,
+                "h": 0
+              },
+              {
+                "src": "http://127.0.0.1:3000/art/stamps/still/wink.svg?v=6a38d9ddfd970a25",
+                "complete": true,
+                "w": 0,
+                "h": 0
+              },
+              {
+                "src": "http://127.0.0.1:3000/art/bloom/still/wink.svg?v=6a38d9ddfd970a25",
+                "complete": true,
+                "w": 0,
+                "h": 0
+              },
+              {
+                "src": "http://127.0.0.1:3000/art/profiles/still/yellow-bow.svg?v=6a38d9ddfd970a25",
+                "complete": true,
+                "w": 0,
+                "h": 0
+              },
+              {
+                "src": "http://127.0.0.1:3000/art/doodles/still/beaming.svg?v=6a38d9ddfd970a25",
+                "complete": true,
+                "w": 0,
+                "h": 0
+              },
+              {
+                "src": "http://127.0.0.1:3000/art/profiles/still/tabby-cat.svg?v=6a38d9ddfd970a25",
+                "complete": true,
+                "w": 0,
+                "h": 0
+              },
+              {
+                "src": "http://127.0.0.1:3000/art/bloom/still/chuckle.svg?v=6a38d9ddfd970a25",
+                "complete": true,
+                "w": 0,
+                "h": 0
+              },
+              {
+                "src": "http://127.0.0.1:3000/art/doodles/still/sparkling.svg?v=6a38d9ddfd970a25",
+                "complete": true,
+                "w": 0,
+                "h": 0
+              },
+              {
+                "src": "http://127.0.0.1:3000/art/profiles/still/floppy-dog.svg?v=6a38d9ddfd970a25",
+                "complete": true,
+                "w": 0,
+                "h": 0
+              },
+              {
+                "src": "http://127.0.0.1:3000/art/stamps/still/beaming.svg?v=6a38d9ddfd970a25",
+                "complete": true,
+                "w": 0,
+                "h": 0
+              },
+              {
+                "src": "http://127.0.0.1:3000/art/doodles/still/sunglasses.svg?v=6a38d9ddfd970a25",
+                "complete": true,
+                "w": 0,
+                "h": 0
+              },
+              {
+                "src": "http://127.0.0.1:3000/art/profiles/still/blue-boater.svg?v=6a38d9ddfd970a25",
+                "complete": true,
+                "w": 0,
+                "h": 0
+              },
+              {
+                "src": "http://127.0.0.1:3000/art/pixels/still/beret.svg?v=6a38d9ddfd970a25",
+                "complete": true,
+                "w": 0,
+                "h": 0
+              },
+              {
+                "src": "http://127.0.0.1:3000/art/stamps/still/shades.svg?v=6a38d9ddfd970a25",
+                "complete": true,
+                "w": 0,
+                "h": 0
+              },
+              {
+                "src": "http://127.0.0.1:3000/art/profiles/still/round-frames.svg?v=6a38d9ddfd970a25",
+                "complete": true,
+                "w": 0,
+                "h": 0
+              },
+              {
+                "src": "http://127.0.0.1:3000/art/pixels/still/headphones.svg?v=6a38d9ddfd970a25",
+                "complete": true,
+                "w": 0,
+                "h": 0
+              }
+            ],
+            "failed": [
+              [
+                "https://api.github.com/repos/AdityaKodez/winkfold",
+                "NS_ERROR_FAILURE"
+              ]
+            ],
+            "console": [
+              "[JavaScript Error: \"Cross-Origin Request Blocked: The Same Origin Policy disallows reading the remote resource at https://api.github.com/repos/AdityaKodez/winkfold. (Reason: CORS request did not succeed). Status code: (null).\"]"
+            ]
+          }
+        },
+        {
+          "kind": "V6_FIREFOX_PAGE",
+          "data": {
+            "engine": "firefox",
+            "mode": "intercept",
+            "path": "/sponsor",
+            "images": 12,
+            "bad": [
+              {
+                "src": "http://127.0.0.1:3000/art/doodles/still/winking.svg?v=6a38d9ddfd970a25",
+                "complete": true,
+                "w": 0,
+                "h": 0
+              },
+              {
+                "src": "http://127.0.0.1:3000/art/profiles/still/blue-boater.svg?v=6a38d9ddfd970a25",
+                "complete": true,
+                "w": 0,
+                "h": 0
+              },
+              {
+                "src": "http://127.0.0.1:3000/art/bloom/still/chuckle.svg?v=6a38d9ddfd970a25",
+                "complete": true,
+                "w": 0,
+                "h": 0
+              },
+              {
+                "src": "http://127.0.0.1:3000/art/stamps/still/wink.svg?v=6a38d9ddfd970a25",
+                "complete": true,
+                "w": 0,
+                "h": 0
+              },
+              {
+                "src": "http://127.0.0.1:3000/art/pixels/still/beret.svg?v=6a38d9ddfd970a25",
+                "complete": true,
+                "w": 0,
+                "h": 0
+              }
+            ],
+            "failed": [
+              [
+                "https://api.github.com/repos/AdityaKodez/winkfold",
+                "NS_ERROR_FAILURE"
+              ],
+              [
+                "http://127.0.0.1:3000/art/bloom/still/drowsy.svg?v=6a38d9ddfd970a25",
+                "NS_BINDING_ABORTED"
+              ],
+              [
+                "http://127.0.0.1:3000/art/pixels/still/ball-cap.svg?v=6a38d9ddfd970a25",
+                "NS_BINDING_ABORTED"
+              ],
+              [
+                "http://127.0.0.1:3000/art/bloom/still/peeking.svg?v=6a38d9ddfd970a25",
+                "NS_BINDING_ABORTED"
+              ],
+              [
+                "http://127.0.0.1:3000/art/blocks/still/dismayed-towers.svg?v=6a38d9ddfd970a25",
+                "NS_BINDING_ABORTED"
+              ],
+              [
+                "http://127.0.0.1:3000/art/blocks/still/bummed-stagger.svg?v=6a38d9ddfd970a25",
+                "NS_BINDING_ABORTED"
+              ],
+              [
+                "http://127.0.0.1:3000/art/doodles/still/side-eye.svg?v=6a38d9ddfd970a25",
+                "NS_BINDING_ABORTED"
+              ],
+              [
+                "http://127.0.0.1:3000/art/doodles/still/gritting-teeth.svg?v=6a38d9ddfd970a25",
+                "NS_BINDING_ABORTED"
+              ],
+              [
+                "http://127.0.0.1:3000/art/profiles/still/blue-visor.svg?v=6a38d9ddfd970a25",
+                "NS_BINDING_ABORTED"
+              ],
+              [
+                "http://127.0.0.1:3000/art/stamps/still/smirk.svg?v=6a38d9ddfd970a25",
+                "NS_BINDING_ABORTED"
+              ],
+              [
+                "http://127.0.0.1:3000/art/doodles/still/frowning.svg?v=6a38d9ddfd970a25",
+                "NS_BINDING_ABORTED"
+              ],
+              [
+                "http://127.0.0.1:3000/art/profiles/still/bald-moustache.svg?v=6a38d9ddfd970a25",
+                "NS_BINDING_ABORTED"
+              ],
+              [
+                "http://127.0.0.1:3000/art/doodles/still/frustrated.svg?v=6a38d9ddfd970a25",
+                "NS_BINDING_ABORTED"
+              ],
+              [
+                "http://127.0.0.1:3000/art/doodles/still/heart-eyes.svg?v=6a38d9ddfd970a25",
+                "NS_BINDING_ABORTED"
+              ],
+              [
+                "http://127.0.0.1:3000/art/stamps/still/deadpan.svg?v=6a38d9ddfd970a25",
+                "NS_BINDING_ABORTED"
+              ],
+              [
+                "https://api.github.com/repos/AdityaKodez/winkfold",
+                "NS_ERROR_FAILURE"
+              ]
+            ],
+            "console": [
+              "[JavaScript Error: \"Cross-Origin Request Blocked: The Same Origin Policy disallows reading the remote resource at https://api.github.com/repos/AdityaKodez/winkfold. (Reason: CORS request did not succeed). Status code: (null).\"]",
+              "[JavaScript Error: \"Cross-Origin Request Blocked: The Same Origin Policy disallows reading the remote resource at https://api.github.com/repos/AdityaKodez/winkfold. (Reason: CORS request did not succeed). Status code: (null).\"]"
+            ]
+          }
+        },
+        {
+          "kind": "V6_FIREFOX_PAGE",
+          "data": {
+            "engine": "chromium",
+            "mode": "native",
+            "path": "/",
+            "images": 23,
+            "bad": [],
+            "failed": [],
+            "console": []
+          }
+        },
+        {
+          "kind": "V6_FIREFOX_PAGE",
+          "data": {
+            "engine": "chromium",
+            "mode": "native",
+            "path": "/sponsor",
+            "images": 15,
+            "bad": [],
+            "failed": [
+              [
+                "https://api.github.com/repos/AdityaKodez/winkfold",
+                "net::ERR_ABORTED"
+              ],
+              [
+                "http://127.0.0.1:3000/art/profiles/still/bald-moustache.svg?v=6a38d9ddfd970a25",
+                "net::ERR_ABORTED"
+              ],
+              [
+                "http://127.0.0.1:3000/art/profiles/still/blue-visor.svg?v=6a38d9ddfd970a25",
+                "net::ERR_ABORTED"
+              ],
+              [
+                "http://127.0.0.1:3000/art/bloom/still/peeking.svg?v=6a38d9ddfd970a25",
+                "net::ERR_ABORTED"
+              ],
+              [
+                "http://127.0.0.1:3000/art/blocks/still/bummed-stagger.svg?v=6a38d9ddfd970a25",
+                "net::ERR_ABORTED"
+              ],
+              [
+                "http://127.0.0.1:3000/art/doodles/still/gritting-teeth.svg?v=6a38d9ddfd970a25",
+                "net::ERR_ABORTED"
+              ],
+              [
+                "http://127.0.0.1:3000/art/bloom/still/drowsy.svg?v=6a38d9ddfd970a25",
+                "net::ERR_ABORTED"
+              ],
+              [
+                "http://127.0.0.1:3000/art/stamps/still/smirk.svg?v=6a38d9ddfd970a25",
+                "net::ERR_ABORTED"
+              ],
+              [
+                "http://127.0.0.1:3000/art/stamps/still/deadpan.svg?v=6a38d9ddfd970a25",
+                "net::ERR_ABORTED"
+              ],
+              [
+                "http://127.0.0.1:3000/art/doodles/still/side-eye.svg?v=6a38d9ddfd970a25",
+                "net::ERR_ABORTED"
+              ],
+              [
+                "http://127.0.0.1:3000/art/doodles/still/frustrated.svg?v=6a38d9ddfd970a25",
+                "net::ERR_ABORTED"
+              ],
+              [
+                "http://127.0.0.1:3000/art/doodles/still/frowning.svg?v=6a38d9ddfd970a25",
+                "net::ERR_ABORTED"
+              ],
+              [
+                "http://127.0.0.1:3000/art/pixels/still/ball-cap.svg?v=6a38d9ddfd970a25",
+                "net::ERR_ABORTED"
+              ],
+              [
+                "http://127.0.0.1:3000/art/doodles/still/heart-eyes.svg?v=6a38d9ddfd970a25",
+                "net::ERR_ABORTED"
+              ],
+              [
+                "http://127.0.0.1:3000/art/blocks/still/dismayed-towers.svg?v=6a38d9ddfd970a25",
+                "net::ERR_ABORTED"
+              ]
+            ],
+            "console": []
+          }
+        },
+        {
+          "kind": "V6_SVG_FIXTURE",
+          "data": {
+            "engine": "chromium",
+            "fixture": "/plain.svg",
+            "ok": true,
+            "width": 150,
+            "height": 150
+          }
+        },
+        {
+          "kind": "V6_SVG_FIXTURE",
+          "data": {
+            "engine": "chromium",
+            "fixture": "/nosniff.svg",
+            "ok": true,
+            "width": 150,
+            "height": 150
+          }
+        },
+        {
+          "kind": "V6_SVG_FIXTURE",
+          "data": {
+            "engine": "chromium",
+            "fixture": "/csp.svg",
+            "ok": true,
+            "width": 150,
+            "height": 150
+          }
+        },
+        {
+          "kind": "V6_SVG_FIXTURE",
+          "data": {
+            "engine": "chromium",
+            "fixture": "/gzip.svg",
+            "ok": true,
+            "width": 150,
+            "height": 150
+          }
+        },
+        {
+          "kind": "V6_SVG_FIXTURE",
+          "data": {
+            "engine": "chromium",
+            "fixture": "/logo.svg",
+            "ok": true,
+            "width": 188,
+            "height": 150
+          }
+        },
+        {
+          "kind": "V6_SVG_FIXTURE",
+          "data": {
+            "engine": "chromium",
+            "fixture": "/logo-nosniff-csp-gzip.svg",
+            "ok": true,
+            "width": 188,
+            "height": 150
+          }
+        },
+        {
+          "kind": "V6_SVG_DIRECT",
+          "data": {
+            "engine": "chromium",
+            "direct": "/art/doodles/still/winking.svg",
+            "ok": true,
+            "width": 150,
+            "height": 150
+          }
+        },
+        {
+          "kind": "V6_SVG_DIRECT",
+          "data": {
+            "engine": "chromium",
+            "direct": "/art/doodles/still/winking.svg?v=6a38d9ddfd970a25",
+            "ok": true,
+            "width": 150,
+            "height": 150
+          }
+        },
+        {
+          "kind": "V6_SVG_DIRECT",
+          "data": {
+            "engine": "chromium",
+            "direct": "/talvess-logo.svg",
+            "ok": true,
+            "width": 188,
+            "height": 150
+          }
+        },
+        {
+          "kind": "V6_SVG_DIRECT",
+          "data": {
+            "engine": "chromium",
+            "direct": "/talvess-logo.svg?v=6a38d9ddfd970a25",
+            "ok": true,
+            "width": 188,
+            "height": 150
+          }
+        },
+        {
+          "kind": "V6_FIREFOX_PAGE",
+          "data": {
+            "engine": "chromium",
+            "mode": "intercept",
+            "path": "/",
+            "images": 23,
+            "bad": [],
+            "failed": [
+              [
+                "https://api.github.com/repos/AdityaKodez/winkfold",
+                "net::ERR_FAILED"
+              ]
+            ],
+            "console": [
+              "Failed to load resource: net::ERR_FAILED"
+            ]
+          }
+        },
+        {
+          "kind": "V6_FIREFOX_PAGE",
+          "data": {
+            "engine": "chromium",
+            "mode": "intercept",
+            "path": "/sponsor",
+            "images": 15,
+            "bad": [],
+            "failed": [
+              [
+                "https://api.github.com/repos/AdityaKodez/winkfold",
+                "net::ERR_FAILED"
+              ],
+              [
+                "http://127.0.0.1:3000/art/pixels/still/ball-cap.svg?v=6a38d9ddfd970a25",
+                "net::ERR_ABORTED"
+              ],
+              [
+                "http://127.0.0.1:3000/art/doodles/still/gritting-teeth.svg?v=6a38d9ddfd970a25",
+                "net::ERR_ABORTED"
+              ],
+              [
+                "http://127.0.0.1:3000/art/blocks/still/bummed-stagger.svg?v=6a38d9ddfd970a25",
+                "net::ERR_ABORTED"
+              ],
+              [
+                "http://127.0.0.1:3000/art/profiles/still/blue-visor.svg?v=6a38d9ddfd970a25",
+                "net::ERR_ABORTED"
+              ],
+              [
+                "http://127.0.0.1:3000/art/blocks/still/bright-eyed.svg?v=6a38d9ddfd970a25",
+                "net::ERR_ABORTED"
+              ],
+              [
+                "http://127.0.0.1:3000/art/doodles/still/heart-eyes.svg?v=6a38d9ddfd970a25",
+                "net::ERR_ABORTED"
+              ],
+              [
+                "http://127.0.0.1:3000/art/doodles/still/frowning.svg?v=6a38d9ddfd970a25",
+                "net::ERR_ABORTED"
+              ],
+              [
+                "http://127.0.0.1:3000/art/doodles/still/frustrated.svg?v=6a38d9ddfd970a25",
+                "net::ERR_ABORTED"
+              ],
+              [
+                "http://127.0.0.1:3000/art/profiles/still/bald-moustache.svg?v=6a38d9ddfd970a25",
+                "net::ERR_ABORTED"
+              ],
+              [
+                "http://127.0.0.1:3000/art/bloom/still/peeking.svg?v=6a38d9ddfd970a25",
+                "net::ERR_ABORTED"
+              ],
+              [
+                "http://127.0.0.1:3000/art/stamps/still/smirk.svg?v=6a38d9ddfd970a25",
+                "net::ERR_ABORTED"
+              ],
+              [
+                "http://127.0.0.1:3000/art/doodles/still/winking.svg?v=6a38d9ddfd970a25",
+                "net::ERR_ABORTED"
+              ],
+              [
+                "http://127.0.0.1:3000/art/doodles/still/side-eye.svg?v=6a38d9ddfd970a25",
+                "net::ERR_ABORTED"
+              ],
+              [
+                "http://127.0.0.1:3000/art/blocks/still/dismayed-towers.svg?v=6a38d9ddfd970a25",
+                "net::ERR_ABORTED"
+              ],
+              [
+                "http://127.0.0.1:3000/art/stamps/still/deadpan.svg?v=6a38d9ddfd970a25",
+                "net::ERR_ABORTED"
+              ],
+              [
+                "http://127.0.0.1:3000/art/bloom/still/drowsy.svg?v=6a38d9ddfd970a25",
+                "net::ERR_ABORTED"
+              ],
+              [
+                "https://api.github.com/repos/AdityaKodez/winkfold",
+                "net::ERR_FAILED"
+              ]
+            ],
+            "console": [
+              "Failed to load resource: net::ERR_FAILED",
+              "Failed to load resource: net::ERR_FAILED"
+            ]
+          }
+        },
+        {
+          "kind": "V6_FIREFOX_PAGE",
+          "data": {
+            "engine": "webkit",
+            "mode": "native",
+            "path": "/",
+            "images": 23,
+            "bad": [],
+            "failed": [],
+            "console": []
+          }
+        },
+        {
+          "kind": "V6_FIREFOX_PAGE",
+          "data": {
+            "engine": "webkit",
+            "mode": "native",
+            "path": "/sponsor",
+            "images": 15,
+            "bad": [],
+            "failed": [],
+            "console": []
+          }
+        },
+        {
+          "kind": "V6_SVG_FIXTURE",
+          "data": {
+            "engine": "webkit",
+            "fixture": "/plain.svg",
+            "ok": true,
+            "width": 100,
+            "height": 100
+          }
+        },
+        {
+          "kind": "V6_SVG_FIXTURE",
+          "data": {
+            "engine": "webkit",
+            "fixture": "/nosniff.svg",
+            "ok": true,
+            "width": 100,
+            "height": 100
+          }
+        },
+        {
+          "kind": "V6_SVG_FIXTURE",
+          "data": {
+            "engine": "webkit",
+            "fixture": "/csp.svg",
+            "ok": true,
+            "width": 100,
+            "height": 100
+          }
+        },
+        {
+          "kind": "V6_SVG_FIXTURE",
+          "data": {
+            "engine": "webkit",
+            "fixture": "/gzip.svg",
+            "ok": true,
+            "width": 100,
+            "height": 100
+          }
+        },
+        {
+          "kind": "V6_SVG_FIXTURE",
+          "data": {
+            "engine": "webkit",
+            "fixture": "/logo.svg",
+            "ok": true,
+            "width": 100,
+            "height": 80
+          }
+        },
+        {
+          "kind": "V6_SVG_FIXTURE",
+          "data": {
+            "engine": "webkit",
+            "fixture": "/logo-nosniff-csp-gzip.svg",
+            "ok": true,
+            "width": 100,
+            "height": 80
+          }
+        },
+        {
+          "kind": "V6_SVG_DIRECT",
+          "data": {
+            "engine": "webkit",
+            "direct": "/art/doodles/still/winking.svg",
+            "ok": true,
+            "width": 100,
+            "height": 100
+          }
+        },
+        {
+          "kind": "V6_SVG_DIRECT",
+          "data": {
+            "engine": "webkit",
+            "direct": "/art/doodles/still/winking.svg?v=6a38d9ddfd970a25",
+            "ok": true,
+            "width": 100,
+            "height": 100
+          }
+        },
+        {
+          "kind": "V6_SVG_DIRECT",
+          "data": {
+            "engine": "webkit",
+            "direct": "/talvess-logo.svg",
+            "ok": true,
+            "width": 100,
+            "height": 80
+          }
+        },
+        {
+          "kind": "V6_SVG_DIRECT",
+          "data": {
+            "engine": "webkit",
+            "direct": "/talvess-logo.svg?v=6a38d9ddfd970a25",
+            "ok": true,
+            "width": 100,
+            "height": 80
+          }
+        },
+        {
+          "kind": "V6_FIREFOX_PAGE",
+          "data": {
+            "engine": "webkit",
+            "mode": "intercept",
+            "path": "/",
+            "images": 23,
+            "bad": [],
+            "failed": [],
+            "console": []
+          }
+        },
+        {
+          "kind": "V6_FIREFOX_PAGE",
+          "data": {
+            "engine": "webkit",
+            "mode": "intercept",
+            "path": "/sponsor",
+            "images": 15,
+            "bad": [],
+            "failed": [
+              [
+                "https://api.github.com/repos/AdityaKodez/winkfold",
+                "Blocked by Web Inspector"
+              ],
+              [
+                "http://127.0.0.1:3000/_next/static/chunks/1x_7407rscsbm.js",
+                "Load request cancelled"
+              ],
+              [
+                "http://127.0.0.1:3000/art/blocks/animated/bright-eyed.svg?v=6a38d9ddfd970a25",
+                "Load request cancelled"
+              ],
+              [
+                "http://127.0.0.1:3000/art/blocks/still/bright-eyed.svg?v=6a38d9ddfd970a25",
+                "Load request cancelled"
+              ]
+            ],
+            "console": []
+          }
+        }
+      ]
+    },
+    {
+      "run": 49447220853,
+      "job": "core",
+      "job_id": 152211417823,
+      "conclusion": "success",
+      "records": [
+        {
+          "kind": "V4_CHECK",
+          "data": {
+            "name": "headers /",
+            "passed": true,
+            "detail": null
+          }
+        },
+        {
+          "kind": "V4_CHECK",
+          "data": {
+            "name": "upstream analytics absent /",
+            "passed": true,
+            "detail": null
+          }
+        },
+        {
+          "kind": "V4_CHECK",
+          "data": {
+            "name": "canonical independent /",
+            "passed": true,
+            "detail": null
+          }
+        },
+        {
+          "kind": "V4_CHECK",
+          "data": {
+            "name": "headers /docs",
+            "passed": true,
+            "detail": null
+          }
+        },
+        {
+          "kind": "V4_CHECK",
+          "data": {
+            "name": "upstream analytics absent /docs",
+            "passed": true,
+            "detail": null
+          }
+        },
+        {
+          "kind": "V4_CHECK",
+          "data": {
+            "name": "canonical independent /docs",
+            "passed": true,
+            "detail": null
+          }
+        },
+        {
+          "kind": "V4_CHECK",
+          "data": {
+            "name": "headers /library",
+            "passed": true,
+            "detail": null
+          }
+        },
+        {
+          "kind": "V4_CHECK",
+          "data": {
+            "name": "upstream analytics absent /library",
+            "passed": true,
+            "detail": null
+          }
+        },
+        {
+          "kind": "V4_CHECK",
+          "data": {
+            "name": "canonical independent /library",
+            "passed": true,
+            "detail": null
+          }
+        },
+        {
+          "kind": "V4_CHECK",
+          "data": {
+            "name": "headers /sponsor",
+            "passed": true,
+            "detail": null
+          }
+        },
+        {
+          "kind": "V4_CHECK",
+          "data": {
+            "name": "upstream analytics absent /sponsor",
+            "passed": true,
+            "detail": null
+          }
+        },
+        {
+          "kind": "V4_CHECK",
+          "data": {
+            "name": "canonical independent /sponsor",
+            "passed": true,
+            "detail": null
+          }
+        },
+        {
+          "kind": "V4_CHECK",
+          "data": {
+            "name": "no credential /api/sponsor-checkout",
+            "passed": true,
+            "detail": 503
+          }
+        },
+        {
+          "kind": "V4_CHECK",
+          "data": {
+            "name": "no credential /api/dodo-webhook",
+            "passed": true,
+            "detail": 503
+          }
+        },
+        {
+          "kind": "V4_CHECK",
+          "data": {
+            "name": "SVG CSP",
+            "passed": true,
+            "detail": null
+          }
+        },
+        {
+          "kind": "V4_CHECK",
+          "data": {
+            "name": "SVG escape",
+            "passed": true,
+            "detail": null
+          }
+        },
+        {
+          "kind": "V4_CHECK",
+          "data": {
+            "name": "invalid route /library/not-a-pack",
+            "passed": true,
+            "detail": 404
+          }
+        },
+        {
+          "kind": "V4_CHECK",
+          "data": {
+            "name": "invalid route /sponsor/checkout/not-a-placement",
+            "passed": true,
+            "detail": 404
+          }
+        },
+        {
+          "kind": "V4_CHECK",
+          "data": {
+            "name": "invalid route /api/sponsor-logo/invalid.svg",
+            "passed": true,
+            "detail": 404
+          }
+        },
+        {
+          "kind": "V4_CHECK",
+          "data": {
+            "name": "independent noindex /robots.txt",
+            "passed": true,
+            "detail": null
+          }
+        },
+        {
+          "kind": "V4_CHECK",
+          "data": {
+            "name": "independent noindex /sitemap.xml",
+            "passed": true,
+            "detail": null
+          }
+        },
+        {
+          "kind": "V4_CHECK",
+          "data": {
+            "name": "all local art exact",
+            "passed": true,
+            "detail": 236
+          }
+        },
+        {
+          "kind": "V4_CHECK",
+          "data": {
+            "name": "baseline 400 blobs",
+            "passed": true,
+            "detail": []
+          }
+        },
+        {
+          "kind": "V4_SECURITY_SUMMARY",
+          "data": {
+            "cases": 23,
+            "pass": 23
+          }
+        }
+      ]
+    },
+    {
+      "run": 49447220853,
+      "job": "firefox",
+      "job_id": 152211418194,
+      "conclusion": "success",
+      "records": [
+        {
+          "kind": "V6_VISUAL_CASE",
+          "data": {
+            "engine": "firefox",
+            "viewport": [
+              1440,
+              900
+            ],
+            "theme": "light",
+            "path": "/",
+            "pass": true,
+            "visual_pass": true,
+            "diff": {
+              "sizes": [
+                [
+                  1440,
+                  900
+                ],
+                [
+                  1440,
+                  900
+                ]
+              ],
+              "exact": true,
+              "gt16_pct": 0
+            },
+            "errors": [
+              null,
+              null
+            ],
+            "page_errors": [
+              [],
+              []
+            ],
+            "csp": [
+              [],
+              []
+            ],
+            "axe": [],
+            "text_equal": true,
+            "bytes": [
+              634586,
+              634586,
+              58764,
+              58764
+            ]
+          }
+        },
+        {
+          "kind": "V6_VISUAL_CASE",
+          "data": {
+            "engine": "firefox",
+            "viewport": [
+              1440,
+              900
+            ],
+            "theme": "light",
+            "path": "/sponsor",
+            "pass": true,
+            "visual_pass": true,
+            "diff": {
+              "sizes": [
+                [
+                  1440,
+                  2258
+                ],
+                [
+                  1440,
+                  2258
+                ]
+              ],
+              "exact": true,
+              "gt16_pct": 0
+            },
+            "errors": [
+              null,
+              null
+            ],
+            "page_errors": [
+              [],
+              []
+            ],
+            "csp": [
+              [],
+              []
+            ],
+            "axe": [],
+            "text_equal": true,
+            "bytes": [
+              504943,
+              504943,
+              67266,
+              67266
+            ]
+          }
+        },
+        {
+          "kind": "V6_PHYSICS",
+          "data": {
+            "toss": true,
+            "grabbed": true,
+            "pass": true,
+            "page_errors": [],
+            "engine": "firefox",
+            "viewport": [
+              1440,
+              900
+            ],
+            "theme": "light",
+            "side": "baseline"
+          }
+        },
+        {
+          "kind": "V6_PHYSICS",
+          "data": {
+            "toss": true,
+            "grabbed": true,
+            "pass": true,
+            "page_errors": [],
+            "engine": "firefox",
+            "viewport": [
+              1440,
+              900
+            ],
+            "theme": "light",
+            "side": "candidate"
+          }
+        },
+        {
+          "kind": "V6_VISUAL_SUMMARY",
+          "data": {
+            "mode": "final",
+            "pairs": 2,
+            "functional_pass": 2,
+            "visual_pass": 2,
+            "exact": 2,
+            "physics_cases": 2,
+            "physics_pass": 2
+          }
+        }
+      ]
+    },
+    {
+      "run": 49447262201,
+      "job": "trace",
+      "job_id": 152211552759,
+      "conclusion": "success",
+      "records": [
+        {
+          "kind": "V6_CSS_COVERAGE",
+          "data": {
+            "route": "/",
+            "stylesheets": [
+              {
+                "url": "http://127.0.0.1:3000/_next/static/chunks/017htcpr2ktik.css",
+                "total_units": 32449,
+                "startup_used_units": 10802,
+                "interaction_used_units": 12973
+              },
+              {
+                "url": "http://127.0.0.1:3000/_next/static/chunks/3uw2dqzjm7dmv.css",
+                "total_units": 6127,
+                "startup_used_units": 1996,
+                "interaction_used_units": 2101
+              },
+              {
+                "url": "http://127.0.0.1:3000/_next/static/chunks/226cdvmehjt1y.css",
+                "total_units": 14814,
+                "startup_used_units": 9120,
+                "interaction_used_units": 11698
+              },
+              {
+                "url": "http://127.0.0.1:3000/_next/static/chunks/1m83lge7xp4u6.css",
+                "total_units": 5374,
+                "startup_used_units": 3625,
+                "interaction_used_units": 3625
+              }
+            ],
+            "total_units": 58764,
+            "startup_used_units": 25543,
+            "interaction_used_units": 30397
+          }
+        },
+        {
+          "kind": "V6_CSS_COVERAGE",
+          "data": {
+            "route": "/docs",
+            "stylesheets": [
+              {
+                "url": "http://127.0.0.1:3000/_next/static/chunks/3uw2dqzjm7dmv.css",
+                "total_units": 6127,
+                "startup_used_units": 3148,
+                "interaction_used_units": 3253
+              },
+              {
+                "url": "http://127.0.0.1:3000/_next/static/chunks/1f6122uxbhat6.css",
+                "total_units": 19361,
+                "startup_used_units": 11590,
+                "interaction_used_units": 12548
+              },
+              {
+                "url": "http://127.0.0.1:3000/_next/static/chunks/017htcpr2ktik.css",
+                "total_units": 32449,
+                "startup_used_units": 10751,
+                "interaction_used_units": 12922
+              },
+              {
+                "url": "http://127.0.0.1:3000/_next/static/chunks/0cflo0big_55d.css",
+                "total_units": 234878,
+                "startup_used_units": 8574,
+                "interaction_used_units": 8574
+              },
+              {
+                "url": "http://127.0.0.1:3000/_next/static/chunks/1bnhgmt9qz6n8.css",
+                "total_units": 4515,
+                "startup_used_units": 3270,
+                "interaction_used_units": 3850
+              }
+            ],
+            "total_units": 297330,
+            "startup_used_units": 37333,
+            "interaction_used_units": 41147
+          }
+        },
+        {
+          "kind": "V6_CSS_COVERAGE",
+          "data": {
+            "route": "/library",
+            "stylesheets": [
+              {
+                "url": "http://127.0.0.1:3000/_next/static/chunks/43pqgmj2huqhv.css",
+                "total_units": 50665,
+                "startup_used_units": 12684,
+                "interaction_used_units": 29437
+              },
+              {
+                "url": "http://127.0.0.1:3000/_next/static/chunks/0cflo0big_55d.css",
+                "total_units": 234878,
+                "startup_used_units": 8574,
+                "interaction_used_units": 8870
+              },
+              {
+                "url": "http://127.0.0.1:3000/_next/static/chunks/1bnhgmt9qz6n8.css",
+                "total_units": 4515,
+                "startup_used_units": 2547,
+                "interaction_used_units": 3509
+              },
+              {
+                "url": "http://127.0.0.1:3000/_next/static/chunks/3uw2dqzjm7dmv.css",
+                "total_units": 6127,
+                "startup_used_units": 3418,
+                "interaction_used_units": 3523
+              },
+              {
+                "url": "http://127.0.0.1:3000/_next/static/chunks/017htcpr2ktik.css",
+                "total_units": 32449,
+                "startup_used_units": 10751,
+                "interaction_used_units": 12922
+              },
+              {
+                "url": "http://127.0.0.1:3000/_next/static/chunks/1f6122uxbhat6.css",
+                "total_units": 19361,
+                "startup_used_units": 4832,
+                "interaction_used_units": 5180
+              },
+              {
+                "url": "http://127.0.0.1:3000/_next/static/chunks/1_-s_wsi8b2yb.css",
+                "total_units": 4809,
+                "startup_used_units": 0,
+                "interaction_used_units": 0
+              }
+            ],
+            "total_units": 352804,
+            "startup_used_units": 42806,
+            "interaction_used_units": 63441
+          }
+        }
+      ]
+    },
+    {
+      "run": 49447482966,
+      "job": "analyze",
+      "job_id": 152212295549,
+      "conclusion": "success",
+      "records": [
+        {
+          "kind": "V6_TRACE_ANALYSIS",
+          "data": {
+            "route": "library",
+            "renderer_main_threads": 1,
+            "union_ms_by_event": {
+              "RunTask": 444.023,
+              "UpdateLayoutTree": 102.471,
+              "v8.callFunction": 69.739,
+              "FunctionCall": 69.045,
+              "Layout": 39.416,
+              "EvaluateScript": 38.187,
+              "v8.run": 35.79,
+              "ParseHTML": 24.296,
+              "Paint": 15.317,
+              "PrePaint": 14.779,
+              "Layerize": 8.396,
+              "DocumentLoader::CommitNavigation": 8.205,
+              "IntersectionObserverController::computeIntersections": 8.008,
+              "DocumentLoader::StartLoadingResponse": 7.141,
+              "DocumentLoader::CreateParserPostCommit": 7.017,
+              "HTMLDocumentParser::MaybeFetchQueuedPreloads": 6.663,
+              "Commit": 6.311,
+              "ParseAuthorStyleSheet": 6.065,
+              "DecodedDataDocumentParser::AppendBytes": 5.319,
+              "NavigationBodyLoader::StartLoadingBody": 5.238,
+              "NavigationBodyLoader::OnReadable": 5.214,
+              "NavigationBodyLoader::ReadFromDataPipe": 5.212,
+              "DocumentLoader::BodyDataReceivedImpl": 5.196,
+              "DocumentLoader::HandleData": 4.772,
+              "DocumentLoader::CommitData": 4.766
+            },
+            "main_run_tasks": 934
+          }
+        },
+        {
+          "kind": "V6_TRACE_ANALYSIS",
+          "data": {
+            "route": "home",
+            "renderer_main_threads": 1,
+            "union_ms_by_event": {
+              "RunTask": 1537.044,
+              "UpdateLayoutTree": 310.916,
+              "v8.callFunction": 276.661,
+              "FunctionCall": 264.358,
+              "FireAnimationFrame": 199.56,
+              "Layout": 198.921,
+              "Commit": 111.201,
+              "Paint": 95.154,
+              "PrePaint": 79.996,
+              "Layerize": 69.719,
+              "PaintImage": 46.263,
+              "EvaluateScript": 40.228,
+              "v8.run": 38.206,
+              "DocumentLoader::CommitNavigation": 20.672,
+              "TimerFire": 19.247,
+              "DecodedDataDocumentParser::AppendBytes": 16.533,
+              "EventDispatch": 12.994,
+              "DocumentLoader::StartLoadingResponse": 9.506,
+              "V8.GCIncrementalMarking": 8.141,
+              "V8.GC_MC_INCREMENTAL": 8.057,
+              "UpdateLayer": 7.562,
+              "MinorGC": 7.438,
+              "V8.GCScavenger": 7.082,
+              "V8.GC_SCAVENGER": 6.372,
+              "ParseHTML": 6.284
+            },
+            "main_run_tasks": 6302
+          }
+        },
+        {
+          "kind": "V6_TRACE_ANALYSIS",
+          "data": {
+            "route": "docs",
+            "renderer_main_threads": 1,
+            "union_ms_by_event": {
+              "RunTask": 739.576,
+              "UpdateLayoutTree": 308.639,
+              "Layout": 93.446,
+              "v8.callFunction": 74.151,
+              "FunctionCall": 73.227,
+              "Layerize": 57.017,
+              "EvaluateScript": 36.335,
+              "Paint": 33.938,
+              "v8.run": 33.934,
+              "PrePaint": 21.444,
+              "ParseHTML": 13.37,
+              "DocumentLoader::CommitNavigation": 6.761,
+              "EventDispatch": 6.044,
+              "DocumentLoader::StartLoadingResponse": 5.48,
+              "DocumentLoader::CreateParserPostCommit": 5.324,
+              "ParseAuthorStyleSheet": 4.653,
+              "HTMLDocumentParser::MaybeFetchQueuedPreloads": 4.158,
+              "Commit": 4.041,
+              "DecodedDataDocumentParser::AppendBytes": 3.733,
+              "NavigationBodyLoader::StartLoadingBody": 3.444,
+              "NavigationBodyLoader::OnReadable": 3.422,
+              "NavigationBodyLoader::ReadFromDataPipe": 3.419,
+              "DocumentLoader::BodyDataReceivedImpl": 3.404,
+              "DocumentLoader::HandleData": 3.14,
+              "DocumentLoader::CommitData": 3.134
+            },
+            "main_run_tasks": 807
+          }
+        }
+      ]
+    },
+    {
+      "run": 49447543140,
+      "job": "isolate",
+      "job_id": 152212505517,
+      "conclusion": "success",
+      "records": [
+        {
+          "kind": "V6_CATALOG_DECODE",
+          "data": {
+            "engine": "firefox",
+            "cases": 236,
+            "decoded": 236,
+            "zero_intrinsic": 184,
+            "still_drawn": 118,
+            "negative_controls": [
+              true,
+              true
+            ],
+            "failures": []
+          }
+        },
+        {
+          "kind": "V6_CATALOG_DECODE",
+          "data": {
+            "engine": "chromium",
+            "cases": 236,
+            "decoded": 236,
+            "zero_intrinsic": 0,
+            "still_drawn": 118,
+            "negative_controls": [
+              true,
+              true
+            ],
+            "failures": []
+          }
+        },
+        {
+          "kind": "V6_CATALOG_DECODE",
+          "data": {
+            "engine": "webkit",
+            "cases": 236,
+            "decoded": 236,
+            "zero_intrinsic": 0,
+            "still_drawn": 118,
+            "negative_controls": [
+              true,
+              true
+            ],
+            "failures": []
+          }
+        }
+      ]
+    },
+    {
+      "run": 49447702879,
+      "job": "trace",
+      "job_id": 152213052005,
+      "conclusion": "success",
+      "records": [
+        {
+          "kind": "V6_HEAP_CYCLE",
+          "data": {
+            "cycle": 1,
+            "phase": "settled_before",
+            "heap": {
+              "usedSize": 4732448,
+              "totalSize": 6324224,
+              "embedderHeapUsedSize": 9066784,
+              "backingStorageSize": 754244
+            },
+            "dom": {
+              "documents": 50,
+              "nodes": 2443,
+              "jsEventListeners": 451
+            },
+            "field_pieces": 47,
+            "url": "http://127.0.0.1:3000/"
+          }
+        },
+        {
+          "kind": "V6_HEAP_CYCLE",
+          "data": {
+            "cycle": 1,
+            "phase": "after_tosses",
+            "heap": {
+              "usedSize": 5193184,
+              "totalSize": 6848512,
+              "embedderHeapUsedSize": 10265720,
+              "backingStorageSize": 755208
+            },
+            "dom": {
+              "documents": 55,
+              "nodes": 2809,
+              "jsEventListeners": 467
+            },
+            "field_pieces": 52,
+            "url": "http://127.0.0.1:3000/"
+          }
+        },
+        {
+          "kind": "V6_HEAP_CYCLE",
+          "data": {
+            "cycle": 1,
+            "phase": "after_expiry",
+            "heap": {
+              "usedSize": 4872196,
+              "totalSize": 6586368,
+              "embedderHeapUsedSize": 10002192,
+              "backingStorageSize": 754603
+            },
+            "dom": {
+              "documents": 55,
+              "nodes": 2809,
+              "jsEventListeners": 465
+            },
+            "field_pieces": 52,
+            "url": "http://127.0.0.1:3000/"
+          }
+        },
+        {
+          "kind": "V6_HEAP_CYCLE",
+          "data": {
+            "cycle": 1,
+            "phase": "after_unmount",
+            "heap": {
+              "usedSize": 6480804,
+              "totalSize": 8421376,
+              "embedderHeapUsedSize": 11524392,
+              "backingStorageSize": 1294857
+            },
+            "dom": {
+              "documents": 25,
+              "nodes": 5580,
+              "jsEventListeners": 584
+            },
+            "field_pieces": 0,
+            "url": "http://127.0.0.1:3000/docs"
+          }
+        },
+        {
+          "kind": "V6_HEAP_CYCLE",
+          "data": {
+            "cycle": 2,
+            "phase": "settled_before",
+            "heap": {
+              "usedSize": 6348928,
+              "totalSize": 7897088,
+              "embedderHeapUsedSize": 12231120,
+              "backingStorageSize": 1301601
+            },
+            "dom": {
+              "documents": 71,
+              "nodes": 3490,
+              "jsEventListeners": 588
+            },
+            "field_pieces": 47,
+            "url": "http://127.0.0.1:3000/"
+          }
+        },
+        {
+          "kind": "V6_HEAP_CYCLE",
+          "data": {
+            "cycle": 2,
+            "phase": "after_tosses",
+            "heap": {
+              "usedSize": 6491028,
+              "totalSize": 8159232,
+              "embedderHeapUsedSize": 13344504,
+              "backingStorageSize": 1302118
+            },
+            "dom": {
+              "documents": 76,
+              "nodes": 3856,
+              "jsEventListeners": 602
+            },
+            "field_pieces": 52,
+            "url": "http://127.0.0.1:3000/"
+          }
+        },
+        {
+          "kind": "V6_HEAP_CYCLE",
+          "data": {
+            "cycle": 2,
+            "phase": "after_expiry",
+            "heap": {
+              "usedSize": 6272540,
+              "totalSize": 7634944,
+              "embedderHeapUsedSize": 13340856,
+              "backingStorageSize": 1300058
+            },
+            "dom": {
+              "documents": 76,
+              "nodes": 3856,
+              "jsEventListeners": 604
+            },
+            "field_pieces": 52,
+            "url": "http://127.0.0.1:3000/"
+          }
+        },
+        {
+          "kind": "V6_HEAP_CYCLE",
+          "data": {
+            "cycle": 2,
+            "phase": "after_unmount",
+            "heap": {
+              "usedSize": 6645012,
+              "totalSize": 8421376,
+              "embedderHeapUsedSize": 13504880,
+              "backingStorageSize": 1306449
+            },
+            "dom": {
+              "documents": 46,
+              "nodes": 6616,
+              "jsEventListeners": 676
+            },
+            "field_pieces": 0,
+            "url": "http://127.0.0.1:3000/docs"
+          }
+        },
+        {
+          "kind": "V6_HEAP_CYCLE",
+          "data": {
+            "cycle": 3,
+            "phase": "settled_before",
+            "heap": {
+              "usedSize": 6410384,
+              "totalSize": 7897088,
+              "embedderHeapUsedSize": 14216672,
+              "backingStorageSize": 1309937
+            },
+            "dom": {
+              "documents": 92,
+              "nodes": 4526,
+              "jsEventListeners": 680
+            },
+            "field_pieces": 47,
+            "url": "http://127.0.0.1:3000/"
+          }
+        },
+        {
+          "kind": "V6_HEAP_CYCLE",
+          "data": {
+            "cycle": 3,
+            "phase": "after_tosses",
+            "heap": {
+              "usedSize": 6533144,
+              "totalSize": 8159232,
+              "embedderHeapUsedSize": 15469016,
+              "backingStorageSize": 1310454
+            },
+            "dom": {
+              "documents": 97,
+              "nodes": 4892,
+              "jsEventListeners": 696
+            },
+            "field_pieces": 52,
+            "url": "http://127.0.0.1:3000/"
+          }
+        },
+        {
+          "kind": "V6_HEAP_CYCLE",
+          "data": {
+            "cycle": 3,
+            "phase": "after_expiry",
+            "heap": {
+              "usedSize": 6342132,
+              "totalSize": 8159232,
+              "embedderHeapUsedSize": 15243648,
+              "backingStorageSize": 1308398
+            },
+            "dom": {
+              "documents": 97,
+              "nodes": 4892,
+              "jsEventListeners": 694
+            },
+            "field_pieces": 52,
+            "url": "http://127.0.0.1:3000/"
+          }
+        },
+        {
+          "kind": "V6_HEAP_CYCLE",
+          "data": {
+            "cycle": 3,
+            "phase": "after_unmount",
+            "heap": {
+              "usedSize": 6730300,
+              "totalSize": 8421376,
+              "embedderHeapUsedSize": 15544936,
+              "backingStorageSize": 1306453
+            },
+            "dom": {
+              "documents": 67,
+              "nodes": 7652,
+              "jsEventListeners": 768
+            },
+            "field_pieces": 0,
+            "url": "http://127.0.0.1:3000/docs"
+          }
+        }
+      ]
+    },
+    {
+      "run": 49447392637,
+      "job": "visual",
+      "job_id": 152211985731,
+      "conclusion": "failure",
+      "records": [
+        {
+          "kind": "V6_FONT_HINT",
+          "data": {
+            "engine": "chromium",
+            "side": "baseline",
+            "before": {
+              "preloads": [
+                "http://127.0.0.1:3000/_next/static/media/5f7025a340c0f0da-s.p.27fa3ydrbgk29.woff2",
+                "http://127.0.0.1:3000/_next/static/media/caveat_hint-s.p.3asv85-nn75l9.woff2",
+                "http://127.0.0.1:3000/_next/static/media/quicksand_latin_wght_normal-s.p.2upmmugdnwsod.woff2"
+              ],
+              "fonts": [
+                "http://127.0.0.1:3000/_next/static/media/caveat_hint-s.p.3asv85-nn75l9.woff2"
+              ]
+            },
+            "after": {
+              "text": "Like it? Leave a star",
+              "font": "caveat, \"caveat Fallback\", \"Segoe Print\", \"Bradley Hand\", cursive",
+              "loaded": true,
+              "fonts": [
+                {
+                  "url": "http://127.0.0.1:3000/_next/static/media/caveat_hint-s.p.3asv85-nn75l9.woff2",
+                  "bytes": 7696
+                }
+              ]
+            },
+            "pass": true
+          }
+        },
+        {
+          "kind": "V6_FONT_HINT",
+          "data": {
+            "engine": "chromium",
+            "side": "candidate",
+            "before": {
+              "preloads": [
+                "http://127.0.0.1:3001/_next/static/media/5f7025a340c0f0da-s.p.27fa3ydrbgk29.woff2",
+                "http://127.0.0.1:3001/_next/static/media/quicksand_latin_wght_normal-s.p.2upmmugdnwsod.woff2"
+              ],
+              "fonts": []
+            },
+            "after": {
+              "text": "Like it? Leave a star",
+              "font": "caveat, \"caveat Fallback\", \"Segoe Print\", \"Bradley Hand\", cursive",
+              "loaded": true,
+              "fonts": [
+                {
+                  "url": "http://127.0.0.1:3001/_next/static/media/caveat_hint-s.3asv85-nn75l9.woff2",
+                  "bytes": 7696
+                }
+              ]
+            },
+            "pass": true
+          }
+        },
+        {
+          "kind": "V6_FONT_HINT",
+          "data": {
+            "engine": "firefox",
+            "side": "baseline",
+            "before": {
+              "preloads": [
+                "http://127.0.0.1:3000/_next/static/media/5f7025a340c0f0da-s.p.27fa3ydrbgk29.woff2",
+                "http://127.0.0.1:3000/_next/static/media/caveat_hint-s.p.3asv85-nn75l9.woff2",
+                "http://127.0.0.1:3000/_next/static/media/quicksand_latin_wght_normal-s.p.2upmmugdnwsod.woff2"
+              ],
+              "fonts": [
+                "http://127.0.0.1:3000/_next/static/media/caveat_hint-s.p.3asv85-nn75l9.woff2"
+              ]
+            },
+            "after": {
+              "text": "Like it? Leave a star",
+              "font": "\"caveat\", \"caveat Fallback\", \"Segoe Print\", \"Bradley Hand\", cursive",
+              "loaded": true,
+              "fonts": [
+                {
+                  "url": "http://127.0.0.1:3000/_next/static/media/caveat_hint-s.p.3asv85-nn75l9.woff2",
+                  "bytes": 7696
+                }
+              ]
+            },
+            "pass": true
+          }
+        },
+        {
+          "kind": "V6_FONT_HINT",
+          "data": {
+            "engine": "firefox",
+            "side": "candidate",
+            "before": {
+              "preloads": [
+                "http://127.0.0.1:3001/_next/static/media/5f7025a340c0f0da-s.p.27fa3ydrbgk29.woff2",
+                "http://127.0.0.1:3001/_next/static/media/quicksand_latin_wght_normal-s.p.2upmmugdnwsod.woff2"
+              ],
+              "fonts": []
+            },
+            "after": {
+              "text": "Like it? Leave a star",
+              "font": "\"caveat\", \"caveat Fallback\", \"Segoe Print\", \"Bradley Hand\", cursive",
+              "loaded": true,
+              "fonts": [
+                {
+                  "url": "http://127.0.0.1:3001/_next/static/media/caveat_hint-s.3asv85-nn75l9.woff2",
+                  "bytes": 7696
+                }
+              ]
+            },
+            "pass": true
+          }
+        },
+        {
+          "kind": "V6_FONT_HINT",
+          "data": {
+            "engine": "webkit",
+            "side": "baseline",
+            "before": {
+              "preloads": [
+                "http://127.0.0.1:3000/_next/static/media/5f7025a340c0f0da-s.p.27fa3ydrbgk29.woff2",
+                "http://127.0.0.1:3000/_next/static/media/caveat_hint-s.p.3asv85-nn75l9.woff2",
+                "http://127.0.0.1:3000/_next/static/media/quicksand_latin_wght_normal-s.p.2upmmugdnwsod.woff2"
+              ],
+              "fonts": [
+                "http://127.0.0.1:3000/_next/static/media/caveat_hint-s.p.3asv85-nn75l9.woff2"
+              ]
+            },
+            "after": {
+              "text": "Like it? Leave a star",
+              "font": "caveat, \"caveat Fallback\", \"Segoe Print\", \"Bradley Hand\", cursive",
+              "loaded": true,
+              "fonts": [
+                {
+                  "url": "http://127.0.0.1:3000/_next/static/media/caveat_hint-s.p.3asv85-nn75l9.woff2",
+                  "bytes": 7696
+                }
+              ]
+            },
+            "pass": true
+          }
+        },
+        {
+          "kind": "V6_FONT_HINT",
+          "data": {
+            "engine": "webkit",
+            "side": "candidate",
+            "before": {
+              "preloads": [
+                "http://127.0.0.1:3001/_next/static/media/5f7025a340c0f0da-s.p.27fa3ydrbgk29.woff2",
+                "http://127.0.0.1:3001/_next/static/media/quicksand_latin_wght_normal-s.p.2upmmugdnwsod.woff2"
+              ],
+              "fonts": []
+            },
+            "after": {
+              "text": "Like it? Leave a star",
+              "font": "caveat, \"caveat Fallback\", \"Segoe Print\", \"Bradley Hand\", cursive",
+              "loaded": true,
+              "fonts": [
+                {
+                  "url": "http://127.0.0.1:3001/_next/static/media/caveat_hint-s.3asv85-nn75l9.woff2",
+                  "bytes": 7696
+                }
+              ]
+            },
+            "pass": true
+          }
+        },
+        {
+          "kind": "V6_VISUAL_CASE",
+          "data": {
+            "engine": "chromium",
+            "viewport": [
+              1440,
+              900
+            ],
+            "theme": "light",
+            "path": "/",
+            "pass": true,
+            "visual_pass": true,
+            "diff": {
+              "sizes": [
+                [
+                  1440,
+                  900
+                ],
+                [
+                  1440,
+                  900
+                ]
+              ],
+              "exact": true,
+              "gt16_pct": 0
+            },
+            "errors": [
+              null,
+              null
+            ],
+            "page_errors": [
+              [],
+              []
+            ],
+            "csp": [
+              [],
+              []
+            ],
+            "axe": [],
+            "text_equal": true,
+            "bytes": [
+              634586,
+              634586,
+              58764,
+              58762
+            ]
+          }
+        },
+        {
+          "kind": "V6_VISUAL_CASE",
+          "data": {
+            "engine": "chromium",
+            "viewport": [
+              1440,
+              900
+            ],
+            "theme": "light",
+            "path": "/docs",
+            "pass": true,
+            "visual_pass": true,
+            "diff": {
+              "sizes": [
+                [
+                  1440,
+                  6835
+                ],
+                [
+                  1440,
+                  6835
+                ]
+              ],
+              "exact": false,
+              "gt16_pct": 0.000884
+            },
+            "errors": [
+              null,
+              null
+            ],
+            "page_errors": [
+              [],
+              []
+            ],
+            "csp": [
+              [],
+              []
+            ],
+            "axe": [],
+            "text_equal": true,
+            "bytes": [
+              980356,
+              980356,
+              297330,
+              297328
+            ]
+          }
+        },
+        {
+          "kind": "V6_VISUAL_CASE",
+          "data": {
+            "engine": "chromium",
+            "viewport": [
+              1440,
+              900
+            ],
+            "theme": "light",
+            "path": "/library",
+            "pass": true,
+            "visual_pass": true,
+            "diff": {
+              "sizes": [
+                [
+                  1440,
+                  5691
+                ],
+                [
+                  1440,
+                  5691
+                ]
+              ],
+              "exact": true,
+              "gt16_pct": 0
+            },
+            "errors": [
+              null,
+              null
+            ],
+            "page_errors": [
+              [],
+              []
+            ],
+            "csp": [
+              [],
+              []
+            ],
+            "axe": [],
+            "text_equal": true,
+            "bytes": [
+              1018904,
+              1045655,
+              352804,
+              352802
+            ]
+          }
+        },
+        {
+          "kind": "V6_PHYSICS",
+          "data": {
+            "toss": true,
+            "grabbed": true,
+            "pass": true,
+            "page_errors": [],
+            "engine": "chromium",
+            "viewport": [
+              1440,
+              900
+            ],
+            "theme": "light",
+            "side": "baseline"
+          }
+        },
+        {
+          "kind": "V6_PHYSICS",
+          "data": {
+            "toss": true,
+            "grabbed": true,
+            "pass": true,
+            "page_errors": [],
+            "engine": "chromium",
+            "viewport": [
+              1440,
+              900
+            ],
+            "theme": "light",
+            "side": "candidate"
+          }
+        },
+        {
+          "kind": "V6_VISUAL_CASE",
+          "data": {
+            "engine": "chromium",
+            "viewport": [
+              1440,
+              900
+            ],
+            "theme": "dark",
+            "path": "/",
+            "pass": true,
+            "visual_pass": true,
+            "diff": {
+              "sizes": [
+                [
+                  1440,
+                  900
+                ],
+                [
+                  1440,
+                  900
+                ]
+              ],
+              "exact": false,
+              "gt16_pct": 0.000617
+            },
+            "errors": [
+              null,
+              null
+            ],
+            "page_errors": [
+              [],
+              []
+            ],
+            "csp": [
+              [],
+              []
+            ],
+            "axe": [],
+            "text_equal": true,
+            "bytes": [
+              634586,
+              634586,
+              58764,
+              58762
+            ]
+          }
+        },
+        {
+          "kind": "V6_VISUAL_CASE",
+          "data": {
+            "engine": "chromium",
+            "viewport": [
+              1440,
+              900
+            ],
+            "theme": "dark",
+            "path": "/docs",
+            "pass": true,
+            "visual_pass": true,
+            "diff": {
+              "sizes": [
+                [
+                  1440,
+                  6835
+                ],
+                [
+                  1440,
+                  6835
+                ]
+              ],
+              "exact": false,
+              "gt16_pct": 0.000671
+            },
+            "errors": [
+              null,
+              null
+            ],
+            "page_errors": [
+              [],
+              []
+            ],
+            "csp": [
+              [],
+              []
+            ],
+            "axe": [],
+            "text_equal": true,
+            "bytes": [
+              980356,
+              980356,
+              297330,
+              297328
+            ]
+          }
+        },
+        {
+          "kind": "V6_VISUAL_CASE",
+          "data": {
+            "engine": "chromium",
+            "viewport": [
+              1440,
+              900
+            ],
+            "theme": "dark",
+            "path": "/library",
+            "pass": true,
+            "visual_pass": true,
+            "diff": {
+              "sizes": [
+                [
+                  1440,
+                  5691
+                ],
+                [
+                  1440,
+                  5691
+                ]
+              ],
+              "exact": true,
+              "gt16_pct": 0
+            },
+            "errors": [
+              null,
+              null
+            ],
+            "page_errors": [
+              [],
+              []
+            ],
+            "csp": [
+              [],
+              []
+            ],
+            "axe": [],
+            "text_equal": true,
+            "bytes": [
+              1018904,
+              1045655,
+              352804,
+              352802
+            ]
+          }
+        },
+        {
+          "kind": "V6_PHYSICS",
+          "data": {
+            "toss": true,
+            "grabbed": true,
+            "pass": true,
+            "page_errors": [],
+            "engine": "chromium",
+            "viewport": [
+              1440,
+              900
+            ],
+            "theme": "dark",
+            "side": "baseline"
+          }
+        },
+        {
+          "kind": "V6_PHYSICS",
+          "data": {
+            "toss": true,
+            "grabbed": true,
+            "pass": true,
+            "page_errors": [],
+            "engine": "chromium",
+            "viewport": [
+              1440,
+              900
+            ],
+            "theme": "dark",
+            "side": "candidate"
+          }
+        },
+        {
+          "kind": "V6_VISUAL_CASE",
+          "data": {
+            "engine": "chromium",
+            "viewport": [
+              390,
+              844
+            ],
+            "theme": "light",
+            "path": "/",
+            "pass": true,
+            "visual_pass": true,
+            "diff": {
+              "sizes": [
+                [
+                  390,
+                  844
+                ],
+                [
+                  390,
+                  844
+                ]
+              ],
+              "exact": true,
+              "gt16_pct": 0
+            },
+            "errors": [
+              null,
+              null
+            ],
+            "page_errors": [
+              [],
+              []
+            ],
+            "csp": [
+              [],
+              []
+            ],
+            "axe": [],
+            "text_equal": true,
+            "bytes": [
+              634586,
+              634586,
+              58764,
+              58762
+            ]
+          }
+        },
+        {
+          "kind": "V6_VISUAL_CASE",
+          "data": {
+            "engine": "chromium",
+            "viewport": [
+              390,
+              844
+            ],
+            "theme": "light",
+            "path": "/docs",
+            "pass": true,
+            "visual_pass": true,
+            "diff": {
+              "sizes": [
+                [
+                  390,
+                  7827
+                ],
+                [
+                  390,
+                  7827
+                ]
+              ],
+              "exact": false,
+              "gt16_pct": 0.002064
+            },
+            "errors": [
+              null,
+              null
+            ],
+            "page_errors": [
+              [],
+              []
+            ],
+            "csp": [
+              [],
+              []
+            ],
+            "axe": [],
+            "text_equal": true,
+            "bytes": [
+              980356,
+              980356,
+              297330,
+              297328
+            ]
+          }
+        },
+        {
+          "kind": "V6_VISUAL_CASE",
+          "data": {
+            "engine": "chromium",
+            "viewport": [
+              390,
+              844
+            ],
+            "theme": "light",
+            "path": "/library",
+            "pass": true,
+            "visual_pass": true,
+            "diff": {
+              "sizes": [
+                [
+                  390,
+                  8298
+                ],
+                [
+                  390,
+                  8298
+                ]
+              ],
+              "exact": true,
+              "gt16_pct": 0
+            },
+            "errors": [
+              null,
+              null
+            ],
+            "page_errors": [
+              [],
+              []
+            ],
+            "csp": [
+              [],
+              []
+            ],
+            "axe": [],
+            "text_equal": true,
+            "bytes": [
+              1018904,
+              1045655,
+              352804,
+              352802
+            ]
+          }
+        },
+        {
+          "kind": "V6_PHYSICS",
+          "data": {
+            "toss": true,
+            "grabbed": true,
+            "pass": true,
+            "page_errors": [],
+            "engine": "chromium",
+            "viewport": [
+              390,
+              844
+            ],
+            "theme": "light",
+            "side": "baseline"
+          }
+        },
+        {
+          "kind": "V6_PHYSICS",
+          "data": {
+            "toss": true,
+            "grabbed": true,
+            "pass": true,
+            "page_errors": [],
+            "engine": "chromium",
+            "viewport": [
+              390,
+              844
+            ],
+            "theme": "light",
+            "side": "candidate"
+          }
+        },
+        {
+          "kind": "V6_VISUAL_CASE",
+          "data": {
+            "engine": "chromium",
+            "viewport": [
+              390,
+              844
+            ],
+            "theme": "dark",
+            "path": "/",
+            "pass": true,
+            "visual_pass": true,
+            "diff": {
+              "sizes": [
+                [
+                  390,
+                  844
+                ],
+                [
+                  390,
+                  844
+                ]
+              ],
+              "exact": true,
+              "gt16_pct": 0
+            },
+            "errors": [
+              null,
+              null
+            ],
+            "page_errors": [
+              [],
+              []
+            ],
+            "csp": [
+              [],
+              []
+            ],
+            "axe": [],
+            "text_equal": true,
+            "bytes": [
+              634586,
+              634586,
+              58764,
+              58762
+            ]
+          }
+        },
+        {
+          "kind": "V6_VISUAL_CASE",
+          "data": {
+            "engine": "chromium",
+            "viewport": [
+              390,
+              844
+            ],
+            "theme": "dark",
+            "path": "/docs",
+            "pass": true,
+            "visual_pass": true,
+            "diff": {
+              "sizes": [
+                [
+                  390,
+                  7827
+                ],
+                [
+                  390,
+                  7827
+                ]
+              ],
+              "exact": false,
+              "gt16_pct": 0.002457
+            },
+            "errors": [
+              null,
+              null
+            ],
+            "page_errors": [
+              [],
+              []
+            ],
+            "csp": [
+              [],
+              []
+            ],
+            "axe": [],
+            "text_equal": true,
+            "bytes": [
+              980356,
+              980356,
+              297330,
+              297328
+            ]
+          }
+        },
+        {
+          "kind": "V6_VISUAL_CASE",
+          "data": {
+            "engine": "chromium",
+            "viewport": [
+              390,
+              844
+            ],
+            "theme": "dark",
+            "path": "/library",
+            "pass": true,
+            "visual_pass": true,
+            "diff": {
+              "sizes": [
+                [
+                  390,
+                  8298
+                ],
+                [
+                  390,
+                  8298
+                ]
+              ],
+              "exact": true,
+              "gt16_pct": 0
+            },
+            "errors": [
+              null,
+              null
+            ],
+            "page_errors": [
+              [],
+              []
+            ],
+            "csp": [
+              [],
+              []
+            ],
+            "axe": [],
+            "text_equal": true,
+            "bytes": [
+              1018904,
+              1045655,
+              352804,
+              352802
+            ]
+          }
+        },
+        {
+          "kind": "V6_PHYSICS",
+          "data": {
+            "toss": true,
+            "grabbed": true,
+            "pass": true,
+            "page_errors": [],
+            "engine": "chromium",
+            "viewport": [
+              390,
+              844
+            ],
+            "theme": "dark",
+            "side": "baseline"
+          }
+        },
+        {
+          "kind": "V6_PHYSICS",
+          "data": {
+            "toss": true,
+            "grabbed": true,
+            "pass": true,
+            "page_errors": [],
+            "engine": "chromium",
+            "viewport": [
+              390,
+              844
+            ],
+            "theme": "dark",
+            "side": "candidate"
+          }
+        },
+        {
+          "kind": "V6_VISUAL_CASE",
+          "data": {
+            "engine": "firefox",
+            "viewport": [
+              1440,
+              900
+            ],
+            "theme": "light",
+            "path": "/",
+            "pass": true,
+            "visual_pass": true,
+            "diff": {
+              "sizes": [
+                [
+                  1440,
+                  900
+                ],
+                [
+                  1440,
+                  900
+                ]
+              ],
+              "exact": false,
+              "gt16_pct": 0.32662
+            },
+            "errors": [
+              null,
+              null
+            ],
+            "page_errors": [
+              [],
+              []
+            ],
+            "csp": [
+              [],
+              []
+            ],
+            "axe": [],
+            "text_equal": true,
+            "bytes": [
+              634586,
+              634586,
+              58764,
+              58762
+            ]
+          }
+        },
+        {
+          "kind": "V6_VISUAL_CASE",
+          "data": {
+            "engine": "firefox",
+            "viewport": [
+              1440,
+              900
+            ],
+            "theme": "light",
+            "path": "/docs",
+            "pass": true,
+            "visual_pass": true,
+            "diff": {
+              "sizes": [
+                [
+                  1440,
+                  6829
+                ],
+                [
+                  1440,
+                  6829
+                ]
+              ],
+              "exact": false,
+              "gt16_pct": 0.00241
+            },
+            "errors": [
+              null,
+              null
+            ],
+            "page_errors": [
+              [],
+              []
+            ],
+            "csp": [
+              [],
+              []
+            ],
+            "axe": [],
+            "text_equal": true,
+            "bytes": [
+              980356,
+              980356,
+              297330,
+              297328
+            ]
+          }
+        },
+        {
+          "kind": "V6_VISUAL_CASE",
+          "data": {
+            "engine": "firefox",
+            "viewport": [
+              1440,
+              900
+            ],
+            "theme": "light",
+            "path": "/library",
+            "pass": true,
+            "visual_pass": false,
+            "diff": {
+              "sizes": [
+                [
+                  1440,
+                  5692
+                ],
+                [
+                  1440,
+                  5693
+                ]
+              ],
+              "exact": false,
+              "gt16_pct": 1.365444
+            },
+            "errors": [
+              null,
+              null
+            ],
+            "page_errors": [
+              [],
+              []
+            ],
+            "csp": [
+              [],
+              []
+            ],
+            "axe": [],
+            "text_equal": true,
+            "bytes": [
+              1018904,
+              1045655,
+              352804,
+              352802
+            ]
+          }
+        },
+        {
+          "kind": "V6_PHYSICS",
+          "data": {
+            "toss": true,
+            "grabbed": true,
+            "pass": true,
+            "page_errors": [],
+            "engine": "firefox",
+            "viewport": [
+              1440,
+              900
+            ],
+            "theme": "light",
+            "side": "baseline"
+          }
+        },
+        {
+          "kind": "V6_PHYSICS",
+          "data": {
+            "toss": true,
+            "grabbed": true,
+            "pass": true,
+            "page_errors": [],
+            "engine": "firefox",
+            "viewport": [
+              1440,
+              900
+            ],
+            "theme": "light",
+            "side": "candidate"
+          }
+        },
+        {
+          "kind": "V6_VISUAL_CASE",
+          "data": {
+            "engine": "webkit",
+            "viewport": [
+              1440,
+              900
+            ],
+            "theme": "light",
+            "path": "/",
+            "pass": true,
+            "visual_pass": true,
+            "diff": {
+              "sizes": [
+                [
+                  1440,
+                  900
+                ],
+                [
+                  1440,
+                  900
+                ]
+              ],
+              "exact": false,
+              "gt16_pct": 0.072917
+            },
+            "errors": [
+              null,
+              null
+            ],
+            "page_errors": [
+              [],
+              []
+            ],
+            "csp": [
+              [],
+              []
+            ],
+            "axe": [],
+            "text_equal": true,
+            "bytes": [
+              634586,
+              634586,
+              58764,
+              58762
+            ]
+          }
+        },
+        {
+          "kind": "V6_VISUAL_CASE",
+          "data": {
+            "engine": "webkit",
+            "viewport": [
+              1440,
+              900
+            ],
+            "theme": "light",
+            "path": "/docs",
+            "pass": true,
+            "visual_pass": true,
+            "diff": {
+              "sizes": [
+                [
+                  1440,
+                  6790
+                ],
+                [
+                  1440,
+                  6790
+                ]
+              ],
+              "exact": false,
+              "gt16_pct": 0.001616
+            },
+            "errors": [
+              null,
+              null
+            ],
+            "page_errors": [
+              [],
+              []
+            ],
+            "csp": [
+              [],
+              []
+            ],
+            "axe": [],
+            "text_equal": true,
+            "bytes": [
+              980356,
+              980356,
+              297330,
+              297328
+            ]
+          }
+        },
+        {
+          "kind": "V6_VISUAL_CASE",
+          "data": {
+            "engine": "webkit",
+            "viewport": [
+              1440,
+              900
+            ],
+            "theme": "light",
+            "path": "/library",
+            "pass": true,
+            "visual_pass": true,
+            "diff": {
+              "sizes": [
+                [
+                  1440,
+                  5679
+                ],
+                [
+                  1440,
+                  5679
+                ]
+              ],
+              "exact": false,
+              "gt16_pct": 0.006774
+            },
+            "errors": [
+              null,
+              null
+            ],
+            "page_errors": [
+              [],
+              []
+            ],
+            "csp": [
+              [],
+              []
+            ],
+            "axe": [],
+            "text_equal": true,
+            "bytes": [
+              1018904,
+              1045655,
+              352804,
+              352802
+            ]
+          }
+        },
+        {
+          "kind": "V6_PHYSICS",
+          "data": {
+            "toss": true,
+            "grabbed": true,
+            "pass": true,
+            "page_errors": [],
+            "engine": "webkit",
+            "viewport": [
+              1440,
+              900
+            ],
+            "theme": "light",
+            "side": "baseline"
+          }
+        },
+        {
+          "kind": "V6_PHYSICS",
+          "data": {
+            "toss": true,
+            "grabbed": true,
+            "pass": true,
+            "page_errors": [],
+            "engine": "webkit",
+            "viewport": [
+              1440,
+              900
+            ],
+            "theme": "light",
+            "side": "candidate"
+          }
+        },
+        {
+          "kind": "V6_VISUAL_SUMMARY",
+          "data": {
+            "mode": "final",
+            "pairs": 18,
+            "functional_pass": 18,
+            "visual_pass": 17,
+            "exact": 7,
+            "physics_cases": 12,
+            "physics_pass": 12
+          }
+        }
+      ]
+    },
+    {
+      "run": 49447136894,
+      "job": "paired",
+      "job_id": 152211111491,
+      "conclusion": "success",
+      "records": [
+        {
+          "kind": "V6_BUNDLE",
+          "data": {
+            "mode": "font",
+            "variant": "baseline",
+            "js_count": 24,
+            "js_bytes": 1358885,
+            "css_bytes": 386817,
+            "js_gzip": 386507
+          }
+        },
+        {
+          "kind": "V6_BUNDLE",
+          "data": {
+            "mode": "font",
+            "variant": "candidate",
+            "js_count": 24,
+            "js_bytes": 1358885,
+            "css_bytes": 386815,
+            "js_gzip": 386507
+          }
+        },
+        {
+          "kind": "V6_SAMPLE",
+          "data": {
+            "mode": "font",
+            "route": "/",
+            "variant": "baseline",
+            "sample": 1,
+            "lcp": 3049.4545500000004,
+            "tbt": 24,
+            "cls": 0,
+            "fcp": 910.9899,
+            "performance": 93,
+            "accessibility": 96
+          }
+        },
+        {
+          "kind": "V6_SAMPLE",
+          "data": {
+            "mode": "font",
+            "route": "/",
+            "variant": "candidate",
+            "sample": 1,
+            "lcp": 3052.603649999999,
+            "tbt": 29,
+            "cls": 0,
+            "fcp": 911.6896999999999,
+            "performance": 93,
+            "accessibility": 96
+          }
+        },
+        {
+          "kind": "V6_SAMPLE",
+          "data": {
+            "mode": "font",
+            "route": "/",
+            "variant": "candidate",
+            "sample": 2,
+            "lcp": 3047.57445,
+            "tbt": 24.5,
+            "cls": 0,
+            "fcp": 910.5721000000001,
+            "performance": 93,
+            "accessibility": 96
+          }
+        },
+        {
+          "kind": "V6_SAMPLE",
+          "data": {
+            "mode": "font",
+            "route": "/",
+            "variant": "baseline",
+            "sample": 2,
+            "lcp": 3714.8114000000005,
+            "tbt": 23,
+            "cls": 0,
+            "fcp": 909.4057,
+            "performance": 88,
+            "accessibility": 96
+          }
+        },
+        {
+          "kind": "V6_SAMPLE",
+          "data": {
+            "mode": "font",
+            "route": "/",
+            "variant": "baseline",
+            "sample": 3,
+            "lcp": 3710.3469999999998,
+            "tbt": 25.5,
+            "cls": 0,
+            "fcp": 907.1735000000001,
+            "performance": 89,
+            "accessibility": 96
+          }
+        },
+        {
+          "kind": "V6_SAMPLE",
+          "data": {
+            "mode": "font",
+            "route": "/",
+            "variant": "candidate",
+            "sample": 3,
+            "lcp": 3583.3001999999997,
+            "tbt": 21.5,
+            "cls": 0,
+            "fcp": 908.9556,
+            "performance": 89,
+            "accessibility": 96
+          }
+        },
+        {
+          "kind": "V6_SAMPLE",
+          "data": {
+            "mode": "font",
+            "route": "/",
+            "variant": "candidate",
+            "sample": 4,
+            "lcp": 3508.78655,
+            "tbt": 21,
+            "cls": 0,
+            "fcp": 909.2859000000001,
+            "performance": 90,
+            "accessibility": 96
+          }
+        },
+        {
+          "kind": "V6_SAMPLE",
+          "data": {
+            "mode": "font",
+            "route": "/",
+            "variant": "baseline",
+            "sample": 4,
+            "lcp": 3711.3114000000005,
+            "tbt": 23,
+            "cls": 0,
+            "fcp": 907.6557,
+            "performance": 89,
+            "accessibility": 96
+          }
+        },
+        {
+          "kind": "V6_SAMPLE",
+          "data": {
+            "mode": "font",
+            "route": "/",
+            "variant": "baseline",
+            "sample": 5,
+            "lcp": 3898.7675,
+            "tbt": 24,
+            "cls": 0,
+            "fcp": 910.1534999999999,
+            "performance": 87,
+            "accessibility": 96
+          }
+        },
+        {
+          "kind": "V6_SAMPLE",
+          "data": {
+            "mode": "font",
+            "route": "/",
+            "variant": "candidate",
+            "sample": 5,
+            "lcp": 3598.085000000001,
+            "tbt": 29,
+            "cls": 0,
+            "fcp": 909.1300000000001,
+            "performance": 89,
+            "accessibility": 96
+          }
+        },
+        {
+          "kind": "V6_SAMPLE",
+          "data": {
+            "mode": "font",
+            "route": "/docs",
+            "variant": "baseline",
+            "sample": 1,
+            "lcp": 3258.75825,
+            "tbt": 57,
+            "cls": 0,
+            "fcp": 1513.5033,
+            "performance": 92,
+            "accessibility": 93
+          }
+        },
+        {
+          "kind": "V6_SAMPLE",
+          "data": {
+            "mode": "font",
+            "route": "/docs",
+            "variant": "candidate",
+            "sample": 1,
+            "lcp": 3184.4959999999996,
+            "tbt": 21,
+            "cls": 0,
+            "fcp": 1512.544,
+            "performance": 93,
+            "accessibility": 93
+          }
+        },
+        {
+          "kind": "V6_SAMPLE",
+          "data": {
+            "mode": "font",
+            "route": "/docs",
+            "variant": "candidate",
+            "sample": 2,
+            "lcp": 3696.3704,
+            "tbt": 39,
+            "cls": 0,
+            "fcp": 1510.6852,
+            "performance": 89,
+            "accessibility": 93
+          }
+        },
+        {
+          "kind": "V6_SAMPLE",
+          "data": {
+            "mode": "font",
+            "route": "/docs",
+            "variant": "baseline",
+            "sample": 2,
+            "lcp": 3768.1560000000004,
+            "tbt": 46,
+            "cls": 0,
+            "fcp": 1509.078,
+            "performance": 89,
+            "accessibility": 93
+          }
+        },
+        {
+          "kind": "V6_SAMPLE",
+          "data": {
+            "mode": "font",
+            "route": "/docs",
+            "variant": "baseline",
+            "sample": 3,
+            "lcp": 3775.928,
+            "tbt": 45,
+            "cls": 0,
+            "fcp": 1512.964,
+            "performance": 89,
+            "accessibility": 93
+          }
+        },
+        {
+          "kind": "V6_SAMPLE",
+          "data": {
+            "mode": "font",
+            "route": "/docs",
+            "variant": "candidate",
+            "sample": 3,
+            "lcp": 3179.504475,
+            "tbt": 21,
+            "cls": 0,
+            "fcp": 1510.7289,
+            "performance": 93,
+            "accessibility": 93
+          }
+        },
+        {
+          "kind": "V6_SAMPLE",
+          "data": {
+            "mode": "font",
+            "route": "/docs",
+            "variant": "candidate",
+            "sample": 4,
+            "lcp": 3771.8225999999995,
+            "tbt": 92,
+            "cls": 0,
+            "fcp": 1510.9113,
+            "performance": 88,
+            "accessibility": 93
+          }
+        },
+        {
+          "kind": "V6_SAMPLE",
+          "data": {
+            "mode": "font",
+            "route": "/docs",
+            "variant": "baseline",
+            "sample": 4,
+            "lcp": 3400.3705000000004,
+            "tbt": 41.99999999999977,
+            "cls": 0,
+            "fcp": 1510.1482,
+            "performance": 91,
+            "accessibility": 93
+          }
+        },
+        {
+          "kind": "V6_SAMPLE",
+          "data": {
+            "mode": "font",
+            "route": "/docs",
+            "variant": "baseline",
+            "sample": 5,
+            "lcp": 3764.4266000000002,
+            "tbt": 38,
+            "cls": 0,
+            "fcp": 1507.2133,
+            "performance": 89,
+            "accessibility": 93
+          }
+        },
+        {
+          "kind": "V6_SAMPLE",
+          "data": {
+            "mode": "font",
+            "route": "/docs",
+            "variant": "candidate",
+            "sample": 5,
+            "lcp": 3775.0037999999995,
+            "tbt": 57,
+            "cls": 0,
+            "fcp": 1512.5019,
+            "performance": 89,
+            "accessibility": 93
+          }
+        },
+        {
+          "kind": "V6_SAMPLE",
+          "data": {
+            "mode": "font",
+            "route": "/library",
+            "variant": "baseline",
+            "sample": 1,
+            "lcp": 3780.1499999999996,
+            "tbt": 37,
+            "cls": 0,
+            "fcp": 1815.0749999999998,
+            "performance": 88,
+            "accessibility": 93
+          }
+        },
+        {
+          "kind": "V6_SAMPLE",
+          "data": {
+            "mode": "font",
+            "route": "/library",
+            "variant": "candidate",
+            "sample": 1,
+            "lcp": 3933.2214000000004,
+            "tbt": 45,
+            "cls": 0,
+            "fcp": 1811.0738000000001,
+            "performance": 87,
+            "accessibility": 93
+          }
+        },
+        {
+          "kind": "V6_SAMPLE",
+          "data": {
+            "mode": "font",
+            "route": "/library",
+            "variant": "candidate",
+            "sample": 2,
+            "lcp": 3621.312,
+            "tbt": 42.33600000000001,
+            "cls": 0,
+            "fcp": 1810.656,
+            "performance": 89,
+            "accessibility": 93
+          }
+        },
+        {
+          "kind": "V6_SAMPLE",
+          "data": {
+            "mode": "font",
+            "route": "/library",
+            "variant": "baseline",
+            "sample": 2,
+            "lcp": 3622.8214000000007,
+            "tbt": 26,
+            "cls": 0,
+            "fcp": 1811.4107,
+            "performance": 89,
+            "accessibility": 93
+          }
+        },
+        {
+          "kind": "V6_SAMPLE",
+          "data": {
+            "mode": "font",
+            "route": "/library",
+            "variant": "baseline",
+            "sample": 3,
+            "lcp": 3932.98785,
+            "tbt": 44,
+            "cls": 0,
+            "fcp": 1809.4251,
+            "performance": 87,
+            "accessibility": 93
+          }
+        },
+        {
+          "kind": "V6_SAMPLE",
+          "data": {
+            "mode": "font",
+            "route": "/library",
+            "variant": "candidate",
+            "sample": 3,
+            "lcp": 3616.9040000000005,
+            "tbt": 34.99999999999977,
+            "cls": 0,
+            "fcp": 1808.4520000000002,
+            "performance": 89,
+            "accessibility": 93
+          }
+        },
+        {
+          "kind": "V6_SAMPLE",
+          "data": {
+            "mode": "font",
+            "route": "/library",
+            "variant": "candidate",
+            "sample": 4,
+            "lcp": 3619.101399999999,
+            "tbt": 24,
+            "cls": 0,
+            "fcp": 1809.5506999999998,
+            "performance": 89,
+            "accessibility": 93
+          }
+        },
+        {
+          "kind": "V6_SAMPLE",
+          "data": {
+            "mode": "font",
+            "route": "/library",
+            "variant": "baseline",
+            "sample": 4,
+            "lcp": 3632.0162,
+            "tbt": 25.5,
+            "cls": 0,
+            "fcp": 1816.0081,
+            "performance": 89,
+            "accessibility": 93
+          }
+        },
+        {
+          "kind": "V6_SAMPLE",
+          "data": {
+            "mode": "font",
+            "route": "/library",
+            "variant": "baseline",
+            "sample": 5,
+            "lcp": 3619.6062000000006,
+            "tbt": 27,
+            "cls": 0,
+            "fcp": 1809.8031,
+            "performance": 89,
+            "accessibility": 93
+          }
+        },
+        {
+          "kind": "V6_SAMPLE",
+          "data": {
+            "mode": "font",
+            "route": "/library",
+            "variant": "candidate",
+            "sample": 5,
+            "lcp": 3931.4793,
+            "tbt": 36,
+            "cls": 0,
+            "fcp": 1810.4931,
+            "performance": 87,
+            "accessibility": 93
+          }
+        },
+        {
+          "kind": "V6_MEDIAN",
+          "data": {
+            "mode": "font",
+            "route": "/",
+            "baseline": {
+              "lcp": 3711.3114000000005,
+              "tbt": 24,
+              "cls": 0,
+              "fcp": 909.4057,
+              "performance": 89,
+              "accessibility": 96
+            },
+            "candidate": {
+              "lcp": 3508.78655,
+              "tbt": 24.5,
+              "cls": 0,
+              "fcp": 909.2859000000001,
+              "performance": 90,
+              "accessibility": 96
+            },
+            "gain": true,
+            "guard": true,
+            "e2e": {
+              "baseline": 1,
+              "candidate": 0
+            },
+            "eligible": false
+          }
+        },
+        {
+          "kind": "V6_MEDIAN",
+          "data": {
+            "mode": "font",
+            "route": "/docs",
+            "baseline": {
+              "lcp": 3764.4266000000002,
+              "tbt": 45,
+              "cls": 0,
+              "fcp": 1510.1482,
+              "performance": 89,
+              "accessibility": 93
+            },
+            "candidate": {
+              "lcp": 3696.3704,
+              "tbt": 39,
+              "cls": 0,
+              "fcp": 1510.9113,
+              "performance": 89,
+              "accessibility": 93
+            },
+            "gain": false,
+            "guard": true,
+            "e2e": {
+              "baseline": 1,
+              "candidate": 0
+            },
+            "eligible": false
+          }
+        },
+        {
+          "kind": "V6_MEDIAN",
+          "data": {
+            "mode": "font",
+            "route": "/library",
+            "baseline": {
+              "lcp": 3632.0162,
+              "tbt": 27,
+              "cls": 0,
+              "fcp": 1811.4107,
+              "performance": 89,
+              "accessibility": 93
+            },
+            "candidate": {
+              "lcp": 3621.312,
+              "tbt": 36,
+              "cls": 0,
+              "fcp": 1810.4931,
+              "performance": 89,
+              "accessibility": 93
+            },
+            "gain": false,
+            "guard": true,
+            "e2e": {
+              "baseline": 1,
+              "candidate": 0
+            },
+            "eligible": false
+          }
+        }
+      ]
+    }
+  ]
+}

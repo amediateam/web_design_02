@@ -1,0 +1,41 @@
+name: Winkfold V6 font preload experiment
+on:
+  push:
+    branches: [recovery/deep-runtime-v6]
+    paths: ['.github/workflows/recovery-v6-font.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+env:
+  NEXT_TELEMETRY_DISABLED: '1'
+  NEXT_PUBLIC_SITE_URL: https://recovery.example.invalid
+  NEXT_PUBLIC_SITE_INDEXABLE: 'false'
+  DODO_PAYMENTS_MODE: test
+jobs:
+  paired:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: |
+          mkdir -p "$RUNNER_TEMP/v6" audit-output
+          git worktree add --detach "$RUNNER_TEMP/v6/baseline" a4eb815a72a597cfd0965ca8da45984d46476975
+          git worktree add --detach "$RUNNER_TEMP/v6/candidate" a4eb815a72a597cfd0965ca8da45984d46476975
+          python recovery/v6_font_candidate.py "$RUNNER_TEMP/v6/candidate"
+          git -C "$RUNNER_TEMP/v6/candidate" diff > audit-output/candidate.diff
+          npm install --prefix "$RUNNER_TEMP/audit-tools" --no-audit --no-fund lighthouse@12.8.2
+      - run: |
+          export CHROME_PATH=$(command -v google-chrome || command -v google-chrome-stable || command -v chromium)
+          export LH_BIN="$RUNNER_TEMP/audit-tools/node_modules/.bin/lighthouse"
+          python recovery/v6_measure.py font "$RUNNER_TEMP/v6" audit-output
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: v6-font-benchmark
+          path: audit-output/

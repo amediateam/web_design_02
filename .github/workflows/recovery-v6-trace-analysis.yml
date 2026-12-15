@@ -1,0 +1,29 @@
+name: Winkfold V6 main-thread trace analysis
+on:
+  push:
+    branches: [recovery/deep-runtime-v6]
+    paths: ['.github/workflows/recovery-v6-trace-analysis.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  analyze:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 49446872851
+          name: v6-runtime-profiles
+          path: profiles
+      - run: python recovery/v6_trace_analysis.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: v6-main-thread-analysis
+          path: audit-output/

@@ -1,0 +1,166 @@
+{
+  "version": "6.0",
+  "candidate": "RC2 engineering branch; not production release",
+  "parent": "a4eb815a72a597cfd0965ca8da45984d46476975",
+  "immutable_baseline": "d9682b8013df6d940f1331424f067d33f25a30b6",
+  "release": "HOLD",
+  "promoted_application_changes": 0,
+  "gates": [
+    {
+      "id": "V6-01",
+      "name": "Original source integrity",
+      "state": "PASS",
+      "evidence": "400 blobs core check; baseline ref unchanged"
+    },
+    {
+      "id": "V6-02",
+      "name": "All V5 source and historical records",
+      "state": "PASS",
+      "evidence": "454/454 tracked blobs identical via Git trees"
+    },
+    {
+      "id": "V6-03",
+      "name": "Firefox intrinsic-size root cause",
+      "state": "PASS_BOUNDED",
+      "evidence": "Decode success with zero intrinsic dimensions, dimension-only canvas control 6/6"
+    },
+    {
+      "id": "V6-04",
+      "name": "All original SVG decode",
+      "state": "PASS_BOUNDED",
+      "evidence": "708/708 across three engines, 354/354 still canvas draws, 6 negative controls"
+    },
+    {
+      "id": "V6-05",
+      "name": "Corrected Firefox route regression",
+      "state": "PASS_BOUNDED",
+      "evidence": "2/2 targeted functional and exact visual comparisons, 2/2 physics"
+    },
+    {
+      "id": "V6-06",
+      "name": "Chrome runtime trace",
+      "state": "PASS_BOUNDED",
+      "evidence": "Three completed traces, 96679 events; separate main-thread analysis"
+    },
+    {
+      "id": "V6-07",
+      "name": "React profiling",
+      "state": "PASS_BOUNDED",
+      "evidence": "Separate profiling build three route mount/update timings"
+    },
+    {
+      "id": "V6-08",
+      "name": "SVG DOM complexity",
+      "state": "PASS_BOUNDED",
+      "evidence": "Three measured routes, no removal of interactive nodes"
+    },
+    {
+      "id": "V6-09",
+      "name": "JavaScript coverage",
+      "state": "PASS_BOUNDED",
+      "evidence": "Startup source unit coverage; no dead-code proof"
+    },
+    {
+      "id": "V6-10",
+      "name": "CSS coverage",
+      "state": "PASS_BOUNDED",
+      "evidence": "Startup and interaction source-range union; no safe elimination proven"
+    },
+    {
+      "id": "V6-11",
+      "name": "Physics CPU/heap profiles",
+      "state": "PASS_BOUNDED",
+      "evidence": "CPU profiles, 12 heap/DOM snapshots, 15 tosses in 3 cycles"
+    },
+    {
+      "id": "V6-12",
+      "name": "Memory retention/root identification",
+      "state": "OPEN",
+      "evidence": "DOM listeners and documents rise across cycles, field unmounts; no heap retaining-root proof"
+    },
+    {
+      "id": "V6-13",
+      "name": "Font preload deferral",
+      "state": "PASS_BOUNDED",
+      "evidence": "7696 encoded bytes deferred; all 6 hint scenarios pass"
+    },
+    {
+      "id": "V6-14",
+      "name": "Five paired benchmark samples",
+      "state": "PASS",
+      "evidence": "30/30 complete; 5 before and after each of 3 routes"
+    },
+    {
+      "id": "V6-15",
+      "name": "Font candidate promotion",
+      "state": "NOT_PROMOTED",
+      "evidence": "Home LCP gain only; 17/18 visual, Firefox Library failure; baseline E2E timeout"
+    },
+    {
+      "id": "V6-16",
+      "name": "Stable LCP/TBT improvements",
+      "state": "OPEN",
+      "evidence": "No candidate meets all promotion criteria"
+    },
+    {
+      "id": "V6-17",
+      "name": "Core build/TS/lint/SDK/E2E",
+      "state": "PASS_BOUNDED",
+      "evidence": "Unchanged RC2 core run 49447220853 successful; font baseline E2E timeout preserved"
+    },
+    {
+      "id": "V6-18",
+      "name": "Security and assets",
+      "state": "PASS_BOUNDED",
+      "evidence": "23/23 local checks; 236 SVG byte matches"
+    },
+    {
+      "id": "V6-19",
+      "name": "Broad cross-browser/visual acceptance",
+      "state": "PASS_BOUNDED",
+      "evidence": "V5 control plus corrected V6 targeted checks; no new full 108 pair run; no strict production parity assertion"
+    },
+    {
+      "id": "V6-20",
+      "name": "Field CWV/INP",
+      "state": "NOT_TESTED",
+      "evidence": "Lab metrics only"
+    },
+    {
+      "id": "V6-21",
+      "name": "Manual WCAG/physical Safari/iOS",
+      "state": "OPEN",
+      "evidence": "Inherited"
+    },
+    {
+      "id": "V6-22",
+      "name": "Actual independent TLS edge",
+      "state": "OPEN",
+      "evidence": "Inherited"
+    },
+    {
+      "id": "V6-23",
+      "name": "Original deployment revision/source maps",
+      "state": "HOLD",
+      "evidence": "Inherited"
+    },
+    {
+      "id": "V6-24",
+      "name": "Independent rights/domain/release authority",
+      "state": "HOLD",
+      "evidence": "Inherited"
+    },
+    {
+      "id": "V6-25",
+      "name": "Payment sandbox/live",
+      "state": "NOT_TESTED",
+      "evidence": "No credentials or transactions"
+    },
+    {
+      "id": "V6-26",
+      "name": "Merge/deploy/publish",
+      "state": "NOT_PERFORMED",
+      "evidence": "No external release"
+    }
+  ]
+}
