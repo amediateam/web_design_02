@@ -1,4 +1,4 @@
-name: Winkfold V7 handle-free memory control
+name: Winkfold V7 handle-free SPA retry
 on:
   push:
     branches: [recovery/architecture-memory-v7]
@@ -18,7 +18,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        mode: [raw-spa, hard-navigation]
+        mode: [raw-spa]
     env:
       MODE: ${{ matrix.mode }}
     steps:
