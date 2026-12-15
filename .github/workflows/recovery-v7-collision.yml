@@ -1,0 +1,57 @@
+name: Winkfold V7 collision workload
+on:
+  push:
+    branches: [recovery/architecture-memory-v7]
+    paths: ['.github/workflows/recovery-v7-collision.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+env:
+  NEXT_TELEMETRY_DISABLED: '1'
+  NEXT_PUBLIC_SITE_URL: https://recovery.example.invalid
+  NEXT_PUBLIC_SITE_INDEXABLE: 'false'
+  DODO_PAYMENTS_MODE: test
+jobs:
+  trace:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: npm ci
+      - name: Instrument disposable physics build
+        run: |
+          python - <<'PY'
+          from pathlib import Path
+          p=Path('lib/physics-simulation.ts')
+          s=p.read_text()
+          old='      Engine.update(engine, STEP);'
+          assert s.count(old)==1
+          s=s.replace(old,'''      const v7start = performance.now();
+                Engine.update(engine, STEP);
+                const v7win = window as unknown as { __v7Physics?: Array<{ms: number; bodies: number; pairs: number}> };
+                (v7win.__v7Physics ??= []).push({ms: performance.now()-v7start, bodies: Composite.allBodies(engine.world).length, pairs: engine.pairs.list.length});
+                if (v7win.__v7Physics.length > 3000) v7win.__v7Physics.shift();''')
+          p.write_text(s)
+          PY
+          npm run build
+      - run: |
+          python -m pip install playwright==1.51.0
+          python -m playwright install --with-deps chromium
+      - run: |
+          mkdir -p audit-output
+          npm run start -- --hostname 127.0.0.1 >audit-output/server.log 2>&1 &
+          for i in $(seq 1 45); do if curl -fsS http://127.0.0.1:3000/ >/dev/null; then break; fi; sleep 1; done
+          python recovery/v7_collision.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: v7-collision-workload
+          path: audit-output/

@@ -1,0 +1,27 @@
+name: Winkfold V7 CSS difference diagnosis
+on:
+  push:
+    branches: [recovery/architecture-memory-v7]
+    paths: ['.github/workflows/recovery-v7-style-diff.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  analyze:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 49456713551
+          pattern: v7-pack-regression-*
+          path: states
+      - run: python recovery/v7_style_diff.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: v7-style-differences
+          path: audit-output/
