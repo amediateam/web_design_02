@@ -29,7 +29,7 @@ try:
         else:raise RuntimeError('server not ready')
     # Same runner and browser executable, alternating order to reduce systematic warmup bias.
     for route in routes:
-        label=route.strip('/') or 'home'
+        label=route.strip('/').replace('/','-') or 'home'
         for i in range(1,6):
             order=[('baseline',3000),('candidate',3001)] if i%2 else [('candidate',3001),('baseline',3000)]
             for variant,port in order:
