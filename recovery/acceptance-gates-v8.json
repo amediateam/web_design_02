@@ -1,0 +1,191 @@
+{
+  "version": "8.0",
+  "candidate": "RC4 engineering evidence; not public release",
+  "parent": "ceeffda476c4d85b3424f0902007fb139f391f87",
+  "immutable_baseline": "d9682b8013df6d940f1331424f067d33f25a30b6",
+  "release": "HOLD",
+  "promoted_application_changes": 0,
+  "historical_records": 858,
+  "new_log_records": 237,
+  "total_log_records": 1095,
+  "lighthouse_samples": {
+    "historical": 126,
+    "new": 60,
+    "total": 186
+  },
+  "full_heap_graphs": {
+    "historical": 24,
+    "new": 3,
+    "total": 27
+  },
+  "gates": [
+    {
+      "id": "V8-01",
+      "name": "Immutable original baseline",
+      "state": "PASS_INHERITED",
+      "evidence": "Original ref unchanged; historical 400 blob evidence"
+    },
+    {
+      "id": "V8-02",
+      "name": "All V7 tracked files",
+      "state": "PASS",
+      "evidence": "506/506 identical Git blobs at f8cf4a55"
+    },
+    {
+      "id": "V8-03",
+      "name": "Historical LCP and critical request analysis",
+      "state": "PASS_BOUNDED",
+      "evidence": "60 reports, six routes, text LCP, 85–87% simulated render delay"
+    },
+    {
+      "id": "V8-04",
+      "name": "CDP network inventory",
+      "state": "PASS_BOUNDED",
+      "evidence": "Five fresh local route captures; initiators, priorities, timings"
+    },
+    {
+      "id": "V8-05",
+      "name": "Dependency graph",
+      "state": "PASS_BOUNDED",
+      "evidence": "63 local modules, 215 edges; source reachability only"
+    },
+    {
+      "id": "V8-06",
+      "name": "Route-specific registry promotion",
+      "state": "OPEN",
+      "evidence": "No measured client bundle reduction; cross-pack samples require separate architecture"
+    },
+    {
+      "id": "V8-07",
+      "name": "SVG engine equivalence and cost",
+      "state": "PASS_BOUNDED",
+      "evidence": "118/118 exact explicit-ID results, 60 nested microbenchmark timings; no meaningful gain"
+    },
+    {
+      "id": "V8-08",
+      "name": "React update profiling",
+      "state": "PASS_BOUNDED",
+      "evidence": "Separate profiling build, measured interaction actualDuration; not INP"
+    },
+    {
+      "id": "V8-09",
+      "name": "External CSS asset integrity",
+      "state": "PASS_BOUNDED",
+      "evidence": "6/6 SHA-256 URL prefix, HTTP 200, MIME and immutable headers"
+    },
+    {
+      "id": "V8-10",
+      "name": "Native cache reuse",
+      "state": "PASS_BOUNDED",
+      "evidence": "6/6 second visits transferSize=0; not comparative baseline warm-cache gain"
+    },
+    {
+      "id": "V8-11",
+      "name": "Lighthouse measurements",
+      "state": "PASS",
+      "evidence": "60/60, five before and after per route"
+    },
+    {
+      "id": "V8-12",
+      "name": "Quantitative external CSS eligibility",
+      "state": "PARTIAL",
+      "evidence": "2/6 routes eligible; Doodles/Profiles/Stamps guard fails, Blocks insufficient gain"
+    },
+    {
+      "id": "V8-13",
+      "name": "Candidate build/TS/lint/package tests",
+      "state": "PASS_BOUNDED",
+      "evidence": "12 builds passed; E2E separate"
+    },
+    {
+      "id": "V8-14",
+      "name": "Benchmark E2E",
+      "state": "PARTIAL",
+      "evidence": "9/12; 6/6 candidate, 3/6 baseline; three baseline failures retained"
+    },
+    {
+      "id": "V8-15",
+      "name": "Functional and physics tests",
+      "state": "PASS_BOUNDED",
+      "evidence": "36/36 functional pairs and 12/12 physics tests"
+    },
+    {
+      "id": "V8-16",
+      "name": "Strict candidate visual equivalence",
+      "state": "NOT_ACCEPTED",
+      "evidence": "32/36 exact; Firefox four misses including Bloom/Pixels"
+    },
+    {
+      "id": "V8-17",
+      "name": "External pack CSS promotion",
+      "state": "REJECTED",
+      "evidence": "Mixed performance, Firefox visual failures; no application changes"
+    },
+    {
+      "id": "V8-18",
+      "name": "Handle-free memory regression",
+      "state": "PASS_BOUNDED",
+      "evidence": "10 cycles, 30 counter records; documents/nodes/listeners stable on Docs"
+    },
+    {
+      "id": "V8-19",
+      "name": "Heap graph detachedness control",
+      "state": "PASS_BOUNDED",
+      "evidence": "3/3 full heap graphs zero detached nodes"
+    },
+    {
+      "id": "V8-20",
+      "name": "Long-run general memory safety",
+      "state": "OPEN",
+      "evidence": "JS heap +548680 bytes; no proof of long-run plateau or leak cause"
+    },
+    {
+      "id": "V8-21",
+      "name": "Stable LCP/TBT improvement",
+      "state": "OPEN",
+      "evidence": "No optimization qualifies for promotion"
+    },
+    {
+      "id": "V8-22",
+      "name": "Full SVG catalog and security",
+      "state": "PASS_INHERITED",
+      "evidence": "V6 708/708 decode, 354/354 canvas, 23/23 security; unchanged application"
+    },
+    {
+      "id": "V8-23",
+      "name": "Strict original production parity/deployed SHA/source maps",
+      "state": "HOLD",
+      "evidence": "Inherited"
+    },
+    {
+      "id": "V8-24",
+      "name": "Field CWV/INP",
+      "state": "NOT_TESTED",
+      "evidence": "Lab metrics only"
+    },
+    {
+      "id": "V8-25",
+      "name": "Manual accessibility / physical Safari iOS / actual TLS edge",
+      "state": "OPEN",
+      "evidence": "Inherited"
+    },
+    {
+      "id": "V8-26",
+      "name": "Independent asset rights/domain/release authorization",
+      "state": "HOLD",
+      "evidence": "Inherited"
+    },
+    {
+      "id": "V8-27",
+      "name": "Payment sandbox/live",
+      "state": "NOT_TESTED",
+      "evidence": "No credentials or transactions"
+    },
+    {
+      "id": "V8-28",
+      "name": "Public release / merge / deployment / publishing",
+      "state": "NOT_PERFORMED",
+      "evidence": "No external release; release HOLD"
+    }
+  ]
+}

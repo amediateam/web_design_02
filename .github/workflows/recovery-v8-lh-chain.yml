@@ -1,0 +1,29 @@
+name: Winkfold V8 historical critical request analysis
+on:
+  push:
+    branches: [recovery/performance-architecture-v8]
+    paths: ['.github/workflows/recovery-v8-lh-chain.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  analyze:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 49456866532
+          pattern: v7-pack-*
+          path: lh
+      - run: python recovery/v8_lh_chain.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: v8-critical-request-evidence
+          path: audit-output/
