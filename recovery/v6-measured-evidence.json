@@ -3542,6 +3542,307 @@
           }
         }
       ]
+    },
+    {
+      "run": 49447543140,
+      "job": "isolate",
+      "job_id": 152212505517,
+      "conclusion": "success",
+      "records": [
+        {
+          "kind": "V6_CATALOG_DECODE",
+          "data": {
+            "engine": "firefox",
+            "cases": 236,
+            "decoded": 236,
+            "zero_intrinsic": 184,
+            "still_drawn": 118,
+            "negative_controls": [
+              true,
+              true
+            ],
+            "failures": []
+          }
+        },
+        {
+          "kind": "V6_CATALOG_DECODE",
+          "data": {
+            "engine": "chromium",
+            "cases": 236,
+            "decoded": 236,
+            "zero_intrinsic": 0,
+            "still_drawn": 118,
+            "negative_controls": [
+              true,
+              true
+            ],
+            "failures": []
+          }
+        },
+        {
+          "kind": "V6_CATALOG_DECODE",
+          "data": {
+            "engine": "webkit",
+            "cases": 236,
+            "decoded": 236,
+            "zero_intrinsic": 0,
+            "still_drawn": 118,
+            "negative_controls": [
+              true,
+              true
+            ],
+            "failures": []
+          }
+        }
+      ]
+    },
+    {
+      "run": 49447702879,
+      "job": "trace",
+      "job_id": 152213052005,
+      "conclusion": "success",
+      "records": [
+        {
+          "kind": "V6_HEAP_CYCLE",
+          "data": {
+            "cycle": 1,
+            "phase": "settled_before",
+            "heap": {
+              "usedSize": 4732448,
+              "totalSize": 6324224,
+              "embedderHeapUsedSize": 9066784,
+              "backingStorageSize": 754244
+            },
+            "dom": {
+              "documents": 50,
+              "nodes": 2443,
+              "jsEventListeners": 451
+            },
+            "field_pieces": 47,
+            "url": "http://127.0.0.1:3000/"
+          }
+        },
+        {
+          "kind": "V6_HEAP_CYCLE",
+          "data": {
+            "cycle": 1,
+            "phase": "after_tosses",
+            "heap": {
+              "usedSize": 5193184,
+              "totalSize": 6848512,
+              "embedderHeapUsedSize": 10265720,
+              "backingStorageSize": 755208
+            },
+            "dom": {
+              "documents": 55,
+              "nodes": 2809,
+              "jsEventListeners": 467
+            },
+            "field_pieces": 52,
+            "url": "http://127.0.0.1:3000/"
+          }
+        },
+        {
+          "kind": "V6_HEAP_CYCLE",
+          "data": {
+            "cycle": 1,
+            "phase": "after_expiry",
+            "heap": {
+              "usedSize": 4872196,
+              "totalSize": 6586368,
+              "embedderHeapUsedSize": 10002192,
+              "backingStorageSize": 754603
+            },
+            "dom": {
+              "documents": 55,
+              "nodes": 2809,
+              "jsEventListeners": 465
+            },
+            "field_pieces": 52,
+            "url": "http://127.0.0.1:3000/"
+          }
+        },
+        {
+          "kind": "V6_HEAP_CYCLE",
+          "data": {
+            "cycle": 1,
+            "phase": "after_unmount",
+            "heap": {
+              "usedSize": 6480804,
+              "totalSize": 8421376,
+              "embedderHeapUsedSize": 11524392,
+              "backingStorageSize": 1294857
+            },
+            "dom": {
+              "documents": 25,
+              "nodes": 5580,
+              "jsEventListeners": 584
+            },
+            "field_pieces": 0,
+            "url": "http://127.0.0.1:3000/docs"
+          }
+        },
+        {
+          "kind": "V6_HEAP_CYCLE",
+          "data": {
+            "cycle": 2,
+            "phase": "settled_before",
+            "heap": {
+              "usedSize": 6348928,
+              "totalSize": 7897088,
+              "embedderHeapUsedSize": 12231120,
+              "backingStorageSize": 1301601
+            },
+            "dom": {
+              "documents": 71,
+              "nodes": 3490,
+              "jsEventListeners": 588
+            },
+            "field_pieces": 47,
+            "url": "http://127.0.0.1:3000/"
+          }
+        },
+        {
+          "kind": "V6_HEAP_CYCLE",
+          "data": {
+            "cycle": 2,
+            "phase": "after_tosses",
+            "heap": {
+              "usedSize": 6491028,
+              "totalSize": 8159232,
+              "embedderHeapUsedSize": 13344504,
+              "backingStorageSize": 1302118
+            },
+            "dom": {
+              "documents": 76,
+              "nodes": 3856,
+              "jsEventListeners": 602
+            },
+            "field_pieces": 52,
+            "url": "http://127.0.0.1:3000/"
+          }
+        },
+        {
+          "kind": "V6_HEAP_CYCLE",
+          "data": {
+            "cycle": 2,
+            "phase": "after_expiry",
+            "heap": {
+              "usedSize": 6272540,
+              "totalSize": 7634944,
+              "embedderHeapUsedSize": 13340856,
+              "backingStorageSize": 1300058
+            },
+            "dom": {
+              "documents": 76,
+              "nodes": 3856,
+              "jsEventListeners": 604
+            },
+            "field_pieces": 52,
+            "url": "http://127.0.0.1:3000/"
+          }
+        },
+        {
+          "kind": "V6_HEAP_CYCLE",
+          "data": {
+            "cycle": 2,
+            "phase": "after_unmount",
+            "heap": {
+              "usedSize": 6645012,
+              "totalSize": 8421376,
+              "embedderHeapUsedSize": 13504880,
+              "backingStorageSize": 1306449
+            },
+            "dom": {
+              "documents": 46,
+              "nodes": 6616,
+              "jsEventListeners": 676
+            },
+            "field_pieces": 0,
+            "url": "http://127.0.0.1:3000/docs"
+          }
+        },
+        {
+          "kind": "V6_HEAP_CYCLE",
+          "data": {
+            "cycle": 3,
+            "phase": "settled_before",
+            "heap": {
+              "usedSize": 6410384,
+              "totalSize": 7897088,
+              "embedderHeapUsedSize": 14216672,
+              "backingStorageSize": 1309937
+            },
+            "dom": {
+              "documents": 92,
+              "nodes": 4526,
+              "jsEventListeners": 680
+            },
+            "field_pieces": 47,
+            "url": "http://127.0.0.1:3000/"
+          }
+        },
+        {
+          "kind": "V6_HEAP_CYCLE",
+          "data": {
+            "cycle": 3,
+            "phase": "after_tosses",
+            "heap": {
+              "usedSize": 6533144,
+              "totalSize": 8159232,
+              "embedderHeapUsedSize": 15469016,
+              "backingStorageSize": 1310454
+            },
+            "dom": {
+              "documents": 97,
+              "nodes": 4892,
+              "jsEventListeners": 696
+            },
+            "field_pieces": 52,
+            "url": "http://127.0.0.1:3000/"
+          }
+        },
+        {
+          "kind": "V6_HEAP_CYCLE",
+          "data": {
+            "cycle": 3,
+            "phase": "after_expiry",
+            "heap": {
+              "usedSize": 6342132,
+              "totalSize": 8159232,
+              "embedderHeapUsedSize": 15243648,
+              "backingStorageSize": 1308398
+            },
+            "dom": {
+              "documents": 97,
+              "nodes": 4892,
+              "jsEventListeners": 694
+            },
+            "field_pieces": 52,
+            "url": "http://127.0.0.1:3000/"
+          }
+        },
+        {
+          "kind": "V6_HEAP_CYCLE",
+          "data": {
+            "cycle": 3,
+            "phase": "after_unmount",
+            "heap": {
+              "usedSize": 6730300,
+              "totalSize": 8421376,
+              "embedderHeapUsedSize": 15544936,
+              "backingStorageSize": 1306453
+            },
+            "dom": {
+              "documents": 67,
+              "nodes": 7652,
+              "jsEventListeners": 768
+            },
+            "field_pieces": 0,
+            "url": "http://127.0.0.1:3000/docs"
+          }
+        }
+      ]
     }
   ]
 }
