@@ -18504,6 +18504,202 @@
           "errors": []
         }
       ]
+    },
+    {
+      "run": 49458277719,
+      "jobs": [
+        {
+          "job": "heap (raw-spa)",
+          "job_id": 152248687614,
+          "conclusion": "success",
+          "records": [
+            {
+              "kind": "V7_RAW_CONTROL",
+              "data": {
+                "mode": "raw-spa",
+                "cycle": 1,
+                "phase": "home",
+                "heap": {
+                  "usedSize": 4033888,
+                  "totalSize": 5791744,
+                  "embedderHeapUsedSize": 8681088,
+                  "backingStorageSize": 754166
+                },
+                "dom": {
+                  "documents": 50,
+                  "nodes": 2439,
+                  "jsEventListeners": 425
+                },
+                "field": 47
+              }
+            },
+            {
+              "kind": "V7_RAW_CONTROL",
+              "data": {
+                "mode": "raw-spa",
+                "cycle": 1,
+                "phase": "settled",
+                "heap": {
+                  "usedSize": 3969772,
+                  "totalSize": 5267456,
+                  "embedderHeapUsedSize": 8602696,
+                  "backingStorageSize": 753882
+                },
+                "dom": {
+                  "documents": 50,
+                  "nodes": 2456,
+                  "jsEventListeners": 425
+                },
+                "field": 47
+              }
+            },
+            {
+              "kind": "V7_RAW_CONTROL",
+              "data": {
+                "mode": "raw-spa",
+                "cycle": 1,
+                "phase": "docs",
+                "heap": {
+                  "usedSize": 5435172,
+                  "totalSize": 7102464,
+                  "embedderHeapUsedSize": 9888024,
+                  "backingStorageSize": 1295407
+                },
+                "dom": {
+                  "documents": 4,
+                  "nodes": 4544,
+                  "jsEventListeners": 486
+                },
+                "field": 0,
+                "snapshot": "raw-spa-1-docs.heapsnapshot"
+              }
+            },
+            {
+              "kind": "V7_RAW_CONTROL",
+              "data": {
+                "mode": "raw-spa",
+                "cycle": 2,
+                "phase": "home",
+                "heap": {
+                  "usedSize": 5317128,
+                  "totalSize": 7102464,
+                  "embedderHeapUsedSize": 9941536,
+                  "backingStorageSize": 1302305
+                },
+                "dom": {
+                  "documents": 50,
+                  "nodes": 2450,
+                  "jsEventListeners": 488
+                },
+                "field": 47
+              }
+            },
+            {
+              "kind": "V7_RAW_CONTROL",
+              "data": {
+                "mode": "raw-spa",
+                "cycle": 2,
+                "phase": "settled",
+                "heap": {
+                  "usedSize": 5151984,
+                  "totalSize": 6578176,
+                  "embedderHeapUsedSize": 9877936,
+                  "backingStorageSize": 1300555
+                },
+                "dom": {
+                  "documents": 50,
+                  "nodes": 2467,
+                  "jsEventListeners": 488
+                },
+                "field": 47
+              }
+            },
+            {
+              "kind": "V7_RAW_CONTROL",
+              "data": {
+                "mode": "raw-spa",
+                "cycle": 2,
+                "phase": "docs",
+                "heap": {
+                  "usedSize": 5572200,
+                  "totalSize": 7364608,
+                  "embedderHeapUsedSize": 9911440,
+                  "backingStorageSize": 1294861
+                },
+                "dom": {
+                  "documents": 4,
+                  "nodes": 4544,
+                  "jsEventListeners": 486
+                },
+                "field": 0,
+                "snapshot": "raw-spa-2-docs.heapsnapshot"
+              }
+            },
+            {
+              "kind": "V7_RAW_CONTROL",
+              "data": {
+                "mode": "raw-spa",
+                "cycle": 3,
+                "phase": "home",
+                "heap": {
+                  "usedSize": 5373664,
+                  "totalSize": 7364608,
+                  "embedderHeapUsedSize": 10029632,
+                  "backingStorageSize": 1297789
+                },
+                "dom": {
+                  "documents": 50,
+                  "nodes": 2450,
+                  "jsEventListeners": 488
+                },
+                "field": 47
+              }
+            },
+            {
+              "kind": "V7_RAW_CONTROL",
+              "data": {
+                "mode": "raw-spa",
+                "cycle": 3,
+                "phase": "settled",
+                "heap": {
+                  "usedSize": 5206068,
+                  "totalSize": 6840320,
+                  "embedderHeapUsedSize": 10041144,
+                  "backingStorageSize": 1296052
+                },
+                "dom": {
+                  "documents": 50,
+                  "nodes": 2467,
+                  "jsEventListeners": 488
+                },
+                "field": 47
+              }
+            },
+            {
+              "kind": "V7_RAW_CONTROL",
+              "data": {
+                "mode": "raw-spa",
+                "cycle": 3,
+                "phase": "docs",
+                "heap": {
+                  "usedSize": 5629284,
+                  "totalSize": 7364608,
+                  "embedderHeapUsedSize": 9913432,
+                  "backingStorageSize": 1294861
+                },
+                "dom": {
+                  "documents": 4,
+                  "nodes": 4544,
+                  "jsEventListeners": 486
+                },
+                "field": 0,
+                "snapshot": "raw-spa-3-docs.heapsnapshot"
+              }
+            }
+          ],
+          "errors": []
+        }
+      ]
     }
   ]
 }
