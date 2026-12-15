@@ -3843,6 +3843,1247 @@
           }
         }
       ]
+    },
+    {
+      "run": 49447392637,
+      "job": "visual",
+      "job_id": 152211985731,
+      "conclusion": "failure",
+      "records": [
+        {
+          "kind": "V6_FONT_HINT",
+          "data": {
+            "engine": "chromium",
+            "side": "baseline",
+            "before": {
+              "preloads": [
+                "http://127.0.0.1:3000/_next/static/media/5f7025a340c0f0da-s.p.27fa3ydrbgk29.woff2",
+                "http://127.0.0.1:3000/_next/static/media/caveat_hint-s.p.3asv85-nn75l9.woff2",
+                "http://127.0.0.1:3000/_next/static/media/quicksand_latin_wght_normal-s.p.2upmmugdnwsod.woff2"
+              ],
+              "fonts": [
+                "http://127.0.0.1:3000/_next/static/media/caveat_hint-s.p.3asv85-nn75l9.woff2"
+              ]
+            },
+            "after": {
+              "text": "Like it? Leave a star",
+              "font": "caveat, \"caveat Fallback\", \"Segoe Print\", \"Bradley Hand\", cursive",
+              "loaded": true,
+              "fonts": [
+                {
+                  "url": "http://127.0.0.1:3000/_next/static/media/caveat_hint-s.p.3asv85-nn75l9.woff2",
+                  "bytes": 7696
+                }
+              ]
+            },
+            "pass": true
+          }
+        },
+        {
+          "kind": "V6_FONT_HINT",
+          "data": {
+            "engine": "chromium",
+            "side": "candidate",
+            "before": {
+              "preloads": [
+                "http://127.0.0.1:3001/_next/static/media/5f7025a340c0f0da-s.p.27fa3ydrbgk29.woff2",
+                "http://127.0.0.1:3001/_next/static/media/quicksand_latin_wght_normal-s.p.2upmmugdnwsod.woff2"
+              ],
+              "fonts": []
+            },
+            "after": {
+              "text": "Like it? Leave a star",
+              "font": "caveat, \"caveat Fallback\", \"Segoe Print\", \"Bradley Hand\", cursive",
+              "loaded": true,
+              "fonts": [
+                {
+                  "url": "http://127.0.0.1:3001/_next/static/media/caveat_hint-s.3asv85-nn75l9.woff2",
+                  "bytes": 7696
+                }
+              ]
+            },
+            "pass": true
+          }
+        },
+        {
+          "kind": "V6_FONT_HINT",
+          "data": {
+            "engine": "firefox",
+            "side": "baseline",
+            "before": {
+              "preloads": [
+                "http://127.0.0.1:3000/_next/static/media/5f7025a340c0f0da-s.p.27fa3ydrbgk29.woff2",
+                "http://127.0.0.1:3000/_next/static/media/caveat_hint-s.p.3asv85-nn75l9.woff2",
+                "http://127.0.0.1:3000/_next/static/media/quicksand_latin_wght_normal-s.p.2upmmugdnwsod.woff2"
+              ],
+              "fonts": [
+                "http://127.0.0.1:3000/_next/static/media/caveat_hint-s.p.3asv85-nn75l9.woff2"
+              ]
+            },
+            "after": {
+              "text": "Like it? Leave a star",
+              "font": "\"caveat\", \"caveat Fallback\", \"Segoe Print\", \"Bradley Hand\", cursive",
+              "loaded": true,
+              "fonts": [
+                {
+                  "url": "http://127.0.0.1:3000/_next/static/media/caveat_hint-s.p.3asv85-nn75l9.woff2",
+                  "bytes": 7696
+                }
+              ]
+            },
+            "pass": true
+          }
+        },
+        {
+          "kind": "V6_FONT_HINT",
+          "data": {
+            "engine": "firefox",
+            "side": "candidate",
+            "before": {
+              "preloads": [
+                "http://127.0.0.1:3001/_next/static/media/5f7025a340c0f0da-s.p.27fa3ydrbgk29.woff2",
+                "http://127.0.0.1:3001/_next/static/media/quicksand_latin_wght_normal-s.p.2upmmugdnwsod.woff2"
+              ],
+              "fonts": []
+            },
+            "after": {
+              "text": "Like it? Leave a star",
+              "font": "\"caveat\", \"caveat Fallback\", \"Segoe Print\", \"Bradley Hand\", cursive",
+              "loaded": true,
+              "fonts": [
+                {
+                  "url": "http://127.0.0.1:3001/_next/static/media/caveat_hint-s.3asv85-nn75l9.woff2",
+                  "bytes": 7696
+                }
+              ]
+            },
+            "pass": true
+          }
+        },
+        {
+          "kind": "V6_FONT_HINT",
+          "data": {
+            "engine": "webkit",
+            "side": "baseline",
+            "before": {
+              "preloads": [
+                "http://127.0.0.1:3000/_next/static/media/5f7025a340c0f0da-s.p.27fa3ydrbgk29.woff2",
+                "http://127.0.0.1:3000/_next/static/media/caveat_hint-s.p.3asv85-nn75l9.woff2",
+                "http://127.0.0.1:3000/_next/static/media/quicksand_latin_wght_normal-s.p.2upmmugdnwsod.woff2"
+              ],
+              "fonts": [
+                "http://127.0.0.1:3000/_next/static/media/caveat_hint-s.p.3asv85-nn75l9.woff2"
+              ]
+            },
+            "after": {
+              "text": "Like it? Leave a star",
+              "font": "caveat, \"caveat Fallback\", \"Segoe Print\", \"Bradley Hand\", cursive",
+              "loaded": true,
+              "fonts": [
+                {
+                  "url": "http://127.0.0.1:3000/_next/static/media/caveat_hint-s.p.3asv85-nn75l9.woff2",
+                  "bytes": 7696
+                }
+              ]
+            },
+            "pass": true
+          }
+        },
+        {
+          "kind": "V6_FONT_HINT",
+          "data": {
+            "engine": "webkit",
+            "side": "candidate",
+            "before": {
+              "preloads": [
+                "http://127.0.0.1:3001/_next/static/media/5f7025a340c0f0da-s.p.27fa3ydrbgk29.woff2",
+                "http://127.0.0.1:3001/_next/static/media/quicksand_latin_wght_normal-s.p.2upmmugdnwsod.woff2"
+              ],
+              "fonts": []
+            },
+            "after": {
+              "text": "Like it? Leave a star",
+              "font": "caveat, \"caveat Fallback\", \"Segoe Print\", \"Bradley Hand\", cursive",
+              "loaded": true,
+              "fonts": [
+                {
+                  "url": "http://127.0.0.1:3001/_next/static/media/caveat_hint-s.3asv85-nn75l9.woff2",
+                  "bytes": 7696
+                }
+              ]
+            },
+            "pass": true
+          }
+        },
+        {
+          "kind": "V6_VISUAL_CASE",
+          "data": {
+            "engine": "chromium",
+            "viewport": [
+              1440,
+              900
+            ],
+            "theme": "light",
+            "path": "/",
+            "pass": true,
+            "visual_pass": true,
+            "diff": {
+              "sizes": [
+                [
+                  1440,
+                  900
+                ],
+                [
+                  1440,
+                  900
+                ]
+              ],
+              "exact": true,
+              "gt16_pct": 0
+            },
+            "errors": [
+              null,
+              null
+            ],
+            "page_errors": [
+              [],
+              []
+            ],
+            "csp": [
+              [],
+              []
+            ],
+            "axe": [],
+            "text_equal": true,
+            "bytes": [
+              634586,
+              634586,
+              58764,
+              58762
+            ]
+          }
+        },
+        {
+          "kind": "V6_VISUAL_CASE",
+          "data": {
+            "engine": "chromium",
+            "viewport": [
+              1440,
+              900
+            ],
+            "theme": "light",
+            "path": "/docs",
+            "pass": true,
+            "visual_pass": true,
+            "diff": {
+              "sizes": [
+                [
+                  1440,
+                  6835
+                ],
+                [
+                  1440,
+                  6835
+                ]
+              ],
+              "exact": false,
+              "gt16_pct": 0.000884
+            },
+            "errors": [
+              null,
+              null
+            ],
+            "page_errors": [
+              [],
+              []
+            ],
+            "csp": [
+              [],
+              []
+            ],
+            "axe": [],
+            "text_equal": true,
+            "bytes": [
+              980356,
+              980356,
+              297330,
+              297328
+            ]
+          }
+        },
+        {
+          "kind": "V6_VISUAL_CASE",
+          "data": {
+            "engine": "chromium",
+            "viewport": [
+              1440,
+              900
+            ],
+            "theme": "light",
+            "path": "/library",
+            "pass": true,
+            "visual_pass": true,
+            "diff": {
+              "sizes": [
+                [
+                  1440,
+                  5691
+                ],
+                [
+                  1440,
+                  5691
+                ]
+              ],
+              "exact": true,
+              "gt16_pct": 0
+            },
+            "errors": [
+              null,
+              null
+            ],
+            "page_errors": [
+              [],
+              []
+            ],
+            "csp": [
+              [],
+              []
+            ],
+            "axe": [],
+            "text_equal": true,
+            "bytes": [
+              1018904,
+              1045655,
+              352804,
+              352802
+            ]
+          }
+        },
+        {
+          "kind": "V6_PHYSICS",
+          "data": {
+            "toss": true,
+            "grabbed": true,
+            "pass": true,
+            "page_errors": [],
+            "engine": "chromium",
+            "viewport": [
+              1440,
+              900
+            ],
+            "theme": "light",
+            "side": "baseline"
+          }
+        },
+        {
+          "kind": "V6_PHYSICS",
+          "data": {
+            "toss": true,
+            "grabbed": true,
+            "pass": true,
+            "page_errors": [],
+            "engine": "chromium",
+            "viewport": [
+              1440,
+              900
+            ],
+            "theme": "light",
+            "side": "candidate"
+          }
+        },
+        {
+          "kind": "V6_VISUAL_CASE",
+          "data": {
+            "engine": "chromium",
+            "viewport": [
+              1440,
+              900
+            ],
+            "theme": "dark",
+            "path": "/",
+            "pass": true,
+            "visual_pass": true,
+            "diff": {
+              "sizes": [
+                [
+                  1440,
+                  900
+                ],
+                [
+                  1440,
+                  900
+                ]
+              ],
+              "exact": false,
+              "gt16_pct": 0.000617
+            },
+            "errors": [
+              null,
+              null
+            ],
+            "page_errors": [
+              [],
+              []
+            ],
+            "csp": [
+              [],
+              []
+            ],
+            "axe": [],
+            "text_equal": true,
+            "bytes": [
+              634586,
+              634586,
+              58764,
+              58762
+            ]
+          }
+        },
+        {
+          "kind": "V6_VISUAL_CASE",
+          "data": {
+            "engine": "chromium",
+            "viewport": [
+              1440,
+              900
+            ],
+            "theme": "dark",
+            "path": "/docs",
+            "pass": true,
+            "visual_pass": true,
+            "diff": {
+              "sizes": [
+                [
+                  1440,
+                  6835
+                ],
+                [
+                  1440,
+                  6835
+                ]
+              ],
+              "exact": false,
+              "gt16_pct": 0.000671
+            },
+            "errors": [
+              null,
+              null
+            ],
+            "page_errors": [
+              [],
+              []
+            ],
+            "csp": [
+              [],
+              []
+            ],
+            "axe": [],
+            "text_equal": true,
+            "bytes": [
+              980356,
+              980356,
+              297330,
+              297328
+            ]
+          }
+        },
+        {
+          "kind": "V6_VISUAL_CASE",
+          "data": {
+            "engine": "chromium",
+            "viewport": [
+              1440,
+              900
+            ],
+            "theme": "dark",
+            "path": "/library",
+            "pass": true,
+            "visual_pass": true,
+            "diff": {
+              "sizes": [
+                [
+                  1440,
+                  5691
+                ],
+                [
+                  1440,
+                  5691
+                ]
+              ],
+              "exact": true,
+              "gt16_pct": 0
+            },
+            "errors": [
+              null,
+              null
+            ],
+            "page_errors": [
+              [],
+              []
+            ],
+            "csp": [
+              [],
+              []
+            ],
+            "axe": [],
+            "text_equal": true,
+            "bytes": [
+              1018904,
+              1045655,
+              352804,
+              352802
+            ]
+          }
+        },
+        {
+          "kind": "V6_PHYSICS",
+          "data": {
+            "toss": true,
+            "grabbed": true,
+            "pass": true,
+            "page_errors": [],
+            "engine": "chromium",
+            "viewport": [
+              1440,
+              900
+            ],
+            "theme": "dark",
+            "side": "baseline"
+          }
+        },
+        {
+          "kind": "V6_PHYSICS",
+          "data": {
+            "toss": true,
+            "grabbed": true,
+            "pass": true,
+            "page_errors": [],
+            "engine": "chromium",
+            "viewport": [
+              1440,
+              900
+            ],
+            "theme": "dark",
+            "side": "candidate"
+          }
+        },
+        {
+          "kind": "V6_VISUAL_CASE",
+          "data": {
+            "engine": "chromium",
+            "viewport": [
+              390,
+              844
+            ],
+            "theme": "light",
+            "path": "/",
+            "pass": true,
+            "visual_pass": true,
+            "diff": {
+              "sizes": [
+                [
+                  390,
+                  844
+                ],
+                [
+                  390,
+                  844
+                ]
+              ],
+              "exact": true,
+              "gt16_pct": 0
+            },
+            "errors": [
+              null,
+              null
+            ],
+            "page_errors": [
+              [],
+              []
+            ],
+            "csp": [
+              [],
+              []
+            ],
+            "axe": [],
+            "text_equal": true,
+            "bytes": [
+              634586,
+              634586,
+              58764,
+              58762
+            ]
+          }
+        },
+        {
+          "kind": "V6_VISUAL_CASE",
+          "data": {
+            "engine": "chromium",
+            "viewport": [
+              390,
+              844
+            ],
+            "theme": "light",
+            "path": "/docs",
+            "pass": true,
+            "visual_pass": true,
+            "diff": {
+              "sizes": [
+                [
+                  390,
+                  7827
+                ],
+                [
+                  390,
+                  7827
+                ]
+              ],
+              "exact": false,
+              "gt16_pct": 0.002064
+            },
+            "errors": [
+              null,
+              null
+            ],
+            "page_errors": [
+              [],
+              []
+            ],
+            "csp": [
+              [],
+              []
+            ],
+            "axe": [],
+            "text_equal": true,
+            "bytes": [
+              980356,
+              980356,
+              297330,
+              297328
+            ]
+          }
+        },
+        {
+          "kind": "V6_VISUAL_CASE",
+          "data": {
+            "engine": "chromium",
+            "viewport": [
+              390,
+              844
+            ],
+            "theme": "light",
+            "path": "/library",
+            "pass": true,
+            "visual_pass": true,
+            "diff": {
+              "sizes": [
+                [
+                  390,
+                  8298
+                ],
+                [
+                  390,
+                  8298
+                ]
+              ],
+              "exact": true,
+              "gt16_pct": 0
+            },
+            "errors": [
+              null,
+              null
+            ],
+            "page_errors": [
+              [],
+              []
+            ],
+            "csp": [
+              [],
+              []
+            ],
+            "axe": [],
+            "text_equal": true,
+            "bytes": [
+              1018904,
+              1045655,
+              352804,
+              352802
+            ]
+          }
+        },
+        {
+          "kind": "V6_PHYSICS",
+          "data": {
+            "toss": true,
+            "grabbed": true,
+            "pass": true,
+            "page_errors": [],
+            "engine": "chromium",
+            "viewport": [
+              390,
+              844
+            ],
+            "theme": "light",
+            "side": "baseline"
+          }
+        },
+        {
+          "kind": "V6_PHYSICS",
+          "data": {
+            "toss": true,
+            "grabbed": true,
+            "pass": true,
+            "page_errors": [],
+            "engine": "chromium",
+            "viewport": [
+              390,
+              844
+            ],
+            "theme": "light",
+            "side": "candidate"
+          }
+        },
+        {
+          "kind": "V6_VISUAL_CASE",
+          "data": {
+            "engine": "chromium",
+            "viewport": [
+              390,
+              844
+            ],
+            "theme": "dark",
+            "path": "/",
+            "pass": true,
+            "visual_pass": true,
+            "diff": {
+              "sizes": [
+                [
+                  390,
+                  844
+                ],
+                [
+                  390,
+                  844
+                ]
+              ],
+              "exact": true,
+              "gt16_pct": 0
+            },
+            "errors": [
+              null,
+              null
+            ],
+            "page_errors": [
+              [],
+              []
+            ],
+            "csp": [
+              [],
+              []
+            ],
+            "axe": [],
+            "text_equal": true,
+            "bytes": [
+              634586,
+              634586,
+              58764,
+              58762
+            ]
+          }
+        },
+        {
+          "kind": "V6_VISUAL_CASE",
+          "data": {
+            "engine": "chromium",
+            "viewport": [
+              390,
+              844
+            ],
+            "theme": "dark",
+            "path": "/docs",
+            "pass": true,
+            "visual_pass": true,
+            "diff": {
+              "sizes": [
+                [
+                  390,
+                  7827
+                ],
+                [
+                  390,
+                  7827
+                ]
+              ],
+              "exact": false,
+              "gt16_pct": 0.002457
+            },
+            "errors": [
+              null,
+              null
+            ],
+            "page_errors": [
+              [],
+              []
+            ],
+            "csp": [
+              [],
+              []
+            ],
+            "axe": [],
+            "text_equal": true,
+            "bytes": [
+              980356,
+              980356,
+              297330,
+              297328
+            ]
+          }
+        },
+        {
+          "kind": "V6_VISUAL_CASE",
+          "data": {
+            "engine": "chromium",
+            "viewport": [
+              390,
+              844
+            ],
+            "theme": "dark",
+            "path": "/library",
+            "pass": true,
+            "visual_pass": true,
+            "diff": {
+              "sizes": [
+                [
+                  390,
+                  8298
+                ],
+                [
+                  390,
+                  8298
+                ]
+              ],
+              "exact": true,
+              "gt16_pct": 0
+            },
+            "errors": [
+              null,
+              null
+            ],
+            "page_errors": [
+              [],
+              []
+            ],
+            "csp": [
+              [],
+              []
+            ],
+            "axe": [],
+            "text_equal": true,
+            "bytes": [
+              1018904,
+              1045655,
+              352804,
+              352802
+            ]
+          }
+        },
+        {
+          "kind": "V6_PHYSICS",
+          "data": {
+            "toss": true,
+            "grabbed": true,
+            "pass": true,
+            "page_errors": [],
+            "engine": "chromium",
+            "viewport": [
+              390,
+              844
+            ],
+            "theme": "dark",
+            "side": "baseline"
+          }
+        },
+        {
+          "kind": "V6_PHYSICS",
+          "data": {
+            "toss": true,
+            "grabbed": true,
+            "pass": true,
+            "page_errors": [],
+            "engine": "chromium",
+            "viewport": [
+              390,
+              844
+            ],
+            "theme": "dark",
+            "side": "candidate"
+          }
+        },
+        {
+          "kind": "V6_VISUAL_CASE",
+          "data": {
+            "engine": "firefox",
+            "viewport": [
+              1440,
+              900
+            ],
+            "theme": "light",
+            "path": "/",
+            "pass": true,
+            "visual_pass": true,
+            "diff": {
+              "sizes": [
+                [
+                  1440,
+                  900
+                ],
+                [
+                  1440,
+                  900
+                ]
+              ],
+              "exact": false,
+              "gt16_pct": 0.32662
+            },
+            "errors": [
+              null,
+              null
+            ],
+            "page_errors": [
+              [],
+              []
+            ],
+            "csp": [
+              [],
+              []
+            ],
+            "axe": [],
+            "text_equal": true,
+            "bytes": [
+              634586,
+              634586,
+              58764,
+              58762
+            ]
+          }
+        },
+        {
+          "kind": "V6_VISUAL_CASE",
+          "data": {
+            "engine": "firefox",
+            "viewport": [
+              1440,
+              900
+            ],
+            "theme": "light",
+            "path": "/docs",
+            "pass": true,
+            "visual_pass": true,
+            "diff": {
+              "sizes": [
+                [
+                  1440,
+                  6829
+                ],
+                [
+                  1440,
+                  6829
+                ]
+              ],
+              "exact": false,
+              "gt16_pct": 0.00241
+            },
+            "errors": [
+              null,
+              null
+            ],
+            "page_errors": [
+              [],
+              []
+            ],
+            "csp": [
+              [],
+              []
+            ],
+            "axe": [],
+            "text_equal": true,
+            "bytes": [
+              980356,
+              980356,
+              297330,
+              297328
+            ]
+          }
+        },
+        {
+          "kind": "V6_VISUAL_CASE",
+          "data": {
+            "engine": "firefox",
+            "viewport": [
+              1440,
+              900
+            ],
+            "theme": "light",
+            "path": "/library",
+            "pass": true,
+            "visual_pass": false,
+            "diff": {
+              "sizes": [
+                [
+                  1440,
+                  5692
+                ],
+                [
+                  1440,
+                  5693
+                ]
+              ],
+              "exact": false,
+              "gt16_pct": 1.365444
+            },
+            "errors": [
+              null,
+              null
+            ],
+            "page_errors": [
+              [],
+              []
+            ],
+            "csp": [
+              [],
+              []
+            ],
+            "axe": [],
+            "text_equal": true,
+            "bytes": [
+              1018904,
+              1045655,
+              352804,
+              352802
+            ]
+          }
+        },
+        {
+          "kind": "V6_PHYSICS",
+          "data": {
+            "toss": true,
+            "grabbed": true,
+            "pass": true,
+            "page_errors": [],
+            "engine": "firefox",
+            "viewport": [
+              1440,
+              900
+            ],
+            "theme": "light",
+            "side": "baseline"
+          }
+        },
+        {
+          "kind": "V6_PHYSICS",
+          "data": {
+            "toss": true,
+            "grabbed": true,
+            "pass": true,
+            "page_errors": [],
+            "engine": "firefox",
+            "viewport": [
+              1440,
+              900
+            ],
+            "theme": "light",
+            "side": "candidate"
+          }
+        },
+        {
+          "kind": "V6_VISUAL_CASE",
+          "data": {
+            "engine": "webkit",
+            "viewport": [
+              1440,
+              900
+            ],
+            "theme": "light",
+            "path": "/",
+            "pass": true,
+            "visual_pass": true,
+            "diff": {
+              "sizes": [
+                [
+                  1440,
+                  900
+                ],
+                [
+                  1440,
+                  900
+                ]
+              ],
+              "exact": false,
+              "gt16_pct": 0.072917
+            },
+            "errors": [
+              null,
+              null
+            ],
+            "page_errors": [
+              [],
+              []
+            ],
+            "csp": [
+              [],
+              []
+            ],
+            "axe": [],
+            "text_equal": true,
+            "bytes": [
+              634586,
+              634586,
+              58764,
+              58762
+            ]
+          }
+        },
+        {
+          "kind": "V6_VISUAL_CASE",
+          "data": {
+            "engine": "webkit",
+            "viewport": [
+              1440,
+              900
+            ],
+            "theme": "light",
+            "path": "/docs",
+            "pass": true,
+            "visual_pass": true,
+            "diff": {
+              "sizes": [
+                [
+                  1440,
+                  6790
+                ],
+                [
+                  1440,
+                  6790
+                ]
+              ],
+              "exact": false,
+              "gt16_pct": 0.001616
+            },
+            "errors": [
+              null,
+              null
+            ],
+            "page_errors": [
+              [],
+              []
+            ],
+            "csp": [
+              [],
+              []
+            ],
+            "axe": [],
+            "text_equal": true,
+            "bytes": [
+              980356,
+              980356,
+              297330,
+              297328
+            ]
+          }
+        },
+        {
+          "kind": "V6_VISUAL_CASE",
+          "data": {
+            "engine": "webkit",
+            "viewport": [
+              1440,
+              900
+            ],
+            "theme": "light",
+            "path": "/library",
+            "pass": true,
+            "visual_pass": true,
+            "diff": {
+              "sizes": [
+                [
+                  1440,
+                  5679
+                ],
+                [
+                  1440,
+                  5679
+                ]
+              ],
+              "exact": false,
+              "gt16_pct": 0.006774
+            },
+            "errors": [
+              null,
+              null
+            ],
+            "page_errors": [
+              [],
+              []
+            ],
+            "csp": [
+              [],
+              []
+            ],
+            "axe": [],
+            "text_equal": true,
+            "bytes": [
+              1018904,
+              1045655,
+              352804,
+              352802
+            ]
+          }
+        },
+        {
+          "kind": "V6_PHYSICS",
+          "data": {
+            "toss": true,
+            "grabbed": true,
+            "pass": true,
+            "page_errors": [],
+            "engine": "webkit",
+            "viewport": [
+              1440,
+              900
+            ],
+            "theme": "light",
+            "side": "baseline"
+          }
+        },
+        {
+          "kind": "V6_PHYSICS",
+          "data": {
+            "toss": true,
+            "grabbed": true,
+            "pass": true,
+            "page_errors": [],
+            "engine": "webkit",
+            "viewport": [
+              1440,
+              900
+            ],
+            "theme": "light",
+            "side": "candidate"
+          }
+        },
+        {
+          "kind": "V6_VISUAL_SUMMARY",
+          "data": {
+            "mode": "final",
+            "pairs": 18,
+            "functional_pass": 18,
+            "visual_pass": 17,
+            "exact": 7,
+            "physics_cases": 12,
+            "physics_pass": 12
+          }
+        }
+      ]
     }
   ]
 }
