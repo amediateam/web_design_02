@@ -1,0 +1,47 @@
+name: Winkfold V7 pack CSS performance experiment
+on:
+  push:
+    branches: [recovery/architecture-memory-v7]
+    paths: ['.github/workflows/recovery-v7-pack-bench.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+env:
+  NEXT_TELEMETRY_DISABLED: '1'
+  NEXT_PUBLIC_SITE_URL: https://recovery.example.invalid
+  NEXT_PUBLIC_SITE_INDEXABLE: 'false'
+  DODO_PAYMENTS_MODE: test
+jobs:
+  paired:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    strategy:
+      fail-fast: false
+      matrix:
+        pack: [doodles, blocks, profiles, bloom, stamps, pixels]
+    env:
+      MODE: ${{ matrix.pack }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: |
+          mkdir -p "$RUNNER_TEMP/v7" audit-output
+          git worktree add --detach "$RUNNER_TEMP/v7/baseline" 77cd72d6fe9a337d3fd3688d114ab8d28d463a79
+          git worktree add --detach "$RUNNER_TEMP/v7/candidate" 77cd72d6fe9a337d3fd3688d114ab8d28d463a79
+          python recovery/v7_pack_css_candidate.py "$RUNNER_TEMP/v7/candidate"
+          git -C "$RUNNER_TEMP/v7/candidate" diff > audit-output/candidate.diff
+          npm install --prefix "$RUNNER_TEMP/audit-tools" --no-audit --no-fund lighthouse@12.8.2
+      - run: |
+          export CHROME_PATH=$(command -v google-chrome || command -v google-chrome-stable || command -v chromium)
+          export LH_BIN="$RUNNER_TEMP/audit-tools/node_modules/.bin/lighthouse"
+          python recovery/v7_measure.py "$MODE" "$RUNNER_TEMP/v7" audit-output
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: v7-pack-${{ matrix.pack }}
+          path: audit-output/
