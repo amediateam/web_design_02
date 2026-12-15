@@ -3572,6 +3572,3560 @@
           "errors": []
         }
       ]
+    },
+    {
+      "run": 49460426340,
+      "jobs": [
+        {
+          "job": "paired (bloom)",
+          "job_id": 152255831317,
+          "conclusion": "success",
+          "records": [
+            {
+              "kind": "V8_BUNDLE",
+              "data": {
+                "mode": "bloom",
+                "variant": "baseline",
+                "js_count": 24,
+                "js_bytes": 1358885,
+                "css_bytes": 386817,
+                "js_gzip": 386507
+              }
+            },
+            {
+              "kind": "V8_BUNDLE",
+              "data": {
+                "mode": "bloom",
+                "variant": "candidate",
+                "js_count": 24,
+                "js_bytes": 1358885,
+                "css_bytes": 386817,
+                "js_gzip": 386507
+              }
+            },
+            {
+              "kind": "V8_SAMPLE",
+              "data": {
+                "mode": "bloom",
+                "route": "/library/bloom",
+                "variant": "baseline",
+                "sample": 1,
+                "lcp": 3645.1508,
+                "tbt": 102,
+                "cls": 0,
+                "fcp": 1522.5754,
+                "performance": 89,
+                "accessibility": 100
+              }
+            },
+            {
+              "kind": "V8_SAMPLE",
+              "data": {
+                "mode": "bloom",
+                "route": "/library/bloom",
+                "variant": "candidate",
+                "sample": 1,
+                "lcp": 3050.144749999999,
+                "tbt": 78.98552500000005,
+                "cls": 0,
+                "fcp": 1380.0868500000001,
+                "performance": 94,
+                "accessibility": 100
+              }
+            },
+            {
+              "kind": "V8_SAMPLE",
+              "data": {
+                "mode": "bloom",
+                "route": "/library/bloom",
+                "variant": "candidate",
+                "sample": 2,
+                "lcp": 3474.3019999999997,
+                "tbt": 91,
+                "cls": 0,
+                "fcp": 1368.2265,
+                "performance": 90,
+                "accessibility": 100
+              }
+            },
+            {
+              "kind": "V8_SAMPLE",
+              "data": {
+                "mode": "bloom",
+                "route": "/library/bloom",
+                "variant": "baseline",
+                "sample": 2,
+                "lcp": 3635.1623999999997,
+                "tbt": 90,
+                "cls": 0,
+                "fcp": 1517.5812,
+                "performance": 89,
+                "accessibility": 100
+              }
+            },
+            {
+              "kind": "V8_SAMPLE",
+              "data": {
+                "mode": "bloom",
+                "route": "/library/bloom",
+                "variant": "baseline",
+                "sample": 3,
+                "lcp": 3632.5753999999997,
+                "tbt": 85,
+                "cls": 0,
+                "fcp": 1516.2877,
+                "performance": 89,
+                "accessibility": 100
+              }
+            },
+            {
+              "kind": "V8_SAMPLE",
+              "data": {
+                "mode": "bloom",
+                "route": "/library/bloom",
+                "variant": "candidate",
+                "sample": 3,
+                "lcp": 3477.9174000000003,
+                "tbt": 90,
+                "cls": 0,
+                "fcp": 1370.93805,
+                "performance": 90,
+                "accessibility": 100
+              }
+            },
+            {
+              "kind": "V8_SAMPLE",
+              "data": {
+                "mode": "bloom",
+                "route": "/library/bloom",
+                "variant": "candidate",
+                "sample": 4,
+                "lcp": 3044.30975,
+                "tbt": 82.56902500000001,
+                "cls": 0,
+                "fcp": 1376.58585,
+                "performance": 94,
+                "accessibility": 100
+              }
+            },
+            {
+              "kind": "V8_SAMPLE",
+              "data": {
+                "mode": "bloom",
+                "route": "/library/bloom",
+                "variant": "baseline",
+                "sample": 4,
+                "lcp": 3041.2278,
+                "tbt": 43.5,
+                "cls": 0,
+                "fcp": 1513.7426,
+                "performance": 94,
+                "accessibility": 100
+              }
+            },
+            {
+              "kind": "V8_SAMPLE",
+              "data": {
+                "mode": "bloom",
+                "route": "/library/bloom",
+                "variant": "baseline",
+                "sample": 5,
+                "lcp": 3041.6901,
+                "tbt": 46,
+                "cls": 0,
+                "fcp": 1513.8966999999998,
+                "performance": 94,
+                "accessibility": 100
+              }
+            },
+            {
+              "kind": "V8_SAMPLE",
+              "data": {
+                "mode": "bloom",
+                "route": "/library/bloom",
+                "variant": "candidate",
+                "sample": 5,
+                "lcp": 3031.056,
+                "tbt": 84.89439999999968,
+                "cls": 0,
+                "fcp": 1368.6336,
+                "performance": 94,
+                "accessibility": 100
+              }
+            },
+            {
+              "kind": "V8_MEDIAN",
+              "data": {
+                "mode": "bloom",
+                "route": "/library/bloom",
+                "baseline": {
+                  "lcp": 3632.5753999999997,
+                  "tbt": 85,
+                  "cls": 0,
+                  "fcp": 1516.2877,
+                  "performance": 89,
+                  "accessibility": 100
+                },
+                "candidate": {
+                  "lcp": 3050.144749999999,
+                  "tbt": 84.89439999999968,
+                  "cls": 0,
+                  "fcp": 1370.93805,
+                  "performance": 94,
+                  "accessibility": 100
+                },
+                "gain": true,
+                "guard": true,
+                "e2e": {
+                  "baseline": 0,
+                  "candidate": 0
+                },
+                "eligible": true
+              }
+            }
+          ],
+          "errors": [
+            "Non-parseable log marker V8_PATCH"
+          ]
+        },
+        {
+          "job": "paired (pixels)",
+          "job_id": 152255831500,
+          "conclusion": "success",
+          "records": [
+            {
+              "kind": "V8_BUNDLE",
+              "data": {
+                "mode": "pixels",
+                "variant": "baseline",
+                "js_count": 24,
+                "js_bytes": 1358885,
+                "css_bytes": 386817,
+                "js_gzip": 386507
+              }
+            },
+            {
+              "kind": "V8_BUNDLE",
+              "data": {
+                "mode": "pixels",
+                "variant": "candidate",
+                "js_count": 24,
+                "js_bytes": 1358885,
+                "css_bytes": 386817,
+                "js_gzip": 386507
+              }
+            },
+            {
+              "kind": "V8_SAMPLE",
+              "data": {
+                "mode": "pixels",
+                "route": "/library/pixels",
+                "variant": "baseline",
+                "sample": 1,
+                "lcp": 3649.849,
+                "tbt": 72,
+                "cls": 0,
+                "fcp": 1524.9245,
+                "performance": 89,
+                "accessibility": 100
+              }
+            },
+            {
+              "kind": "V8_SAMPLE",
+              "data": {
+                "mode": "pixels",
+                "route": "/library/pixels",
+                "variant": "candidate",
+                "sample": 1,
+                "lcp": 3198.3787499999994,
+                "tbt": 69.16212500000006,
+                "cls": 0,
+                "fcp": 1379.02725,
+                "performance": 92,
+                "accessibility": 100
+              }
+            },
+            {
+              "kind": "V8_SAMPLE",
+              "data": {
+                "mode": "pixels",
+                "route": "/library/pixels",
+                "variant": "candidate",
+                "sample": 2,
+                "lcp": 3475.3594,
+                "tbt": 87,
+                "cls": 0,
+                "fcp": 1369.01955,
+                "performance": 90,
+                "accessibility": 100
+              }
+            },
+            {
+              "kind": "V8_SAMPLE",
+              "data": {
+                "mode": "pixels",
+                "route": "/library/pixels",
+                "variant": "baseline",
+                "sample": 2,
+                "lcp": 3041.727,
+                "tbt": 41,
+                "cls": 0,
+                "fcp": 1513.909,
+                "performance": 94,
+                "accessibility": 100
+              }
+            },
+            {
+              "kind": "V8_SAMPLE",
+              "data": {
+                "mode": "pixels",
+                "route": "/library/pixels",
+                "variant": "baseline",
+                "sample": 3,
+                "lcp": 3624.5380000000005,
+                "tbt": 78,
+                "cls": 0,
+                "fcp": 1512.2689999999998,
+                "performance": 89,
+                "accessibility": 100
+              }
+            },
+            {
+              "kind": "V8_SAMPLE",
+              "data": {
+                "mode": "pixels",
+                "route": "/library/pixels",
+                "variant": "candidate",
+                "sample": 3,
+                "lcp": 3174.02875,
+                "tbt": 74.597125,
+                "cls": 0,
+                "fcp": 1364.41725,
+                "performance": 93,
+                "accessibility": 100
+              }
+            },
+            {
+              "kind": "V8_SAMPLE",
+              "data": {
+                "mode": "pixels",
+                "route": "/library/pixels",
+                "variant": "candidate",
+                "sample": 4,
+                "lcp": 3028.21,
+                "tbt": 79.17900000000009,
+                "cls": 0,
+                "fcp": 1366.9260000000002,
+                "performance": 94,
+                "accessibility": 100
+              }
+            },
+            {
+              "kind": "V8_SAMPLE",
+              "data": {
+                "mode": "pixels",
+                "route": "/library/pixels",
+                "variant": "baseline",
+                "sample": 4,
+                "lcp": 3042.3147,
+                "tbt": 40,
+                "cls": 0,
+                "fcp": 1514.1049,
+                "performance": 94,
+                "accessibility": 100
+              }
+            },
+            {
+              "kind": "V8_SAMPLE",
+              "data": {
+                "mode": "pixels",
+                "route": "/library/pixels",
+                "variant": "baseline",
+                "sample": 5,
+                "lcp": 3623.2068,
+                "tbt": 81,
+                "cls": 0,
+                "fcp": 1511.6034,
+                "performance": 89,
+                "accessibility": 100
+              }
+            },
+            {
+              "kind": "V8_SAMPLE",
+              "data": {
+                "mode": "pixels",
+                "route": "/library/pixels",
+                "variant": "candidate",
+                "sample": 5,
+                "lcp": 3468.9529999999995,
+                "tbt": 85,
+                "cls": 0,
+                "fcp": 1364.21475,
+                "performance": 91,
+                "accessibility": 100
+              }
+            },
+            {
+              "kind": "V8_MEDIAN",
+              "data": {
+                "mode": "pixels",
+                "route": "/library/pixels",
+                "baseline": {
+                  "lcp": 3623.2068,
+                  "tbt": 72,
+                  "cls": 0,
+                  "fcp": 1513.909,
+                  "performance": 89,
+                  "accessibility": 100
+                },
+                "candidate": {
+                  "lcp": 3198.3787499999994,
+                  "tbt": 79.17900000000009,
+                  "cls": 0,
+                  "fcp": 1366.9260000000002,
+                  "performance": 92,
+                  "accessibility": 100
+                },
+                "gain": true,
+                "guard": true,
+                "e2e": {
+                  "baseline": 0,
+                  "candidate": 0
+                },
+                "eligible": true
+              }
+            }
+          ],
+          "errors": [
+            "Non-parseable log marker V8_PATCH"
+          ]
+        },
+        {
+          "job": "paired (profiles)",
+          "job_id": 152255831516,
+          "conclusion": "success",
+          "records": [
+            {
+              "kind": "V8_BUNDLE",
+              "data": {
+                "mode": "profiles",
+                "variant": "baseline",
+                "js_count": 24,
+                "js_bytes": 1358885,
+                "css_bytes": 386817,
+                "js_gzip": 386507
+              }
+            },
+            {
+              "kind": "V8_BUNDLE",
+              "data": {
+                "mode": "profiles",
+                "variant": "candidate",
+                "js_count": 24,
+                "js_bytes": 1358885,
+                "css_bytes": 386817,
+                "js_gzip": 386507
+              }
+            },
+            {
+              "kind": "V8_SAMPLE",
+              "data": {
+                "mode": "profiles",
+                "route": "/library/profiles",
+                "variant": "baseline",
+                "sample": 1,
+                "lcp": 3073.7688,
+                "tbt": 43,
+                "cls": 0,
+                "fcp": 1524.5895999999998,
+                "performance": 94,
+                "accessibility": 100
+              }
+            },
+            {
+              "kind": "V8_SAMPLE",
+              "data": {
+                "mode": "profiles",
+                "route": "/library/profiles",
+                "variant": "candidate",
+                "sample": 1,
+                "lcp": 3490.6504000000004,
+                "tbt": 93,
+                "cls": 0,
+                "fcp": 1380.4877999999999,
+                "performance": 90,
+                "accessibility": 100
+              }
+            },
+            {
+              "kind": "V8_SAMPLE",
+              "data": {
+                "mode": "profiles",
+                "route": "/library/profiles",
+                "variant": "candidate",
+                "sample": 2,
+                "lcp": 3034.4047499999997,
+                "tbt": 81.55952500000012,
+                "cls": 0,
+                "fcp": 1370.64285,
+                "performance": 94,
+                "accessibility": 100
+              }
+            },
+            {
+              "kind": "V8_SAMPLE",
+              "data": {
+                "mode": "profiles",
+                "route": "/library/profiles",
+                "variant": "baseline",
+                "sample": 2,
+                "lcp": 3184.4055,
+                "tbt": 42.5,
+                "cls": 0,
+                "fcp": 1511.4685,
+                "performance": 93,
+                "accessibility": 100
+              }
+            },
+            {
+              "kind": "V8_SAMPLE",
+              "data": {
+                "mode": "profiles",
+                "route": "/library/profiles",
+                "variant": "baseline",
+                "sample": 3,
+                "lcp": 3041.1108000000004,
+                "tbt": 43,
+                "cls": 0,
+                "fcp": 1513.7036,
+                "performance": 94,
+                "accessibility": 100
+              }
+            },
+            {
+              "kind": "V8_SAMPLE",
+              "data": {
+                "mode": "profiles",
+                "route": "/library/profiles",
+                "variant": "candidate",
+                "sample": 3,
+                "lcp": 3032.1907499999998,
+                "tbt": 83.78092500000002,
+                "cls": 0,
+                "fcp": 1369.3144499999999,
+                "performance": 94,
+                "accessibility": 100
+              }
+            },
+            {
+              "kind": "V8_SAMPLE",
+              "data": {
+                "mode": "profiles",
+                "route": "/library/profiles",
+                "variant": "candidate",
+                "sample": 4,
+                "lcp": 3476.6282,
+                "tbt": 72,
+                "cls": 0,
+                "fcp": 1369.97115,
+                "performance": 90,
+                "accessibility": 100
+              }
+            },
+            {
+              "kind": "V8_SAMPLE",
+              "data": {
+                "mode": "profiles",
+                "route": "/library/profiles",
+                "variant": "baseline",
+                "sample": 4,
+                "lcp": 3035.9616,
+                "tbt": 44,
+                "cls": 0,
+                "fcp": 1511.9872,
+                "performance": 94,
+                "accessibility": 100
+              }
+            },
+            {
+              "kind": "V8_SAMPLE",
+              "data": {
+                "mode": "profiles",
+                "route": "/library/profiles",
+                "variant": "baseline",
+                "sample": 5,
+                "lcp": 3035.7957,
+                "tbt": 45,
+                "cls": 0,
+                "fcp": 1511.9319,
+                "performance": 94,
+                "accessibility": 100
+              }
+            },
+            {
+              "kind": "V8_SAMPLE",
+              "data": {
+                "mode": "profiles",
+                "route": "/library/profiles",
+                "variant": "candidate",
+                "sample": 5,
+                "lcp": 3178.1315000000004,
+                "tbt": 81.18685000000005,
+                "cls": 0,
+                "fcp": 1366.8789000000002,
+                "performance": 93,
+                "accessibility": 100
+              }
+            },
+            {
+              "kind": "V8_MEDIAN",
+              "data": {
+                "mode": "profiles",
+                "route": "/library/profiles",
+                "baseline": {
+                  "lcp": 3041.1108000000004,
+                  "tbt": 43,
+                  "cls": 0,
+                  "fcp": 1511.9872,
+                  "performance": 94,
+                  "accessibility": 100
+                },
+                "candidate": {
+                  "lcp": 3178.1315000000004,
+                  "tbt": 81.55952500000012,
+                  "cls": 0,
+                  "fcp": 1369.97115,
+                  "performance": 93,
+                  "accessibility": 100
+                },
+                "gain": false,
+                "guard": false,
+                "e2e": {
+                  "baseline": 1,
+                  "candidate": 0
+                },
+                "eligible": false
+              }
+            }
+          ],
+          "errors": [
+            "Non-parseable log marker V8_PATCH",
+            "2026-12-15T04:08:20.7805037Z Error: Timed out waiting for configured Library state before navigating to Docs"
+          ]
+        },
+        {
+          "job": "paired (blocks)",
+          "job_id": 152255831659,
+          "conclusion": "success",
+          "records": [
+            {
+              "kind": "V8_BUNDLE",
+              "data": {
+                "mode": "blocks",
+                "variant": "baseline",
+                "js_count": 24,
+                "js_bytes": 1358885,
+                "css_bytes": 386817,
+                "js_gzip": 386507
+              }
+            },
+            {
+              "kind": "V8_BUNDLE",
+              "data": {
+                "mode": "blocks",
+                "variant": "candidate",
+                "js_count": 24,
+                "js_bytes": 1358885,
+                "css_bytes": 386817,
+                "js_gzip": 386507
+              }
+            },
+            {
+              "kind": "V8_SAMPLE",
+              "data": {
+                "mode": "blocks",
+                "route": "/library/blocks",
+                "variant": "baseline",
+                "sample": 1,
+                "lcp": 3630.7822,
+                "tbt": 42,
+                "cls": 0,
+                "fcp": 1515.3911,
+                "performance": 90,
+                "accessibility": 100
+              }
+            },
+            {
+              "kind": "V8_SAMPLE",
+              "data": {
+                "mode": "blocks",
+                "route": "/library/blocks",
+                "variant": "candidate",
+                "sample": 1,
+                "lcp": 3476.1206,
+                "tbt": 39,
+                "cls": 0,
+                "fcp": 1369.5904500000001,
+                "performance": 91,
+                "accessibility": 100
+              }
+            },
+            {
+              "kind": "V8_SAMPLE",
+              "data": {
+                "mode": "blocks",
+                "route": "/library/blocks",
+                "variant": "candidate",
+                "sample": 2,
+                "lcp": 3472.7622,
+                "tbt": 38,
+                "cls": 0,
+                "fcp": 1367.07165,
+                "performance": 91,
+                "accessibility": 100
+              }
+            },
+            {
+              "kind": "V8_SAMPLE",
+              "data": {
+                "mode": "blocks",
+                "route": "/library/blocks",
+                "variant": "baseline",
+                "sample": 2,
+                "lcp": 3616.8682,
+                "tbt": 38,
+                "cls": 0,
+                "fcp": 1508.4341,
+                "performance": 90,
+                "accessibility": 100
+              }
+            },
+            {
+              "kind": "V8_SAMPLE",
+              "data": {
+                "mode": "blocks",
+                "route": "/library/blocks",
+                "variant": "baseline",
+                "sample": 3,
+                "lcp": 3613.2980000000002,
+                "tbt": 36,
+                "cls": 0,
+                "fcp": 1506.649,
+                "performance": 90,
+                "accessibility": 100
+              }
+            },
+            {
+              "kind": "V8_SAMPLE",
+              "data": {
+                "mode": "blocks",
+                "route": "/library/blocks",
+                "variant": "candidate",
+                "sample": 3,
+                "lcp": 3469.6874,
+                "tbt": 38,
+                "cls": 0,
+                "fcp": 1364.7655499999998,
+                "performance": 91,
+                "accessibility": 100
+              }
+            },
+            {
+              "kind": "V8_SAMPLE",
+              "data": {
+                "mode": "blocks",
+                "route": "/library/blocks",
+                "variant": "candidate",
+                "sample": 4,
+                "lcp": 3471.3374000000003,
+                "tbt": 37,
+                "cls": 0,
+                "fcp": 1366.00305,
+                "performance": 91,
+                "accessibility": 100
+              }
+            },
+            {
+              "kind": "V8_SAMPLE",
+              "data": {
+                "mode": "blocks",
+                "route": "/library/blocks",
+                "variant": "baseline",
+                "sample": 4,
+                "lcp": 3614.5966,
+                "tbt": 40,
+                "cls": 0,
+                "fcp": 1507.2983,
+                "performance": 90,
+                "accessibility": 100
+              }
+            },
+            {
+              "kind": "V8_SAMPLE",
+              "data": {
+                "mode": "blocks",
+                "route": "/library/blocks",
+                "variant": "baseline",
+                "sample": 5,
+                "lcp": 3624.0756,
+                "tbt": 40,
+                "cls": 0,
+                "fcp": 1512.0378,
+                "performance": 90,
+                "accessibility": 100
+              }
+            },
+            {
+              "kind": "V8_SAMPLE",
+              "data": {
+                "mode": "blocks",
+                "route": "/library/blocks",
+                "variant": "candidate",
+                "sample": 5,
+                "lcp": 3471.5280000000002,
+                "tbt": 40,
+                "cls": 0,
+                "fcp": 1366.146,
+                "performance": 91,
+                "accessibility": 100
+              }
+            },
+            {
+              "kind": "V8_MEDIAN",
+              "data": {
+                "mode": "blocks",
+                "route": "/library/blocks",
+                "baseline": {
+                  "lcp": 3616.8682,
+                  "tbt": 40,
+                  "cls": 0,
+                  "fcp": 1508.4341,
+                  "performance": 90,
+                  "accessibility": 100
+                },
+                "candidate": {
+                  "lcp": 3471.5280000000002,
+                  "tbt": 38,
+                  "cls": 0,
+                  "fcp": 1366.146,
+                  "performance": 91,
+                  "accessibility": 100
+                },
+                "gain": false,
+                "guard": true,
+                "e2e": {
+                  "baseline": 1,
+                  "candidate": 0
+                },
+                "eligible": false
+              }
+            }
+          ],
+          "errors": [
+            "Non-parseable log marker V8_PATCH",
+            "2026-12-15T04:08:06.1610429Z Error: Timed out waiting for configured Library state before navigating to Docs"
+          ]
+        },
+        {
+          "job": "paired (doodles)",
+          "job_id": 152255831757,
+          "conclusion": "success",
+          "records": [
+            {
+              "kind": "V8_BUNDLE",
+              "data": {
+                "mode": "doodles",
+                "variant": "baseline",
+                "js_count": 24,
+                "js_bytes": 1358885,
+                "css_bytes": 386817,
+                "js_gzip": 386507
+              }
+            },
+            {
+              "kind": "V8_BUNDLE",
+              "data": {
+                "mode": "doodles",
+                "variant": "candidate",
+                "js_count": 24,
+                "js_bytes": 1358885,
+                "css_bytes": 386817,
+                "js_gzip": 386507
+              }
+            },
+            {
+              "kind": "V8_SAMPLE",
+              "data": {
+                "mode": "doodles",
+                "route": "/library/doodles",
+                "variant": "baseline",
+                "sample": 1,
+                "lcp": 3058.6032,
+                "tbt": 34.5,
+                "cls": 0,
+                "fcp": 1519.5344,
+                "performance": 94,
+                "accessibility": 100
+              }
+            },
+            {
+              "kind": "V8_SAMPLE",
+              "data": {
+                "mode": "doodles",
+                "route": "/library/doodles",
+                "variant": "candidate",
+                "sample": 1,
+                "lcp": 2887.0642500000004,
+                "tbt": 53.293575000000146,
+                "cls": 0,
+                "fcp": 1372.23855,
+                "performance": 95,
+                "accessibility": 100
+              }
+            },
+            {
+              "kind": "V8_SAMPLE",
+              "data": {
+                "mode": "doodles",
+                "route": "/library/doodles",
+                "variant": "candidate",
+                "sample": 2,
+                "lcp": 3469.5554,
+                "tbt": 57,
+                "cls": 0,
+                "fcp": 1364.6665500000001,
+                "performance": 91,
+                "accessibility": 100
+              }
+            },
+            {
+              "kind": "V8_SAMPLE",
+              "data": {
+                "mode": "doodles",
+                "route": "/library/doodles",
+                "variant": "baseline",
+                "sample": 2,
+                "lcp": 3623.3408,
+                "tbt": 51,
+                "cls": 0,
+                "fcp": 1511.6704,
+                "performance": 90,
+                "accessibility": 100
+              }
+            },
+            {
+              "kind": "V8_SAMPLE",
+              "data": {
+                "mode": "doodles",
+                "route": "/library/doodles",
+                "variant": "baseline",
+                "sample": 3,
+                "lcp": 3034.5164999999997,
+                "tbt": 26.5,
+                "cls": 0,
+                "fcp": 1511.5054999999998,
+                "performance": 94,
+                "accessibility": 100
+              }
+            },
+            {
+              "kind": "V8_SAMPLE",
+              "data": {
+                "mode": "doodles",
+                "route": "/library/doodles",
+                "variant": "candidate",
+                "sample": 3,
+                "lcp": 3467.8138,
+                "tbt": 54,
+                "cls": 0,
+                "fcp": 1363.36035,
+                "performance": 91,
+                "accessibility": 100
+              }
+            },
+            {
+              "kind": "V8_SAMPLE",
+              "data": {
+                "mode": "doodles",
+                "route": "/library/doodles",
+                "variant": "candidate",
+                "sample": 4,
+                "lcp": 3034.9537499999997,
+                "tbt": 33.50462500000003,
+                "cls": 0,
+                "fcp": 1370.97225,
+                "performance": 94,
+                "accessibility": 100
+              }
+            },
+            {
+              "kind": "V8_SAMPLE",
+              "data": {
+                "mode": "doodles",
+                "route": "/library/doodles",
+                "variant": "baseline",
+                "sample": 4,
+                "lcp": 3617.867,
+                "tbt": 57,
+                "cls": 0,
+                "fcp": 1508.9335,
+                "performance": 90,
+                "accessibility": 100
+              }
+            },
+            {
+              "kind": "V8_SAMPLE",
+              "data": {
+                "mode": "doodles",
+                "route": "/library/doodles",
+                "variant": "baseline",
+                "sample": 5,
+                "lcp": 3183.3240000000005,
+                "tbt": 26.5,
+                "cls": 0,
+                "fcp": 1511.108,
+                "performance": 93,
+                "accessibility": 100
+              }
+            },
+            {
+              "kind": "V8_SAMPLE",
+              "data": {
+                "mode": "doodles",
+                "route": "/library/doodles",
+                "variant": "candidate",
+                "sample": 5,
+                "lcp": 3470.727,
+                "tbt": 61,
+                "cls": 0,
+                "fcp": 1365.54525,
+                "performance": 91,
+                "accessibility": 100
+              }
+            },
+            {
+              "kind": "V8_MEDIAN",
+              "data": {
+                "mode": "doodles",
+                "route": "/library/doodles",
+                "baseline": {
+                  "lcp": 3183.3240000000005,
+                  "tbt": 34.5,
+                  "cls": 0,
+                  "fcp": 1511.5054999999998,
+                  "performance": 93,
+                  "accessibility": 100
+                },
+                "candidate": {
+                  "lcp": 3467.8138,
+                  "tbt": 54,
+                  "cls": 0,
+                  "fcp": 1365.54525,
+                  "performance": 91,
+                  "accessibility": 100
+                },
+                "gain": false,
+                "guard": false,
+                "e2e": {
+                  "baseline": 1,
+                  "candidate": 0
+                },
+                "eligible": false
+              }
+            }
+          ],
+          "errors": [
+            "Non-parseable log marker V8_PATCH",
+            "2026-12-15T04:08:10.0525362Z Error: Timed out waiting for configured Library state before navigating to Docs"
+          ]
+        },
+        {
+          "job": "paired (stamps)",
+          "job_id": 152255831792,
+          "conclusion": "success",
+          "records": [
+            {
+              "kind": "V8_BUNDLE",
+              "data": {
+                "mode": "stamps",
+                "variant": "baseline",
+                "js_count": 24,
+                "js_bytes": 1358885,
+                "css_bytes": 386817,
+                "js_gzip": 386507
+              }
+            },
+            {
+              "kind": "V8_BUNDLE",
+              "data": {
+                "mode": "stamps",
+                "variant": "candidate",
+                "js_count": 24,
+                "js_bytes": 1358885,
+                "css_bytes": 386817,
+                "js_gzip": 386507
+              }
+            },
+            {
+              "kind": "V8_SAMPLE",
+              "data": {
+                "mode": "stamps",
+                "route": "/library/stamps",
+                "variant": "baseline",
+                "sample": 1,
+                "lcp": 3062.5041,
+                "tbt": 276.08264999999983,
+                "cls": 0,
+                "fcp": 1520.8347,
+                "performance": 88,
+                "accessibility": 100
+              }
+            },
+            {
+              "kind": "V8_SAMPLE",
+              "data": {
+                "mode": "stamps",
+                "route": "/library/stamps",
+                "variant": "candidate",
+                "sample": 1,
+                "lcp": 3050.631499999999,
+                "tbt": 58.93685000000005,
+                "cls": 0,
+                "fcp": 1380.3789000000002,
+                "performance": 94,
+                "accessibility": 100
+              }
+            },
+            {
+              "kind": "V8_SAMPLE",
+              "data": {
+                "mode": "stamps",
+                "route": "/library/stamps",
+                "variant": "candidate",
+                "sample": 2,
+                "lcp": 3471.5426,
+                "tbt": 51,
+                "cls": 0,
+                "fcp": 1366.15695,
+                "performance": 91,
+                "accessibility": 100
+              }
+            },
+            {
+              "kind": "V8_SAMPLE",
+              "data": {
+                "mode": "stamps",
+                "route": "/library/stamps",
+                "variant": "baseline",
+                "sample": 2,
+                "lcp": 3045.0834000000004,
+                "tbt": 28,
+                "cls": 0,
+                "fcp": 1515.0278,
+                "performance": 94,
+                "accessibility": 100
+              }
+            },
+            {
+              "kind": "V8_SAMPLE",
+              "data": {
+                "mode": "stamps",
+                "route": "/library/stamps",
+                "variant": "baseline",
+                "sample": 3,
+                "lcp": 3626.6903999999995,
+                "tbt": 62,
+                "cls": 0,
+                "fcp": 1513.3452000000002,
+                "performance": 90,
+                "accessibility": 100
+              }
+            },
+            {
+              "kind": "V8_SAMPLE",
+              "data": {
+                "mode": "stamps",
+                "route": "/library/stamps",
+                "variant": "candidate",
+                "sample": 3,
+                "lcp": 3474.6704,
+                "tbt": 66,
+                "cls": 0,
+                "fcp": 1368.5028,
+                "performance": 90,
+                "accessibility": 100
+              }
+            },
+            {
+              "kind": "V8_SAMPLE",
+              "data": {
+                "mode": "stamps",
+                "route": "/library/stamps",
+                "variant": "candidate",
+                "sample": 4,
+                "lcp": 3038.8635,
+                "tbt": 57.11365000000001,
+                "cls": 0,
+                "fcp": 1373.3181,
+                "performance": 94,
+                "accessibility": 100
+              }
+            },
+            {
+              "kind": "V8_SAMPLE",
+              "data": {
+                "mode": "stamps",
+                "route": "/library/stamps",
+                "variant": "baseline",
+                "sample": 4,
+                "lcp": 3043.8594,
+                "tbt": 29,
+                "cls": 0,
+                "fcp": 1514.6198,
+                "performance": 94,
+                "accessibility": 100
+              }
+            },
+            {
+              "kind": "V8_SAMPLE",
+              "data": {
+                "mode": "stamps",
+                "route": "/library/stamps",
+                "variant": "baseline",
+                "sample": 5,
+                "lcp": 3620.0714000000003,
+                "tbt": 59,
+                "cls": 0,
+                "fcp": 1510.0357,
+                "performance": 90,
+                "accessibility": 100
+              }
+            },
+            {
+              "kind": "V8_SAMPLE",
+              "data": {
+                "mode": "stamps",
+                "route": "/library/stamps",
+                "variant": "candidate",
+                "sample": 5,
+                "lcp": 3474.3672,
+                "tbt": 65,
+                "cls": 0,
+                "fcp": 1368.2754,
+                "performance": 90,
+                "accessibility": 100
+              }
+            },
+            {
+              "kind": "V8_MEDIAN",
+              "data": {
+                "mode": "stamps",
+                "route": "/library/stamps",
+                "baseline": {
+                  "lcp": 3062.5041,
+                  "tbt": 59,
+                  "cls": 0,
+                  "fcp": 1514.6198,
+                  "performance": 90,
+                  "accessibility": 100
+                },
+                "candidate": {
+                  "lcp": 3471.5426,
+                  "tbt": 58.93685000000005,
+                  "cls": 0,
+                  "fcp": 1368.5028,
+                  "performance": 91,
+                  "accessibility": 100
+                },
+                "gain": false,
+                "guard": false,
+                "e2e": {
+                  "baseline": 0,
+                  "candidate": 0
+                },
+                "eligible": false
+              }
+            }
+          ],
+          "errors": [
+            "Non-parseable log marker V8_PATCH"
+          ]
+        }
+      ]
+    },
+    {
+      "run": 49460456638,
+      "jobs": [
+        {
+          "job": "visual (firefox)",
+          "job_id": 152255927102,
+          "conclusion": "failure",
+          "records": [
+            {
+              "kind": "V6_VISUAL_CASE",
+              "data": {
+                "engine": "firefox",
+                "viewport": [
+                  1440,
+                  900
+                ],
+                "theme": "light",
+                "path": "/library/doodles",
+                "pass": true,
+                "visual_pass": true,
+                "diff": {
+                  "sizes": [
+                    [
+                      1440,
+                      2451
+                    ],
+                    [
+                      1440,
+                      2451
+                    ]
+                  ],
+                  "exact": true,
+                  "gt16_pct": 0
+                },
+                "errors": [
+                  null,
+                  null
+                ],
+                "page_errors": [
+                  [],
+                  []
+                ],
+                "csp": [
+                  [],
+                  []
+                ],
+                "axe": [],
+                "text_equal": true,
+                "bytes": [
+                  961874,
+                  961874,
+                  352804,
+                  182387
+                ]
+              }
+            },
+            {
+              "kind": "V6_VISUAL_CASE",
+              "data": {
+                "engine": "firefox",
+                "viewport": [
+                  1440,
+                  900
+                ],
+                "theme": "light",
+                "path": "/library/blocks",
+                "pass": true,
+                "visual_pass": false,
+                "diff": {
+                  "sizes": [
+                    [
+                      1440,
+                      2752
+                    ],
+                    [
+                      1440,
+                      2750
+                    ]
+                  ],
+                  "exact": false,
+                  "gt16_pct": 0.895788
+                },
+                "errors": [
+                  null,
+                  null
+                ],
+                "page_errors": [
+                  [],
+                  []
+                ],
+                "csp": [
+                  [],
+                  []
+                ],
+                "axe": [],
+                "text_equal": true,
+                "bytes": [
+                  961874,
+                  961874,
+                  352804,
+                  161969
+                ]
+              }
+            },
+            {
+              "kind": "V6_VISUAL_CASE",
+              "data": {
+                "engine": "firefox",
+                "viewport": [
+                  1440,
+                  900
+                ],
+                "theme": "light",
+                "path": "/library/profiles",
+                "pass": true,
+                "visual_pass": true,
+                "diff": {
+                  "sizes": [
+                    [
+                      1440,
+                      2960
+                    ],
+                    [
+                      1440,
+                      2960
+                    ]
+                  ],
+                  "exact": true,
+                  "gt16_pct": 0
+                },
+                "errors": [
+                  null,
+                  null
+                ],
+                "page_errors": [
+                  [],
+                  []
+                ],
+                "csp": [
+                  [],
+                  []
+                ],
+                "axe": [],
+                "text_equal": true,
+                "bytes": [
+                  961874,
+                  961874,
+                  352804,
+                  189159
+                ]
+              }
+            },
+            {
+              "kind": "V6_VISUAL_CASE",
+              "data": {
+                "engine": "firefox",
+                "viewport": [
+                  1440,
+                  900
+                ],
+                "theme": "light",
+                "path": "/library/bloom",
+                "pass": true,
+                "visual_pass": false,
+                "diff": {
+                  "sizes": [
+                    [
+                      1440,
+                      2264
+                    ],
+                    [
+                      1440,
+                      2266
+                    ]
+                  ],
+                  "exact": false,
+                  "gt16_pct": 1.04988
+                },
+                "errors": [
+                  null,
+                  null
+                ],
+                "page_errors": [
+                  [],
+                  []
+                ],
+                "csp": [
+                  [],
+                  []
+                ],
+                "axe": [],
+                "text_equal": true,
+                "bytes": [
+                  961874,
+                  961874,
+                  352804,
+                  150858
+                ]
+              }
+            },
+            {
+              "kind": "V6_VISUAL_CASE",
+              "data": {
+                "engine": "firefox",
+                "viewport": [
+                  1440,
+                  900
+                ],
+                "theme": "light",
+                "path": "/library/stamps",
+                "pass": true,
+                "visual_pass": false,
+                "diff": {
+                  "sizes": [
+                    [
+                      1440,
+                      2453
+                    ],
+                    [
+                      1440,
+                      2451
+                    ]
+                  ],
+                  "exact": false,
+                  "gt16_pct": 1.014885
+                },
+                "errors": [
+                  null,
+                  null
+                ],
+                "page_errors": [
+                  [],
+                  []
+                ],
+                "csp": [
+                  [],
+                  []
+                ],
+                "axe": [],
+                "text_equal": true,
+                "bytes": [
+                  961874,
+                  961874,
+                  352804,
+                  146939
+                ]
+              }
+            },
+            {
+              "kind": "V6_VISUAL_CASE",
+              "data": {
+                "engine": "firefox",
+                "viewport": [
+                  1440,
+                  900
+                ],
+                "theme": "light",
+                "path": "/library/pixels",
+                "pass": true,
+                "visual_pass": false,
+                "diff": {
+                  "sizes": [
+                    [
+                      1440,
+                      2518
+                    ],
+                    [
+                      1440,
+                      2516
+                    ]
+                  ],
+                  "exact": false,
+                  "gt16_pct": 1.001484
+                },
+                "errors": [
+                  null,
+                  null
+                ],
+                "page_errors": [
+                  [],
+                  []
+                ],
+                "csp": [
+                  [],
+                  []
+                ],
+                "axe": [],
+                "text_equal": true,
+                "bytes": [
+                  961874,
+                  961874,
+                  352804,
+                  151203
+                ]
+              }
+            },
+            {
+              "kind": "V6_PHYSICS",
+              "data": {
+                "toss": true,
+                "grabbed": true,
+                "pass": true,
+                "page_errors": [],
+                "engine": "firefox",
+                "viewport": [
+                  1440,
+                  900
+                ],
+                "theme": "light",
+                "side": "baseline"
+              }
+            },
+            {
+              "kind": "V6_PHYSICS",
+              "data": {
+                "toss": true,
+                "grabbed": true,
+                "pass": true,
+                "page_errors": [],
+                "engine": "firefox",
+                "viewport": [
+                  1440,
+                  900
+                ],
+                "theme": "light",
+                "side": "candidate"
+              }
+            },
+            {
+              "kind": "V6_VISUAL_SUMMARY",
+              "data": {
+                "mode": "final",
+                "pairs": 6,
+                "functional_pass": 6,
+                "visual_pass": 2,
+                "exact": 2,
+                "physics_cases": 2,
+                "physics_pass": 2
+              }
+            }
+          ],
+          "errors": [
+            "Non-parseable log marker V8_PATCH",
+            "2026-12-15T04:09:26.4471536Z ##[error]Process completed with exit code 1."
+          ]
+        },
+        {
+          "job": "visual (chromium)",
+          "job_id": 152255927434,
+          "conclusion": "success",
+          "records": [
+            {
+              "kind": "V8_EXTERNAL_CSS",
+              "data": {
+                "pack": "doodles",
+                "side": "baseline",
+                "styles": [
+                  "http://127.0.0.1:3000/_next/static/chunks/017htcpr2ktik.css",
+                  "http://127.0.0.1:3000/_next/static/chunks/0cflo0big_55d.css",
+                  "http://127.0.0.1:3000/_next/static/chunks/1bnhgmt9qz6n8.css",
+                  "http://127.0.0.1:3000/_next/static/chunks/1_-s_wsi8b2yb.css",
+                  "http://127.0.0.1:3000/_next/static/chunks/3uw2dqzjm7dmv.css",
+                  "http://127.0.0.1:3000/_next/static/chunks/1f6122uxbhat6.css",
+                  "http://127.0.0.1:3000/_next/static/chunks/43pqgmj2huqhv.css"
+                ],
+                "scoped": []
+              }
+            },
+            {
+              "kind": "V8_EXTERNAL_CSS",
+              "data": {
+                "pack": "doodles",
+                "side": "candidate",
+                "styles": [
+                  "http://127.0.0.1:3001/_next/static/chunks/017htcpr2ktik.css",
+                  "http://127.0.0.1:3001/_next/static/chunks/1bnhgmt9qz6n8.css",
+                  "http://127.0.0.1:3001/_next/static/chunks/1_-s_wsi8b2yb.css",
+                  "http://127.0.0.1:3001/_next/static/chunks/3uw2dqzjm7dmv.css",
+                  "http://127.0.0.1:3001/_next/static/chunks/1f6122uxbhat6.css",
+                  "http://127.0.0.1:3001/_next/static/chunks/43pqgmj2huqhv.css",
+                  "http://127.0.0.1:3001/art/styles/doodles-761105398f51c97ed633f3fb.css"
+                ],
+                "scoped": [
+                  "http://127.0.0.1:3001/art/styles/doodles-761105398f51c97ed633f3fb.css"
+                ],
+                "bytes": 64461,
+                "sha256": "761105398f51c97ed633f3fb43aa0c3fc8f9c54753dc8a3c722ae5e3de9280a3",
+                "cache_control": "public, max-age=31536000, immutable",
+                "mime": "text/css; charset=UTF-8",
+                "warm": [
+                  {
+                    "transfer": 8333,
+                    "encoded": 8033,
+                    "decoded": 64461
+                  }
+                ]
+              }
+            },
+            {
+              "kind": "V8_EXTERNAL_CSS",
+              "data": {
+                "pack": "blocks",
+                "side": "baseline",
+                "styles": [
+                  "http://127.0.0.1:3000/_next/static/chunks/017htcpr2ktik.css",
+                  "http://127.0.0.1:3000/_next/static/chunks/0cflo0big_55d.css",
+                  "http://127.0.0.1:3000/_next/static/chunks/1bnhgmt9qz6n8.css",
+                  "http://127.0.0.1:3000/_next/static/chunks/1_-s_wsi8b2yb.css",
+                  "http://127.0.0.1:3000/_next/static/chunks/3uw2dqzjm7dmv.css",
+                  "http://127.0.0.1:3000/_next/static/chunks/1f6122uxbhat6.css",
+                  "http://127.0.0.1:3000/_next/static/chunks/43pqgmj2huqhv.css"
+                ],
+                "scoped": []
+              }
+            },
+            {
+              "kind": "V8_EXTERNAL_CSS",
+              "data": {
+                "pack": "blocks",
+                "side": "candidate",
+                "styles": [
+                  "http://127.0.0.1:3001/_next/static/chunks/017htcpr2ktik.css",
+                  "http://127.0.0.1:3001/_next/static/chunks/1bnhgmt9qz6n8.css",
+                  "http://127.0.0.1:3001/_next/static/chunks/1_-s_wsi8b2yb.css",
+                  "http://127.0.0.1:3001/_next/static/chunks/3uw2dqzjm7dmv.css",
+                  "http://127.0.0.1:3001/_next/static/chunks/1f6122uxbhat6.css",
+                  "http://127.0.0.1:3001/_next/static/chunks/43pqgmj2huqhv.css",
+                  "http://127.0.0.1:3001/art/styles/blocks-5cb6293d53bdf33700ed2e98.css"
+                ],
+                "scoped": [
+                  "http://127.0.0.1:3001/art/styles/blocks-5cb6293d53bdf33700ed2e98.css"
+                ],
+                "bytes": 44043,
+                "sha256": "5cb6293d53bdf33700ed2e98188396b8322ea6fd478c615afd53d88771b17645",
+                "cache_control": "public, max-age=31536000, immutable",
+                "mime": "text/css; charset=UTF-8",
+                "warm": [
+                  {
+                    "transfer": 7495,
+                    "encoded": 7195,
+                    "decoded": 44043
+                  }
+                ]
+              }
+            },
+            {
+              "kind": "V8_EXTERNAL_CSS",
+              "data": {
+                "pack": "profiles",
+                "side": "baseline",
+                "styles": [
+                  "http://127.0.0.1:3000/_next/static/chunks/017htcpr2ktik.css",
+                  "http://127.0.0.1:3000/_next/static/chunks/0cflo0big_55d.css",
+                  "http://127.0.0.1:3000/_next/static/chunks/1bnhgmt9qz6n8.css",
+                  "http://127.0.0.1:3000/_next/static/chunks/1_-s_wsi8b2yb.css",
+                  "http://127.0.0.1:3000/_next/static/chunks/3uw2dqzjm7dmv.css",
+                  "http://127.0.0.1:3000/_next/static/chunks/1f6122uxbhat6.css",
+                  "http://127.0.0.1:3000/_next/static/chunks/43pqgmj2huqhv.css"
+                ],
+                "scoped": []
+              }
+            },
+            {
+              "kind": "V8_EXTERNAL_CSS",
+              "data": {
+                "pack": "profiles",
+                "side": "candidate",
+                "styles": [
+                  "http://127.0.0.1:3001/_next/static/chunks/017htcpr2ktik.css",
+                  "http://127.0.0.1:3001/_next/static/chunks/1bnhgmt9qz6n8.css",
+                  "http://127.0.0.1:3001/_next/static/chunks/1_-s_wsi8b2yb.css",
+                  "http://127.0.0.1:3001/_next/static/chunks/3uw2dqzjm7dmv.css",
+                  "http://127.0.0.1:3001/_next/static/chunks/1f6122uxbhat6.css",
+                  "http://127.0.0.1:3001/_next/static/chunks/43pqgmj2huqhv.css",
+                  "http://127.0.0.1:3001/art/styles/profiles-50456c64dc572e5def692e43.css"
+                ],
+                "scoped": [
+                  "http://127.0.0.1:3001/art/styles/profiles-50456c64dc572e5def692e43.css"
+                ],
+                "bytes": 71233,
+                "sha256": "50456c64dc572e5def692e431c944fdeb111f45e46f8a4fe3e1221acb8970639",
+                "cache_control": "public, max-age=31536000, immutable",
+                "mime": "text/css; charset=UTF-8",
+                "warm": [
+                  {
+                    "transfer": 9473,
+                    "encoded": 9173,
+                    "decoded": 71233
+                  }
+                ]
+              }
+            },
+            {
+              "kind": "V8_EXTERNAL_CSS",
+              "data": {
+                "pack": "bloom",
+                "side": "baseline",
+                "styles": [
+                  "http://127.0.0.1:3000/_next/static/chunks/017htcpr2ktik.css",
+                  "http://127.0.0.1:3000/_next/static/chunks/0cflo0big_55d.css",
+                  "http://127.0.0.1:3000/_next/static/chunks/1bnhgmt9qz6n8.css",
+                  "http://127.0.0.1:3000/_next/static/chunks/1_-s_wsi8b2yb.css",
+                  "http://127.0.0.1:3000/_next/static/chunks/3uw2dqzjm7dmv.css",
+                  "http://127.0.0.1:3000/_next/static/chunks/1f6122uxbhat6.css",
+                  "http://127.0.0.1:3000/_next/static/chunks/43pqgmj2huqhv.css"
+                ],
+                "scoped": []
+              }
+            },
+            {
+              "kind": "V8_EXTERNAL_CSS",
+              "data": {
+                "pack": "bloom",
+                "side": "candidate",
+                "styles": [
+                  "http://127.0.0.1:3001/_next/static/chunks/017htcpr2ktik.css",
+                  "http://127.0.0.1:3001/_next/static/chunks/1bnhgmt9qz6n8.css",
+                  "http://127.0.0.1:3001/_next/static/chunks/1_-s_wsi8b2yb.css",
+                  "http://127.0.0.1:3001/_next/static/chunks/3uw2dqzjm7dmv.css",
+                  "http://127.0.0.1:3001/_next/static/chunks/1f6122uxbhat6.css",
+                  "http://127.0.0.1:3001/_next/static/chunks/43pqgmj2huqhv.css",
+                  "http://127.0.0.1:3001/art/styles/bloom-4c1b2ed826bb4174434b385e.css"
+                ],
+                "scoped": [
+                  "http://127.0.0.1:3001/art/styles/bloom-4c1b2ed826bb4174434b385e.css"
+                ],
+                "bytes": 32932,
+                "sha256": "4c1b2ed826bb4174434b385e6c364790af78a2135629c46a5e45f800968cda90",
+                "cache_control": "public, max-age=31536000, immutable",
+                "mime": "text/css; charset=UTF-8",
+                "warm": [
+                  {
+                    "transfer": 4873,
+                    "encoded": 4573,
+                    "decoded": 32932
+                  }
+                ]
+              }
+            },
+            {
+              "kind": "V8_EXTERNAL_CSS",
+              "data": {
+                "pack": "stamps",
+                "side": "baseline",
+                "styles": [
+                  "http://127.0.0.1:3000/_next/static/chunks/017htcpr2ktik.css",
+                  "http://127.0.0.1:3000/_next/static/chunks/0cflo0big_55d.css",
+                  "http://127.0.0.1:3000/_next/static/chunks/1bnhgmt9qz6n8.css",
+                  "http://127.0.0.1:3000/_next/static/chunks/1_-s_wsi8b2yb.css",
+                  "http://127.0.0.1:3000/_next/static/chunks/3uw2dqzjm7dmv.css",
+                  "http://127.0.0.1:3000/_next/static/chunks/1f6122uxbhat6.css",
+                  "http://127.0.0.1:3000/_next/static/chunks/43pqgmj2huqhv.css"
+                ],
+                "scoped": []
+              }
+            },
+            {
+              "kind": "V8_EXTERNAL_CSS",
+              "data": {
+                "pack": "stamps",
+                "side": "candidate",
+                "styles": [
+                  "http://127.0.0.1:3001/_next/static/chunks/017htcpr2ktik.css",
+                  "http://127.0.0.1:3001/_next/static/chunks/1bnhgmt9qz6n8.css",
+                  "http://127.0.0.1:3001/_next/static/chunks/1_-s_wsi8b2yb.css",
+                  "http://127.0.0.1:3001/_next/static/chunks/3uw2dqzjm7dmv.css",
+                  "http://127.0.0.1:3001/_next/static/chunks/1f6122uxbhat6.css",
+                  "http://127.0.0.1:3001/_next/static/chunks/43pqgmj2huqhv.css",
+                  "http://127.0.0.1:3001/art/styles/stamps-5a458045772a0fb96e820b67.css"
+                ],
+                "scoped": [
+                  "http://127.0.0.1:3001/art/styles/stamps-5a458045772a0fb96e820b67.css"
+                ],
+                "bytes": 29013,
+                "sha256": "5a458045772a0fb96e820b679df4cf76194ff4147956ce1111ec3a4bc182bb4f",
+                "cache_control": "public, max-age=31536000, immutable",
+                "mime": "text/css; charset=UTF-8",
+                "warm": [
+                  {
+                    "transfer": 4820,
+                    "encoded": 4520,
+                    "decoded": 29013
+                  }
+                ]
+              }
+            },
+            {
+              "kind": "V8_EXTERNAL_CSS",
+              "data": {
+                "pack": "pixels",
+                "side": "baseline",
+                "styles": [
+                  "http://127.0.0.1:3000/_next/static/chunks/017htcpr2ktik.css",
+                  "http://127.0.0.1:3000/_next/static/chunks/0cflo0big_55d.css",
+                  "http://127.0.0.1:3000/_next/static/chunks/1bnhgmt9qz6n8.css",
+                  "http://127.0.0.1:3000/_next/static/chunks/1_-s_wsi8b2yb.css",
+                  "http://127.0.0.1:3000/_next/static/chunks/3uw2dqzjm7dmv.css",
+                  "http://127.0.0.1:3000/_next/static/chunks/1f6122uxbhat6.css",
+                  "http://127.0.0.1:3000/_next/static/chunks/43pqgmj2huqhv.css"
+                ],
+                "scoped": []
+              }
+            },
+            {
+              "kind": "V8_EXTERNAL_CSS",
+              "data": {
+                "pack": "pixels",
+                "side": "candidate",
+                "styles": [
+                  "http://127.0.0.1:3001/_next/static/chunks/017htcpr2ktik.css",
+                  "http://127.0.0.1:3001/_next/static/chunks/1bnhgmt9qz6n8.css",
+                  "http://127.0.0.1:3001/_next/static/chunks/1_-s_wsi8b2yb.css",
+                  "http://127.0.0.1:3001/_next/static/chunks/3uw2dqzjm7dmv.css",
+                  "http://127.0.0.1:3001/_next/static/chunks/1f6122uxbhat6.css",
+                  "http://127.0.0.1:3001/_next/static/chunks/43pqgmj2huqhv.css",
+                  "http://127.0.0.1:3001/art/styles/pixels-0bbd83618d8f6c7e459404f4.css"
+                ],
+                "scoped": [
+                  "http://127.0.0.1:3001/art/styles/pixels-0bbd83618d8f6c7e459404f4.css"
+                ],
+                "bytes": 33277,
+                "sha256": "0bbd83618d8f6c7e459404f468f705d3572af95cbd357c6d2bafb0003dc39d4a",
+                "cache_control": "public, max-age=31536000, immutable",
+                "mime": "text/css; charset=UTF-8",
+                "warm": [
+                  {
+                    "transfer": 5323,
+                    "encoded": 5023,
+                    "decoded": 33277
+                  }
+                ]
+              }
+            },
+            {
+              "kind": "V6_VISUAL_CASE",
+              "data": {
+                "engine": "chromium",
+                "viewport": [
+                  1440,
+                  900
+                ],
+                "theme": "light",
+                "path": "/library/doodles",
+                "pass": true,
+                "visual_pass": true,
+                "diff": {
+                  "sizes": [
+                    [
+                      1440,
+                      2451
+                    ],
+                    [
+                      1440,
+                      2451
+                    ]
+                  ],
+                  "exact": true,
+                  "gt16_pct": 0
+                },
+                "errors": [
+                  null,
+                  null
+                ],
+                "page_errors": [
+                  [],
+                  []
+                ],
+                "csp": [
+                  [],
+                  []
+                ],
+                "axe": [],
+                "text_equal": true,
+                "bytes": [
+                  961874,
+                  961874,
+                  352804,
+                  182387
+                ]
+              }
+            },
+            {
+              "kind": "V6_VISUAL_CASE",
+              "data": {
+                "engine": "chromium",
+                "viewport": [
+                  1440,
+                  900
+                ],
+                "theme": "light",
+                "path": "/library/blocks",
+                "pass": true,
+                "visual_pass": true,
+                "diff": {
+                  "sizes": [
+                    [
+                      1440,
+                      2750
+                    ],
+                    [
+                      1440,
+                      2750
+                    ]
+                  ],
+                  "exact": true,
+                  "gt16_pct": 0
+                },
+                "errors": [
+                  null,
+                  null
+                ],
+                "page_errors": [
+                  [],
+                  []
+                ],
+                "csp": [
+                  [],
+                  []
+                ],
+                "axe": [],
+                "text_equal": true,
+                "bytes": [
+                  961874,
+                  961874,
+                  352804,
+                  161969
+                ]
+              }
+            },
+            {
+              "kind": "V6_VISUAL_CASE",
+              "data": {
+                "engine": "chromium",
+                "viewport": [
+                  1440,
+                  900
+                ],
+                "theme": "light",
+                "path": "/library/profiles",
+                "pass": true,
+                "visual_pass": true,
+                "diff": {
+                  "sizes": [
+                    [
+                      1440,
+                      2960
+                    ],
+                    [
+                      1440,
+                      2960
+                    ]
+                  ],
+                  "exact": true,
+                  "gt16_pct": 0
+                },
+                "errors": [
+                  null,
+                  null
+                ],
+                "page_errors": [
+                  [],
+                  []
+                ],
+                "csp": [
+                  [],
+                  []
+                ],
+                "axe": [],
+                "text_equal": true,
+                "bytes": [
+                  961874,
+                  961874,
+                  352804,
+                  189159
+                ]
+              }
+            },
+            {
+              "kind": "V6_VISUAL_CASE",
+              "data": {
+                "engine": "chromium",
+                "viewport": [
+                  1440,
+                  900
+                ],
+                "theme": "light",
+                "path": "/library/bloom",
+                "pass": true,
+                "visual_pass": true,
+                "diff": {
+                  "sizes": [
+                    [
+                      1440,
+                      2263
+                    ],
+                    [
+                      1440,
+                      2263
+                    ]
+                  ],
+                  "exact": true,
+                  "gt16_pct": 0
+                },
+                "errors": [
+                  null,
+                  null
+                ],
+                "page_errors": [
+                  [],
+                  []
+                ],
+                "csp": [
+                  [],
+                  []
+                ],
+                "axe": [],
+                "text_equal": true,
+                "bytes": [
+                  961874,
+                  961874,
+                  352804,
+                  150858
+                ]
+              }
+            },
+            {
+              "kind": "V6_VISUAL_CASE",
+              "data": {
+                "engine": "chromium",
+                "viewport": [
+                  1440,
+                  900
+                ],
+                "theme": "light",
+                "path": "/library/stamps",
+                "pass": true,
+                "visual_pass": true,
+                "diff": {
+                  "sizes": [
+                    [
+                      1440,
+                      2451
+                    ],
+                    [
+                      1440,
+                      2451
+                    ]
+                  ],
+                  "exact": true,
+                  "gt16_pct": 0
+                },
+                "errors": [
+                  null,
+                  null
+                ],
+                "page_errors": [
+                  [],
+                  []
+                ],
+                "csp": [
+                  [],
+                  []
+                ],
+                "axe": [],
+                "text_equal": true,
+                "bytes": [
+                  961874,
+                  961874,
+                  352804,
+                  146939
+                ]
+              }
+            },
+            {
+              "kind": "V6_VISUAL_CASE",
+              "data": {
+                "engine": "chromium",
+                "viewport": [
+                  1440,
+                  900
+                ],
+                "theme": "light",
+                "path": "/library/pixels",
+                "pass": true,
+                "visual_pass": true,
+                "diff": {
+                  "sizes": [
+                    [
+                      1440,
+                      2516
+                    ],
+                    [
+                      1440,
+                      2516
+                    ]
+                  ],
+                  "exact": true,
+                  "gt16_pct": 0
+                },
+                "errors": [
+                  null,
+                  null
+                ],
+                "page_errors": [
+                  [],
+                  []
+                ],
+                "csp": [
+                  [],
+                  []
+                ],
+                "axe": [],
+                "text_equal": true,
+                "bytes": [
+                  961874,
+                  961874,
+                  352804,
+                  151203
+                ]
+              }
+            },
+            {
+              "kind": "V6_PHYSICS",
+              "data": {
+                "toss": true,
+                "grabbed": true,
+                "pass": true,
+                "page_errors": [],
+                "engine": "chromium",
+                "viewport": [
+                  1440,
+                  900
+                ],
+                "theme": "light",
+                "side": "baseline"
+              }
+            },
+            {
+              "kind": "V6_PHYSICS",
+              "data": {
+                "toss": true,
+                "grabbed": true,
+                "pass": true,
+                "page_errors": [],
+                "engine": "chromium",
+                "viewport": [
+                  1440,
+                  900
+                ],
+                "theme": "light",
+                "side": "candidate"
+              }
+            },
+            {
+              "kind": "V6_VISUAL_CASE",
+              "data": {
+                "engine": "chromium",
+                "viewport": [
+                  1440,
+                  900
+                ],
+                "theme": "dark",
+                "path": "/library/doodles",
+                "pass": true,
+                "visual_pass": true,
+                "diff": {
+                  "sizes": [
+                    [
+                      1440,
+                      2451
+                    ],
+                    [
+                      1440,
+                      2451
+                    ]
+                  ],
+                  "exact": true,
+                  "gt16_pct": 0
+                },
+                "errors": [
+                  null,
+                  null
+                ],
+                "page_errors": [
+                  [],
+                  []
+                ],
+                "csp": [
+                  [],
+                  []
+                ],
+                "axe": [],
+                "text_equal": true,
+                "bytes": [
+                  961874,
+                  961874,
+                  352804,
+                  182387
+                ]
+              }
+            },
+            {
+              "kind": "V6_VISUAL_CASE",
+              "data": {
+                "engine": "chromium",
+                "viewport": [
+                  1440,
+                  900
+                ],
+                "theme": "dark",
+                "path": "/library/blocks",
+                "pass": true,
+                "visual_pass": true,
+                "diff": {
+                  "sizes": [
+                    [
+                      1440,
+                      2750
+                    ],
+                    [
+                      1440,
+                      2750
+                    ]
+                  ],
+                  "exact": true,
+                  "gt16_pct": 0
+                },
+                "errors": [
+                  null,
+                  null
+                ],
+                "page_errors": [
+                  [],
+                  []
+                ],
+                "csp": [
+                  [],
+                  []
+                ],
+                "axe": [],
+                "text_equal": true,
+                "bytes": [
+                  961874,
+                  961874,
+                  352804,
+                  161969
+                ]
+              }
+            },
+            {
+              "kind": "V6_VISUAL_CASE",
+              "data": {
+                "engine": "chromium",
+                "viewport": [
+                  1440,
+                  900
+                ],
+                "theme": "dark",
+                "path": "/library/profiles",
+                "pass": true,
+                "visual_pass": true,
+                "diff": {
+                  "sizes": [
+                    [
+                      1440,
+                      2960
+                    ],
+                    [
+                      1440,
+                      2960
+                    ]
+                  ],
+                  "exact": true,
+                  "gt16_pct": 0
+                },
+                "errors": [
+                  null,
+                  null
+                ],
+                "page_errors": [
+                  [],
+                  []
+                ],
+                "csp": [
+                  [],
+                  []
+                ],
+                "axe": [],
+                "text_equal": true,
+                "bytes": [
+                  961874,
+                  961874,
+                  352804,
+                  189159
+                ]
+              }
+            },
+            {
+              "kind": "V6_VISUAL_CASE",
+              "data": {
+                "engine": "chromium",
+                "viewport": [
+                  1440,
+                  900
+                ],
+                "theme": "dark",
+                "path": "/library/bloom",
+                "pass": true,
+                "visual_pass": true,
+                "diff": {
+                  "sizes": [
+                    [
+                      1440,
+                      2263
+                    ],
+                    [
+                      1440,
+                      2263
+                    ]
+                  ],
+                  "exact": true,
+                  "gt16_pct": 0
+                },
+                "errors": [
+                  null,
+                  null
+                ],
+                "page_errors": [
+                  [],
+                  []
+                ],
+                "csp": [
+                  [],
+                  []
+                ],
+                "axe": [],
+                "text_equal": true,
+                "bytes": [
+                  961874,
+                  961874,
+                  352804,
+                  150858
+                ]
+              }
+            },
+            {
+              "kind": "V6_VISUAL_CASE",
+              "data": {
+                "engine": "chromium",
+                "viewport": [
+                  1440,
+                  900
+                ],
+                "theme": "dark",
+                "path": "/library/stamps",
+                "pass": true,
+                "visual_pass": true,
+                "diff": {
+                  "sizes": [
+                    [
+                      1440,
+                      2451
+                    ],
+                    [
+                      1440,
+                      2451
+                    ]
+                  ],
+                  "exact": true,
+                  "gt16_pct": 0
+                },
+                "errors": [
+                  null,
+                  null
+                ],
+                "page_errors": [
+                  [],
+                  []
+                ],
+                "csp": [
+                  [],
+                  []
+                ],
+                "axe": [],
+                "text_equal": true,
+                "bytes": [
+                  961874,
+                  961874,
+                  352804,
+                  146939
+                ]
+              }
+            },
+            {
+              "kind": "V6_VISUAL_CASE",
+              "data": {
+                "engine": "chromium",
+                "viewport": [
+                  1440,
+                  900
+                ],
+                "theme": "dark",
+                "path": "/library/pixels",
+                "pass": true,
+                "visual_pass": true,
+                "diff": {
+                  "sizes": [
+                    [
+                      1440,
+                      2516
+                    ],
+                    [
+                      1440,
+                      2516
+                    ]
+                  ],
+                  "exact": true,
+                  "gt16_pct": 0
+                },
+                "errors": [
+                  null,
+                  null
+                ],
+                "page_errors": [
+                  [],
+                  []
+                ],
+                "csp": [
+                  [],
+                  []
+                ],
+                "axe": [],
+                "text_equal": true,
+                "bytes": [
+                  961874,
+                  961874,
+                  352804,
+                  151203
+                ]
+              }
+            },
+            {
+              "kind": "V6_PHYSICS",
+              "data": {
+                "toss": true,
+                "grabbed": true,
+                "pass": true,
+                "page_errors": [],
+                "engine": "chromium",
+                "viewport": [
+                  1440,
+                  900
+                ],
+                "theme": "dark",
+                "side": "baseline"
+              }
+            },
+            {
+              "kind": "V6_PHYSICS",
+              "data": {
+                "toss": true,
+                "grabbed": true,
+                "pass": true,
+                "page_errors": [],
+                "engine": "chromium",
+                "viewport": [
+                  1440,
+                  900
+                ],
+                "theme": "dark",
+                "side": "candidate"
+              }
+            },
+            {
+              "kind": "V6_VISUAL_CASE",
+              "data": {
+                "engine": "chromium",
+                "viewport": [
+                  390,
+                  844
+                ],
+                "theme": "light",
+                "path": "/library/doodles",
+                "pass": true,
+                "visual_pass": true,
+                "diff": {
+                  "sizes": [
+                    [
+                      390,
+                      3111
+                    ],
+                    [
+                      390,
+                      3111
+                    ]
+                  ],
+                  "exact": true,
+                  "gt16_pct": 0
+                },
+                "errors": [
+                  null,
+                  null
+                ],
+                "page_errors": [
+                  [],
+                  []
+                ],
+                "csp": [
+                  [],
+                  []
+                ],
+                "axe": [],
+                "text_equal": true,
+                "bytes": [
+                  961874,
+                  961874,
+                  352804,
+                  182387
+                ]
+              }
+            },
+            {
+              "kind": "V6_VISUAL_CASE",
+              "data": {
+                "engine": "chromium",
+                "viewport": [
+                  390,
+                  844
+                ],
+                "theme": "light",
+                "path": "/library/blocks",
+                "pass": true,
+                "visual_pass": true,
+                "diff": {
+                  "sizes": [
+                    [
+                      390,
+                      3388
+                    ],
+                    [
+                      390,
+                      3388
+                    ]
+                  ],
+                  "exact": true,
+                  "gt16_pct": 0
+                },
+                "errors": [
+                  null,
+                  null
+                ],
+                "page_errors": [
+                  [],
+                  []
+                ],
+                "csp": [
+                  [],
+                  []
+                ],
+                "axe": [],
+                "text_equal": true,
+                "bytes": [
+                  961874,
+                  961874,
+                  352804,
+                  161969
+                ]
+              }
+            },
+            {
+              "kind": "V6_VISUAL_CASE",
+              "data": {
+                "engine": "chromium",
+                "viewport": [
+                  390,
+                  844
+                ],
+                "theme": "light",
+                "path": "/library/profiles",
+                "pass": true,
+                "visual_pass": true,
+                "diff": {
+                  "sizes": [
+                    [
+                      390,
+                      3854
+                    ],
+                    [
+                      390,
+                      3854
+                    ]
+                  ],
+                  "exact": true,
+                  "gt16_pct": 0
+                },
+                "errors": [
+                  null,
+                  null
+                ],
+                "page_errors": [
+                  [],
+                  []
+                ],
+                "csp": [
+                  [],
+                  []
+                ],
+                "axe": [],
+                "text_equal": true,
+                "bytes": [
+                  961874,
+                  961874,
+                  352804,
+                  189159
+                ]
+              }
+            },
+            {
+              "kind": "V6_VISUAL_CASE",
+              "data": {
+                "engine": "chromium",
+                "viewport": [
+                  390,
+                  844
+                ],
+                "theme": "light",
+                "path": "/library/bloom",
+                "pass": true,
+                "visual_pass": true,
+                "diff": {
+                  "sizes": [
+                    [
+                      390,
+                      2652
+                    ],
+                    [
+                      390,
+                      2652
+                    ]
+                  ],
+                  "exact": true,
+                  "gt16_pct": 0
+                },
+                "errors": [
+                  null,
+                  null
+                ],
+                "page_errors": [
+                  [],
+                  []
+                ],
+                "csp": [
+                  [],
+                  []
+                ],
+                "axe": [],
+                "text_equal": true,
+                "bytes": [
+                  961874,
+                  961874,
+                  352804,
+                  150858
+                ]
+              }
+            },
+            {
+              "kind": "V6_VISUAL_CASE",
+              "data": {
+                "engine": "chromium",
+                "viewport": [
+                  390,
+                  844
+                ],
+                "theme": "light",
+                "path": "/library/stamps",
+                "pass": true,
+                "visual_pass": true,
+                "diff": {
+                  "sizes": [
+                    [
+                      390,
+                      2985
+                    ],
+                    [
+                      390,
+                      2985
+                    ]
+                  ],
+                  "exact": true,
+                  "gt16_pct": 0
+                },
+                "errors": [
+                  null,
+                  null
+                ],
+                "page_errors": [
+                  [],
+                  []
+                ],
+                "csp": [
+                  [],
+                  []
+                ],
+                "axe": [],
+                "text_equal": true,
+                "bytes": [
+                  961874,
+                  961874,
+                  352804,
+                  146939
+                ]
+              }
+            },
+            {
+              "kind": "V6_VISUAL_CASE",
+              "data": {
+                "engine": "chromium",
+                "viewport": [
+                  390,
+                  844
+                ],
+                "theme": "light",
+                "path": "/library/pixels",
+                "pass": true,
+                "visual_pass": true,
+                "diff": {
+                  "sizes": [
+                    [
+                      390,
+                      3031
+                    ],
+                    [
+                      390,
+                      3031
+                    ]
+                  ],
+                  "exact": true,
+                  "gt16_pct": 0
+                },
+                "errors": [
+                  null,
+                  null
+                ],
+                "page_errors": [
+                  [],
+                  []
+                ],
+                "csp": [
+                  [],
+                  []
+                ],
+                "axe": [],
+                "text_equal": true,
+                "bytes": [
+                  961874,
+                  961874,
+                  352804,
+                  151203
+                ]
+              }
+            },
+            {
+              "kind": "V6_PHYSICS",
+              "data": {
+                "toss": true,
+                "grabbed": true,
+                "pass": true,
+                "page_errors": [],
+                "engine": "chromium",
+                "viewport": [
+                  390,
+                  844
+                ],
+                "theme": "light",
+                "side": "baseline"
+              }
+            },
+            {
+              "kind": "V6_PHYSICS",
+              "data": {
+                "toss": true,
+                "grabbed": true,
+                "pass": true,
+                "page_errors": [],
+                "engine": "chromium",
+                "viewport": [
+                  390,
+                  844
+                ],
+                "theme": "light",
+                "side": "candidate"
+              }
+            },
+            {
+              "kind": "V6_VISUAL_CASE",
+              "data": {
+                "engine": "chromium",
+                "viewport": [
+                  390,
+                  844
+                ],
+                "theme": "dark",
+                "path": "/library/doodles",
+                "pass": true,
+                "visual_pass": true,
+                "diff": {
+                  "sizes": [
+                    [
+                      390,
+                      3111
+                    ],
+                    [
+                      390,
+                      3111
+                    ]
+                  ],
+                  "exact": true,
+                  "gt16_pct": 0
+                },
+                "errors": [
+                  null,
+                  null
+                ],
+                "page_errors": [
+                  [],
+                  []
+                ],
+                "csp": [
+                  [],
+                  []
+                ],
+                "axe": [],
+                "text_equal": true,
+                "bytes": [
+                  961874,
+                  961874,
+                  352804,
+                  182387
+                ]
+              }
+            },
+            {
+              "kind": "V6_VISUAL_CASE",
+              "data": {
+                "engine": "chromium",
+                "viewport": [
+                  390,
+                  844
+                ],
+                "theme": "dark",
+                "path": "/library/blocks",
+                "pass": true,
+                "visual_pass": true,
+                "diff": {
+                  "sizes": [
+                    [
+                      390,
+                      3388
+                    ],
+                    [
+                      390,
+                      3388
+                    ]
+                  ],
+                  "exact": true,
+                  "gt16_pct": 0
+                },
+                "errors": [
+                  null,
+                  null
+                ],
+                "page_errors": [
+                  [],
+                  []
+                ],
+                "csp": [
+                  [],
+                  []
+                ],
+                "axe": [],
+                "text_equal": true,
+                "bytes": [
+                  961874,
+                  961874,
+                  352804,
+                  161969
+                ]
+              }
+            },
+            {
+              "kind": "V6_VISUAL_CASE",
+              "data": {
+                "engine": "chromium",
+                "viewport": [
+                  390,
+                  844
+                ],
+                "theme": "dark",
+                "path": "/library/profiles",
+                "pass": true,
+                "visual_pass": true,
+                "diff": {
+                  "sizes": [
+                    [
+                      390,
+                      3854
+                    ],
+                    [
+                      390,
+                      3854
+                    ]
+                  ],
+                  "exact": true,
+                  "gt16_pct": 0
+                },
+                "errors": [
+                  null,
+                  null
+                ],
+                "page_errors": [
+                  [],
+                  []
+                ],
+                "csp": [
+                  [],
+                  []
+                ],
+                "axe": [],
+                "text_equal": true,
+                "bytes": [
+                  961874,
+                  961874,
+                  352804,
+                  189159
+                ]
+              }
+            },
+            {
+              "kind": "V6_VISUAL_CASE",
+              "data": {
+                "engine": "chromium",
+                "viewport": [
+                  390,
+                  844
+                ],
+                "theme": "dark",
+                "path": "/library/bloom",
+                "pass": true,
+                "visual_pass": true,
+                "diff": {
+                  "sizes": [
+                    [
+                      390,
+                      2652
+                    ],
+                    [
+                      390,
+                      2652
+                    ]
+                  ],
+                  "exact": true,
+                  "gt16_pct": 0
+                },
+                "errors": [
+                  null,
+                  null
+                ],
+                "page_errors": [
+                  [],
+                  []
+                ],
+                "csp": [
+                  [],
+                  []
+                ],
+                "axe": [],
+                "text_equal": true,
+                "bytes": [
+                  961874,
+                  961874,
+                  352804,
+                  150858
+                ]
+              }
+            },
+            {
+              "kind": "V6_VISUAL_CASE",
+              "data": {
+                "engine": "chromium",
+                "viewport": [
+                  390,
+                  844
+                ],
+                "theme": "dark",
+                "path": "/library/stamps",
+                "pass": true,
+                "visual_pass": true,
+                "diff": {
+                  "sizes": [
+                    [
+                      390,
+                      2985
+                    ],
+                    [
+                      390,
+                      2985
+                    ]
+                  ],
+                  "exact": true,
+                  "gt16_pct": 0
+                },
+                "errors": [
+                  null,
+                  null
+                ],
+                "page_errors": [
+                  [],
+                  []
+                ],
+                "csp": [
+                  [],
+                  []
+                ],
+                "axe": [],
+                "text_equal": true,
+                "bytes": [
+                  961874,
+                  961874,
+                  352804,
+                  146939
+                ]
+              }
+            },
+            {
+              "kind": "V6_VISUAL_CASE",
+              "data": {
+                "engine": "chromium",
+                "viewport": [
+                  390,
+                  844
+                ],
+                "theme": "dark",
+                "path": "/library/pixels",
+                "pass": true,
+                "visual_pass": true,
+                "diff": {
+                  "sizes": [
+                    [
+                      390,
+                      3031
+                    ],
+                    [
+                      390,
+                      3031
+                    ]
+                  ],
+                  "exact": true,
+                  "gt16_pct": 0
+                },
+                "errors": [
+                  null,
+                  null
+                ],
+                "page_errors": [
+                  [],
+                  []
+                ],
+                "csp": [
+                  [],
+                  []
+                ],
+                "axe": [],
+                "text_equal": true,
+                "bytes": [
+                  961874,
+                  961874,
+                  352804,
+                  151203
+                ]
+              }
+            },
+            {
+              "kind": "V6_PHYSICS",
+              "data": {
+                "toss": true,
+                "grabbed": true,
+                "pass": true,
+                "page_errors": [],
+                "engine": "chromium",
+                "viewport": [
+                  390,
+                  844
+                ],
+                "theme": "dark",
+                "side": "baseline"
+              }
+            },
+            {
+              "kind": "V6_PHYSICS",
+              "data": {
+                "toss": true,
+                "grabbed": true,
+                "pass": true,
+                "page_errors": [],
+                "engine": "chromium",
+                "viewport": [
+                  390,
+                  844
+                ],
+                "theme": "dark",
+                "side": "candidate"
+              }
+            },
+            {
+              "kind": "V6_VISUAL_SUMMARY",
+              "data": {
+                "mode": "final",
+                "pairs": 24,
+                "functional_pass": 24,
+                "visual_pass": 24,
+                "exact": 24,
+                "physics_cases": 8,
+                "physics_pass": 8
+              }
+            }
+          ],
+          "errors": [
+            "Non-parseable log marker V8_PATCH"
+          ]
+        },
+        {
+          "job": "visual (webkit)",
+          "job_id": 152255927492,
+          "conclusion": "success",
+          "records": [
+            {
+              "kind": "V6_VISUAL_CASE",
+              "data": {
+                "engine": "webkit",
+                "viewport": [
+                  1440,
+                  900
+                ],
+                "theme": "light",
+                "path": "/library/doodles",
+                "pass": true,
+                "visual_pass": true,
+                "diff": {
+                  "sizes": [
+                    [
+                      1440,
+                      2438
+                    ],
+                    [
+                      1440,
+                      2438
+                    ]
+                  ],
+                  "exact": true,
+                  "gt16_pct": 0
+                },
+                "errors": [
+                  null,
+                  null
+                ],
+                "page_errors": [
+                  [],
+                  []
+                ],
+                "csp": [
+                  [],
+                  []
+                ],
+                "axe": [],
+                "text_equal": true,
+                "bytes": [
+                  961874,
+                  961874,
+                  352804,
+                  182387
+                ]
+              }
+            },
+            {
+              "kind": "V6_VISUAL_CASE",
+              "data": {
+                "engine": "webkit",
+                "viewport": [
+                  1440,
+                  900
+                ],
+                "theme": "light",
+                "path": "/library/blocks",
+                "pass": true,
+                "visual_pass": true,
+                "diff": {
+                  "sizes": [
+                    [
+                      1440,
+                      2736
+                    ],
+                    [
+                      1440,
+                      2736
+                    ]
+                  ],
+                  "exact": true,
+                  "gt16_pct": 0
+                },
+                "errors": [
+                  null,
+                  null
+                ],
+                "page_errors": [
+                  [],
+                  []
+                ],
+                "csp": [
+                  [],
+                  []
+                ],
+                "axe": [],
+                "text_equal": true,
+                "bytes": [
+                  961874,
+                  961874,
+                  352804,
+                  161969
+                ]
+              }
+            },
+            {
+              "kind": "V6_VISUAL_CASE",
+              "data": {
+                "engine": "webkit",
+                "viewport": [
+                  1440,
+                  900
+                ],
+                "theme": "light",
+                "path": "/library/profiles",
+                "pass": true,
+                "visual_pass": true,
+                "diff": {
+                  "sizes": [
+                    [
+                      1440,
+                      2944
+                    ],
+                    [
+                      1440,
+                      2944
+                    ]
+                  ],
+                  "exact": true,
+                  "gt16_pct": 0
+                },
+                "errors": [
+                  null,
+                  null
+                ],
+                "page_errors": [
+                  [],
+                  []
+                ],
+                "csp": [
+                  [],
+                  []
+                ],
+                "axe": [],
+                "text_equal": true,
+                "bytes": [
+                  961874,
+                  961874,
+                  352804,
+                  189159
+                ]
+              }
+            },
+            {
+              "kind": "V6_VISUAL_CASE",
+              "data": {
+                "engine": "webkit",
+                "viewport": [
+                  1440,
+                  900
+                ],
+                "theme": "light",
+                "path": "/library/bloom",
+                "pass": true,
+                "visual_pass": true,
+                "diff": {
+                  "sizes": [
+                    [
+                      1440,
+                      2250
+                    ],
+                    [
+                      1440,
+                      2250
+                    ]
+                  ],
+                  "exact": true,
+                  "gt16_pct": 0
+                },
+                "errors": [
+                  null,
+                  null
+                ],
+                "page_errors": [
+                  [],
+                  []
+                ],
+                "csp": [
+                  [],
+                  []
+                ],
+                "axe": [],
+                "text_equal": true,
+                "bytes": [
+                  961874,
+                  961874,
+                  352804,
+                  150858
+                ]
+              }
+            },
+            {
+              "kind": "V6_VISUAL_CASE",
+              "data": {
+                "engine": "webkit",
+                "viewport": [
+                  1440,
+                  900
+                ],
+                "theme": "light",
+                "path": "/library/stamps",
+                "pass": true,
+                "visual_pass": true,
+                "diff": {
+                  "sizes": [
+                    [
+                      1440,
+                      2438
+                    ],
+                    [
+                      1440,
+                      2438
+                    ]
+                  ],
+                  "exact": true,
+                  "gt16_pct": 0
+                },
+                "errors": [
+                  null,
+                  null
+                ],
+                "page_errors": [
+                  [],
+                  []
+                ],
+                "csp": [
+                  [],
+                  []
+                ],
+                "axe": [],
+                "text_equal": true,
+                "bytes": [
+                  961874,
+                  961874,
+                  352804,
+                  146939
+                ]
+              }
+            },
+            {
+              "kind": "V6_VISUAL_CASE",
+              "data": {
+                "engine": "webkit",
+                "viewport": [
+                  1440,
+                  900
+                ],
+                "theme": "light",
+                "path": "/library/pixels",
+                "pass": true,
+                "visual_pass": true,
+                "diff": {
+                  "sizes": [
+                    [
+                      1440,
+                      2502
+                    ],
+                    [
+                      1440,
+                      2502
+                    ]
+                  ],
+                  "exact": true,
+                  "gt16_pct": 0
+                },
+                "errors": [
+                  null,
+                  null
+                ],
+                "page_errors": [
+                  [],
+                  []
+                ],
+                "csp": [
+                  [],
+                  []
+                ],
+                "axe": [],
+                "text_equal": true,
+                "bytes": [
+                  961874,
+                  961874,
+                  352804,
+                  151203
+                ]
+              }
+            },
+            {
+              "kind": "V6_PHYSICS",
+              "data": {
+                "toss": true,
+                "grabbed": true,
+                "pass": true,
+                "page_errors": [],
+                "engine": "webkit",
+                "viewport": [
+                  1440,
+                  900
+                ],
+                "theme": "light",
+                "side": "baseline"
+              }
+            },
+            {
+              "kind": "V6_PHYSICS",
+              "data": {
+                "toss": true,
+                "grabbed": true,
+                "pass": true,
+                "page_errors": [],
+                "engine": "webkit",
+                "viewport": [
+                  1440,
+                  900
+                ],
+                "theme": "light",
+                "side": "candidate"
+              }
+            },
+            {
+              "kind": "V6_VISUAL_SUMMARY",
+              "data": {
+                "mode": "final",
+                "pairs": 6,
+                "functional_pass": 6,
+                "visual_pass": 6,
+                "exact": 6,
+                "physics_cases": 2,
+                "physics_pass": 2
+              }
+            }
+          ],
+          "errors": [
+            "Non-parseable log marker V8_PATCH"
+          ]
+        }
+      ]
     }
   ]
 }
